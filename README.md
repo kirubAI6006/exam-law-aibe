@@ -178,3 +178,119 @@ Visit `http://localhost:5173/` in your browser.
 
 - **License:** Open Educational Resource. Free for all law students and advocates.
 - **Disclaimer:** This application is an independent educational tool developed to assist law graduates preparing for the All India Bar Examination. It is not affiliated with, endorsed by, or operated by the Bar Council of India (BCI). Official updates and registration must be accessed via [allindiabarexamination.com](https://allindiabarexamination.com).
+
+---
+
+<!-- STANDARDIZED_README_V1 -->
+
+## Standardized Architecture & Project Overview
+
+### Tech Stack by Category
+| Category | Technologies & Libraries | Purpose |
+|---|---|---|
+| **Frontend Core** | react, vite, typescript | Interactive client application |
+| **UI, Styling & Charts** | tailwindcss, lucide-react | Responsive views, icons, and visualizations |
+| **DevOps & CI/CD** | deploy.yml | Automated build, test, and deployment |
+
+### UI Skeleton & Layout Architecture
+### Desktop & Workspace Skeleton
+```text
++--------------------+-------------------------------------------------------------+
+| SIDEBAR NAV        | HEADER: [ Search ] [ Filter ] [ Status ] [ Theme ]          |
+|                    +-------------------------------------------------------------+
+|  • Overview         |
+|  • Explorer         |
+|  • Analytics        |
+|  • Settings         |
+|                    |  MAIN WORKSPACE (aibe-exam-preparation-agent)                               |
+|                    |  • Summary KPIs & Domain Controls                           |
+|                    |  • Interactive Cards / Tables / Visuals                     |
+|                    |  • Backend / Data: Core Data & Workflows                  |
++--------------------+-------------------------------------------------------------+
+```
+
+### Project, File & Folder Structure
+```text
+aibe-exam-preparation-agent/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml
+├── docs/
+│   ├── 00-MASTER.md
+│   ├── 01-Constitution.md
+│   ├── 02-BNS-IPC.md
+│   ├── 03-BNSS-CrPC.md
+│   ├── 04-CPC.md
+│   ├── 05-BSA-Evidence.md
+│   ├── 06-ADR-Arbitration.md
+│   ├── 07-Family.md
+│   ├── 08-PIL.md
+│   ├── 09-Admin.md
+│   ├── 10-Ethics.md
+│   ├── 11-Company.md
+│   ├── 12-Environment.md
+│   ├── 13-Cyber.md
+│   ├── 14-Labour.md
+│   └── ... (8 more items)
+├── public/
+│   ├── favicon.svg
+│   └── icons.svg
+├── scripts/
+│   └── validate-data.ts
+├── src/
+│   ├── assets/
+│   │   ├── hero.png
+│   │   ├── react.svg
+│   │   └── vite.svg
+│   ├── components/
+│   │   ├── AboutView.tsx
+│   │   ├── ExamView.tsx
+│   │   ├── HomeView.tsx
+│   │   ├── MockTestView.tsx
+│   │   ├── Navbar.tsx
+│   │   ├── PerformanceView.tsx
+│   │   ├── PreviousPapersView.tsx
+│   │   ├── QuestionBankSearchView.tsx
+│   │   ├── QuestionPalette.tsx
+│   │   ├── QuickInfoModal.tsx
+│   │   ├── QuickRefBridges.tsx
+│   │   ├── QuickRefCaseList.tsx
+│   │   ├── QuickReferenceMindMap.tsx
+│   │   ├── QuickReferenceView.tsx
+│   │   ├── QuickRefMindmap.tsx
+│   │   └── ... (7 more items)
+│   ├── data/
+│   │   ├── quick-reference/
+│   │   ├── aibeStatistics.json
+│   │   ├── exams.ts
+│   │   ├── questions.ts
+│   │   └── subjects.ts
+│   ├── features/
+│   │   └── legal-drafting/
+│   ├── services/
+│   │   ├── examEngine.ts
+│   │   └── storageService.ts
+│   ├── types/
+│   │   └── index.ts
+│   ├── App.css
+│   ├── App.tsx
+│   ├── index.css
+│   └── main.tsx
+├── tests/
+│   ├── examEngine.test.ts
+│   └── quickRef.test.ts
+├── .gitignore
+├── .oxlintrc.json
+├── IDEAS.md
+├── index.html
+├── package-lock.json
+├── package.json
+├── README.md
+├── tsconfig.app.json
+├── tsconfig.json
+├── tsconfig.node.json
+└── vite.config.ts
+```
+
+### Source & Repository Reference
+- **Repository:** https://github.com/kiru6006/exam-law-aibe
