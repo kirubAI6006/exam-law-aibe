@@ -60,6 +60,13 @@ jobs:
         with:
           path: './dist'
 
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    needs: build-and-deploy
+    runs-on: ubuntu-latest
+    steps:
       - name: Deploy via GitHub Actions Pages API
+        id: deployment
         uses: actions/deploy-pages@v4
-        continue-on-error: true
