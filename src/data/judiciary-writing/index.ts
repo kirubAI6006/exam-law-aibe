@@ -1,6 +1,6 @@
-import essaysData from './essays.json';
-import judgmentsData from './judgments.json';
-import englishData from './english.json';
+import essaysData from './writing-legal-essays.json';
+import judgmentsData from './writing-judgment-models.json';
+import englishData from './writing-english-grammar.json';
 
 export type WritingCategoryType = 'judgment-writing' | 'english-writing' | 'essay';
 

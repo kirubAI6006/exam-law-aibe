@@ -576,7 +576,7 @@ export function App() {
             <span>Indian Legal Examination Study Platform (AIBE & TN Civil Judge)</span>
           </div>
           <div className="text-[11px] text-[#A0AEC0] font-mono">
-            AIBE: 18 Papers (1,800 Qs) • Civil Judge (TN): 14 Sets (1,240 Qs)
+            Civil Judge (TN): 1,240 MCQs · 31 Writing Modules · 933 Cases • AIBE: 18 Papers (1,800 Qs)
           </div>
         </div>
       </footer>

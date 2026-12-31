@@ -1,19 +1,19 @@
 import type { Question, Exam } from '../../types';
 import { TN_CJ_SUBJECTS } from './subjects';
 
-import cpcQuestions from './cpc.json';
-import crpcBnssQuestions from './crpc-bnss.json';
-import evidenceQuestions from './evidence-law.json';
-import constitutionQuestions from './constitution.json';
-import contractQuestions from './contract-act.json';
-import tpaQuestions from './transfer-of-property-act.json';
-import sraQuestions from './specific-relief-act.json';
-import niActQuestions from './negotiable-instruments-act.json';
-import rentLawQuestions from './tamil-nadu-rent-law.json';
-import criminalMinorQuestions from './criminal-minor-acts.json';
-import limitationQuestions from './limitation-act.json';
-import gkQuestions from './general-knowledge.json';
-import reasoningQuestions from './reasoning-mental-ability.json';
+import cpcQuestions from './mcq-01-cpc.json';
+import crpcBnssQuestions from './mcq-02-crpc-bnss.json';
+import evidenceQuestions from './mcq-03-evidence-law.json';
+import constitutionQuestions from './mcq-04-constitution.json';
+import contractQuestions from './mcq-05-contract-act.json';
+import tpaQuestions from './mcq-06-transfer-of-property-act.json';
+import sraQuestions from './mcq-07-specific-relief-act.json';
+import niActQuestions from './mcq-08-negotiable-instruments-act.json';
+import rentLawQuestions from './mcq-09-tamil-nadu-rent-law.json';
+import criminalMinorQuestions from './mcq-10-criminal-minor-acts.json';
+import limitationQuestions from './mcq-11-limitation-act.json';
+import gkQuestions from './mcq-12-general-knowledge.json';
+import reasoningQuestions from './mcq-13-reasoning-mental-ability.json';
 
 export { TN_CJ_SUBJECTS };
 

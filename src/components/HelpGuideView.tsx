@@ -253,14 +253,24 @@ export const HelpGuideView: React.FC<HelpGuideViewProps> = ({
               desc: 'After submitting, inspect your net score (including −0.25 negative marks for Civil Judge), subject-wise and topic-wise accuracy bars, statutory provisions, and full Option Analysis.'
             },
             {
+              icon: BookOpen,
+              title: '5. Judgment, English & Essay Writing Hub',
+              desc: 'Open Writing from the Home screen, Study menu, or mobile bottom bar to read 10 Criminal/Civil Judgment Writing models, 11 English Grammar & Vocabulary modules, and 10 Constitutional/Legal Essays.'
+            },
+            {
+              icon: Scale,
+              title: '6. 933 Landmark Judgements Library',
+              desc: 'Browse 933 topic-wise landmark cases organized under 5 student legal categories (Constitutional & Public, CPC/Evidence/Limitation, Criminal, Civil & Commercial, Family Law) with in-page full ratio modals.'
+            },
+            {
               icon: RotateCcw,
-              title: '5. Practice Mistakes Loop',
+              title: '7. Practice Mistakes Loop',
               desc: 'Every incorrect answer is saved privately in your browser (localStorage). Click Practice Mistakes on the Result screen or Progress page to re-drill only your weak questions.'
             },
             {
               icon: Smartphone,
-              title: '6. Use Like a Native Mobile App',
-              desc: 'On phones, use the fixed bottom navigation bar (Home, Sets, Subjects, Mock, Stats). Tap your browser menu → "Add to Home Screen" to install Law Exam Prep as a standalone offline-ready app.'
+              title: '8. Install as Mobile Web App (PWA)',
+              desc: 'On phones, use the fixed bottom navigation bar for 1-tap access. Tap your browser menu → "Add to Home Screen" to install Law Exam Prep as a standalone offline-ready app.'
             }
           ].map(card => {
             const Icon = card.icon;
@@ -310,10 +320,17 @@ export const HelpGuideView: React.FC<HelpGuideViewProps> = ({
           </button>
           <button
             type="button"
-            onClick={() => onNavigate('quick-ref')}
+            onClick={() => onNavigate('writing')}
+            className="flex-1 sm:flex-initial px-4 py-2 rounded-xl bg-[#FAF8F5] hover:bg-[#E8E2DA] text-[#1A365D] text-xs font-semibold border border-[#E8E2DA]"
+          >
+            Writing Hub
+          </button>
+          <button
+            type="button"
+            onClick={() => onNavigate('judgements')}
             className="flex-1 sm:flex-initial px-4 py-2 rounded-xl bg-[#FAF8F5] hover:bg-[#E8E2DA] text-[#C05621] text-xs font-semibold border border-[#E8E2DA]"
           >
-            Quick Reference
+            933 Cases
           </button>
         </div>
       </div>

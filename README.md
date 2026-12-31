@@ -15,13 +15,14 @@ A free, mobile-first Indian law examination preparation web & PWA application co
   - Uncluttered top bar + native-style fixed mobile bottom navigation (`Home`, `Sets/Papers`, `Subjects`, `Mock`, `Stats`).
   - `public/manifest.json`, `viewport-fit=cover`, safe-area padding, and iOS/Android home-screen install support.
 
-### 2. Tamil Nadu Civil Judge (TNPSC) Preliminary Module (1,240 MCQs, 13 Subjects, 14 Sets)
-- Split subject-wise under `src/data/tnpsc-civil-judge-pyq/` from `docs/tnpsc-civil-judge-pyq/normalized/tn_civil_judge_question_bank.json`.
-- **10 / 20 / 25 / 50 / 100-Question Mock Tests** with automatic cross-set duplicate text removal, countdown timer, shuffled questions, and shuffled `A–D` options.
-- **Difficulty Filters**: `Easy` (459), `Moderate` (513), `Difficult` (268).
-- **Negative Marking (`−0.25`)**: Computes raw score, negative deduction, net score, and subject-wise + topic-wise performance bars.
-- **Full Provenance & Transparency**: Preserves `optionAnalysis`, `legalProvision`, `sourceFile`, `sourceQuestionId`, and clearly labels unverified practice items (`editorial_review_required`).
-- Dedicated guide: [`docs/TN_CIVIL_JUDGE_GUIDE.md`](docs/TN_CIVIL_JUDGE_GUIDE.md).
+### 2. Tamil Nadu Civil Judge (TNPSC) Complete 5-Pillar Hub (Default Track)
+1. **MCQ Practice (`1,240 MCQs`, `13 Subjects`, `14 Sets`)** — `src/data/tnpsc-civil-judge-pyq/mcq-01-cpc.json` … `mcq-13-reasoning-mental-ability.json`.
+   - Supports `10 / 20 / 25 / 50 / 100`-question mocks, `Easy / Moderate / Difficult` filters, `−0.25` negative marking, shuffled questions & options, duplicate removal, subject + topic performance bars, and full `Option Analysis` + source traceability.
+2. **Judgment Writing (`10 Models`)** — `src/data/judiciary-writing/writing-judgment-models.json` (5 Criminal + 5 Civil Law model judgments).
+3. **English Writing & Grammar (`11 Modules`)** — `src/data/judiciary-writing/writing-english-grammar.json` (Question Tags, Spelling, Verbs/Gerunds, Tenses, Idioms, One-Word Substitution, Modals, Voices, Antonyms, Synonyms).
+4. **Essay Writing (`10 Model Legal Essays`)** — `src/data/judiciary-writing/writing-legal-essays.json` (Privacy, Media Trial, Secularism, Federalism, UCC, Judicial Activism, Capital Punishment, PIL, Gender Equality, Women in Judiciary).
+5. **Landmark Judgements Library (`933 Cases`, `17 Subjects`, `5 Categories`)** — `src/data/landmark-judgements/judgements-*.json`, grouped into Constitutional & Public Law (210), CPC/Evidence/Limitation (281), Criminal Law (196), Civil & Commercial (194), and Family Law (52), with in-page full ratio modal & Prev/Next navigation.
+- Documentation guides: [`docs/CJ-01-PRELIMS-MCQ-GUIDE.md`](docs/CJ-01-PRELIMS-MCQ-GUIDE.md), [`docs/CJ-02-LANDMARK-JUDGEMENTS-CATALOG.md`](docs/CJ-02-LANDMARK-JUDGEMENTS-CATALOG.md), [`docs/CJ-03-WRITING-MAINS-GUIDE.md`](docs/CJ-03-WRITING-MAINS-GUIDE.md).
 
 ### 3. Authoritative AIBE Question Bank (18 Exams, 1,800 Questions — Intact)
 - Complete coverage across **18 official Bar Council of India examinations** (**AIBE IV through AIBE XXI**).
@@ -81,47 +82,68 @@ Comprehensive preparation guides directly mapped from `aibe_strategy_tips_webapp
 
 ```text
 aibe-exam-preparation-agent/
-├── .github/workflows/deploy.yml         # CI/CD: validate-data, tests, build & deploy to gh-pages
+├── .github/workflows/deploy.yml                 # CI/CD: validate-data, tests, build & deploy to gh-pages
 ├── docs/
-│   ├── 00-MASTER.md … 19-IPR.md         # Quick Reference mindmap specs for all 19 subjects
-│   ├── TN_CIVIL_JUDGE_GUIDE.md          # TN Civil Judge Preliminary study guide & coverage map
-│   ├── tnpsc-civil-judge-pyq/           # Canonical TN CJ source JSONs, normalized bank & audit report
-│   ├── aibe_question_bank_webapp.json   # 18 AIBE exams, 1,800 questions master dataset
-│   └── aibe_strategy_tips_webapp.json   # AIBE strategy, syllabus & exam plans
+│   ├── 00-MASTER.md … 19-IPR.md                 # AIBE Quick Reference mindmap specs (19 subjects)
+│   ├── CJ-01-PRELIMS-MCQ-GUIDE.md               # TN Civil Judge Preliminary MCQ guide & coverage
+│   ├── CJ-02-LANDMARK-JUDGEMENTS-CATALOG.md     # 933 Landmark Judgements (5 categories, 17 laws)
+│   ├── CJ-03-WRITING-MAINS-GUIDE.md             # 31 Judgment, English & Essay Writing modules
+│   ├── tnpsc-civil-judge-pyq/                   # Canonical TN CJ source JSONs, normalized bank & audit
+│   ├── aibe_question_bank_webapp.json           # 18 AIBE exams, 1,800 questions master dataset
+│   └── aibe_strategy_tips_webapp.json           # AIBE strategy, syllabus & exam plans
 ├── public/
-│   ├── favicon.svg                      # Vector favicon & PWA app icon
-│   ├── icons.svg                        # SVG symbol sheet
-│   └── manifest.json                    # PWA web app manifest (standalone mobile view)
+│   ├── favicon.svg                              # Vector favicon & PWA app icon
+│   ├── icons.svg                                # SVG symbol sheet
+│   └── manifest.json                            # PWA web app manifest (standalone mobile view)
 ├── scripts/
-│   └── validate-data.ts                 # Audits 1,800 AIBE + 1,240 TN CJ questions & Quick Ref
+│   ├── validate-data.ts                         # Audits 1,800 AIBE + 1,240 TN CJ Qs & Quick Ref
+│   └── extract_judiciary_pdfs.py                # Recursive PDF-to-JSON extractor (pypdf)
 ├── src/
 │   ├── components/
-│   │   ├── CivilJudgeHomeView.tsx       # Default TN Civil Judge dashboard, 13 subjects & mock shortcuts
-│   │   ├── HelpGuideView.tsx            # Interactive How to Use & How to Study guide with track switcher
-│   │   ├── HomeView.tsx                 # AIBE dashboard: exam links, Quick Ref pills, syllabus & stats
-│   │   ├── Navbar.tsx                   # Clean desktop header + native-app mobile bottom navigation bar
-│   │   ├── ExamView.tsx                 # Timed exam UI, option shuffling, negative-mark & withdrawn badges
-│   │   ├── ResultView.tsx               # Score/negative-mark report, subject/topic bars & option analysis
-│   │   ├── MockTestView.tsx             # 10–100Q mock builder with subject & difficulty filters
-│   │   ├── PreviousPapersView.tsx       # AIBE 18 papers / TN CJ 14 question sets browser
-│   │   ├── SubjectsView.tsx             # Subject-wise practice cards/list for active exam track
-│   │   ├── PerformanceView.tsx          # LocalStorage attempt history, accuracy & mistake revision
-│   │   ├── QuestionBankSearchView.tsx   # Multi-filter keyword search across active question bank
-│   │   ├── QuickReferenceMindMap.tsx    # 7-branch Legal Quick Reference + QuickInfoModal case briefs
-│   │   ├── StrategyTipsView.tsx         # AIBE strategy, priority matrix & 7/15/30-day plans
-│   │   └── AboutView.tsx                # BCI rules & Bare Act guidelines
+│   │   ├── CivilJudgeHomeView.tsx               # Default TN CJ Home: 5-pillar hub, 13 subjects & mocks
+│   │   ├── JudiciaryWritingView.tsx             # Judgment (10), English (11) & Essay (10) Writing Hub
+│   │   ├── LandmarkJudgementsView.tsx           # 933 Landmark Cases (5 categories -> 17 subjects)
+│   │   ├── HelpGuideView.tsx                    # How to Study & Use App guide with track switcher
+│   │   ├── HomeView.tsx                         # AIBE Home: 18 papers, Quick Ref pills & syllabus
+│   │   ├── Navbar.tsx                           # Clean desktop header + mobile bottom tab bar
+│   │   ├── ExamView.tsx                         # Timed exam UI, option shuffle, −0.25 & withdrawn badges
+│   │   ├── ResultView.tsx                       # Score/negative-mark report, subject/topic bars & rationale
+│   │   ├── MockTestView.tsx                     # 10–100Q mock builder with subject & difficulty filters
+│   │   ├── PreviousPapersView.tsx               # AIBE 18 papers / TN CJ 14 question sets browser
+│   │   ├── SubjectsView.tsx                     # Subject-wise practice cards/list for active track
+│   │   ├── PerformanceView.tsx                  # LocalStorage attempt history, accuracy & mistake loop
+│   │   ├── QuestionBankSearchView.tsx           # Multi-filter keyword search across active bank
+│   │   ├── QuickReferenceMindMap.tsx            # 7-branch Legal Quick Reference + QuickInfoModal briefs
+│   │   ├── StrategyTipsView.tsx                 # AIBE strategy, priority matrix & 7/15/30-day plans
+│   │   └── AboutView.tsx                        # BCI rules & Bare Act guidelines
 │   ├── data/
-│   │   ├── tnpsc-civil-judge-pyq/       # 13 subject JSONs (1,240 Qs), subjects.ts & index.ts
-│   │   ├── quick-reference/             # Constitutional Law pilot (15 landmark 5-part case briefs)
-│   │   ├── exams.ts / questions.ts / subjects.ts # AIBE 18 exams, 1,800 Qs, 19 subjects
+│   │   ├── tnpsc-civil-judge-pyq/               # 1,240 TN CJ MCQs (prefixed by subject)
+│   │   │   ├── index.ts & subjects.ts
+│   │   │   ├── mcq-01-cpc.json … mcq-13-reasoning-mental-ability.json
+│   │   ├── judiciary-writing/                   # 31 Mains & Writing modules (prefixed by type)
+│   │   │   ├── index.ts
+│   │   │   ├── writing-judgment-models.json     # 10 Criminal & Civil Judgment Writing models
+│   │   │   ├── writing-english-grammar.json     # 11 English Grammar & Vocabulary modules
+│   │   │   └── writing-legal-essays.json        # 10 Constitutional & Legal Essays
+│   │   ├── landmark-judgements/                 # 933 Landmark Cases (prefixed by 5 categories)
+│   │   │   ├── index.ts
+│   │   │   ├── judgements-const-01-constitution.json … judgements-const-02-admin-law.json
+│   │   │   ├── judgements-proc-01-cpc.json … judgements-proc-03-limitation.json
+│   │   │   ├── judgements-crim-01-crpc.json … judgements-crim-02-ipc.json
+│   │   │   ├── judgements-civil-01-contract.json … judgements-civil-08-partnership.json
+│   │   │   └── judgements-family-01-hindu-law.json … judgements-family-02-muslim-law.json
+│   │   ├── quick-reference/                     # Constitutional Law pilot (15 5-part case briefs)
+│   │   └── exams.ts / questions.ts / subjects.ts # AIBE 18 exams, 1,800 Qs, 19 subjects
 │   ├── services/
-│   │   ├── examEngine.ts                # Multi-track scoring, negative marks, deduplication & analytics
-│   │   └── storageService.ts            # LocalStorage persistence for attempts & mistake loop
-│   └── types/index.ts                   # Strict TypeScript models (ExamTrack, Question, Attempt, etc.)
+│   │   ├── examEngine.ts                        # Multi-track scoring, negative marks, shuffle & analytics
+│   │   └── storageService.ts                    # LocalStorage persistence for attempts & mistake loop
+│   └── types/index.ts                           # Strict TypeScript models (ExamTrack, Question, etc.)
 └── tests/
-    ├── examEngine.test.ts               # AIBE scoring & withdrawn regression tests
-    ├── quickRef.test.ts                 # Quick Reference graph integrity tests
-    └── tnCivilJudge.test.ts             # TN Civil Judge data, negative marks, shuffle & analytics tests
+    ├── examEngine.test.ts                       # AIBE scoring & withdrawn regression tests (4)
+    ├── quickRef.test.ts                         # Quick Reference graph integrity tests (6)
+    ├── tnCivilJudge.test.ts                     # TN CJ MCQs, negative marks, shuffle & analytics (7)
+    ├── landmarkJudgements.test.ts               # 933 Landmark Judgements integrity tests (2)
+    └── judiciaryWriting.test.ts                 # 31 Judgment/English/Essay modules tests (2)
 ```
 
 ---

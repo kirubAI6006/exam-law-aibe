@@ -390,8 +390,21 @@ export const Navbar: React.FC<NavbarProps> = ({
                   </button>
                 </nav>
 
-                {/* Mobile Right Actions: Search + More Drawer */}
-                <div className="flex lg:hidden items-center gap-1 shrink-0">
+                {/* Mobile Right Actions: Stats + Search + More Drawer */}
+                <div className="flex lg:hidden items-center gap-0.5 shrink-0">
+                  <button
+                    type="button"
+                    onClick={() => handleTabClick('performance')}
+                    className={`p-2 rounded-lg transition-colors ${
+                      currentTab === 'performance'
+                        ? 'bg-[#1A365D] text-white'
+                        : 'text-[#4A5568] hover:bg-[#FAF8F5]'
+                    }`}
+                    aria-label="Progress & Stats"
+                    title="Progress"
+                  >
+                    <BarChart2 className="w-4 h-4" />
+                  </button>
                   <button
                     type="button"
                     onClick={() => handleTabClick('search')}
@@ -521,13 +534,22 @@ export const Navbar: React.FC<NavbarProps> = ({
           className="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur-md border-t border-[#E8E2DA] shadow-[0_-2px_10px_rgba(26,54,93,0.06)] safe-bottom print:hidden"
         >
           <div className="grid grid-cols-5 h-16 max-w-lg mx-auto px-1">
-            {[
-              { id: 'home', label: 'Home', icon: Home },
-              { id: 'papers', label: isCJ ? 'Sets' : 'Papers', icon: BookOpen },
-              { id: 'subjects', label: 'Subjects', icon: Layers },
-              { id: 'mock', label: 'Mock', icon: Sparkles },
-              { id: 'performance', label: 'Stats', icon: BarChart2 }
-            ].map(item => {
+            {(isCJ
+              ? [
+                  { id: 'home', label: 'Home', icon: Home },
+                  { id: 'mock', label: 'MCQs', icon: Sparkles },
+                  { id: 'subjects', label: 'Subjects', icon: Layers },
+                  { id: 'writing', label: 'Writing', icon: PenTool },
+                  { id: 'judgements', label: 'Cases', icon: Scale }
+                ]
+              : [
+                  { id: 'home', label: 'Home', icon: Home },
+                  { id: 'papers', label: 'Papers', icon: BookOpen },
+                  { id: 'subjects', label: 'Subjects', icon: Layers },
+                  { id: 'mock', label: 'Mock', icon: Sparkles },
+                  { id: 'quick-ref', label: 'Quick Ref', icon: Compass }
+                ]
+            ).map(item => {
               const Icon = item.icon;
               const active = currentTab === item.id;
               return (
