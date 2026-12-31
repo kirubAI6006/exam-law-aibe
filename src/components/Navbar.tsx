@@ -77,7 +77,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   };
 
   const isPracticeActive = ['papers', 'subjects', 'mock', 'mistakes'].includes(currentTab);
-  const isStudyActive = currentTab === 'quick-ref' || currentTab === 'help' || currentTab.startsWith('strategy') || currentTab === 'about';
+  const isStudyActive = currentTab === 'quick-ref' || currentTab === 'judgements' || currentTab === 'help' || currentTab.startsWith('strategy') || currentTab === 'about';
 
   return (
     <>
@@ -270,6 +270,17 @@ export const Navbar: React.FC<NavbarProps> = ({
                       <div className="absolute right-0 mt-2 w-56 rounded-xl bg-white border border-[#E8E2DA] shadow-lg py-1.5 z-50">
                         <button
                           type="button"
+                          onClick={() => handleTabClick('judgements')}
+                          className="w-full text-left px-3.5 py-2.5 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
+                        >
+                          <Scale className="w-4 h-4 text-[#1A365D] shrink-0" />
+                          <div>
+                            <span className="block font-semibold">Landmark Judgements</span>
+                            <span className="text-[11px] text-[#718096]">933 cases · 17 law subjects</span>
+                          </div>
+                        </button>
+                        <button
+                          type="button"
                           onClick={() => handleTabClick('quick-ref')}
                           className="w-full text-left px-3.5 py-2.5 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
                         >
@@ -378,6 +389,16 @@ export const Navbar: React.FC<NavbarProps> = ({
             <div className="px-2 pb-1 text-[10px] font-mono uppercase tracking-wider text-[#718096]">
               Study & Revision Tools
             </div>
+            <button
+              type="button"
+              onClick={() => handleTabClick('judgements')}
+              className={`w-full text-left px-3 py-2.5 rounded-xl text-sm font-medium flex items-center gap-3 ${
+                currentTab === 'judgements' ? 'bg-[#1A365D] text-white' : 'text-[#1A365D] hover:bg-[#FAF8F5]'
+              }`}
+            >
+              <Scale className="w-4 h-4 text-[#1A365D]" />
+              <span>Landmark Judgements (933)</span>
+            </button>
             <button
               type="button"
               onClick={() => handleTabClick('quick-ref')}

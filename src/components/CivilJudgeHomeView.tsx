@@ -176,6 +176,13 @@ export const CivilJudgeHomeView: React.FC<CivilJudgeHomeViewProps> = ({
               <span>14 Question Sets</span>
             </button>
             <button
+              onClick={() => onNavigate('judgements')}
+              className="px-4 py-2.5 rounded-xl bg-white hover:bg-[#FAF8F5] text-[#1A365D] font-medium text-xs border border-[#E8E2DA] transition-colors flex items-center justify-center gap-1.5"
+            >
+              <Gavel className="w-3.5 h-3.5 text-[#C05621] shrink-0" />
+              <span>933 Judgements</span>
+            </button>
+            <button
               onClick={() => onNavigate('search')}
               className="px-4 py-2.5 rounded-xl bg-white hover:bg-[#FAF8F5] text-[#1A365D] font-medium text-xs border border-[#E8E2DA] transition-colors flex items-center justify-center gap-1.5"
             >

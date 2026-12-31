@@ -25,6 +25,7 @@ import { QuestionBankSearchView } from './components/QuestionBankSearchView';
 import { StrategyTipsView } from './components/StrategyTipsView';
 import { AboutView } from './components/AboutView';
 import { HelpGuideView } from './components/HelpGuideView';
+import { LandmarkJudgementsView } from './components/LandmarkJudgementsView';
 import { ExamView } from './components/ExamView';
 import { ResultView } from './components/ResultView';
 import { QuickReferenceView } from './components/QuickReferenceView';
@@ -70,6 +71,8 @@ export function App() {
         setCurrentTab('home');
       } else if (hash === 'help') {
         setCurrentTab('help');
+      } else if (hash === 'judgements') {
+        setCurrentTab('judgements');
       }
     };
 
@@ -523,6 +526,10 @@ export function App() {
               onStartPractice={(subjId, limit) => handleStartSubjectPractice(subjId, limit)}
             />
           )
+        )}
+
+        {currentTab === 'judgements' && (
+          <LandmarkJudgementsView />
         )}
 
         {currentTab === 'help' && (
