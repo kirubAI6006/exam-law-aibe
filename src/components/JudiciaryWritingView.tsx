@@ -312,20 +312,20 @@ export const JudiciaryWritingView: React.FC<JudiciaryWritingViewProps> = ({
   };
 
   return (
-    <div className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 py-6 sm:py-10 space-y-6 font-sans">
+    <div className="max-w-7xl mx-auto px-3 sm:px-5 lg:px-6 py-3 sm:py-5 space-y-3.5 font-sans">
       {/* Header */}
-      <div className="bg-white rounded-2xl border border-[#E8E2DA] p-5 sm:p-8 shadow-[0_2px_10px_rgba(26,54,93,0.04)] space-y-5">
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
-          <div className="space-y-1.5">
-            <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#1A365D]/5 border border-[#1A365D]/15 text-[#1A365D] text-[11px] font-mono font-semibold">
-              <PenTool className="w-3.5 h-3.5 text-[#C05621]" />
+      <div className="bg-white rounded-xl border border-[#E8E2DA] p-4 sm:p-5 shadow-xs space-y-3">
+        <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">
+          <div className="space-y-1">
+            <div className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-[#E6F4EA] border border-[#166534]/20 text-[#166534] text-[10px] font-mono font-semibold">
+              <PenTool className="w-3 h-3 text-[#166534]" />
               <span>Structured Judicial Mains & Language Hub</span>
             </div>
-            <h1 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-[#1A365D]">
+            <h1 className="text-xl sm:text-2xl font-serif font-bold text-[#202124]">
               Judgment, English & Essay Writing
             </h1>
-            <p className="text-xs sm:text-sm text-[#5F6368] font-serif max-w-2xl">
-              Step-by-step templates with court cause titles, issues for determination, grammar rule cards, and structured legal essays — designed for clean reading on phone, tablet, and desktop.
+            <p className="text-xs text-[#5F6368] font-serif max-w-2xl">
+              Step-by-step templates with court cause titles, issues, grammar rule cards, and model essays.
             </p>
           </div>
 
@@ -333,17 +333,17 @@ export const JudiciaryWritingView: React.FC<JudiciaryWritingViewProps> = ({
             <button
               type="button"
               onClick={() => onNavigate('mock')}
-              className="px-4 py-2.5 rounded-xl bg-[#1A365D] hover:bg-[#2B6CB0] text-white text-xs font-semibold flex items-center justify-center gap-1.5 shrink-0 shadow-xs"
+              className="px-3.5 py-2 rounded-lg bg-[#166534] hover:bg-[#14532D] text-white text-xs font-semibold flex items-center justify-center gap-1.5 shrink-0 shadow-xs"
             >
-              <Sparkles className="w-3.5 h-3.5 text-[#D69E2E]" />
-              <span>Switch to MCQ Practice (1,240 Qs)</span>
+              <Sparkles className="w-3.5 h-3.5 text-[#FBBC05]" />
+              <span>MCQ Practice (1,240 Qs)</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </button>
           )}
         </div>
 
         {/* 3 Primary Category Cards */}
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2 border-t border-[#F0ECE6]">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 pt-2 border-t border-[#F0ECE6]">
           {categoryTabs.map(tab => {
             const Icon = tab.icon;
             const active = activeCategory === tab.id;
@@ -355,10 +355,10 @@ export const JudiciaryWritingView: React.FC<JudiciaryWritingViewProps> = ({
                   setActiveCategory(tab.id);
                   setSelectedSubCategory('all');
                 }}
-                className={`p-4 rounded-xl border text-left transition-all flex items-start gap-3 ${
+                className={`p-3 rounded-xl border text-left transition-all flex items-start gap-2.5 ${
                   active
-                    ? 'bg-[#1A365D] text-white border-[#1A365D] shadow-sm'
-                    : 'bg-[#FAF8F5] text-[#1A365D] border-[#E8E2DA] hover:bg-white'
+                    ? 'bg-[#166534] text-white border-[#166534] shadow-xs'
+                    : 'bg-[#FAF8F5] text-[#202124] border-[#E8E2DA] hover:bg-white'
                 }`}
               >
                 <div
@@ -435,7 +435,7 @@ export const JudiciaryWritingView: React.FC<JudiciaryWritingViewProps> = ({
       </div>
 
       {/* Modules Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-2.5">
         {filtered.map((mod, idx) => (
           <button
             key={mod.id}
@@ -444,7 +444,7 @@ export const JudiciaryWritingView: React.FC<JudiciaryWritingViewProps> = ({
               setActiveModule(mod);
               setIsExpanded(true);
             }}
-            className="text-left bg-white rounded-xl border border-[#E8E2DA] hover:border-[#1A365D]/40 p-5 flex flex-col justify-between gap-3 shadow-[0_1px_4px_rgba(0,0,0,0.02)] hover:shadow-md transition-all group"
+            className="text-left bg-white rounded-xl border border-[#E8E2DA] hover:border-[#166534]/50 p-3.5 flex flex-col justify-between gap-2 shadow-2xs hover:shadow-sm transition-all group"
           >
             <div className="space-y-2.5">
               <div className="flex items-center justify-between gap-2 text-[10px] font-mono">

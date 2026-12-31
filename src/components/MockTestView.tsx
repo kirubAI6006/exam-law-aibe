@@ -44,17 +44,17 @@ export const MockTestView: React.FC<MockTestViewProps> = ({
   }).length;
 
   return (
-    <div className="max-w-4xl mx-auto px-4 sm:px-6 py-10 space-y-8 font-sans">
+    <div className="max-w-4xl mx-auto px-3 sm:px-5 py-4 sm:py-5 space-y-4 font-sans">
       {/* Header */}
-      <div className="pb-6 border-b border-[#E8E2DA]">
-        <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#F4EFEA] border border-[#E8E2DA] text-[#7A5B43] text-xs font-mono mb-2">
+      <div className="pb-3.5 border-b border-[#E8E2DA]">
+        <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#F4EFEA] border border-[#E8E2DA] text-[#7A5B43] text-[11px] font-mono mb-1.5">
           <Sparkles className="w-3 h-3 text-[#CC785C]" />
           <span>{isCJ ? 'TN Civil Judge Preliminary Simulation' : 'Practice Simulation'}</span>
         </div>
-        <h1 className="text-2xl sm:text-3xl font-serif font-medium text-[#191919] tracking-tight">
+        <h1 className="text-xl sm:text-2xl font-serif font-medium text-[#191919] tracking-tight">
           {isCJ ? 'TN Civil Judge Mock Test Engine' : 'AIBE Practice Mock Test Engine'}
         </h1>
-        <p className="text-xs sm:text-sm text-[#5C5852] mt-1 font-serif leading-relaxed max-w-2xl">
+        <p className="text-xs text-[#5C5852] mt-0.5 font-serif leading-relaxed max-w-2xl">
           {isCJ
             ? 'Generate a deduplicated, randomized TNPSC Civil Judge Preliminary mock test filtered by subject and difficulty.'
             : 'Generate a randomized mock test across official syllabus topics to simulate exam conditions.'}
@@ -62,7 +62,7 @@ export const MockTestView: React.FC<MockTestViewProps> = ({
       </div>
 
       {/* Configuration Card */}
-      <div className="bg-white rounded-2xl border border-[#E8E2DA] p-6 sm:p-8 space-y-6 shadow-[0_1px_4px_rgba(0,0,0,0.02)]">
+      <div className="bg-white rounded-xl border border-[#E8E2DA] p-4 sm:p-5 space-y-4 shadow-[0_1px_4px_rgba(0,0,0,0.02)]">
         {/* Step 1: Question Count */}
         <div>
           <label className="block text-[11px] font-mono uppercase tracking-wider text-[#78716C] mb-3">

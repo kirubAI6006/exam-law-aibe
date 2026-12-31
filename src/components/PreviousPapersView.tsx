@@ -39,9 +39,9 @@ export const PreviousPapersView: React.FC<PreviousPapersViewProps> = ({
   }, [exams, selectedYear, searchQuery]);
 
   return (
-    <div className="max-w-6xl mx-auto px-4 sm:px-6 py-10 space-y-6 font-sans">
+    <div className="max-w-7xl mx-auto px-3 sm:px-5 py-4 sm:py-5 space-y-4 font-sans">
       {/* Header */}
-      <div className="pb-6 border-b border-[#DADCE0]">
+      <div className="pb-3.5 border-b border-[#DADCE0]">
         <div className="flex items-center gap-2 mb-1.5">
           <span className={`text-[11px] font-mono font-bold uppercase tracking-widest px-2 py-0.5 rounded border ${
             isCJ

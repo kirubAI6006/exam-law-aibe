@@ -99,41 +99,41 @@ export const LandmarkJudgementsView: React.FC = () => {
   };
 
   return (
-    <div className="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 py-6 sm:py-10 space-y-6 font-sans">
+    <div className="max-w-7xl mx-auto px-3 sm:px-5 lg:px-6 py-3 sm:py-5 space-y-3.5 font-sans">
       {/* Hero Header */}
-      <div className="bg-white rounded-2xl border border-[#E8E2DA] p-5 sm:p-8 shadow-[0_2px_10px_rgba(26,54,93,0.04)] space-y-4">
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
-          <div className="space-y-1.5">
-            <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#1A365D]/5 border border-[#1A365D]/15 text-[#1A365D] text-[11px] font-mono font-semibold">
-              <Scale className="w-3.5 h-3.5 text-[#C05621]" />
+      <div className="bg-white rounded-xl border border-[#E8E2DA] p-4 sm:p-5 shadow-xs space-y-3">
+        <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">
+          <div className="space-y-1">
+            <div className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-[#E6F4EA] border border-[#166534]/20 text-[#166534] text-[10px] font-mono font-semibold">
+              <Scale className="w-3 h-3 text-[#166534]" />
               <span>Judiciary & AIBE Case Law Library</span>
             </div>
-            <h1 className="text-2xl sm:text-3xl lg:text-4xl font-serif font-bold text-[#1A365D]">
+            <h1 className="text-xl sm:text-2xl font-serif font-bold text-[#202124]">
               Landmark Judgements
             </h1>
-            <p className="text-xs sm:text-sm text-[#5F6368] font-serif max-w-2xl">
-              {LANDMARK_JUDGEMENTS.length.toLocaleString()} topic-wise landmark cases across {LANDMARK_SUBJECTS.length} Indian law subjects — extracted for fast judiciary & bar exam revision. Tap any case to read its full ratio in-place.
+            <p className="text-xs text-[#5F6368] font-serif max-w-2xl">
+              {LANDMARK_JUDGEMENTS.length.toLocaleString()} topic-wise cases across {LANDMARK_SUBJECTS.length} laws. Tap any card for full ratio.
             </p>
           </div>
 
-          <div className="grid grid-cols-3 gap-2.5 shrink-0">
-            <div className="px-3 py-2 rounded-xl bg-[#FAF8F5] border border-[#E8E2DA] text-center">
-              <span className="block font-serif text-lg sm:text-xl font-bold text-[#1A365D]">
+          <div className="grid grid-cols-3 gap-2 shrink-0">
+            <div className="px-2.5 py-1.5 rounded-lg bg-[#FAF8F5] border border-[#E8E2DA] text-center">
+              <span className="block font-serif text-base sm:text-lg font-bold text-[#166534]">
                 {LANDMARK_JUDGEMENTS.length}
               </span>
               <span className="text-[10px] font-mono text-[#718096] uppercase">Cases</span>
             </div>
-            <div className="px-3 py-2 rounded-xl bg-[#FAF8F5] border border-[#E8E2DA] text-center">
-              <span className="block font-serif text-lg sm:text-xl font-bold text-[#1A365D]">
+            <div className="px-2.5 py-1.5 rounded-lg bg-[#FAF8F5] border border-[#E8E2DA] text-center">
+              <span className="block font-serif text-base sm:text-lg font-bold text-[#166534]">
                 {LANDMARK_SUBJECTS.length}
               </span>
               <span className="text-[10px] font-mono text-[#718096] uppercase">Subjects</span>
             </div>
-            <div className="px-3 py-2 rounded-xl bg-[#FAF8F5] border border-[#E8E2DA] text-center">
-              <span className="block font-serif text-lg sm:text-xl font-bold text-[#C05621]">
+            <div className="px-2.5 py-1.5 rounded-lg bg-[#FEF7E0] border border-[#F59E0B]/30 text-center">
+              <span className="block font-serif text-base sm:text-lg font-bold text-[#B45309]">
                 {filtered.length}
               </span>
-              <span className="text-[10px] font-mono text-[#718096] uppercase">Showing</span>
+              <span className="text-[10px] font-mono text-[#92400E] uppercase">Showing</span>
             </div>
           </div>
         </div>
@@ -303,13 +303,13 @@ export const LandmarkJudgementsView: React.FC = () => {
           <p className="text-xs text-[#718096]">Try clearing filters or searching another keyword.</p>
         </div>
       ) : viewMode === 'card' ? (
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-2.5">
           {visibleCases.map(item => (
             <button
               key={item.id}
               type="button"
               onClick={() => setActiveCase(item)}
-              className="text-left bg-white rounded-xl border border-[#E8E2DA] hover:border-[#1A365D]/40 p-5 flex flex-col justify-between gap-3 shadow-[0_1px_4px_rgba(0,0,0,0.02)] hover:shadow-md transition-all group"
+              className="text-left bg-white rounded-xl border border-[#E8E2DA] hover:border-[#166534]/50 p-3.5 flex flex-col justify-between gap-2 shadow-2xs hover:shadow-sm transition-all group"
             >
               <div className="space-y-2">
                 <div className="flex items-center justify-between gap-2 text-[10px] font-mono">

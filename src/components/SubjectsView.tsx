@@ -37,9 +37,9 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
   }, [subjects, searchQuery]);
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-6 font-sans">
+    <div className="max-w-7xl mx-auto px-3 sm:px-5 lg:px-6 py-4 sm:py-5 space-y-4 font-sans">
       {/* Header */}
-      <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-[#E8E2DA]">
+      <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 pb-3.5 border-b border-[#E8E2DA]">
         <div>
           <div className="flex items-center gap-2 mb-1.5">
             <span className={`text-[11px] font-mono font-bold uppercase tracking-widest px-2 py-0.5 rounded border ${

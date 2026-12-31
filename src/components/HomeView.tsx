@@ -50,56 +50,83 @@ export const HomeView: React.FC<HomeViewProps> = ({
   const syllabusSubjects = subjects.filter(s => s.id !== 'general-law');
 
   return (
-    <div className="max-w-6xl mx-auto px-3.5 sm:px-6 lg:px-8 py-5 sm:py-10 space-y-10 sm:space-y-14 font-sans">
-      {/* 1. Master Hero Section */}
-      <div className="bg-white rounded-2xl border border-[#DADCE0] border-t-4 border-t-[#C70234] p-8 sm:p-12 shadow-sm relative overflow-hidden">
-        <div className="max-w-3xl space-y-6">
-          <div className="flex items-center gap-2">
-            <span className="text-[11px] font-mono font-bold uppercase tracking-widest text-[#C70234] bg-[#FCE8EF] px-2 py-0.5 rounded border border-[#C70234]/20">
-              01 · HOW IT'S BUILT
-            </span>
-            <span className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-[#E8F0FE] text-[#1A73E8] text-xs font-mono font-semibold border border-[#1A73E8]/20">
-              <Scale className="w-3.5 h-3.5 text-[#1A73E8]" />
-              <span>Open Indian Legal Study Engine • Free & Offline Capable</span>
-            </span>
+    <div className="max-w-7xl mx-auto px-3 sm:px-5 lg:px-6 py-3 sm:py-5 space-y-5 sm:space-y-6 font-sans">
+      {/* 1. Master Hero Section (Compact Single-View Density) */}
+      <div className="bg-white rounded-xl border border-[#DADCE0] border-t-4 border-t-[#C70234] p-4 sm:p-6 shadow-xs relative overflow-hidden">
+        <div className="space-y-3.5">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="flex flex-wrap items-center gap-1.5">
+              <span className="text-[10px] font-mono font-bold uppercase tracking-widest text-[#C70234] bg-[#FCE8EF] px-2 py-0.5 rounded border border-[#C70234]/20">
+                01 · BAR COUNCIL OF INDIA
+              </span>
+              <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-[#E8F0FE] text-[#1A73E8] text-[11px] font-mono font-semibold border border-[#1A73E8]/20">
+                <Scale className="w-3 h-3 text-[#1A73E8]" />
+                <span>AIBE Legal Study Engine • Free & Offline</span>
+              </span>
+            </div>
+            <div className="flex flex-wrap items-center gap-2">
+              <button
+                onClick={() => onNavigate('quick-ref', 'constitutional-law')}
+                className="px-3.5 py-1.5 rounded-lg bg-[#C70234] hover:bg-[#B6263A] text-white font-semibold text-xs shadow-xs transition-all flex items-center gap-1.5"
+              >
+                <Compass className="w-3 h-3 text-white" />
+                <span>Quick Ref</span>
+              </button>
+              <button
+                onClick={() => onNavigate('papers')}
+                className="px-3.5 py-1.5 rounded-lg bg-[#1A73E8] hover:bg-[#1557B0] text-white font-semibold text-xs shadow-xs transition-colors flex items-center gap-1"
+              >
+                <span>Papers</span>
+                <ArrowRight className="w-3 h-3" />
+              </button>
+              <button
+                onClick={() => onNavigate('subjects')}
+                className="px-3 py-1.5 rounded-lg bg-white hover:bg-[#F1F3F4] text-[#202124] font-semibold text-xs border border-[#DADCE0] transition-colors"
+              >
+                Subjects
+              </button>
+              <button
+                onClick={() => onNavigate('strategy-overview')}
+                className="px-3 py-1.5 rounded-lg bg-[#FBBC05] hover:bg-[#F9AB00] text-[#202124] font-bold text-xs transition-colors flex items-center gap-1"
+              >
+                <Sparkles className="w-3 h-3" />
+                <span>Strategy</span>
+              </button>
+            </div>
           </div>
 
-          <h1 className="text-4xl sm:text-5xl font-serif font-bold tracking-tight text-[#202124] leading-[1.15]">
+          <h1 className="text-2xl sm:text-3xl font-serif font-bold tracking-tight text-[#202124] leading-tight">
             AIBE Preparation
-            <span className="block text-xl sm:text-2xl font-serif font-normal text-[#C70234] mt-2">
-              Prepare Smarter. Practice Better.
+            <span className="text-sm sm:text-base font-serif font-normal text-[#C70234] ml-2">
+              — Prepare Smarter. Practice Better.
             </span>
           </h1>
 
-          <p className="text-base sm:text-lg text-[#5F6368] font-serif leading-relaxed max-w-2xl">
-            A focused environment to practice previous-year Bar Council of India examinations (AIBE IV to XXI), master syllabus subjects systematically, and track real readiness.
-          </p>
-
-          {/* Dual Navigation Hub: Section A (Previous AIBE Papers) & Section B (Legal Quick Reference per Subject) */}
-          <div className="pt-2 space-y-4">
+          {/* Dual Navigation Hub: Side-by-Side on Desktop */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-3">
             {/* Section A: AIBE Examination Papers */}
-            <div className="space-y-2 p-4 rounded-xl bg-[#F8F9FA] border border-[#DADCE0]">
+            <div className="space-y-2 p-3 rounded-xl bg-[#F8F9FA] border border-[#DADCE0]">
               <div className="flex items-center justify-between">
-                <span className="text-xs font-mono font-bold text-[#202124] uppercase tracking-wider flex items-center gap-1.5">
+                <span className="text-[11px] font-mono font-bold text-[#202124] uppercase tracking-wider flex items-center gap-1.5">
                   <FileText className="w-3.5 h-3.5 text-[#1A73E8]" />
-                  <span>AIBE Exam Papers ({exams.length} Available):</span>
+                  <span>AIBE Exam Papers ({exams.length}):</span>
                 </span>
                 <button
                   onClick={() => onNavigate('papers')}
-                  className="text-xs font-semibold text-[#1A73E8] hover:underline flex items-center gap-1 font-mono"
+                  className="text-[11px] font-semibold text-[#1A73E8] hover:underline flex items-center gap-1 font-mono"
                 >
-                  <span>View All Papers</span>
+                  <span>All Papers</span>
                   <ArrowRight className="w-3 h-3" />
                 </button>
               </div>
 
-              <div className="flex flex-wrap items-center gap-1.5">
+              <div className="flex flex-wrap items-center gap-1">
                 {exams.map((ex, idx) => (
                   <button
                     key={ex.id}
                     onClick={() => onStartExam(ex)}
-                    className={`px-2.5 py-1.5 rounded-lg font-mono text-xs transition-all border ${idx === 0
-                        ? 'bg-[#C70234] text-white font-bold border-[#C70234] shadow-xs hover:bg-[#B6263A]'
+                    className={`px-2 py-1 rounded-md font-mono text-[11px] transition-all border ${idx === 0
+                        ? 'bg-[#C70234] text-white font-bold border-[#C70234] hover:bg-[#B6263A]'
                         : idx < 4
                           ? 'bg-[#E8F0FE] hover:bg-[#1A73E8] hover:text-white text-[#1A73E8] font-bold border-[#1A73E8]/30'
                           : 'bg-white hover:bg-[#F1F3F4] text-[#202124] font-medium border-[#DADCE0]'
@@ -107,127 +134,84 @@ export const HomeView: React.FC<HomeViewProps> = ({
                     title={`${ex.name} - 100 Questions`}
                   >
                     {ex.name.replace(/ \(\d{4}\)/, '')}
-                    <span className="text-[10px] ml-1 opacity-70">({ex.year})</span>
+                    <span className="text-[10px] ml-0.5 opacity-70">({ex.year})</span>
                   </button>
                 ))}
               </div>
             </div>
 
             {/* Section B: Legal Quick Reference per Subject */}
-            <div className="space-y-2 p-4 rounded-xl bg-[#F8F9FA] border border-[#DADCE0]">
+            <div className="space-y-2 p-3 rounded-xl bg-[#F8F9FA] border border-[#DADCE0]">
               <div className="flex items-center justify-between">
-                <div className="flex items-center gap-2">
-                  <span className="text-xs font-mono font-bold text-[#202124] uppercase tracking-wider flex items-center gap-1.5">
-                    <Compass className="w-3.5 h-3.5 text-[#C70234]" />
-                    <span>Quick Reference Subject Mind Maps ({syllabusSubjects.length} Subjects):</span>
-                  </span>
-                  <span className="px-2 py-0.5 rounded text-[10px] font-bold bg-[#FCE8EF] text-[#C70234] border border-[#C70234]/20">
-                    Live Pilot Active
-                  </span>
-                </div>
+                <span className="text-[11px] font-mono font-bold text-[#202124] uppercase tracking-wider flex items-center gap-1.5">
+                  <Compass className="w-3.5 h-3.5 text-[#C70234]" />
+                  <span>Quick Reference ({syllabusSubjects.length} Subjects):</span>
+                </span>
                 <button
                   onClick={() => onNavigate('quick-ref')}
-                  className="text-xs font-semibold text-[#C70234] hover:underline flex items-center gap-1 font-mono"
+                  className="text-[11px] font-semibold text-[#C70234] hover:underline flex items-center gap-1 font-mono"
                 >
-                  <span>Quick Reference Hub</span>
+                  <span>Quick Ref Hub</span>
                   <ArrowRight className="w-3 h-3" />
                 </button>
               </div>
 
-              <div className="flex flex-wrap items-center gap-1.5">
+              <div className="flex flex-wrap items-center gap-1">
                 {syllabusSubjects.map((sub) => {
                   const hasQuickRef = !!QUICK_REF[sub.id];
                   return (
                     <button
                       key={sub.id}
                       onClick={() => onNavigate('quick-ref', sub.id)}
-                      className={`px-2.5 py-1.5 rounded-lg text-xs transition-all border flex items-center gap-1.5 ${hasQuickRef
-                          ? 'bg-[#1A73E8] text-white font-bold border-[#1A73E8] shadow-xs hover:bg-[#1557B0]'
+                      className={`px-2 py-1 rounded-md text-[11px] transition-all border flex items-center gap-1 ${hasQuickRef
+                          ? 'bg-[#1A73E8] text-white font-bold border-[#1A73E8] hover:bg-[#1557B0]'
                           : 'bg-white hover:bg-[#F1F3F4] text-[#202124] font-medium border-[#DADCE0]'
                         }`}
                       title={`${sub.name} (${sub.weightageQuestions} Qs) - Click for Quick Reference & Mind Map`}
                     >
                       <span>{sub.shortName || sub.name}</span>
-                      <span className={`text-[10px] px-1 py-0.2 rounded font-mono ${hasQuickRef
+                      <span className={`text-[10px] px-1 rounded font-mono ${hasQuickRef
                           ? 'bg-white/20 text-white font-bold'
                           : 'bg-[#F1F3F4] text-[#5F6368]'
                         }`}>
                         {sub.weightageQuestions}Q
                       </span>
-                      {hasQuickRef && (
-                        <span className="w-1.5 h-1.5 rounded-full bg-[#34A853] animate-pulse" title="Full Mind Map Available" />
-                      )}
                     </button>
                   );
                 })}
               </div>
             </div>
           </div>
-
-          {/* Primary Action Buttons */}
-          <div className="flex flex-wrap items-center gap-3 pt-4">
-            <button
-              onClick={() => onNavigate('quick-ref', 'constitutional-law')}
-              className="px-5 py-2.5 rounded-xl bg-[#C70234] hover:bg-[#B6263A] text-white font-semibold text-xs shadow-xs transition-all flex items-center gap-2"
-            >
-              <Compass className="w-3.5 h-3.5 text-white" />
-              <span>Legal Quick Reference (Mind Map)</span>
-              <span className="px-1.5 py-0.5 rounded text-[10px] font-bold bg-white/20 text-white">PILOT</span>
-            </button>
-
-            <button
-              onClick={() => onNavigate('papers')}
-              className="px-5 py-2.5 rounded-xl bg-[#1A73E8] hover:bg-[#1557B0] text-white font-semibold text-xs shadow-xs transition-colors flex items-center gap-2"
-            >
-              <span>Full Previous Papers</span>
-              <ArrowRight className="w-3.5 h-3.5 text-white" />
-            </button>
-
-            <button
-              onClick={() => onNavigate('subjects')}
-              className="px-5 py-2.5 rounded-xl bg-white hover:bg-[#F1F3F4] text-[#202124] font-semibold text-xs border border-[#DADCE0] transition-colors"
-            >
-              Subject Practice
-            </button>
-
-            <button
-              onClick={() => onNavigate('strategy-overview')}
-              className="px-5 py-2.5 rounded-xl bg-[#FBBC05] hover:bg-[#F9AB00] text-[#202124] font-bold text-xs transition-colors flex items-center gap-1.5 shadow-xs"
-            >
-              <Sparkles className="w-3.5 h-3.5" />
-              <span>Strategy & Tips</span>
-            </button>
-          </div>
         </div>
 
-        {/* Live Data Derived Counter Bar adhering strictly to Section 9 */}
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-8 mt-10 border-t border-[#DADCE0] text-left">
-          <div className="p-4 bg-[#F8F9FA] rounded-xl border border-[#DADCE0] border-l-4 border-l-[#1A73E8]">
-            <span className="block text-2xl sm:text-3xl font-serif font-bold text-[#1A73E8]">
+        {/* Live Data Derived Counter Bar (Compact 4-Card Row) */}
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-4 mt-4 border-t border-[#DADCE0] text-left">
+          <div className="px-3 py-2 bg-[#F8F9FA] rounded-lg border border-[#DADCE0] border-l-4 border-l-[#1A73E8] flex items-baseline justify-between gap-2">
+            <span className="text-xl sm:text-2xl font-serif font-bold text-[#1A73E8]">
               {questions.length}+
             </span>
-            <span className="text-xs text-[#5F6368] mt-0.5 block font-sans">Previous Questions</span>
+            <span className="text-[11px] text-[#5F6368] font-sans truncate">Previous Qs</span>
           </div>
 
-          <div className="p-4 bg-[#F8F9FA] rounded-xl border border-[#DADCE0] border-l-4 border-l-[#C70234]">
-            <span className="block text-2xl sm:text-3xl font-serif font-bold text-[#C70234]">
+          <div className="px-3 py-2 bg-[#F8F9FA] rounded-lg border border-[#DADCE0] border-l-4 border-l-[#C70234] flex items-baseline justify-between gap-2">
+            <span className="text-xl sm:text-2xl font-serif font-bold text-[#C70234]">
               {exams.length}
             </span>
-            <span className="text-xs text-[#5F6368] mt-0.5 block font-sans">AIBE Exams (IV–XXI)</span>
+            <span className="text-[11px] text-[#5F6368] font-sans truncate">AIBE IV–XXI</span>
           </div>
 
-          <div className="p-4 bg-[#F8F9FA] rounded-xl border border-[#DADCE0] border-l-4 border-l-[#34A853]">
-            <span className="block text-2xl sm:text-3xl font-serif font-bold text-[#188038]">
+          <div className="px-3 py-2 bg-[#F8F9FA] rounded-lg border border-[#DADCE0] border-l-4 border-l-[#34A853] flex items-baseline justify-between gap-2">
+            <span className="text-xl sm:text-2xl font-serif font-bold text-[#188038]">
               100
             </span>
-            <span className="text-xs text-[#5F6368] mt-0.5 block font-sans">Questions / Exam</span>
+            <span className="text-[11px] text-[#5F6368] font-sans truncate">Qs / Exam</span>
           </div>
 
-          <div className="p-4 bg-[#F8F9FA] rounded-xl border border-[#DADCE0] border-l-4 border-l-[#FBBC05]">
-            <span className="block text-2xl sm:text-3xl font-serif font-bold text-[#B06000]">
+          <div className="px-3 py-2 bg-[#F8F9FA] rounded-lg border border-[#DADCE0] border-l-4 border-l-[#FBBC05] flex items-baseline justify-between gap-2">
+            <span className="text-xl sm:text-2xl font-serif font-bold text-[#B06000]">
               45%
             </span>
-            <span className="text-xs text-[#5F6368] mt-0.5 block font-sans">Qualifying Benchmark</span>
+            <span className="text-[11px] text-[#5F6368] font-sans truncate">Qualifying</span>
           </div>
         </div>
       </div>
@@ -336,11 +320,11 @@ export const HomeView: React.FC<HomeViewProps> = ({
         </div>
 
         {syllabusView === 'card' ? (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
             {syllabusSubjects.map(sub => (
               <div
                 key={sub.id}
-                className="bg-white rounded-xl border border-[#E8E2DA] p-4 shadow-[0_1px_4px_rgba(0,0,0,0.02)] flex flex-col justify-between hover:border-[#1A365D]/40 transition-colors"
+                className="bg-white rounded-xl border border-[#E8E2DA] p-3 flex flex-col justify-between hover:border-[#1A365D]/40 transition-colors"
               >
                 <div className="space-y-2">
                   <div className="flex items-center justify-between">

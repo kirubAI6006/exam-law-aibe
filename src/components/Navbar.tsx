@@ -107,7 +107,7 @@ export const Navbar: React.FC<NavbarProps> = ({
         className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-[#E8E2DA] print:hidden"
       >
         <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between h-14 lg:h-16 gap-2 sm:gap-4">
+          <div className="flex items-center justify-between h-12 lg:h-14 gap-2 sm:gap-3">
             {/* Left: Clean Brand Mark */}
             <button
               type="button"
@@ -561,7 +561,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           aria-label="Mobile bottom navigation"
           className="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur-md border-t border-[#E8E2DA] shadow-[0_-2px_10px_rgba(26,54,93,0.06)] safe-bottom print:hidden"
         >
-          <div className="grid grid-cols-5 h-16 max-w-lg mx-auto px-1">
+          <div className="grid grid-cols-5 h-14 max-w-lg mx-auto px-1">
             {(isCJ
               ? [
                   { id: 'home', label: 'Home', icon: Home },

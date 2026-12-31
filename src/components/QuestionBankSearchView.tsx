@@ -49,13 +49,13 @@ export const QuestionBankSearchView: React.FC<QuestionBankSearchViewProps> = ({
   }, [questions, selectedSubject, selectedExam, selectedYear, searchQuery]);
 
   return (
-    <div className="max-w-6xl mx-auto px-4 sm:px-6 py-10 space-y-6 font-sans">
+    <div className="max-w-7xl mx-auto px-3 sm:px-5 py-4 sm:py-5 space-y-4 font-sans">
       {/* Header */}
-      <div className="pb-6 border-b border-[#E8E2DA]">
-        <h1 className="text-2xl sm:text-3xl font-serif font-medium text-[#191919]">
+      <div className="pb-3.5 border-b border-[#E8E2DA]">
+        <h1 className="text-xl sm:text-2xl font-serif font-medium text-[#191919]">
           Question Bank Search & Reference
         </h1>
-        <p className="text-xs sm:text-sm text-[#5C5852] mt-1 font-serif">
+        <p className="text-xs text-[#5C5852] mt-0.5 font-serif">
           Search questions, statutory sections, and landmark citations across all papers with multi-dimensional filtering.
         </p>
       </div>

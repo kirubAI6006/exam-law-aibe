@@ -68,10 +68,10 @@ export const ResultView: React.FC<ResultViewProps> = ({
   };
 
   return (
-    <div className="max-w-5xl mx-auto px-4 sm:px-6 py-10 space-y-8 font-sans">
+    <div className="max-w-6xl mx-auto px-3 sm:px-5 py-4 sm:py-5 space-y-4 font-sans">
       {/* Top Banner / Assessment Card */}
-      <div className="bg-white rounded-2xl border border-[#E8E2DA] p-6 sm:p-8 shadow-[0_2px_8px_rgba(26,54,93,0.04)]">
-        <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pb-6 border-b border-[#F0ECE6]">
+      <div className="bg-white rounded-xl border border-[#E8E2DA] p-4 sm:p-5 shadow-xs">
+        <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 pb-3.5 border-b border-[#F0ECE6]">
           <div>
             <div className="text-[11px] font-mono uppercase tracking-wider text-[#718096] mb-1">
               Assessment Summary & Official Evaluation

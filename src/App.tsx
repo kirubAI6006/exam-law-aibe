@@ -618,7 +618,7 @@ export function App() {
         )}
       </main>
 
-      <footer className="border-t border-[#E8E2DA] bg-white py-8 pb-24 lg:pb-10 mt-12 text-xs text-[#718096] print:hidden">
+      <footer className="border-t border-[#E8E2DA] bg-white py-4 pb-20 lg:pb-4 mt-6 text-xs text-[#718096] print:hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-2">
             <span className="font-serif font-bold text-sm text-[#1A365D]">Law Exam Prep</span>

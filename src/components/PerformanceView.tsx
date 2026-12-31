@@ -59,19 +59,19 @@ export const PerformanceView: React.FC<PerformanceViewProps> = ({
   const weakAreas = subjectStats.filter(s => s.hasEnoughData && s.percentage < 60);
 
   return (
-    <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-8 font-sans">
+    <div className="max-w-7xl mx-auto px-3 sm:px-5 lg:px-6 py-4 sm:py-5 space-y-4 font-sans">
       {/* Header */}
-      <div className="pb-6 border-b border-[#E8E2DA]">
-        <h1 className="text-2xl sm:text-3xl font-serif font-medium text-[#191919]">
+      <div className="pb-3.5 border-b border-[#E8E2DA]">
+        <h1 className="text-xl sm:text-2xl font-serif font-medium text-[#191919]">
           My Performance
         </h1>
-        <p className="text-xs sm:text-sm text-[#5C5852] mt-1 font-serif">
+        <p className="text-xs text-[#5C5852] mt-0.5 font-serif">
           Historical attempts and targeted revision stored privately in your browser.
         </p>
       </div>
 
       {/* Top Stat Cards adhering to Section 25 */}
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-2.5">
         <div className="bg-white p-5 rounded-xl border border-[#E8E2DA] shadow-[0_1px_4px_rgba(0,0,0,0.02)]">
           <span className="text-[11px] font-mono text-[#78716C] uppercase block">Total Sessions</span>
           <span className="text-2xl sm:text-3xl font-serif text-[#191919] mt-1 block">{totalAttempts}</span>
