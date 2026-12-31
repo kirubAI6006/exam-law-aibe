@@ -235,7 +235,8 @@ function parseEnglish(content: string): StructuredStep[] {
   const numberedCount = rawLines.filter(l => /^\d+\.\s+/.test(l)).length;
   if (numberedCount >= 12) {
     const steps: StructuredStep[] = [];
-    let currentSet = 'Practice Set';
+    let baseSet = 'Practice Set';
+    let chunkIndex = 1;
     let qaItems: { num: string; prompt: string; answer?: string; details?: string[] }[] = [];
     let activeItem: { num: string; prompt: string; answer?: string; details?: string[] } | null = null;
 
@@ -246,13 +247,14 @@ function parseEnglish(content: string): StructuredStep[] {
       }
     };
 
-    const flushSet = () => {
+    const flushSet = (isChunkSplit = false) => {
       flushItem();
       if (qaItems.length > 0) {
+        const labelBase = chunkIndex > 1 || isChunkSplit ? `${baseSet} · Part ${chunkIndex}` : baseSet;
         steps.push({
           id: `eng-set-${steps.length + 1}`,
           stepNumber: steps.length + 1,
-          label: `${currentSet} (${qaItems.length} items)`,
+          label: `${labelBase} (${qaItems.length} items)`,
           kind: 'qa-list',
           paragraphs: [],
           qaItems
@@ -263,24 +265,24 @@ function parseEnglish(content: string): StructuredStep[] {
 
     for (const ln of rawLines) {
       if (/^Set-[A-Z0-9]+/i.test(ln) || /^(Correctly Spelt|Incorrectly Spelt|Idioms and Phrases|Word Substitution|Antonyms|Synonyms)/i.test(ln)) {
-        flushSet();
-        currentSet = ln;
+        flushSet(false);
+        baseSet = ln;
+        chunkIndex = 1;
         continue;
       }
 
       const numMatch = ln.match(/^(\d+)\.\s+(.+)$/);
       if (numMatch) {
-        // Keep sets chunked to <= 35 items for easy scanning
         if (qaItems.length >= 35) {
-          flushSet();
-          currentSet = `Part ${steps.length + 1}`;
+          flushSet(true);
+          chunkIndex += 1;
         }
         flushItem();
         activeItem = { num: numMatch[1], prompt: numMatch[2].trim(), details: [] };
         continue;
       }
 
-      const ansMatch = ln.match(/^Ans\.?\s*[:\-]?\s*(.+)$/i);
+      const ansMatch = ln.match(/^Ans\.?\s*[:-]?\s*(.+)$/i);
       if (ansMatch && activeItem) {
         activeItem.answer = ansMatch[1].trim();
         continue;
@@ -289,12 +291,12 @@ function parseEnglish(content: string): StructuredStep[] {
       if (activeItem) {
         if (activeItem.answer) {
           activeItem.answer += ' ' + ln;
-        } else if (activeItem.details && activeItem.details.length < 4) {
+        } else if (activeItem.details) {
           activeItem.details.push(ln);
         }
       }
     }
-    flushSet();
+    flushSet(false);
     return steps;
   }
 

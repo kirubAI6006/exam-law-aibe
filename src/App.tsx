@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, Suspense, lazy } from 'react';
 import type { 
   Exam, 
   Attempt, 
@@ -22,17 +22,34 @@ import { SubjectsView } from './components/SubjectsView';
 import { MockTestView } from './components/MockTestView';
 import { PerformanceView } from './components/PerformanceView';
 import { QuestionBankSearchView } from './components/QuestionBankSearchView';
-import { StrategyTipsView } from './components/StrategyTipsView';
 import { AboutView } from './components/AboutView';
 import { HelpGuideView } from './components/HelpGuideView';
-import { LandmarkJudgementsView } from './components/LandmarkJudgementsView';
-import { JudiciaryWritingView } from './components/JudiciaryWritingView';
 import type { WritingCategoryType } from './data/judiciary-writing';
 import { ExamView } from './components/ExamView';
 import { ResultView } from './components/ResultView';
-import { QuickReferenceView } from './components/QuickReferenceView';
-import { QuickReferenceMindMap } from './components/QuickReferenceMindMap';
 import { getQuickRef } from './data/quick-reference';
+
+const StrategyTipsView = lazy(() =>
+  import('./components/StrategyTipsView').then(m => ({ default: m.StrategyTipsView }))
+);
+const LandmarkJudgementsView = lazy(() =>
+  import('./components/LandmarkJudgementsView').then(m => ({ default: m.LandmarkJudgementsView }))
+);
+const JudiciaryWritingView = lazy(() =>
+  import('./components/JudiciaryWritingView').then(m => ({ default: m.JudiciaryWritingView }))
+);
+const QuickReferenceView = lazy(() =>
+  import('./components/QuickReferenceView').then(m => ({ default: m.QuickReferenceView }))
+);
+const QuickReferenceMindMap = lazy(() =>
+  import('./components/QuickReferenceMindMap').then(m => ({ default: m.QuickReferenceMindMap }))
+);
+
+const ViewFallback = () => (
+  <div className="max-w-5xl mx-auto px-4 py-16 text-center text-xs font-mono text-[#718096]">
+    Loading study module...
+  </div>
+);
 
 export function App() {
   const [examTrack, setExamTrack] = useState<ExamTrack>('tn-civil-judge');
@@ -81,23 +98,30 @@ export function App() {
       }
     };
 
-    // Only honor explicit deep-links like #quick-ref/<slug> on initial load; otherwise default to Home
-    if (window.location.hash.startsWith('#quick-ref/')) {
+    // Honor all known deep-link routes on initial load; plain reload (no hash) defaults to Home
+    if (window.location.hash) {
       parseHash();
-    } else if (window.location.hash) {
-      window.history.replaceState(null, '', window.location.pathname + window.location.search);
     }
 
     window.addEventListener('hashchange', parseHash);
     return () => window.removeEventListener('hashchange', parseHash);
   }, []);
 
+  const navCounts = {
+    aibeExams: OFFICIAL_EXAMS.length,
+    aibeQuestions: QUESTIONS_BANK.length,
+    aibeSubjects: OFFICIAL_SUBJECTS.filter(s => s.id !== 'general-law').length,
+    cjSets: TN_CJ_EXAMS.length,
+    cjQuestions: TN_CJ_QUESTIONS.length,
+    cjSubjects: TN_CJ_SUBJECTS.length
+  };
+
   const handleSelectTrack = (track: ExamTrack) => {
     if (activeSession) {
-      if (!window.confirm("You have an active exam session. Leave this session? Progress will be saved.")) {
+      if (!window.confirm("You have an active exam session. Leave and discard this unfinished session?")) {
         return;
       }
-      StorageService.saveActiveSession(activeSession);
+      StorageService.saveActiveSession(null);
       setActiveSession(null);
     }
     setCompletedResult(null);
@@ -111,8 +135,8 @@ export function App() {
   // Navigation Handler
   const handleSelectTab = (tab: string, subTab?: string) => {
     if (activeSession) {
-      if (window.confirm("You have an active exam session. Leave this session? Progress will be saved.")) {
-        StorageService.saveActiveSession(activeSession);
+      if (window.confirm("You have an active exam session. Leave and discard this unfinished session?")) {
+        StorageService.saveActiveSession(null);
         setActiveSession(null);
         routeToTab(tab, subTab);
       }
@@ -163,7 +187,7 @@ export function App() {
     const isCJExam = exam.examTrack === 'tn-civil-judge';
     let questions = ExamEngine.getQuestionsByIds(exam.questionIds);
     if (isCJExam) {
-      questions = [...questions].sort(() => Math.random() - 0.5);
+      questions = ExamEngine.shuffle(questions);
     }
     const qIds = questions.map(q => q.id);
     const newAttempt: Attempt = {
@@ -195,8 +219,8 @@ export function App() {
     let questions = ExamEngine.getQuestionsBySubject(subjectId, undefined, trackForSubject);
 
     if (isCJ) {
-      // Shuffle & deduplicate for TN Civil Judge subject practice
-      const shuffled = [...questions].sort(() => Math.random() - 0.5);
+      // Unbiased Fisher-Yates shuffle & deduplicate for TN Civil Judge subject practice
+      const shuffled = ExamEngine.shuffle(questions);
       const seen = new Set<string>();
       const unique = shuffled.filter(q => {
         const norm = q.question.trim().toLowerCase().replace(/\s+/g, ' ');
@@ -289,15 +313,21 @@ export function App() {
       return;
     }
 
+    const isCJMistakes = questions.every(q => q.examTrack === 'tn-civil-judge');
+    const qIds = questions.map(q => q.id);
+
     const newAttempt: Attempt = {
       id: `attempt-mistakes-${Date.now()}`,
       type: "mistakes",
       title: `Mistakes Revision Session (${questions.length} Qs)`,
-      questionIds: questions.map(q => q.id),
+      questionIds: qIds,
       answers: {},
       markedForReview: [],
       startedAt: new Date().toISOString(),
-      totalQuestions: questions.length
+      totalQuestions: questions.length,
+      examTrack: isCJMistakes ? 'tn-civil-judge' : 'aibe',
+      negativeMarkPerWrong: isCJMistakes ? 0.25 : 0,
+      optionOrders: isCJMistakes ? ExamEngine.generateOptionOrders(qIds) : undefined
     };
 
     setActiveSession(newAttempt);
@@ -359,8 +389,8 @@ export function App() {
         negativeMarkPerWrong={activeSession.negativeMarkPerWrong}
         onSubmit={handleSubmitSession}
         onExit={() => {
-          if (window.confirm("Exit exam session? Your current progress will be preserved locally.")) {
-            StorageService.saveActiveSession(activeSession);
+          if (window.confirm("Exit exam session? Current unsaved answers will be discarded.")) {
+            StorageService.saveActiveSession(null);
             setActiveSession(null);
             setCurrentTab('home');
           }
@@ -380,6 +410,7 @@ export function App() {
           onSelectTab={handleSelectTab}
           examTrack={examTrack}
           onSelectTrack={handleSelectTrack}
+          counts={navCounts}
         />
         <main className="flex-1 pb-20 lg:pb-0">
           <ResultView
@@ -389,16 +420,23 @@ export function App() {
             answers={completedResult.attempt.answers}
             marked={completedResult.attempt.markedForReview}
             onRetry={() => {
+              const prev = completedResult.attempt;
+              const isCJRetry = prev.examTrack === 'tn-civil-judge';
               const retryAttempt: Attempt = {
                 id: `retry-${Date.now()}`,
-                type: completedResult.attempt.type,
-                title: `${completedResult.attempt.title} (Reattempt)`,
-                questionIds: completedResult.attempt.questionIds,
+                type: prev.type,
+                title: `${prev.title} (Reattempt)`,
+                questionIds: prev.questionIds,
                 answers: {},
                 markedForReview: [],
                 startedAt: new Date().toISOString(),
-                durationSeconds: completedResult.attempt.durationSeconds,
-                totalQuestions: completedResult.attempt.totalQuestions
+                durationSeconds: prev.durationSeconds,
+                totalQuestions: prev.totalQuestions,
+                examId: prev.examId,
+                subjectId: prev.subjectId,
+                examTrack: prev.examTrack,
+                negativeMarkPerWrong: prev.negativeMarkPerWrong,
+                optionOrders: isCJRetry ? ExamEngine.generateOptionOrders(prev.questionIds) : undefined
               };
               setCompletedResult(null);
               setActiveSession(retryAttempt);
@@ -431,6 +469,7 @@ export function App() {
         onSelectTab={handleSelectTab}
         examTrack={examTrack}
         onSelectTrack={handleSelectTrack}
+        counts={navCounts}
       />
 
       <main className="flex-1 pb-20 lg:pb-0">
@@ -490,13 +529,15 @@ export function App() {
         )}
 
         {currentTab === 'strategy' && (
-          <StrategyTipsView
-            initialTab={strategySubTab}
-            onPracticeSubject={handleStartSubjectPractice}
-            onPracticeMistakes={() => handlePracticeMistakes()}
-            onStartMock={handleStartMock}
-            mistakesCount={mistakesList.length}
-          />
+          <Suspense fallback={<ViewFallback />}>
+            <StrategyTipsView
+              initialTab={strategySubTab}
+              onPracticeSubject={handleStartSubjectPractice}
+              onPracticeMistakes={() => handlePracticeMistakes()}
+              onStartMock={handleStartMock}
+              mistakesCount={mistakesList.length}
+            />
+          </Suspense>
         )}
 
         {currentTab === 'performance' && (
@@ -516,43 +557,50 @@ export function App() {
         )}
 
         {currentTab === 'quick-ref' && (
-          quickRefSubjectId && getQuickRef(quickRefSubjectId) ? (
-            <QuickReferenceMindMap
-              subject={getQuickRef(quickRefSubjectId)!}
-              onBackToIndex={() => {
-                setQuickRefSubjectId(null);
-                window.location.hash = 'quick-ref';
-              }}
-              onStartPractice={(subjId, limit) => handleStartSubjectPractice(subjId, limit)}
-              onSelectSubject={(subjId) => {
-                if (getQuickRef(subjId)) {
+          <Suspense fallback={<ViewFallback />}>
+            {quickRefSubjectId && getQuickRef(quickRefSubjectId) ? (
+              <QuickReferenceMindMap
+                subject={getQuickRef(quickRefSubjectId)!}
+                onBackToIndex={() => {
+                  setQuickRefSubjectId(null);
+                  window.location.hash = 'quick-ref';
+                }}
+                onStartPractice={(subjId, limit) => handleStartSubjectPractice(subjId, limit)}
+                onSelectSubject={(subjId) => {
+                  if (getQuickRef(subjId)) {
+                    setQuickRefSubjectId(subjId);
+                    window.location.hash = `quick-ref/${subjId}`;
+                  } else {
+                    handleStartSubjectPractice(subjId);
+                  }
+                }}
+              />
+            ) : (
+              <QuickReferenceView
+                onSelectSubject={(subjId) => {
                   setQuickRefSubjectId(subjId);
                   window.location.hash = `quick-ref/${subjId}`;
-                } else {
-                  handleStartSubjectPractice(subjId);
-                }
-              }}
-            />
-          ) : (
-            <QuickReferenceView
-              onSelectSubject={(subjId) => {
-                setQuickRefSubjectId(subjId);
-                window.location.hash = `quick-ref/${subjId}`;
-              }}
-              onStartPractice={(subjId, limit) => handleStartSubjectPractice(subjId, limit)}
-            />
-          )
+                }}
+                onStartPractice={(subjId, limit) => handleStartSubjectPractice(subjId, limit)}
+              />
+            )}
+          </Suspense>
         )}
 
         {currentTab === 'judgements' && (
-          <LandmarkJudgementsView />
+          <Suspense fallback={<ViewFallback />}>
+            <LandmarkJudgementsView />
+          </Suspense>
         )}
 
         {currentTab === 'writing' && (
-          <JudiciaryWritingView
-            initialCategory={writingCategory}
-            onNavigate={handleSelectTab}
-          />
+          <Suspense fallback={<ViewFallback />}>
+            <JudiciaryWritingView
+              key={writingCategory}
+              initialCategory={writingCategory}
+              onNavigate={handleSelectTab}
+            />
+          </Suspense>
         )}
 
         {currentTab === 'help' && (

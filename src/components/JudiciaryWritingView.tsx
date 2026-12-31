@@ -42,11 +42,6 @@ export const JudiciaryWritingView: React.FC<JudiciaryWritingViewProps> = ({
   const [isExpanded, setIsExpanded] = useState<boolean>(true);
   const [fontSize, setFontSize] = useState<'normal' | 'large'>('normal');
 
-  useEffect(() => {
-    setActiveCategory(initialCategory);
-    setSelectedSubCategory('all');
-  }, [initialCategory]);
-
   const currentPool = useMemo(() => {
     if (activeCategory === 'judgment-writing') return JUDGMENT_WRITING_MODULES;
     if (activeCategory === 'english-writing') return ENGLISH_WRITING_MODULES;

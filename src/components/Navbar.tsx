@@ -21,20 +21,40 @@ import {
   PenTool
 } from 'lucide-react';
 
+interface NavCounts {
+  aibeExams: number;
+  aibeQuestions: number;
+  aibeSubjects: number;
+  cjSets: number;
+  cjQuestions: number;
+  cjSubjects: number;
+}
+
 interface NavbarProps {
   currentTab: string;
   onSelectTab: (tab: string, subTab?: string) => void;
   examTrack?: ExamTrack;
   onSelectTrack?: (track: ExamTrack) => void;
   activeExamTitle?: string | null;
+  counts?: NavCounts;
 }
+
+const DEFAULT_COUNTS: NavCounts = {
+  aibeExams: 18,
+  aibeQuestions: 1800,
+  aibeSubjects: 19,
+  cjSets: 14,
+  cjQuestions: 1240,
+  cjSubjects: 13
+};
 
 export const Navbar: React.FC<NavbarProps> = ({
   currentTab,
   onSelectTab,
   examTrack = 'tn-civil-judge',
   onSelectTrack,
-  activeExamTitle
+  activeExamTitle,
+  counts = DEFAULT_COUNTS
 }) => {
   const [openMenu, setOpenMenu] = useState<'practice' | 'study' | null>(null);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -205,7 +225,9 @@ export const Navbar: React.FC<NavbarProps> = ({
                               {isCJ ? 'PYQ & Subject Sets' : 'Previous Year Papers'}
                             </span>
                             <span className="text-[11px] text-[#718096]">
-                              {isCJ ? '14 sets · 1,240 MCQs' : '18 papers · AIBE IV–XXI'}
+                              {isCJ
+                                ? `${counts.cjSets} sets · ${counts.cjQuestions.toLocaleString()} MCQs`
+                                : `${counts.aibeExams} papers · AIBE IV–XXI`}
                             </span>
                           </div>
                         </button>
@@ -218,7 +240,9 @@ export const Navbar: React.FC<NavbarProps> = ({
                           <div>
                             <span className="block font-semibold">Subject-Wise Practice</span>
                             <span className="text-[11px] text-[#718096]">
-                              {isCJ ? '13 Civil Judge subjects' : '19 official BCI subjects'}
+                              {isCJ
+                                ? `${counts.cjSubjects} Civil Judge subjects`
+                                : `${counts.aibeSubjects} official BCI subjects`}
                             </span>
                           </div>
                         </button>
@@ -383,7 +407,11 @@ export const Navbar: React.FC<NavbarProps> = ({
                         ? 'bg-[#1A365D] text-white'
                         : 'text-[#4A5568] hover:text-[#1A365D] hover:bg-[#FAF8F5]'
                     }`}
-                    title={isCJ ? 'Search 1,240 TN Civil Judge Questions' : 'Search 1,800 AIBE Questions'}
+                    title={
+                      isCJ
+                        ? `Search ${counts.cjQuestions.toLocaleString()} TN Civil Judge Questions`
+                        : `Search ${counts.aibeQuestions.toLocaleString()} AIBE Questions`
+                    }
                     aria-label="Search Question Bank"
                   >
                     <Search className="w-4 h-4" />

@@ -150,15 +150,19 @@ export const ExamEngine = {
     };
   },
 
+  shuffle<T>(items: T[]): T[] {
+    const arr = [...items];
+    for (let i = arr.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [arr[i], arr[j]] = [arr[j], arr[i]];
+    }
+    return arr;
+  },
+
   generateOptionOrders(questionIds: string[]): Record<string, OptionKey[]> {
     const orders: Record<string, OptionKey[]> = {};
     for (const id of questionIds) {
-      const keys: OptionKey[] = ['A', 'B', 'C', 'D'];
-      for (let i = keys.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [keys[i], keys[j]] = [keys[j], keys[i]];
-      }
-      orders[id] = keys;
+      orders[id] = this.shuffle<OptionKey>(['A', 'B', 'C', 'D']);
     }
     return orders;
   },
@@ -243,8 +247,8 @@ export const ExamEngine = {
       );
     }
 
-    // Shuffle pool
-    const shuffled = [...availablePool].sort(() => Math.random() - 0.5);
+    // Shuffle pool with unbiased Fisher-Yates
+    const shuffled = this.shuffle(availablePool);
 
     // Deduplicate by normalized question text (prevents repeated questions across sets in same mock)
     const shouldDedupe = options?.deduplicate !== false;
