@@ -24,6 +24,7 @@ import { PerformanceView } from './components/PerformanceView';
 import { QuestionBankSearchView } from './components/QuestionBankSearchView';
 import { StrategyTipsView } from './components/StrategyTipsView';
 import { AboutView } from './components/AboutView';
+import { HelpGuideView } from './components/HelpGuideView';
 import { ExamView } from './components/ExamView';
 import { ResultView } from './components/ResultView';
 import { QuickReferenceView } from './components/QuickReferenceView';
@@ -67,6 +68,8 @@ export function App() {
       } else if (hash === 'aibe') {
         setExamTrack('aibe');
         setCurrentTab('home');
+      } else if (hash === 'help') {
+        setCurrentTab('help');
       }
     };
 
@@ -520,6 +523,16 @@ export function App() {
               onStartPractice={(subjId, limit) => handleStartSubjectPractice(subjId, limit)}
             />
           )
+        )}
+
+        {currentTab === 'help' && (
+          <HelpGuideView
+            examTrack={examTrack}
+            onSelectTrack={(track) => {
+              setExamTrack(track);
+            }}
+            onNavigate={handleSelectTab}
+          />
         )}
 
         {currentTab === 'about' && (

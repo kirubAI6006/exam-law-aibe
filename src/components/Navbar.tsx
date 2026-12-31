@@ -16,7 +16,8 @@ import {
   Menu,
   X,
   Gavel,
-  Home
+  Home,
+  HelpCircle
 } from 'lucide-react';
 
 interface NavbarProps {
@@ -76,7 +77,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   };
 
   const isPracticeActive = ['papers', 'subjects', 'mock', 'mistakes'].includes(currentTab);
-  const isStudyActive = currentTab === 'quick-ref' || currentTab.startsWith('strategy') || currentTab === 'about';
+  const isStudyActive = currentTab === 'quick-ref' || currentTab === 'help' || currentTab.startsWith('strategy') || currentTab === 'about';
 
   return (
     <>
@@ -278,6 +279,17 @@ export const Navbar: React.FC<NavbarProps> = ({
                             <span className="text-[11px] text-[#718096]">Mind maps & landmark cases</span>
                           </div>
                         </button>
+                        <button
+                          type="button"
+                          onClick={() => handleTabClick('help')}
+                          className="w-full text-left px-3.5 py-2.5 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
+                        >
+                          <HelpCircle className="w-4 h-4 text-[#22543D] shrink-0" />
+                          <div>
+                            <span className="block font-semibold">Help & Study Guide</span>
+                            <span className="text-[11px] text-[#718096]">How to study & use app</span>
+                          </div>
+                        </button>
                         {!isCJ && (
                           <>
                             <button
@@ -375,6 +387,16 @@ export const Navbar: React.FC<NavbarProps> = ({
             >
               <Compass className="w-4 h-4 text-[#C05621]" />
               <span>Legal Quick Reference (Mind Maps)</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => handleTabClick('help')}
+              className={`w-full text-left px-3 py-2.5 rounded-xl text-sm font-medium flex items-center gap-3 ${
+                currentTab === 'help' ? 'bg-[#1A365D] text-white' : 'text-[#1A365D] hover:bg-[#FAF8F5]'
+              }`}
+            >
+              <HelpCircle className="w-4 h-4 text-[#22543D]" />
+              <span>Help & Study Guide</span>
             </button>
             <button
               type="button"

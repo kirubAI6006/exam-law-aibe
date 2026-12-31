@@ -1,21 +1,38 @@
-# AIBE Preparation Web Application
+# Law Exam Prep — TN Civil Judge (TNPSC) & AIBE Preparation App
 
-A free, fast, student-focused All India Bar Examination (AIBE) preparation web application built for Indian law graduates and advocates. Hosted statically on **GitHub Pages**.
+A free, mobile-first Indian law examination preparation web & PWA application covering **Tamil Nadu Civil Judge (TNPSC) Preliminary** (default track) and **All India Bar Examination (AIBE)**. Hosted statically on **GitHub Pages**.
 
-> **Live Application URL:** **[https://kiru6006.github.io/exam-law-aibe/](https://kiru6006.github.io/exam-law-aibe/)**  
-> **100% Free • No Login or Accounts Required • Zero Backend/Database Dependencies • Works Offline Once Loaded**
+> **Live Application URL:** **[https://kirubAI6006.github.io/exam-law-aibe/](https://kirubAI6006.github.io/exam-law-aibe/)**  
+> **100% Free • Mobile Web & Installable App View (PWA) • No Login Required • Works Offline Once Loaded**
 
 ---
 
 ## 🎯 What Has Been Done & Completed
 
-### 1. Authoritative Question Bank Integration (18 Exams, 1,800 Questions)
+### 1. Dual Law Exam Architecture (`Civil Judge (TN)` Default + `AIBE`)
+- **Clean Track Switcher** in the header and Help page to toggle instantaneously between **Civil Judge (TN)** (`#civil-judge`, default) and **AIBE** (`#aibe`).
+- **Mobile-First App View & PWA**:
+  - Uncluttered top bar + native-style fixed mobile bottom navigation (`Home`, `Sets/Papers`, `Subjects`, `Mock`, `Stats`).
+  - `public/manifest.json`, `viewport-fit=cover`, safe-area padding, and iOS/Android home-screen install support.
+
+### 2. Tamil Nadu Civil Judge (TNPSC) Preliminary Module (1,240 MCQs, 13 Subjects, 14 Sets)
+- Split subject-wise under `src/data/tnpsc-civil-judge-pyq/` from `docs/tnpsc-civil-judge-pyq/normalized/tn_civil_judge_question_bank.json`.
+- **10 / 20 / 25 / 50 / 100-Question Mock Tests** with automatic cross-set duplicate text removal, countdown timer, shuffled questions, and shuffled `A–D` options.
+- **Difficulty Filters**: `Easy` (459), `Moderate` (513), `Difficult` (268).
+- **Negative Marking (`−0.25`)**: Computes raw score, negative deduction, net score, and subject-wise + topic-wise performance bars.
+- **Full Provenance & Transparency**: Preserves `optionAnalysis`, `legalProvision`, `sourceFile`, `sourceQuestionId`, and clearly labels unverified practice items (`editorial_review_required`).
+- Dedicated guide: [`docs/TN_CIVIL_JUDGE_GUIDE.md`](docs/TN_CIVIL_JUDGE_GUIDE.md).
+
+### 3. Authoritative AIBE Question Bank (18 Exams, 1,800 Questions — Intact)
 - Complete coverage across **18 official Bar Council of India examinations** (**AIBE IV through AIBE XXI**).
-- Exactly **1,800 validated questions** (100 questions per exam) mapped with verified keys and legal statutory references.
-- Dynamic data access utilities in `examEngine.ts`:
-  - `getAllExams()`, `getExamById()`, `getQuestionsByExam()`
-  - `getQuestionsBySubject()`, `getQuestionsByTopic()`, `getQuestionsByQuestionType()`
-  - `getWithdrawnQuestions()`, `getAvailableSubjects()`, `getQuestionsByIds()`
+- Exactly **1,800 validated questions** (100 questions per exam) with zero negative marking and BCI withdrawn/multi-answer handling preserved unchanged.
+
+### 4. Legal Quick Reference & 5-Part Case Briefs (`QuickReferenceMindMap.tsx`)
+- Interactive **Constitutional Law** pilot with 7 branches (`ChapterMindMap`, `CaseLawMindMap`, `SectionConnectorTable`, `ConceptConnector`, `HotPoints`, `15MinuteRevision`, `AIBEQuestionLinks`).
+- In-page `QuickInfoModal` popups for all 15 landmark cases structured with **Facts, Issues, Legal Provisions, Reasons & Applications, and Summary**.
+
+### 5. Interactive Help & Study Guide (`HelpGuideView.tsx`)
+- Built-in **Help & Guide** screen explaining **How to Use This App** and **How to Study** for both **Civil Judge (TN)** and **AIBE**, with an inline track switcher.
 
 ### 2. Official BCI Withdrawn & Multi-Answer Question Handling (Section 5 Spec)
 - **Withdrawn Questions**: Explicitly tagged with status `"withdrawn"` and `scorable: false` (e.g. 7 in AIBE XIX, 5 in AIBE XX).
@@ -64,54 +81,47 @@ Comprehensive preparation guides directly mapped from `aibe_strategy_tips_webapp
 
 ```text
 aibe-exam-preparation-agent/
-├── .github/
-│   └── workflows/
-│       └── deploy.yml                   # CI/CD: data validation, tests, build & deploy to gh-pages
+├── .github/workflows/deploy.yml         # CI/CD: validate-data, tests, build & deploy to gh-pages
 ├── docs/
-│   ├── aibe_question_bank_webapp.json   # 18 exams, 1,800 questions master dataset
-│   ├── aibe_question_bank_webapp_validation.json # Question bank validation specifications
-│   └── aibe_strategy_tips_webapp.json   # Preparation strategy, syllabus & exam plans
+│   ├── 00-MASTER.md … 19-IPR.md         # Quick Reference mindmap specs for all 19 subjects
+│   ├── TN_CIVIL_JUDGE_GUIDE.md          # TN Civil Judge Preliminary study guide & coverage map
+│   ├── tnpsc-civil-judge-pyq/           # Canonical TN CJ source JSONs, normalized bank & audit report
+│   ├── aibe_question_bank_webapp.json   # 18 AIBE exams, 1,800 questions master dataset
+│   └── aibe_strategy_tips_webapp.json   # AIBE strategy, syllabus & exam plans
 ├── public/
-│   ├── favicon.svg                      # Scales of justice vector favicon
-│   └── icons.svg                        # SVG symbol sheet
+│   ├── favicon.svg                      # Vector favicon & PWA app icon
+│   ├── icons.svg                        # SVG symbol sheet
+│   └── manifest.json                    # PWA web app manifest (standalone mobile view)
 ├── scripts/
-│   └── validate-data.ts                 # CLI validator verifying 1,800 Qs, 18 exams, withdrawn counts
+│   └── validate-data.ts                 # Audits 1,800 AIBE + 1,240 TN CJ questions & Quick Ref
 ├── src/
-│   ├── assets/                          # Static logos and graphic assets
 │   ├── components/
-│   │   ├── AboutView.tsx                # COP regulations, BCI eligibility, and Bare Act guidelines
-│   │   ├── ExamView.tsx                 # Timed exam interface, multi-answer & withdrawn question badges
-│   │   ├── HomeView.tsx                 # Main dashboard: pattern card, syllabus, stats table & quick links
-│   │   ├── MockTestView.tsx             # Configurable 25/50/100 Q mock test generator
-│   │   ├── Navbar.tsx                   # Header with dropdown navigation for Practice, Strategy & Performance
-│   │   ├── PerformanceView.tsx          # Accuracy tracking, subject strengths & weak areas analysis
-│   │   ├── PreviousPapersView.tsx       # Year-wise previous papers with Card/List view and filters
-│   │   ├── QuestionBankSearchView.tsx   # Instant keyword search across questions, sections, and case law
-│   │   ├── QuestionPalette.tsx          # Accessible 1-100 question grid with visual state indicators
-│   │   ├── ResultView.tsx               # Official score report, withdrawn calculations & question review
-│   │   ├── StrategyTipsView.tsx         # Dedicated screen: 10 strategies, priority matrix, 7/15/30-day plans
-│   │   ├── SubjectsView.tsx             # 19 BCI syllabus areas with question counts & priority badges
-│   │   └── Timer.tsx                    # Accessible countdown timer with visual time warnings
+│   │   ├── CivilJudgeHomeView.tsx       # Default TN Civil Judge dashboard, 13 subjects & mock shortcuts
+│   │   ├── HelpGuideView.tsx            # Interactive How to Use & How to Study guide with track switcher
+│   │   ├── HomeView.tsx                 # AIBE dashboard: exam links, Quick Ref pills, syllabus & stats
+│   │   ├── Navbar.tsx                   # Clean desktop header + native-app mobile bottom navigation bar
+│   │   ├── ExamView.tsx                 # Timed exam UI, option shuffling, negative-mark & withdrawn badges
+│   │   ├── ResultView.tsx               # Score/negative-mark report, subject/topic bars & option analysis
+│   │   ├── MockTestView.tsx             # 10–100Q mock builder with subject & difficulty filters
+│   │   ├── PreviousPapersView.tsx       # AIBE 18 papers / TN CJ 14 question sets browser
+│   │   ├── SubjectsView.tsx             # Subject-wise practice cards/list for active exam track
+│   │   ├── PerformanceView.tsx          # LocalStorage attempt history, accuracy & mistake revision
+│   │   ├── QuestionBankSearchView.tsx   # Multi-filter keyword search across active question bank
+│   │   ├── QuickReferenceMindMap.tsx    # 7-branch Legal Quick Reference + QuickInfoModal case briefs
+│   │   ├── StrategyTipsView.tsx         # AIBE strategy, priority matrix & 7/15/30-day plans
+│   │   └── AboutView.tsx                # BCI rules & Bare Act guidelines
 │   ├── data/
-│   │   ├── aibeStatistics.json          # Researched turnout and clearance figures for AIBE XVI–XXI
-│   │   ├── exams.ts                     # Metadata for 18 exams (AIBE IV to XXI)
-│   │   ├── questions.ts                 # Normalized bank of 1,800 questions
-│   │   └── subjects.ts                  # 19 BCI official subjects with weightage and priority ratings
+│   │   ├── tnpsc-civil-judge-pyq/       # 13 subject JSONs (1,240 Qs), subjects.ts & index.ts
+│   │   ├── quick-reference/             # Constitutional Law pilot (15 landmark 5-part case briefs)
+│   │   ├── exams.ts / questions.ts / subjects.ts # AIBE 18 exams, 1,800 Qs, 19 subjects
 │   ├── services/
-│   │   ├── examEngine.ts                # Evaluation engine, multi-answer checking & withdrawn question logic
-│   │   └── storageService.ts            # Versioned localStorage engine for test attempts and mistake queue
-│   ├── types/
-│   │   └── index.ts                     # TypeScript definitions (Question, Exam, Subject, Result, Stats)
-│   ├── App.css                          # Layout & transition styles
-│   ├── App.tsx                          # Root application router and session state coordinator
-│   ├── index.css                        # Design system tokens and Tailwind CSS v4 imports
-│   └── main.tsx                         # React 19 application entry point
-├── tests/
-│   └── examEngine.test.ts               # Unit test suite for scoring, withdrawn questions, and mock generation
-├── index.html                           # Root HTML document with typography & meta tags
-├── package.json                         # Project scripts and dependencies
-├── tsconfig.json                        # TypeScript configuration
-└── vite.config.ts                       # Vite bundler configuration (relative base './' & 0.0.0.0 host)
+│   │   ├── examEngine.ts                # Multi-track scoring, negative marks, deduplication & analytics
+│   │   └── storageService.ts            # LocalStorage persistence for attempts & mistake loop
+│   └── types/index.ts                   # Strict TypeScript models (ExamTrack, Question, Attempt, etc.)
+└── tests/
+    ├── examEngine.test.ts               # AIBE scoring & withdrawn regression tests
+    ├── quickRef.test.ts                 # Quick Reference graph integrity tests
+    └── tnCivilJudge.test.ts             # TN Civil Judge data, negative marks, shuffle & analytics tests
 ```
 
 ---
