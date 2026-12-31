@@ -5,6 +5,7 @@ import {
   ESSAY_MODULES,
   ALL_WRITING_MODULES
 } from '../src/data/judiciary-writing';
+import { formatWritingModule } from '../src/utils/writingFormatter';
 
 describe('Judiciary Mains & Writing Modules (Judgment, English, Essay)', () => {
   it('loads all 10 Judgment Writing, 11 English Writing, and 10 Essay modules', () => {
@@ -24,5 +25,17 @@ describe('Judiciary Mains & Writing Modules (Judgment, English, Essay)', () => {
       expect(m.wordCount).toBeGreaterThan(20);
       expect(m.sourceFile).toBeTruthy();
     }
+  });
+
+  it('formats Judgment, Essay, and English modules into clean structured steps', () => {
+    const jwSteps = formatWritingModule(JUDGMENT_WRITING_MODULES[0]);
+    expect(jwSteps.length).toBeGreaterThanOrEqual(3);
+    expect(jwSteps.some(s => s.kind === 'court-header')).toBe(true);
+
+    const essaySteps = formatWritingModule(ESSAY_MODULES[0]);
+    expect(essaySteps.length).toBeGreaterThanOrEqual(2);
+
+    const engSteps = formatWritingModule(ENGLISH_WRITING_MODULES[0]);
+    expect(engSteps.length).toBeGreaterThanOrEqual(1);
   });
 });

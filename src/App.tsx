@@ -50,17 +50,13 @@ export function App() {
   const activeExams = examTrack === 'tn-civil-judge' ? TN_CJ_EXAMS : OFFICIAL_EXAMS;
   const activeQuestions = examTrack === 'tn-civil-judge' ? TN_CJ_QUESTIONS : QUESTIONS_BANK;
 
-  // Resume or restore saved session on mount
+  // Always land on default Home page on reload/refresh (never hijack into stale unfinished exam)
   useEffect(() => {
-    const saved = StorageService.getActiveSession();
-    if (saved && !saved.completedAt) {
-      setActiveSession(saved);
-    }
+    StorageService.saveActiveSession(null);
 
-    // Support deep-linking via hash, e.g. #quick-ref/constitutional-law or #civil-judge
     const parseHash = () => {
       const hash = window.location.hash.replace(/^#/, '');
-      if (hash.startsWith('quick-ref')) {
+      if (hash.startsWith('quick-ref/')) {
         const parts = hash.split('/');
         setCurrentTab('quick-ref');
         if (parts[1]) {
@@ -85,7 +81,13 @@ export function App() {
       }
     };
 
-    parseHash();
+    // Only honor explicit deep-links like #quick-ref/<slug> on initial load; otherwise default to Home
+    if (window.location.hash.startsWith('#quick-ref/')) {
+      parseHash();
+    } else if (window.location.hash) {
+      window.history.replaceState(null, '', window.location.pathname + window.location.search);
+    }
+
     window.addEventListener('hashchange', parseHash);
     return () => window.removeEventListener('hashchange', parseHash);
   }, []);
