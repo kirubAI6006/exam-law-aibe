@@ -1,0 +1,672 @@
+{
+  "schema_version": "1.0.0",
+  "exam": {
+    "name": "Tamil Nadu Civil Judge Examination",
+    "stage": "Preliminary",
+    "target_year": 2027,
+    "subject": "Criminal Procedure",
+    "subject_code": "CRPC_BNSS"
+  },
+  "bundle": {
+    "bundle_id": "TN-CJ-CRPC-001",
+    "title": "Criminal Procedure MCQ Question Bank - Set 1",
+    "question_count": 20,
+    "question_type": "single_correct_mcq",
+    "language": "en",
+    "status": "practice_content",
+    "source_note": "Original practice questions. Not represented as verbatim previous-year questions.",
+    "version_note": "Questions 1-19 test CrPC concepts. Question 20 addresses historical/current code transition. Verify current BNSS section mapping separately before treating CrPC provisions as current law."
+  },
+  "mock_test_defaults": {
+    "questions_per_test": 20,
+    "duration_minutes": 30,
+    "marks_per_question": 1,
+    "negative_marking": 0.1,
+    "shuffle_questions": true,
+    "shuffle_options": true,
+    "allow_review": true,
+    "show_explanation": "after_submission"
+  },
+  "questions": [
+    {
+      "id": "CRPC-0001",
+      "subject": "Criminal Procedure",
+      "topic": "Arrest",
+      "subtopic": "Section 41 CrPC",
+      "question": "Under Section 41 CrPC, when may police arrest without a warrant in the specified categories of cases?",
+      "options": {
+        "A": "Whenever an officer considers arrest convenient.",
+        "B": "Only when the statutory conditions are met, including the applicable necessity grounds and recorded reasons.",
+        "C": "Only after a Magistrate issues written permission.",
+        "D": "Whenever a complaint is received, regardless of offence or circumstances."
+      },
+      "correct_answer": "B",
+      "explanation": "Section 41 authorises arrest without warrant only in the circumstances and subject to the conditions stated in the provision. For relevant offences, necessity grounds and reasons must be addressed.",
+      "option_analysis": "A and D treat arrest as automatic. C incorrectly makes prior Magistrate permission universal.",
+      "legal_reference": {
+        "act": "Code of Criminal Procedure, 1973",
+        "provision": "Section 41"
+      },
+      "difficulty": "moderate",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "criminal-procedure",
+        "arrest"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CRPC-0002",
+      "subject": "Criminal Procedure",
+      "topic": "Notice of appearance",
+      "subtopic": "Section 41A CrPC",
+      "question": "Where arrest is not required under Section 41(1), Section 41A generally provides for:",
+      "options": {
+        "A": "A notice directing the person to appear before the police officer.",
+        "B": "Immediate conviction without trial.",
+        "C": "A warrant issued by the complainant.",
+        "D": "Automatic discharge of the accused."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 41A provides for a notice of appearance where arrest is not required under Section 41(1), subject to the statutory framework.",
+      "option_analysis": "B, C and D do not describe the purpose of Section 41A.",
+      "legal_reference": {
+        "act": "Code of Criminal Procedure, 1973",
+        "provision": "Section 41A"
+      },
+      "difficulty": "easy",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "criminal-procedure",
+        "notice-of-appearance"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CRPC-0003",
+      "subject": "Criminal Procedure",
+      "topic": "Arrest procedure",
+      "subtopic": "Section 46 CrPC",
+      "question": "Which statement about the manner of arrest under Section 46 CrPC is correct?",
+      "options": {
+        "A": "Arrest is always valid only if handcuffs are used.",
+        "B": "Arrest is made by actually touching or confining the body unless the person submits to custody by word or action, subject to statutory provisions.",
+        "C": "Arrest requires a written confession.",
+        "D": "Arrest can be made only inside a police station."
+      },
+      "correct_answer": "B",
+      "explanation": "Section 46 describes how an arrest is made. It provides for touching or confining the body unless the person submits to custody by word or action, and contains additional provisions and safeguards.",
+      "option_analysis": "A, C and D are not requirements under Section 46.",
+      "legal_reference": {
+        "act": "Code of Criminal Procedure, 1973",
+        "provision": "Section 46"
+      },
+      "difficulty": "moderate",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "criminal-procedure",
+        "arrest-procedure"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CRPC-0004",
+      "subject": "Criminal Procedure",
+      "topic": "Rights of arrested persons",
+      "subtopic": "Section 50 CrPC",
+      "question": "A person arrested without warrant must be informed:",
+      "options": {
+        "A": "Only of the name of the investigating officer.",
+        "B": "Of the full particulars of the offence or other grounds for arrest and, where applicable, the right to bail.",
+        "C": "Only after the police report is filed.",
+        "D": "Only when produced before the trial court."
+      },
+      "correct_answer": "B",
+      "explanation": "Section 50 requires communication of the full particulars of the offence or other grounds for arrest and information about the right to bail where the offence is bailable.",
+      "option_analysis": "A, C and D improperly delay or narrow the statutory requirement.",
+      "legal_reference": {
+        "act": "Code of Criminal Procedure, 1973",
+        "provision": "Section 50"
+      },
+      "difficulty": "easy",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "criminal-procedure",
+        "rights-of-arrested-persons"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CRPC-0005",
+      "subject": "Criminal Procedure",
+      "topic": "Production before Magistrate",
+      "subtopic": "Section 57 CrPC",
+      "question": "A person arrested without warrant cannot ordinarily be detained by police for more than:",
+      "options": {
+        "A": "12 hours in all cases.",
+        "B": "24 hours, excluding the time necessary for the journey from the place of arrest to the Magistrate's court, unless further detention is authorised by a Magistrate.",
+        "C": "72 hours without judicial oversight.",
+        "D": "7 days as a general rule."
+      },
+      "correct_answer": "B",
+      "explanation": "Section 57 prohibits detention beyond 24 hours, excluding journey time, unless a Magistrate authorises further detention under law.",
+      "option_analysis": "A, C and D state periods not prescribed as the general rule by Section 57.",
+      "legal_reference": {
+        "act": "Code of Criminal Procedure, 1973",
+        "provision": "Section 57"
+      },
+      "difficulty": "easy",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "criminal-procedure",
+        "production-before-magistrate"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CRPC-0006",
+      "subject": "Criminal Procedure",
+      "topic": "Remand",
+      "subtopic": "Section 167 CrPC",
+      "question": "When investigation cannot be completed within 24 hours and the accusation appears well-founded, further detention is governed principally by:",
+      "options": {
+        "A": "Section 167 CrPC and judicial authorisation by a Magistrate.",
+        "B": "The unilateral decision of the investigating officer for any period.",
+        "C": "A direction from the complainant.",
+        "D": "The provisions governing execution of decrees."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 167 provides the procedure for forwarding the accused to a Magistrate and seeking authorisation for detention when investigation cannot be completed within 24 hours, subject to statutory limits and safeguards.",
+      "option_analysis": "B and C disregard judicial control. D concerns civil procedure.",
+      "legal_reference": {
+        "act": "Code of Criminal Procedure, 1973",
+        "provision": "Section 167"
+      },
+      "difficulty": "moderate",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "criminal-procedure",
+        "remand"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CRPC-0007",
+      "subject": "Criminal Procedure",
+      "topic": "Bail",
+      "subtopic": "Section 436 CrPC",
+      "question": "Under Section 436 CrPC, a person accused of a bailable offence who is prepared to give bail:",
+      "options": {
+        "A": "Must be refused bail in every case.",
+        "B": "Is generally entitled to be released on bail, subject to the statutory conditions.",
+        "C": "Can be released only after conviction.",
+        "D": "Must approach the High Court in every case."
+      },
+      "correct_answer": "B",
+      "explanation": "Section 436 provides a right to bail for a person accused of a bailable offence who is prepared to give bail, subject to the provision's terms.",
+      "option_analysis": "A, C and D contradict the statutory scheme.",
+      "legal_reference": {
+        "act": "Code of Criminal Procedure, 1973",
+        "provision": "Section 436"
+      },
+      "difficulty": "easy",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "criminal-procedure",
+        "bail"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CRPC-0008",
+      "subject": "Criminal Procedure",
+      "topic": "Anticipatory bail",
+      "subtopic": "Section 438 CrPC",
+      "question": "Section 438 CrPC deals with:",
+      "options": {
+        "A": "Bail after conviction only.",
+        "B": "Direction for grant of bail to a person apprehending arrest on an accusation of having committed a non-bailable offence.",
+        "C": "Default bail after completion of the investigation period.",
+        "D": "Bail in every bailable offence as an automatic right."
+      },
+      "correct_answer": "B",
+      "explanation": "Section 438 provides for anticipatory bail, subject to the statutory conditions and judicial discretion.",
+      "option_analysis": "A concerns post-conviction matters. C relates to default bail principles. D confuses anticipatory bail with ordinary bail in bailable offences.",
+      "legal_reference": {
+        "act": "Code of Criminal Procedure, 1973",
+        "provision": "Section 438"
+      },
+      "difficulty": "moderate",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "criminal-procedure",
+        "anticipatory-bail"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CRPC-0009",
+      "subject": "Criminal Procedure",
+      "topic": "First information report",
+      "subtopic": "Section 154 CrPC",
+      "question": "Information relating to the commission of a cognizable offence, when given orally to an officer in charge of a police station, must generally be:",
+      "options": {
+        "A": "Ignored unless supported by an affidavit.",
+        "B": "Reduced to writing, read over to the informant and signed by the informant, as provided by Section 154.",
+        "C": "Sent directly to the Sessions Court in every case.",
+        "D": "Recorded only after completion of investigation."
+      },
+      "correct_answer": "B",
+      "explanation": "Section 154 prescribes the recording of information relating to a cognizable offence, including safeguards for oral information and signature of the informant.",
+      "option_analysis": "A, C and D do not reflect the statutory procedure.",
+      "legal_reference": {
+        "act": "Code of Criminal Procedure, 1973",
+        "provision": "Section 154"
+      },
+      "difficulty": "easy",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "criminal-procedure",
+        "first-information-report"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CRPC-0010",
+      "subject": "Criminal Procedure",
+      "topic": "Investigation",
+      "subtopic": "Section 156 CrPC",
+      "question": "Section 156(1) CrPC generally empowers an officer in charge of a police station to:",
+      "options": {
+        "A": "Investigate a cognizable case without an order of a Magistrate, subject to the Code.",
+        "B": "Conduct a civil trial.",
+        "C": "Convict an accused person.",
+        "D": "Decide the sentence after trial."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 156(1) recognises police power to investigate cognizable cases without a Magistrate's order, subject to the Code.",
+      "option_analysis": "B, C and D are judicial functions or unrelated proceedings.",
+      "legal_reference": {
+        "act": "Code of Criminal Procedure, 1973",
+        "provision": "Section 156(1)"
+      },
+      "difficulty": "moderate",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "criminal-procedure",
+        "investigation"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CRPC-0011",
+      "subject": "Criminal Procedure",
+      "topic": "Police report",
+      "subtopic": "Section 173 CrPC",
+      "question": "A police report on completion of investigation is submitted under:",
+      "options": {
+        "A": "Section 154.",
+        "B": "Section 167.",
+        "C": "Section 173.",
+        "D": "Section 313."
+      },
+      "correct_answer": "C",
+      "explanation": "Section 173 governs the report of the police officer on completion of investigation.",
+      "option_analysis": "Section 154 concerns information in cognizable cases. Section 167 concerns remand. Section 313 concerns examination of the accused.",
+      "legal_reference": {
+        "act": "Code of Criminal Procedure, 1973",
+        "provision": "Section 173"
+      },
+      "difficulty": "easy",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "criminal-procedure",
+        "police-report"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CRPC-0012",
+      "subject": "Criminal Procedure",
+      "topic": "Cognizance",
+      "subtopic": "Section 190 CrPC",
+      "question": "A Magistrate may take cognizance of an offence under Section 190(1) on the basis of:",
+      "options": {
+        "A": "A complaint, a police report, or information from a person other than a police officer or the Magistrate's own knowledge, subject to the Code.",
+        "B": "Only a final conviction by another court.",
+        "C": "Only a private investigator's report.",
+        "D": "Only a direction from the police commissioner."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 190(1) sets out the recognised bases on which a Magistrate may take cognizance of an offence.",
+      "option_analysis": "B, C and D are not the statutory alternatives listed in Section 190(1).",
+      "legal_reference": {
+        "act": "Code of Criminal Procedure, 1973",
+        "provision": "Section 190(1)"
+      },
+      "difficulty": "moderate",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "criminal-procedure",
+        "cognizance"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CRPC-0013",
+      "subject": "Criminal Procedure",
+      "topic": "Complaint examination",
+      "subtopic": "Section 200 CrPC",
+      "question": "At the stage governed by Section 200 CrPC, a Magistrate taking cognizance on a complaint generally:",
+      "options": {
+        "A": "Examines the complainant and witnesses present on oath, subject to statutory exceptions.",
+        "B": "Must convict the accused immediately.",
+        "C": "Must transfer the complaint to a civil court.",
+        "D": "Cannot examine any witness."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 200 generally requires examination on oath of the complainant and witnesses present, subject to exceptions specified in the Code.",
+      "option_analysis": "B and C are incorrect. D reverses the statutory procedure.",
+      "legal_reference": {
+        "act": "Code of Criminal Procedure, 1973",
+        "provision": "Section 200"
+      },
+      "difficulty": "moderate",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "criminal-procedure",
+        "complaint-examination"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CRPC-0014",
+      "subject": "Criminal Procedure",
+      "topic": "Issue of process",
+      "subtopic": "Section 204 CrPC",
+      "question": "If, in the opinion of the Magistrate taking cognizance, there is sufficient ground for proceeding, the Magistrate may:",
+      "options": {
+        "A": "Dismiss the complaint without reasons in every case.",
+        "B": "Issue summons or a warrant, as the case may be, in accordance with Section 204.",
+        "C": "Direct the police to impose a sentence.",
+        "D": "Enter a civil decree."
+      },
+      "correct_answer": "B",
+      "explanation": "Section 204 provides for issue of process where sufficient ground for proceeding exists, with the form of process depending on the case and applicable law.",
+      "option_analysis": "A confuses this stage with dismissal under Section 203. C and D are outside the Magistrate's function under this provision.",
+      "legal_reference": {
+        "act": "Code of Criminal Procedure, 1973",
+        "provision": "Section 204"
+      },
+      "difficulty": "moderate",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "criminal-procedure",
+        "issue-of-process"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CRPC-0015",
+      "subject": "Criminal Procedure",
+      "topic": "Charge",
+      "subtopic": "Section 211 CrPC",
+      "question": "A charge under the CrPC should state:",
+      "options": {
+        "A": "The offence with which the accused is charged and the particulars required by the Code.",
+        "B": "Only the name of the complainant.",
+        "C": "The final sentence before trial.",
+        "D": "Every item of prosecution evidence in full."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 211 sets out the contents of a charge, including the offence and the particulars required to give the accused notice of the accusation.",
+      "option_analysis": "B is insufficient. C prejudges the case. D confuses the charge with evidence.",
+      "legal_reference": {
+        "act": "Code of Criminal Procedure, 1973",
+        "provision": "Section 211"
+      },
+      "difficulty": "easy",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "criminal-procedure",
+        "charge"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CRPC-0016",
+      "subject": "Criminal Procedure",
+      "topic": "Examination of accused",
+      "subtopic": "Section 313 CrPC",
+      "question": "The principal purpose of examination under Section 313 CrPC is to:",
+      "options": {
+        "A": "Enable the accused to explain circumstances appearing in the evidence against them.",
+        "B": "Allow the accused to cross-examine the judge.",
+        "C": "Replace all prosecution evidence.",
+        "D": "Record the final arguments of the prosecutor."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 313 enables the court to question the accused generally on the case after prosecution evidence, so the accused may explain circumstances appearing against them.",
+      "option_analysis": "B, C and D do not describe the statutory purpose.",
+      "legal_reference": {
+        "act": "Code of Criminal Procedure, 1973",
+        "provision": "Section 313"
+      },
+      "difficulty": "moderate",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "criminal-procedure",
+        "examination-of-accused"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CRPC-0017",
+      "subject": "Criminal Procedure",
+      "topic": "Compounding of offences",
+      "subtopic": "Section 320 CrPC",
+      "question": "Which statement about compounding under Section 320 CrPC is correct?",
+      "options": {
+        "A": "Every offence is compoundable by private agreement.",
+        "B": "Only offences listed as compoundable in the section may be compounded, subject to the conditions and any required permission.",
+        "C": "Compounding is identical to acquittal after a full trial in every respect.",
+        "D": "The police may compound any offence without reference to the Code."
+      },
+      "correct_answer": "B",
+      "explanation": "Section 320 specifies compoundable offences and distinguishes those compoundable without permission from those requiring court permission.",
+      "option_analysis": "A and D ignore the statutory list and conditions. C oversimplifies the legal effect and procedure.",
+      "legal_reference": {
+        "act": "Code of Criminal Procedure, 1973",
+        "provision": "Section 320"
+      },
+      "difficulty": "difficult",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "criminal-procedure",
+        "compounding-of-offences"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CRPC-0018",
+      "subject": "Criminal Procedure",
+      "topic": "Appeal",
+      "subtopic": "Section 374 CrPC",
+      "question": "Section 374 CrPC principally provides for:",
+      "options": {
+        "A": "Appeals from convictions in the circumstances specified in the section.",
+        "B": "Revision by the High Court only.",
+        "C": "Review of every interlocutory order.",
+        "D": "Transfer of civil suits."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 374 provides for appeals from convictions by specified courts, subject to the statutory structure.",
+      "option_analysis": "B concerns revision provisions. C is not the function of Section 374. D concerns civil procedure.",
+      "legal_reference": {
+        "act": "Code of Criminal Procedure, 1973",
+        "provision": "Section 374"
+      },
+      "difficulty": "easy",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "criminal-procedure",
+        "appeal"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CRPC-0019",
+      "subject": "Criminal Procedure",
+      "topic": "Revision",
+      "subtopic": "Section 397 CrPC",
+      "question": "The revisional jurisdiction under Section 397 CrPC enables the High Court or Sessions Judge to:",
+      "options": {
+        "A": "Examine the record of an inferior criminal court for the purpose of satisfying itself as to the correctness, legality or propriety of a finding, sentence or order and the regularity of proceedings, subject to statutory limits.",
+        "B": "Rehear every criminal case as a first appeal without restriction.",
+        "C": "Try every offence originally triable by a Magistrate.",
+        "D": "Review a final judgment solely because a party disagrees."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 397 confers revisional powers to examine the correctness, legality or propriety of findings, sentences or orders and the regularity of proceedings, subject to restrictions including the bar concerning certain interlocutory orders.",
+      "option_analysis": "B and D overstate revision. C confuses revisional jurisdiction with trial jurisdiction.",
+      "legal_reference": {
+        "act": "Code of Criminal Procedure, 1973",
+        "provision": "Section 397"
+      },
+      "difficulty": "difficult",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "criminal-procedure",
+        "revision"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CRPC-0020",
+      "subject": "Criminal Procedure",
+      "topic": "CrPC to BNSS transition",
+      "subtopic": "Commencement and repeal/savings",
+      "question": "For a historical TNPSC preliminary question from an examination held before 1 July 2024, which criminal procedure code is the correct historical reference?",
+      "options": {
+        "A": "Bharatiya Nagarik Suraksha Sanhita, 2023, in every case.",
+        "B": "Code of Criminal Procedure, 1973, subject to amendments applicable on the examination date.",
+        "C": "Both codes apply retrospectively to all past examination questions.",
+        "D": "Neither code applies to criminal procedure."
+      },
+      "correct_answer": "B",
+      "explanation": "The BNSS came into force on 1 July 2024. Historical questions from examinations held before that date should be analysed under the CrPC as then in force, while current practice questions should separately identify BNSS provisions and transition issues.",
+      "option_analysis": "A wrongly applies the later code to a pre-commencement examination. C assumes retrospective replacement. D is plainly incorrect.",
+      "legal_reference": {
+        "act": "Code of Criminal Procedure, 1973",
+        "provision": "CrPC, 1973; BNSS commencement and savings framework"
+      },
+      "difficulty": "moderate",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "criminal-procedure",
+        "crpc-to-bnss-transition"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    }
+  ]
+}

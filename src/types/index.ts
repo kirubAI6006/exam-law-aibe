@@ -1,5 +1,7 @@
 export type OptionKey = "A" | "B" | "C" | "D";
 export type Answer = OptionKey | OptionKey[] | null;
+export type ExamTrack = "aibe" | "tn-civil-judge";
+export type MockQuestionCount = 10 | 20 | 25 | 50 | 100;
 
 export type QuestionType =
   | "mcq"
@@ -22,16 +24,24 @@ export interface Question {
   subjectId: string;
   subjectName?: string;
   topicId?: string;
+  subtopic?: string;
   year: number;
   examId: string;
   examName: string;
+  examTrack?: ExamTrack;
   set?: string;
   questionNumber: number;
   questionType?: string;
   explanation?: string;
+  optionAnalysis?: string | Record<string, string>;
   legalProvision?: string;
   caseLaw?: string;
+  difficulty?: "Easy" | "Moderate" | "Difficult" | string;
+  tags?: string[];
+  sourceFile?: string;
+  sourceQuestionId?: string;
   verified: boolean;
+  verificationStatus?: string;
   status?: "active" | "withdrawn";
   scorable?: boolean;
   source?: {
@@ -46,11 +56,13 @@ export interface Subject {
   id: string;
   name: string;
   shortName?: string;
-  weightageQuestions: number; // Standard AIBE official weightage
+  weightageQuestions: number; // Official weightage or target allocation
   officialWeightage?: number; // Alias for convenience
   questionCount?: number;     // Runtime or bank count
   priority?: "Critical" | "High" | "Medium";
   description?: string;
+  examTrack?: ExamTrack;
+  category?: string;
   topics?: {
     id: string;
     name: string;
@@ -62,6 +74,8 @@ export interface Exam {
   name: string;
   year: number;
   set?: string;
+  examTrack?: ExamTrack;
+  subjectId?: string;
   questionIds: string[];
   durationMinutes?: number;
   totalQuestions: number;
@@ -70,6 +84,7 @@ export interface Exam {
   marksPerQuestion?: number;
   negativeMarking?: boolean;
   passPercentage?: number;
+  verificationNote?: string;
 }
 
 export type AttemptType = "previous-paper" | "subject" | "topic" | "mock" | "mistakes";
@@ -90,6 +105,9 @@ export interface Attempt {
   withdrawnQuestions?: number;
   examId?: string;
   subjectId?: string;
+  examTrack?: ExamTrack;
+  negativeMarkPerWrong?: number;
+  optionOrders?: Record<string, OptionKey[]>;
   result?: ExamResult;
 }
 
@@ -111,6 +129,9 @@ export interface ExamResult {
   wrong: number;
   unanswered: number;
   score: number;
+  rawScore?: number;
+  negativeMarks?: number;
+  negativeMarkPerWrong?: number;
   accuracy: number;
   completionRate: number;
   passed?: boolean;

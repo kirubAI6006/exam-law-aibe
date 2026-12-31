@@ -1,18 +1,21 @@
 import React, { useState, useMemo } from 'react';
-import type { Subject, Question } from '../types';
+import type { Subject, Question, ExamTrack } from '../types';
 import { ArrowRight, Search, LayoutGrid, List } from 'lucide-react';
 
 interface SubjectsViewProps {
   subjects: Subject[];
   questions: Question[];
+  examTrack?: ExamTrack;
   onStartSubjectPractice: (subjectId: string, count?: number) => void;
 }
 
 export const SubjectsView: React.FC<SubjectsViewProps> = ({
   subjects,
   questions,
+  examTrack = 'aibe',
   onStartSubjectPractice
 }) => {
+  const isCJ = examTrack === 'tn-civil-judge';
   const [viewMode, setViewMode] = useState<'card' | 'list'>('card');
   const [searchQuery, setSearchQuery] = useState('');
 
@@ -39,18 +42,24 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-[#E8E2DA]">
         <div>
           <div className="flex items-center gap-2 mb-1.5">
-            <span className="text-[11px] font-mono font-bold uppercase tracking-widest text-[#C70234] bg-[#FCE8EF] px-2 py-0.5 rounded border border-[#C70234]/20">
+            <span className={`text-[11px] font-mono font-bold uppercase tracking-widest px-2 py-0.5 rounded border ${
+              isCJ
+                ? 'text-[#1A365D] bg-blue-50 border-blue-200'
+                : 'text-[#C70234] bg-[#FCE8EF] border-[#C70234]/20'
+            }`}>
               01 · SYLLABUS BREAKDOWN
             </span>
             <span className="text-[11px] font-bold uppercase tracking-widest text-[#80868B]">
-              BAR COUNCIL CURRICULUM
+              {isCJ ? 'TNPSC CIVIL JUDGE CURRICULUM' : 'BAR COUNCIL CURRICULUM'}
             </span>
           </div>
           <h1 className="text-2xl sm:text-3xl font-serif font-bold text-[#202124]">
-            Subject-Wise <span className="text-[#C70234]">Practice</span>
+            Subject-Wise <span className={isCJ ? 'text-[#1A365D]' : 'text-[#C70234]'}>Practice</span>
           </h1>
           <p className="text-xs sm:text-sm text-[#5F6368] mt-1 font-serif">
-            Official BCI 19-Subject syllabus breakdown with verified previous-year question sets.
+            {isCJ
+              ? '13 Tamil Nadu Civil Judge Preliminary subjects organized from subject-wise question banks (1,240 MCQs).'
+              : 'Official BCI 19-Subject syllabus breakdown with verified previous-year question sets.'}
           </p>
         </div>
 

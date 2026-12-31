@@ -1,0 +1,672 @@
+{
+  "schema_version": "1.0.0",
+  "exam": {
+    "name": "Tamil Nadu Civil Judge Examination",
+    "stage": "Preliminary",
+    "target_year": 2027,
+    "subject": "Code of Civil Procedure, 1908",
+    "subject_code": "CPC"
+  },
+  "bundle": {
+    "bundle_id": "TN-CJ-CPC-001",
+    "title": "CPC Mock Test Question Bank - Set 1",
+    "question_count": 20,
+    "question_type": "single_correct_mcq",
+    "language": "en",
+    "status": "practice_content",
+    "source_note": "Original practice questions prepared for syllabus coverage. These are not represented as verbatim previous-year questions.",
+    "version_note": "Apply the CPC as amended and in force on the relevant examination date. Verify state amendments and current authoritative text before production use."
+  },
+  "mock_test_defaults": {
+    "questions_per_test": 20,
+    "duration_minutes": 30,
+    "marks_per_question": 1,
+    "negative_marking": 0.1,
+    "shuffle_questions": true,
+    "shuffle_options": true,
+    "allow_review": true,
+    "show_explanation": "after_submission"
+  },
+  "questions": [
+    {
+      "id": "CPC-0001",
+      "subject": "Code of Civil Procedure, 1908",
+      "topic": "Jurisdiction",
+      "subtopic": "Section 9",
+      "question": "Which of the following is the general rule under Section 9 CPC regarding civil court jurisdiction?",
+      "options": {
+        "A": "Civil courts may try all suits of a civil nature unless cognizance is expressly or impliedly barred.",
+        "B": "Civil courts may try only suits involving immovable property.",
+        "C": "Civil courts may try suits only when the defendant consents.",
+        "D": "Civil courts have jurisdiction only where a statute expressly grants it."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 9 creates the general rule that civil courts have jurisdiction over suits of a civil nature unless their cognizance is expressly or impliedly barred.",
+      "option_analysis": "B is incorrect because Section 9 is not limited to immovable property. C is incorrect because consent is not the general source of jurisdiction. D reverses the statutory presumption.",
+      "legal_reference": {
+        "act": "Code of Civil Procedure, 1908",
+        "provision": "Section 9"
+      },
+      "difficulty": "easy",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "CPC",
+        "jurisdiction"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CPC-0002",
+      "subject": "Code of Civil Procedure, 1908",
+      "topic": "Institution of suits",
+      "subtopic": "Section 15",
+      "question": "A suit must ordinarily be instituted in which court?",
+      "options": {
+        "A": "The court chosen by the plaintiff without regard to jurisdiction.",
+        "B": "The court of the lowest grade competent to try it.",
+        "C": "The highest civil court in the district.",
+        "D": "Any court where the plaintiff resides."
+      },
+      "correct_answer": "B",
+      "explanation": "Section 15 directs institution of a suit in the court of the lowest grade competent to try it.",
+      "option_analysis": "A ignores jurisdictional limits. C is not the statutory rule. D is not a general rule under Section 15.",
+      "legal_reference": {
+        "act": "Code of Civil Procedure, 1908",
+        "provision": "Section 15"
+      },
+      "difficulty": "easy",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "CPC",
+        "institution-of-suits"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CPC-0003",
+      "subject": "Code of Civil Procedure, 1908",
+      "topic": "Place of suing",
+      "subtopic": "Section 20",
+      "question": "Where may a suit not covered by Sections 16 to 19 ordinarily be instituted under Section 20?",
+      "options": {
+        "A": "Only where the plaintiff resides.",
+        "B": "Only where the contract was signed.",
+        "C": "Where the defendant resides/carries on business/works for gain, or where the cause of action wholly or partly arises, subject to the section.",
+        "D": "Only in the High Court."
+      },
+      "correct_answer": "C",
+      "explanation": "Section 20 provides the general forum based on the defendant's residence, business or work for gain, or the place where the cause of action wholly or partly arises.",
+      "option_analysis": "A and B are incomplete. D is not the rule under Section 20.",
+      "legal_reference": {
+        "act": "Code of Civil Procedure, 1908",
+        "provision": "Section 20"
+      },
+      "difficulty": "moderate",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "CPC",
+        "place-of-suing"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CPC-0004",
+      "subject": "Code of Civil Procedure, 1908",
+      "topic": "Res judicata",
+      "subtopic": "Section 11",
+      "question": "The doctrine of res judicata under Section 11 primarily prevents:",
+      "options": {
+        "A": "A court from granting interim relief.",
+        "B": "A court from trying a matter directly and substantially in issue that has already been finally decided between the same parties by a competent court, subject to statutory conditions.",
+        "C": "A plaintiff from amending a plaint.",
+        "D": "A defendant from filing a written statement."
+      },
+      "correct_answer": "B",
+      "explanation": "Section 11 bars re-litigation of a matter directly and substantially in issue that was heard and finally decided by a competent court between the same parties or parties claiming under them, litigating under the same title.",
+      "option_analysis": "A, C and D concern different procedural matters and do not state the rule of res judicata.",
+      "legal_reference": {
+        "act": "Code of Civil Procedure, 1908",
+        "provision": "Section 11"
+      },
+      "difficulty": "moderate",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "CPC",
+        "res-judicata"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CPC-0005",
+      "subject": "Code of Civil Procedure, 1908",
+      "topic": "Stay of suit",
+      "subtopic": "Section 10",
+      "question": "The principal effect of Section 10 CPC is to:",
+      "options": {
+        "A": "Dismiss the later suit automatically.",
+        "B": "Stay the trial of a later suit where the statutory conditions concerning a previously instituted suit are satisfied.",
+        "C": "Transfer every later suit to the Supreme Court.",
+        "D": "Bar the institution of every subsequent suit."
+      },
+      "correct_answer": "B",
+      "explanation": "Section 10 concerns stay of trial, not dismissal or a general bar on institution. Its conditions must be satisfied, including identity of the matter directly and substantially in issue and the competent-court requirement.",
+      "option_analysis": "A confuses stay with dismissal. C has no basis in Section 10. D overstates the provision.",
+      "legal_reference": {
+        "act": "Code of Civil Procedure, 1908",
+        "provision": "Section 10"
+      },
+      "difficulty": "moderate",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "CPC",
+        "stay-of-suit"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CPC-0006",
+      "subject": "Code of Civil Procedure, 1908",
+      "topic": "Parties to suits",
+      "subtopic": "Order I Rule 10",
+      "question": "Under Order I Rule 10, a court may add a person as a party where that person:",
+      "options": {
+        "A": "Is merely interested in the outcome in a remote sense.",
+        "B": "Ought to have been joined or whose presence is necessary to enable the court effectually and completely to adjudicate upon and settle all questions involved in the suit.",
+        "C": "Is a witness for either party.",
+        "D": "Requests joinder as of right in every case."
+      },
+      "correct_answer": "B",
+      "explanation": "Order I Rule 10(2) empowers the court to add a person who ought to have been joined or whose presence is necessary for effective and complete adjudication.",
+      "option_analysis": "A is too broad. C confuses a witness with a party. D ignores the court's discretion and the rule's requirements.",
+      "legal_reference": {
+        "act": "Code of Civil Procedure, 1908",
+        "provision": "Order I Rule 10(2)"
+      },
+      "difficulty": "moderate",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "CPC",
+        "parties-to-suits"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CPC-0007",
+      "subject": "Code of Civil Procedure, 1908",
+      "topic": "Pleadings",
+      "subtopic": "Order VI Rule 2",
+      "question": "What is the basic requirement of pleadings under Order VI Rule 2?",
+      "options": {
+        "A": "Pleadings must contain evidence in full.",
+        "B": "Pleadings must contain material facts, not the evidence by which they are to be proved.",
+        "C": "Pleadings must contain only legal arguments.",
+        "D": "Pleadings need not state material facts if documents are filed."
+      },
+      "correct_answer": "B",
+      "explanation": "Order VI Rule 2 requires pleadings to state material facts concisely and not the evidence by which they are to be proved.",
+      "option_analysis": "A and D contradict the rule. C omits the requirement to plead material facts.",
+      "legal_reference": {
+        "act": "Code of Civil Procedure, 1908",
+        "provision": "Order VI Rule 2"
+      },
+      "difficulty": "easy",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "CPC",
+        "pleadings"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CPC-0008",
+      "subject": "Code of Civil Procedure, 1908",
+      "topic": "Written statement",
+      "subtopic": "Order VIII Rule 1",
+      "question": "Order VIII Rule 1 primarily deals with:",
+      "options": {
+        "A": "The filing of a written statement by the defendant.",
+        "B": "The examination of witnesses.",
+        "C": "The execution of decrees.",
+        "D": "The framing of issues."
+      },
+      "correct_answer": "A",
+      "explanation": "Order VIII Rule 1 prescribes the time for presenting a written statement. The applicable time limits and judicial interpretation should be checked against the current law.",
+      "option_analysis": "B, C and D are governed by other provisions/orders.",
+      "legal_reference": {
+        "act": "Code of Civil Procedure, 1908",
+        "provision": "Order VIII Rule 1"
+      },
+      "difficulty": "easy",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "CPC",
+        "written-statement"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CPC-0009",
+      "subject": "Code of Civil Procedure, 1908",
+      "topic": "Discovery and inspection",
+      "subtopic": "Order XI",
+      "question": "The principal purpose of discovery and inspection is to:",
+      "options": {
+        "A": "Permit unrestricted fishing inquiries into unrelated matters.",
+        "B": "Identify and obtain relevant information or documents to clarify the matters in dispute and facilitate a fair trial.",
+        "C": "Replace the trial with private investigation.",
+        "D": "Allow one party to obtain privileged communications without restriction."
+      },
+      "correct_answer": "B",
+      "explanation": "Discovery and inspection are procedural tools to identify relevant material and narrow the controversy, subject to the rules and protections that apply.",
+      "option_analysis": "A is overbroad. C is not the purpose. D ignores privilege and other legal protections.",
+      "legal_reference": {
+        "act": "Code of Civil Procedure, 1908",
+        "provision": "Order XI"
+      },
+      "difficulty": "moderate",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "CPC",
+        "discovery-and-inspection"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CPC-0010",
+      "subject": "Code of Civil Procedure, 1908",
+      "topic": "Issues",
+      "subtopic": "Order XIV Rule 1",
+      "question": "Issues generally arise when:",
+      "options": {
+        "A": "A material proposition of fact or law is affirmed by one party and denied by the other.",
+        "B": "The plaintiff files the plaint, regardless of the defence.",
+        "C": "A witness is cross-examined.",
+        "D": "The decree is prepared."
+      },
+      "correct_answer": "A",
+      "explanation": "Order XIV Rule 1 concerns issues arising when material propositions of fact or law are affirmed by one party and denied by the other.",
+      "option_analysis": "B, C and D do not state the statutory basis for framing issues.",
+      "legal_reference": {
+        "act": "Code of Civil Procedure, 1908",
+        "provision": "Order XIV Rule 1"
+      },
+      "difficulty": "easy",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "CPC",
+        "issues"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CPC-0011",
+      "subject": "Code of Civil Procedure, 1908",
+      "topic": "Hearing and examination",
+      "subtopic": "Order XVIII",
+      "question": "Order XVIII principally concerns:",
+      "options": {
+        "A": "Hearing of the suit and examination of witnesses.",
+        "B": "Attachment before judgment.",
+        "C": "Appeals from original decrees.",
+        "D": "Review of judgments."
+      },
+      "correct_answer": "A",
+      "explanation": "Order XVIII deals with hearing of the suit and examination of witnesses.",
+      "option_analysis": "B is addressed by Order XXXVIII. C is addressed by the appeal provisions and Order XLI. D is addressed by Section 114 and Order XLVII.",
+      "legal_reference": {
+        "act": "Code of Civil Procedure, 1908",
+        "provision": "Order XVIII"
+      },
+      "difficulty": "easy",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "CPC",
+        "hearing-and-examination"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CPC-0012",
+      "subject": "Code of Civil Procedure, 1908",
+      "topic": "Judgment and decree",
+      "subtopic": "Section 2(2)",
+      "question": "Which statement best describes a decree under Section 2(2) CPC?",
+      "options": {
+        "A": "A formal expression of an adjudication which, so far as regards the court expressing it, conclusively determines the rights of parties regarding all or any matters in controversy in the suit, subject to statutory inclusions and exclusions.",
+        "B": "Every procedural direction made by a court.",
+        "C": "Every oral observation made during hearing.",
+        "D": "An order passed only in execution proceedings."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 2(2) defines decree and includes specified adjudications while excluding specified matters such as appealable orders and dismissal for default.",
+      "option_analysis": "B and C are not decrees merely because they are made by a court. D is not the definition.",
+      "legal_reference": {
+        "act": "Code of Civil Procedure, 1908",
+        "provision": "Section 2(2)"
+      },
+      "difficulty": "moderate",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "CPC",
+        "judgment-and-decree"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CPC-0013",
+      "subject": "Code of Civil Procedure, 1908",
+      "topic": "Appeals",
+      "subtopic": "Section 96",
+      "question": "A first appeal from an original decree is generally provided under:",
+      "options": {
+        "A": "Section 96 CPC.",
+        "B": "Section 100 CPC.",
+        "C": "Section 114 CPC.",
+        "D": "Section 115 CPC."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 96 provides for an appeal from an original decree, subject to statutory exceptions and conditions.",
+      "option_analysis": "Section 100 concerns second appeals. Section 114 concerns review. Section 115 concerns revision.",
+      "legal_reference": {
+        "act": "Code of Civil Procedure, 1908",
+        "provision": "Section 96"
+      },
+      "difficulty": "easy",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "CPC",
+        "appeals"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CPC-0014",
+      "subject": "Code of Civil Procedure, 1908",
+      "topic": "Second appeal",
+      "subtopic": "Section 100",
+      "question": "A second appeal to the High Court under Section 100 is generally maintainable only when the case involves:",
+      "options": {
+        "A": "Any factual disagreement.",
+        "B": "A substantial question of law.",
+        "C": "A question of witness credibility alone.",
+        "D": "A request to rehear the entire matter as a routine first appeal."
+      },
+      "correct_answer": "B",
+      "explanation": "Section 100 restricts a second appeal to cases involving a substantial question of law, which must be formulated as required by the provision.",
+      "option_analysis": "A and C ordinarily concern factual matters. D misstates the limited scope of a second appeal.",
+      "legal_reference": {
+        "act": "Code of Civil Procedure, 1908",
+        "provision": "Section 100"
+      },
+      "difficulty": "moderate",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "CPC",
+        "second-appeal"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CPC-0015",
+      "subject": "Code of Civil Procedure, 1908",
+      "topic": "Review",
+      "subtopic": "Section 114 and Order XLVII",
+      "question": "Review is distinct from appeal because review:",
+      "options": {
+        "A": "Is an unrestricted rehearing on facts and law.",
+        "B": "Is available only on the limited grounds recognised by Section 114 and Order XLVII.",
+        "C": "Can be filed against every interlocutory order as of right.",
+        "D": "Automatically stays execution."
+      },
+      "correct_answer": "B",
+      "explanation": "Review is a limited statutory remedy. Its grounds include the matters specified in Order XLVII Rule 1, subject to the applicable conditions.",
+      "option_analysis": "A incorrectly equates review with appeal. C and D state consequences that do not follow automatically.",
+      "legal_reference": {
+        "act": "Code of Civil Procedure, 1908",
+        "provision": "Section 114; Order XLVII Rule 1"
+      },
+      "difficulty": "difficult",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "CPC",
+        "review"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CPC-0016",
+      "subject": "Code of Civil Procedure, 1908",
+      "topic": "Temporary injunction",
+      "subtopic": "Order XXXIX Rules 1 and 2",
+      "question": "Which set of considerations is commonly applied when deciding an application for temporary injunction?",
+      "options": {
+        "A": "Prima facie case, balance of convenience and irreparable injury.",
+        "B": "Only the plaintiff's financial status.",
+        "C": "Only the age of the suit.",
+        "D": "Proof beyond reasonable doubt."
+      },
+      "correct_answer": "A",
+      "explanation": "The commonly applied three-part test is prima facie case, balance of convenience and irreparable injury. The court must apply the principles to the facts and governing law.",
+      "option_analysis": "B and C are not the governing test. D is a criminal standard and is not applicable.",
+      "legal_reference": {
+        "act": "Code of Civil Procedure, 1908",
+        "provision": "Order XXXIX Rules 1 and 2"
+      },
+      "difficulty": "moderate",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "CPC",
+        "temporary-injunction"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CPC-0017",
+      "subject": "Code of Civil Procedure, 1908",
+      "topic": "Execution",
+      "subtopic": "Section 47",
+      "question": "Questions relating to execution, discharge or satisfaction of a decree, arising between the parties to the suit or their representatives, are generally determined by:",
+      "options": {
+        "A": "A separate suit in every case.",
+        "B": "The executing court under Section 47.",
+        "C": "The police authority.",
+        "D": "The trial court only after a fresh plaint."
+      },
+      "correct_answer": "B",
+      "explanation": "Section 47 requires questions relating to execution, discharge or satisfaction of the decree between the relevant parties to be determined by the executing court and not by a separate suit.",
+      "option_analysis": "A and D contradict the statutory scheme. C has no jurisdiction under Section 47.",
+      "legal_reference": {
+        "act": "Code of Civil Procedure, 1908",
+        "provision": "Section 47"
+      },
+      "difficulty": "moderate",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "CPC",
+        "execution"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CPC-0018",
+      "subject": "Code of Civil Procedure, 1908",
+      "topic": "Limitation in execution",
+      "subtopic": "Section 3 and Limitation Act",
+      "question": "Which statement is most accurate about limitation in execution proceedings?",
+      "options": {
+        "A": "A decree can always be executed without limitation.",
+        "B": "Execution is subject to the applicable provisions of the Limitation Act, 1963, including Article 136 where applicable.",
+        "C": "The CPC alone fixes one universal execution period.",
+        "D": "Limitation applies only to suits, never to execution."
+      },
+      "correct_answer": "B",
+      "explanation": "The period for execution is governed by the Limitation Act, 1963. Article 136 generally prescribes twelve years for execution of a decree or order of a civil court, subject to its terms and exceptions.",
+      "option_analysis": "A and D are incorrect. C overlooks the Limitation Act and the need to identify the applicable provision.",
+      "legal_reference": {
+        "act": "Code of Civil Procedure, 1908",
+        "provision": "Limitation Act, 1963, Article 136"
+      },
+      "difficulty": "difficult",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "CPC",
+        "limitation-in-execution"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CPC-0019",
+      "subject": "Code of Civil Procedure, 1908",
+      "topic": "Summary procedure",
+      "subtopic": "Order XXXVII",
+      "question": "The summary procedure under Order XXXVII is primarily designed for:",
+      "options": {
+        "A": "All categories of civil suits without distinction.",
+        "B": "Specified classes of suits, including suits on bills of exchange, hundies, promissory notes and qualifying debt or liquidated-demand claims within the rule.",
+        "C": "Criminal prosecutions for cheque dishonour.",
+        "D": "Family disputes only."
+      },
+      "correct_answer": "B",
+      "explanation": "Order XXXVII applies to specified classes of suits and permits a special procedure involving leave to defend. The exact scope must be checked against the current rule and applicable High Court amendments.",
+      "option_analysis": "A is overbroad. C confuses civil summary suits with criminal proceedings. D is incorrect.",
+      "legal_reference": {
+        "act": "Code of Civil Procedure, 1908",
+        "provision": "Order XXXVII Rule 1"
+      },
+      "difficulty": "moderate",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "CPC",
+        "summary-procedure"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "CPC-0020",
+      "subject": "Code of Civil Procedure, 1908",
+      "topic": "Caveat",
+      "subtopic": "Section 148A",
+      "question": "A person lodging a caveat under Section 148A CPC generally seeks:",
+      "options": {
+        "A": "An automatic decree in their favour.",
+        "B": "Notice of an application expected to be made in a suit or proceeding, subject to the statutory conditions and period.",
+        "C": "To prevent every proceeding in the court indefinitely.",
+        "D": "To replace the written statement."
+      },
+      "correct_answer": "B",
+      "explanation": "Section 148A enables a person claiming a right to appear at the hearing of an application to lodge a caveat and receive notice, subject to the provision's conditions and duration.",
+      "option_analysis": "A, C and D do not describe the statutory function of a caveat.",
+      "legal_reference": {
+        "act": "Code of Civil Procedure, 1908",
+        "provision": "Section 148A"
+      },
+      "difficulty": "moderate",
+      "question_type": "conceptual",
+      "previous_year_reference": null,
+      "tags": [
+        "CPC",
+        "caveat"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    }
+  ]
+}

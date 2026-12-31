@@ -1,0 +1,120 @@
+{
+  "package_name": "TN Civil Judge 2027 Practice Question Bank",
+  "package_version": "0.1.0-audit",
+  "created_date": "2026-12-31",
+  "total_source_files": 14,
+  "total_questions": 1240,
+  "normalized_question_count": 1240,
+  "source_files": [
+    {
+      "filename": "01_TN_Civil_Judge_CPC_MCQ_Set_1.json",
+      "question_count": 20,
+      "subject": "Code of Civil Procedure, 1908",
+      "schema_family": "1.0.0"
+    },
+    {
+      "filename": "02_TN_Civil_Judge_CrPC_BNSS_MCQ_Set_1.json",
+      "question_count": 20,
+      "subject": "Criminal Procedure",
+      "schema_family": "1.0.0"
+    },
+    {
+      "filename": "03_TN_Civil_Judge_Evidence_IEA_BSA_MCQ_Set_1_100Q.json",
+      "question_count": 100,
+      "subject": "Evidence Law",
+      "schema_family": "1.0.0"
+    },
+    {
+      "filename": "04_TN_Civil_Judge_Constitution_MCQ_Set_1_100Q.json",
+      "question_count": 100,
+      "subject": "Constitution of India",
+      "schema_family": "1.0.0"
+    },
+    {
+      "filename": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q.json",
+      "question_count": 100,
+      "subject": null,
+      "schema_family": "metadata-schema"
+    },
+    {
+      "filename": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q.json",
+      "question_count": 100,
+      "subject": null,
+      "schema_family": "metadata-schema"
+    },
+    {
+      "filename": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q.json",
+      "question_count": 100,
+      "subject": null,
+      "schema_family": "metadata-schema"
+    },
+    {
+      "filename": "08_TN_Civil_Judge_Negotiable_Instruments_Act_MCQ_Set_1_100Q.json",
+      "question_count": 100,
+      "subject": "Negotiable Instruments Act, 1881",
+      "schema_family": "metadata-schema"
+    },
+    {
+      "filename": "09_TN_Civil_Judge_Tamil_Nadu_Rent_Law_MCQ_Set_1_100Q.json",
+      "question_count": 100,
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "schema_family": "metadata-schema"
+    },
+    {
+      "filename": "10_TN_Civil_Judge_Criminal_Minor_Acts_MCQ_Set_1_100Q.json",
+      "question_count": 100,
+      "subject": "Criminal Minor Acts",
+      "schema_family": "metadata-schema"
+    },
+    {
+      "filename": "11_TN_Civil_Judge_Limitation_Act_MCQ_Set_1_100Q.json",
+      "question_count": 100,
+      "subject": "Limitation Act, 1963",
+      "schema_family": "metadata-schema"
+    },
+    {
+      "filename": "12_TN_Civil_Judge_General_Knowledge_MCQ_Set_1_100Q.json",
+      "question_count": 100,
+      "subject": "General Knowledge",
+      "schema_family": "metadata-schema"
+    },
+    {
+      "filename": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+      "question_count": 100,
+      "subject": "Reasoning and Mental Ability",
+      "schema_family": "metadata-schema"
+    },
+    {
+      "filename": "14_TN_Civil_Judge_Limitation_Act_MCQ_Set_1_100Q.json",
+      "question_count": 100,
+      "subject": "Limitation Act, 1963",
+      "schema_family": "metadata-schema"
+    }
+  ],
+  "subject_counts": {
+    "Code of Civil Procedure, 1908": 20,
+    "Criminal Procedure": 20,
+    "Evidence Law": 100,
+    "Constitution of India": 100,
+    "Unspecified": 300,
+    "Negotiable Instruments Act, 1881": 100,
+    "Tamil Nadu Tenancy and Rent Laws": 100,
+    "Criminal Minor Acts": 100,
+    "Limitation Act, 1963": 200,
+    "General Knowledge": 100,
+    "Reasoning and Mental Ability": 100
+  },
+  "difficulty_counts": {
+    "Easy": 459,
+    "Moderate": 513,
+    "Difficult": 268
+  },
+  "important_status": "Practice content only. Not legally verified or ready for production without editorial review.",
+  "import_recommendation": "Import normalized/tn_civil_judge_question_bank.json. Preserve source_file and source_question_id for traceability.",
+  "known_gaps": [
+    "IPC/BNS dedicated question bank is missing. File 14 is a second Limitation Act set, not IPC/BNS.",
+    "CPC and Criminal Procedure source files contain 20 questions each, not 100.",
+    "Question bank is not yet 3,000 questions.",
+    "Some source files use different JSON schemas; normalized output standardizes the shape."
+  ]
+}

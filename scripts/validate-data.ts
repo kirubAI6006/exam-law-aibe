@@ -1,6 +1,7 @@
 import { QUESTIONS_BANK } from '../src/data/questions';
 import { OFFICIAL_SUBJECTS } from '../src/data/subjects';
 import { OFFICIAL_EXAMS } from '../src/data/exams';
+import { TN_CJ_QUESTIONS, TN_CJ_SUBJECTS, TN_CJ_EXAMS } from '../src/data/tnpsc-civil-judge-pyq';
 import { getAllQuickRefSubjects } from '../src/data/quick-reference';
 import { MindNode } from '../src/types';
 
@@ -150,11 +151,52 @@ function validateData(): boolean {
     });
   });
 
-  console.log(`Total Questions Audited: ${QUESTIONS_BANK.length}`);
-  console.log(`Total Exams Audited: ${OFFICIAL_EXAMS.length}`);
-  console.log(`Total Subjects Audited: ${OFFICIAL_SUBJECTS.length}`);
+  // 5. Validate TN Civil Judge Practice Question Bank
+  const tnCjIdSet = new Set<string>();
+  const tnCjSubjectIds = new Set(TN_CJ_SUBJECTS.map(s => s.id));
+  const tnCjExamIds = new Set(TN_CJ_EXAMS.map(e => e.id));
+
+  TN_CJ_QUESTIONS.forEach((q, idx) => {
+    if (!q.id) {
+      errors.push({ type: "TN-CJ-Question", id: `Index ${idx}`, message: "Missing ID" });
+    } else if (tnCjIdSet.has(q.id) || idSet.has(q.id)) {
+      errors.push({ type: "TN-CJ-Question", id: q.id, message: "Duplicate ID" });
+    } else {
+      tnCjIdSet.add(q.id);
+    }
+
+    if (!q.question || q.question.trim().length === 0) {
+      errors.push({ type: "TN-CJ-Question", id: q.id, message: "Empty question text" });
+    }
+
+    const keys = ['A', 'B', 'C', 'D'] as const;
+    keys.forEach(k => {
+      if (!q.options || !q.options[k] || q.options[k].trim().length === 0) {
+        errors.push({ type: "TN-CJ-Question", id: q.id, message: `Missing option ${k}` });
+      }
+    });
+
+    if (!q.correctAnswer || !['A', 'B', 'C', 'D'].includes(String(q.correctAnswer))) {
+      errors.push({ type: "TN-CJ-Question", id: q.id, message: `Invalid correctAnswer: ${q.correctAnswer}` });
+    }
+
+    if (!q.subjectId || !tnCjSubjectIds.has(q.subjectId)) {
+      errors.push({ type: "TN-CJ-Question", id: q.id, message: `Unknown subjectId: ${q.subjectId}` });
+    }
+
+    if (!q.examId || !tnCjExamIds.has(q.examId)) {
+      errors.push({ type: "TN-CJ-Question", id: q.id, message: `Unknown examId: ${q.examId}` });
+    }
+  });
+
+  console.log(`AIBE Questions Audited: ${QUESTIONS_BANK.length}`);
+  console.log(`AIBE Exams Audited: ${OFFICIAL_EXAMS.length}`);
+  console.log(`AIBE Subjects Audited: ${OFFICIAL_SUBJECTS.length}`);
   console.log(`AIBE 19 Withdrawn: ${aibe19Withdrawn} (Expected 7)`);
   console.log(`AIBE 20 Withdrawn: ${aibe20Withdrawn} (Expected 5)`);
+  console.log(`TN Civil Judge Questions Audited: ${TN_CJ_QUESTIONS.length}`);
+  console.log(`TN Civil Judge Sets Audited: ${TN_CJ_EXAMS.length}`);
+  console.log(`TN Civil Judge Subjects Audited: ${TN_CJ_SUBJECTS.length}`);
 
   if (errors.length > 0) {
     console.error(`\n❌ DATA VALIDATION FAILED WITH ${errors.length} ERROR(S):`);
@@ -162,7 +204,7 @@ function validateData(): boolean {
     return false;
   }
 
-  console.log("\n✅ ALL 1,800 QUESTIONS & 18 EXAMS AUDITED AND VALIDATED SUCCESSFULLY.");
+  console.log("\n✅ ALL AIBE (1,800) & TN CIVIL JUDGE (1,240) QUESTIONS VALIDATED SUCCESSFULLY.");
   return true;
 }
 

@@ -1,0 +1,3237 @@
+{
+  "metadata": {
+    "file_number": 7,
+    "subject": "Specific Relief Act, 1963",
+    "title": "Tamil Nadu Civil Judge Examination 2027 - Specific Relief Act MCQ Set 1",
+    "question_count": 100,
+    "content_type": "original_practice_questions",
+    "not_previous_year_verbatim": true,
+    "law_version": "Specific Relief Act, 1963, including the 2018 amendment",
+    "editorial_note": "Original practice questions, not verbatim previous-year questions. Verify current statutory text, amendments, case law and applicable procedural rules before production use.",
+    "difficulty_distribution": {
+      "Easy": 34,
+      "Moderate": 46,
+      "Difficult": 20
+    },
+    "test_configuration": {
+      "question_pool_size": 100,
+      "default_test_size": 20,
+      "available_test_sizes": [
+        10,
+        20,
+        25,
+        50,
+        100
+      ],
+      "default_duration_minutes": 30,
+      "marks_per_question": 1,
+      "negative_marking": 0.1,
+      "shuffle_questions": true,
+      "shuffle_options": true,
+      "allow_review": true,
+      "show_explanations_after_submission": true
+    }
+  },
+  "questions": [
+    {
+      "id": "SRA-001",
+      "question": "The Specific Relief Act, 1963 primarily provides:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rules for company incorporation"
+        },
+        {
+          "key": "B",
+          "text": "Specific remedies for enforcing individual civil rights"
+        },
+        {
+          "key": "C",
+          "text": "Punishment for all criminal offences"
+        },
+        {
+          "key": "D",
+          "text": "A complete code of evidence"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The Act concerns specific civil remedies rather than merely awarding damages in every case.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Preamble; Section 4",
+      "difficulty": "Easy",
+      "tags": [
+        "scope"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-002",
+      "question": "Specific relief under the Act is granted for enforcing:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Criminal penalties"
+        },
+        {
+          "key": "B",
+          "text": "Foreign public law in every case"
+        },
+        {
+          "key": "C",
+          "text": "Individual civil rights and not merely penal laws"
+        },
+        {
+          "key": "D",
+          "text": "Political rights only"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 4 states that specific relief is granted only for enforcing individual civil rights and not for enforcing penal laws.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 4",
+      "difficulty": "Easy",
+      "tags": [
+        "scope"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-003",
+      "question": "The Specific Relief Act, 1963 came into force on:",
+      "options": [
+        {
+          "key": "A",
+          "text": "1 January 1963"
+        },
+        {
+          "key": "B",
+          "text": "1 July 1963"
+        },
+        {
+          "key": "C",
+          "text": "26 January 1964"
+        },
+        {
+          "key": "D",
+          "text": "1 March 1964"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The Act was brought into force on 1 March 1964.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 1; commencement",
+      "difficulty": "Easy",
+      "tags": [
+        "commencement"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-004",
+      "question": "The 2018 amendment to the Specific Relief Act substantially shifted the approach to:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Specific performance as a general rule, subject to statutory exceptions"
+        },
+        {
+          "key": "B",
+          "text": "Abolition of all injunctions"
+        },
+        {
+          "key": "C",
+          "text": "Criminalisation of breach of contract"
+        },
+        {
+          "key": "D",
+          "text": "Removal of all court discretion in every remedy"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The 2018 amendment strengthened specific performance, subject to Sections 11(2), 14 and 16 and other statutory requirements.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Specific Relief (Amendment) Act, 2018; Sections 10, 14, 16",
+      "difficulty": "Moderate",
+      "tags": [
+        "2018 amendment"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-005",
+      "question": "After the 2018 amendment, specific performance is governed principally by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 38"
+        },
+        {
+          "key": "B",
+          "text": "Section 10"
+        },
+        {
+          "key": "C",
+          "text": "Section 5"
+        },
+        {
+          "key": "D",
+          "text": "Section 20"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 10 provides that specific performance shall be enforced subject to Sections 11(2), 14 and 16.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 10",
+      "difficulty": "Easy",
+      "tags": [
+        "specific performance"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-006",
+      "question": "Specific performance of a contract cannot be enforced in favour of a person who fails to prove:",
+      "options": [
+        {
+          "key": "A",
+          "text": "That the defendant owns movable property"
+        },
+        {
+          "key": "B",
+          "text": "That the suit was filed in a criminal court"
+        },
+        {
+          "key": "C",
+          "text": "Readiness and willingness to perform essential terms on their part"
+        },
+        {
+          "key": "D",
+          "text": "That the contract was written in English"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 16 requires the plaintiff to prove performance or continuous readiness and willingness, subject to the statutory wording.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 16",
+      "difficulty": "Easy",
+      "tags": [
+        "readiness willingness"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-007",
+      "question": "A contract may be specifically enforced where:",
+      "options": [
+        {
+          "key": "A",
+          "text": "The contract is determinable in every case"
+        },
+        {
+          "key": "B",
+          "text": "The contract involves a personal qualification that cannot be substituted"
+        },
+        {
+          "key": "C",
+          "text": "The contract requires continuous duties that the court cannot supervise"
+        },
+        {
+          "key": "D",
+          "text": "The statutory requirements are met and no exclusion under Section 14 applies"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Specific performance is subject to the exclusions in Section 14 and the personal bars in Section 16.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Sections 10, 14, 16",
+      "difficulty": "Moderate",
+      "tags": [
+        "specific performance"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-008",
+      "question": "Which contract is generally not specifically enforceable under Section 14?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A contract that is in its nature determinable"
+        },
+        {
+          "key": "B",
+          "text": "A contract for sale of an identified immovable property"
+        },
+        {
+          "key": "C",
+          "text": "A contract not involving personal qualifications"
+        },
+        {
+          "key": "D",
+          "text": "A contract whose terms are sufficiently certain"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 14 excludes contracts that are in their nature determinable.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 14(d)",
+      "difficulty": "Moderate",
+      "tags": [
+        "excluded contracts"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-009",
+      "question": "A contract involving performance of a continuous duty which the court cannot supervise is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Enforceable only by criminal prosecution"
+        },
+        {
+          "key": "B",
+          "text": "Not specifically enforceable"
+        },
+        {
+          "key": "C",
+          "text": "Always specifically enforceable"
+        },
+        {
+          "key": "D",
+          "text": "Automatically a mortgage"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 14 excludes contracts involving continuous duties that the court cannot supervise.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 14(b)",
+      "difficulty": "Moderate",
+      "tags": [
+        "excluded contracts"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-010",
+      "question": "A contract dependent on personal qualifications of the parties is generally:",
+      "options": [
+        {
+          "key": "A",
+          "text": "A transfer of property"
+        },
+        {
+          "key": "B",
+          "text": "A negotiable instrument"
+        },
+        {
+          "key": "C",
+          "text": "Not specifically enforceable"
+        },
+        {
+          "key": "D",
+          "text": "Always specifically enforceable"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 14 excludes contracts dependent on personal qualifications of the parties.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 14(c)",
+      "difficulty": "Moderate",
+      "tags": [
+        "personal qualifications"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-011",
+      "question": "A contract where substituted performance has been obtained under Section 20:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Must always be specifically enforced"
+        },
+        {
+          "key": "B",
+          "text": "Becomes a criminal case"
+        },
+        {
+          "key": "C",
+          "text": "Automatically transfers title"
+        },
+        {
+          "key": "D",
+          "text": "Cannot thereafter be specifically enforced against the defaulting party"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 20(3) bars specific performance after the aggrieved party has obtained substituted performance.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 20(3)",
+      "difficulty": "Difficult",
+      "tags": [
+        "substituted performance"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-012",
+      "question": "The remedy of substituted performance is provided under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 20"
+        },
+        {
+          "key": "B",
+          "text": "Section 10"
+        },
+        {
+          "key": "C",
+          "text": "Section 16"
+        },
+        {
+          "key": "D",
+          "text": "Section 21"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 20 permits the aggrieved party to obtain performance through a third party or own agency after the prescribed notice and recover expenses and costs.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 20",
+      "difficulty": "Easy",
+      "tags": [
+        "substituted performance"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-013",
+      "question": "Before obtaining substituted performance under Section 20, the aggrieved party must generally give the defaulting party:",
+      "options": [
+        {
+          "key": "A",
+          "text": "No notice in any circumstances"
+        },
+        {
+          "key": "B",
+          "text": "At least 30 days' written notice calling upon performance"
+        },
+        {
+          "key": "C",
+          "text": "One day's oral notice"
+        },
+        {
+          "key": "D",
+          "text": "Six months' notice in every case"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 20 requires written notice of not less than 30 days, subject to the statutory conditions.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 20(1)",
+      "difficulty": "Moderate",
+      "tags": [
+        "substituted performance"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-014",
+      "question": "A party who has obtained substituted performance may still claim:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Automatic imprisonment of the defaulter"
+        },
+        {
+          "key": "B",
+          "text": "A declaration that no breach occurred"
+        },
+        {
+          "key": "C",
+          "text": "Compensation from the party in breach"
+        },
+        {
+          "key": "D",
+          "text": "Specific performance of the same contract"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 20 preserves the right to claim compensation from the party in breach.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 20(2)",
+      "difficulty": "Moderate",
+      "tags": [
+        "substituted performance"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-015",
+      "question": "Compensation in addition to or in substitution for specific performance is addressed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 19"
+        },
+        {
+          "key": "B",
+          "text": "Section 20"
+        },
+        {
+          "key": "C",
+          "text": "Section 22"
+        },
+        {
+          "key": "D",
+          "text": "Section 21"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 21 empowers the court to award compensation in accordance with the provision.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 21",
+      "difficulty": "Easy",
+      "tags": [
+        "compensation"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-016",
+      "question": "In a suit for specific performance, compensation may be claimed:",
+      "options": [
+        {
+          "key": "A",
+          "text": "In addition to or in substitution for performance, as permitted by Section 21"
+        },
+        {
+          "key": "B",
+          "text": "Only in a separate criminal complaint"
+        },
+        {
+          "key": "C",
+          "text": "Only after execution of a sale deed"
+        },
+        {
+          "key": "D",
+          "text": "Never"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 21 allows compensation in addition to or instead of specific performance, within its statutory framework.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 21",
+      "difficulty": "Moderate",
+      "tags": [
+        "compensation"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-017",
+      "question": "The court's power to grant possession, partition or refund of earnest money in a specific performance suit is under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 23"
+        },
+        {
+          "key": "B",
+          "text": "Section 22"
+        },
+        {
+          "key": "C",
+          "text": "Section 20"
+        },
+        {
+          "key": "D",
+          "text": "Section 21"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 22 permits these additional reliefs where properly claimed and supported.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 22",
+      "difficulty": "Easy",
+      "tags": [
+        "additional relief"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-018",
+      "question": "A plaintiff seeking possession or partition in a specific performance suit should:",
+      "options": [
+        {
+          "key": "A",
+          "text": "File only a criminal revision"
+        },
+        {
+          "key": "B",
+          "text": "Wait until execution without seeking it"
+        },
+        {
+          "key": "C",
+          "text": "Specifically claim the additional relief, though amendment may be allowed"
+        },
+        {
+          "key": "D",
+          "text": "Avoid pleading it under all circumstances"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 22 requires specific claim of possession, partition or separate possession, while allowing amendment at any stage on just terms.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 22(2)",
+      "difficulty": "Difficult",
+      "tags": [
+        "additional relief"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-019",
+      "question": "The power to award liquidated damages does not necessarily prevent specific performance under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 20"
+        },
+        {
+          "key": "B",
+          "text": "Section 21"
+        },
+        {
+          "key": "C",
+          "text": "Section 24"
+        },
+        {
+          "key": "D",
+          "text": "Section 23"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 23 provides that a contract otherwise fit for specific performance may be enforced even where a sum is named for breach, if the statutory conditions are met.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 23",
+      "difficulty": "Moderate",
+      "tags": [
+        "liquidated damages"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-020",
+      "question": "The court may grant specific performance of part of a contract in circumstances governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sections 12 and 14"
+        },
+        {
+          "key": "B",
+          "text": "Section 4 only"
+        },
+        {
+          "key": "C",
+          "text": "Section 20 only"
+        },
+        {
+          "key": "D",
+          "text": "Section 38 only"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 12 deals with specific performance of part of a contract, subject to its conditions and exceptions.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 12",
+      "difficulty": "Moderate",
+      "tags": [
+        "part performance"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-021",
+      "question": "Where a party cannot perform the whole of a contract and the unperformed part is small and admits compensation, the court may:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Order performance only by a stranger"
+        },
+        {
+          "key": "B",
+          "text": "Direct specific performance of the part that can be performed with compensation"
+        },
+        {
+          "key": "C",
+          "text": "Dismiss every claim automatically"
+        },
+        {
+          "key": "D",
+          "text": "Convert the contract into a criminal charge"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 12 permits specific performance of the performable part in the stated circumstances.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 12(2)",
+      "difficulty": "Difficult",
+      "tags": [
+        "part performance"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-022",
+      "question": "Where the unperformed part is substantial or does not admit compensation, specific performance of part is generally:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Automatic"
+        },
+        {
+          "key": "B",
+          "text": "A statutory right without conditions"
+        },
+        {
+          "key": "C",
+          "text": "Not available under the ordinary rule in Section 12"
+        },
+        {
+          "key": "D",
+          "text": "Compulsory"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 12 limits partial specific performance where the unperformed part is substantial or cannot be compensated.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 12(3)",
+      "difficulty": "Difficult",
+      "tags": [
+        "part performance"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-023",
+      "question": "A party who cannot obtain specific performance of the whole contract in the circumstances of Section 12(3) may be entitled to:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Automatic title to the entire property"
+        },
+        {
+          "key": "B",
+          "text": "A criminal conviction"
+        },
+        {
+          "key": "C",
+          "text": "A permanent injunction in every case"
+        },
+        {
+          "key": "D",
+          "text": "Compensation or other relief only as permitted by the statutory conditions"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 12 contains specific conditions for the party who cannot obtain full specific performance.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 12(3)-(4)",
+      "difficulty": "Difficult",
+      "tags": [
+        "part performance"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-024",
+      "question": "Specific performance of a contract to transfer property by a person without title may be governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 13"
+        },
+        {
+          "key": "B",
+          "text": "Section 10"
+        },
+        {
+          "key": "C",
+          "text": "Section 11"
+        },
+        {
+          "key": "D",
+          "text": "Section 14"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 13 provides rights in certain cases where the person entering the contract has no title or imperfect title.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 13",
+      "difficulty": "Moderate",
+      "tags": [
+        "imperfect title"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-025",
+      "question": "A purchaser under a contract may in specified circumstances compel the vendor to make good title by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Converting the contract into a lease"
+        },
+        {
+          "key": "B",
+          "text": "Obtaining the concurrence of another person or acquiring the necessary interest"
+        },
+        {
+          "key": "C",
+          "text": "Seeking imprisonment of the true owner"
+        },
+        {
+          "key": "D",
+          "text": "Ignoring the title defect"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 13 provides specified rights where the vendor has no title or imperfect title.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 13",
+      "difficulty": "Difficult",
+      "tags": [
+        "imperfect title"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-026",
+      "question": "A contract to refer disputes to arbitration is generally:",
+      "options": [
+        {
+          "key": "A",
+          "text": "A sale of immovable property"
+        },
+        {
+          "key": "B",
+          "text": "A gift"
+        },
+        {
+          "key": "C",
+          "text": "Not specifically enforceable under the Specific Relief Act as a contract to refer present or future differences"
+        },
+        {
+          "key": "D",
+          "text": "Always specifically enforceable under Section 10"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 14 excludes contracts to refer present or future differences to arbitration; arbitration law separately governs enforcement of arbitration agreements.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 14(a)",
+      "difficulty": "Difficult",
+      "tags": [
+        "arbitration"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-027",
+      "question": "The persons who may obtain specific performance are identified in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 14"
+        },
+        {
+          "key": "B",
+          "text": "Section 16"
+        },
+        {
+          "key": "C",
+          "text": "Section 17"
+        },
+        {
+          "key": "D",
+          "text": "Section 15"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 15 identifies persons who may obtain specific performance, including parties and specified successors or representatives.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 15",
+      "difficulty": "Moderate",
+      "tags": [
+        "persons entitled"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-028",
+      "question": "A transferee of a party's interest may obtain specific performance unless:",
+      "options": [
+        {
+          "key": "A",
+          "text": "The contract prohibits assignment or the transferee is not entitled under the statutory exceptions"
+        },
+        {
+          "key": "B",
+          "text": "Every contract automatically bars transfer"
+        },
+        {
+          "key": "C",
+          "text": "The transferee is a citizen of another State"
+        },
+        {
+          "key": "D",
+          "text": "The transfer was registered"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 15 includes successors and representatives in interest, subject to the statutory exceptions.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 15(b)",
+      "difficulty": "Difficult",
+      "tags": [
+        "successor in interest"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-029",
+      "question": "Personal bars to relief of specific performance are contained in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 18"
+        },
+        {
+          "key": "B",
+          "text": "Section 16"
+        },
+        {
+          "key": "C",
+          "text": "Section 15"
+        },
+        {
+          "key": "D",
+          "text": "Section 17"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 16 identifies persons in whose favour specific performance cannot be enforced.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 16",
+      "difficulty": "Easy",
+      "tags": [
+        "personal bars"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-030",
+      "question": "A plaintiff who has become incapable of performing an essential term or violates an essential term cannot obtain specific performance under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 15"
+        },
+        {
+          "key": "B",
+          "text": "Section 17"
+        },
+        {
+          "key": "C",
+          "text": "Section 16"
+        },
+        {
+          "key": "D",
+          "text": "Section 14"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 16 bars relief in specified cases of incapacity, violation or failure to prove performance or readiness and willingness.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 16",
+      "difficulty": "Moderate",
+      "tags": [
+        "personal bars"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-031",
+      "question": "A plaintiff who fails to aver and prove readiness and willingness is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Automatically entitled to damages"
+        },
+        {
+          "key": "B",
+          "text": "Entitled to possession as of right"
+        },
+        {
+          "key": "C",
+          "text": "Entitled to an injunction in every case"
+        },
+        {
+          "key": "D",
+          "text": "Barred from obtaining specific performance"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 16(c) requires averment and proof of readiness and willingness in accordance with the contract.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 16(c)",
+      "difficulty": "Easy",
+      "tags": [
+        "readiness willingness"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-032",
+      "question": "A purchaser's financial capacity is relevant to:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Whether the purchaser was ready and willing to perform"
+        },
+        {
+          "key": "B",
+          "text": "Whether the court has criminal jurisdiction"
+        },
+        {
+          "key": "C",
+          "text": "Whether the property is movable"
+        },
+        {
+          "key": "D",
+          "text": "Whether limitation applies to all suits"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Readiness and willingness is assessed on the facts, including the plaintiff's capacity and conduct.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 16(c); case law",
+      "difficulty": "Moderate",
+      "tags": [
+        "readiness willingness"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-033",
+      "question": "A contract for sale of immovable property may be specifically enforced even if:",
+      "options": [
+        {
+          "key": "A",
+          "text": "The property is legally incapable of transfer"
+        },
+        {
+          "key": "B",
+          "text": "The vendor has no title or imperfect title, where Section 13 conditions are satisfied"
+        },
+        {
+          "key": "C",
+          "text": "The contract is void for illegality"
+        },
+        {
+          "key": "D",
+          "text": "The plaintiff never intended to perform"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 13 gives a purchaser specified rights against a vendor with no or imperfect title.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 13",
+      "difficulty": "Difficult",
+      "tags": [
+        "imperfect title"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-034",
+      "question": "Relief against parties and persons claiming under them by subsequent title is addressed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 20"
+        },
+        {
+          "key": "B",
+          "text": "Section 21"
+        },
+        {
+          "key": "C",
+          "text": "Section 19"
+        },
+        {
+          "key": "D",
+          "text": "Section 18"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 19 permits enforcement against parties and specified persons claiming under them, subject to protections for bona fide transferees for value without notice.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 19",
+      "difficulty": "Moderate",
+      "tags": [
+        "against whom enforceable"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-035",
+      "question": "Specific performance may be enforced against a subsequent transferee except a person who:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Received notice of the contract"
+        },
+        {
+          "key": "B",
+          "text": "Was a party to the original contract"
+        },
+        {
+          "key": "C",
+          "text": "Took the transfer gratuitously"
+        },
+        {
+          "key": "D",
+          "text": "Paid value in good faith without notice of the original contract"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 19(b) protects a subsequent transferee for value who paid in good faith and without notice of the original contract.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 19(b)",
+      "difficulty": "Difficult",
+      "tags": [
+        "subsequent transferee"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-036",
+      "question": "A gratuitous transferee of property from a contracting party is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Generally bound by the enforceable contract under Section 19, subject to the statute"
+        },
+        {
+          "key": "B",
+          "text": "Always protected as a bona fide purchaser for value"
+        },
+        {
+          "key": "C",
+          "text": "Never subject to any decree"
+        },
+        {
+          "key": "D",
+          "text": "Automatically a mortgagee"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The statutory protection in Section 19(b) is for a transferee for value in good faith without notice.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 19(b)",
+      "difficulty": "Moderate",
+      "tags": [
+        "subsequent transferee"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-037",
+      "question": "A contract to execute a mortgage or lease may be specifically enforced under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 19"
+        },
+        {
+          "key": "B",
+          "text": "Section 18"
+        },
+        {
+          "key": "C",
+          "text": "Section 16"
+        },
+        {
+          "key": "D",
+          "text": "Section 17"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 18 addresses non-enforcement of a contract where the vendor or lessor has imperfect title and provides specified rights.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 18",
+      "difficulty": "Difficult",
+      "tags": [
+        "imperfect title"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-038",
+      "question": "A contract to sell property by a person who subsequently acquires an interest may be specifically enforced in circumstances under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 14"
+        },
+        {
+          "key": "B",
+          "text": "Section 17"
+        },
+        {
+          "key": "C",
+          "text": "Section 13"
+        },
+        {
+          "key": "D",
+          "text": "Section 12"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 13 includes cases where the vendor subsequently acquires an interest in the property.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 13",
+      "difficulty": "Moderate",
+      "tags": [
+        "after-acquired title"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-039",
+      "question": "The court's power to grant compensation where specific performance is refused is addressed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 10"
+        },
+        {
+          "key": "B",
+          "text": "Section 14"
+        },
+        {
+          "key": "C",
+          "text": "Section 38"
+        },
+        {
+          "key": "D",
+          "text": "Section 21(2)"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 21 permits compensation in substitution for or in addition to specific performance in accordance with the provision.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 21",
+      "difficulty": "Moderate",
+      "tags": [
+        "compensation"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-040",
+      "question": "The power to grant declaratory relief is contained in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 34"
+        },
+        {
+          "key": "B",
+          "text": "Section 31"
+        },
+        {
+          "key": "C",
+          "text": "Section 32"
+        },
+        {
+          "key": "D",
+          "text": "Section 35"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 34 permits a person entitled to a legal character or right as to property to seek a declaration against a person denying or interested to deny it.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 34",
+      "difficulty": "Easy",
+      "tags": [
+        "declaration"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-041",
+      "question": "A plaintiff seeking a mere declaration must not omit a further relief that they are able to seek:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only criminal relief can be added"
+        },
+        {
+          "key": "B",
+          "text": "Where the plaintiff is able to seek further relief, the proviso may bar a mere declaration"
+        },
+        {
+          "key": "C",
+          "text": "The court must always grant a declaration alone"
+        },
+        {
+          "key": "D",
+          "text": "Further relief is never relevant"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The proviso to Section 34 bars a mere declaration where the plaintiff, being able to seek further relief, omits to do so.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 34, Proviso",
+      "difficulty": "Easy",
+      "tags": [
+        "declaration"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-042",
+      "question": "A declaration under Section 34 is discretionary because:",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is a criminal punishment"
+        },
+        {
+          "key": "B",
+          "text": "It can be sought only by the State"
+        },
+        {
+          "key": "C",
+          "text": "The section uses the term 'may' and the court must apply settled principles"
+        },
+        {
+          "key": "D",
+          "text": "Every declaration is automatic"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Declaratory relief is discretionary and depends on the plaintiff's legal character or right and the statutory conditions.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 34",
+      "difficulty": "Moderate",
+      "tags": [
+        "declaration"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-043",
+      "question": "A declaration under Section 34 may be granted against:",
+      "options": [
+        {
+          "key": "A",
+          "text": "A person with no connection to the denial in every case"
+        },
+        {
+          "key": "B",
+          "text": "Only a criminal accused"
+        },
+        {
+          "key": "C",
+          "text": "Only the Registrar of Companies"
+        },
+        {
+          "key": "D",
+          "text": "A person denying or interested to deny the plaintiff's legal character or right"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 34 identifies the person against whom declaratory relief may be sought.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 34",
+      "difficulty": "Moderate",
+      "tags": [
+        "declaration"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-044",
+      "question": "The court may cancel a written instrument that is void or voidable and may cause serious injury if left outstanding under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 31"
+        },
+        {
+          "key": "B",
+          "text": "Section 30"
+        },
+        {
+          "key": "C",
+          "text": "Section 32"
+        },
+        {
+          "key": "D",
+          "text": "Section 34"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 31 empowers a person against whom an instrument is void or voidable and who reasonably apprehends serious injury to seek cancellation.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 31",
+      "difficulty": "Easy",
+      "tags": [
+        "cancellation"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-045",
+      "question": "Where an instrument is registered, the court granting cancellation must send a copy of its decree to:",
+      "options": [
+        {
+          "key": "A",
+          "text": "The parties' employer"
+        },
+        {
+          "key": "B",
+          "text": "The officer in whose office the instrument was registered"
+        },
+        {
+          "key": "C",
+          "text": "The police station only"
+        },
+        {
+          "key": "D",
+          "text": "The local tax office only"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 31(2) requires the court to send the decree to the registering officer for noting cancellation.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 31(2)",
+      "difficulty": "Moderate",
+      "tags": [
+        "cancellation"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-046",
+      "question": "A court may order partial cancellation of an instrument under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 33"
+        },
+        {
+          "key": "B",
+          "text": "Section 34"
+        },
+        {
+          "key": "C",
+          "text": "Section 32"
+        },
+        {
+          "key": "D",
+          "text": "Section 31"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 32 permits cancellation in part where an instrument contains distinct rights or obligations.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 32",
+      "difficulty": "Moderate",
+      "tags": [
+        "partial cancellation"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-047",
+      "question": "When an instrument is void or voidable and cancellation is not necessary, the court may declare it so under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 31"
+        },
+        {
+          "key": "B",
+          "text": "Section 32"
+        },
+        {
+          "key": "C",
+          "text": "Section 34"
+        },
+        {
+          "key": "D",
+          "text": "Section 33"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 33 addresses the court's power to require restoration of benefits or compensation when granting cancellation or related relief.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 33",
+      "difficulty": "Difficult",
+      "tags": [
+        "restoration"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-048",
+      "question": "The court's power to require restoration of benefits or compensation upon cancellation is under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 33"
+        },
+        {
+          "key": "B",
+          "text": "Section 30"
+        },
+        {
+          "key": "C",
+          "text": "Section 31"
+        },
+        {
+          "key": "D",
+          "text": "Section 32"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 33 empowers the court to require restoration of benefits or compensation when granting cancellation.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 33",
+      "difficulty": "Moderate",
+      "tags": [
+        "restoration"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-049",
+      "question": "A person entitled to possession of specific immovable property may recover it under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 7"
+        },
+        {
+          "key": "B",
+          "text": "Section 5"
+        },
+        {
+          "key": "C",
+          "text": "Section 4"
+        },
+        {
+          "key": "D",
+          "text": "Section 6"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 5 provides recovery of specific immovable property in the manner prescribed by the Code of Civil Procedure.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 5",
+      "difficulty": "Easy",
+      "tags": [
+        "recovery possession"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-050",
+      "question": "A person dispossessed without consent and otherwise than in due course of law may sue for recovery under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 7"
+        },
+        {
+          "key": "B",
+          "text": "Section 8"
+        },
+        {
+          "key": "C",
+          "text": "Section 6"
+        },
+        {
+          "key": "D",
+          "text": "Section 5"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 6 provides a summary remedy to a person dispossessed without consent and otherwise than in due course of law.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 6",
+      "difficulty": "Easy",
+      "tags": [
+        "summary possession"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-051",
+      "question": "A suit under Section 6 must be brought within:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thirty days"
+        },
+        {
+          "key": "B",
+          "text": "One year"
+        },
+        {
+          "key": "C",
+          "text": "Three years"
+        },
+        {
+          "key": "D",
+          "text": "Six months from the date of dispossession"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 6 prescribes a six-month limitation period.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 6(2)(a)",
+      "difficulty": "Easy",
+      "tags": [
+        "summary possession"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-052",
+      "question": "No suit under Section 6 shall be brought against:",
+      "options": [
+        {
+          "key": "A",
+          "text": "The Government"
+        },
+        {
+          "key": "B",
+          "text": "A private individual"
+        },
+        {
+          "key": "C",
+          "text": "A company"
+        },
+        {
+          "key": "D",
+          "text": "A trespasser"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 6(2)(b) excludes a suit against the Government under this summary provision.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 6(2)(b)",
+      "difficulty": "Moderate",
+      "tags": [
+        "summary possession"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-053",
+      "question": "A decree or order under Section 6 is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Reviewable automatically"
+        },
+        {
+          "key": "B",
+          "text": "Not subject to appeal or review"
+        },
+        {
+          "key": "C",
+          "text": "Always appealable as of right"
+        },
+        {
+          "key": "D",
+          "text": "Appealable only to a criminal court"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 6(3) bars appeal and review, while a regular title suit remains available under Section 6(4).",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 6(3)-(4)",
+      "difficulty": "Moderate",
+      "tags": [
+        "summary possession"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-054",
+      "question": "A suit under Section 6 bars a person from establishing title in a separate suit:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only if the plaintiff is a tenant"
+        },
+        {
+          "key": "B",
+          "text": "Only after six years"
+        },
+        {
+          "key": "C",
+          "text": "No, a separate suit to establish title is preserved"
+        },
+        {
+          "key": "D",
+          "text": "Yes, in every case"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 6(4) preserves a suit to establish title and recover possession.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 6(4)",
+      "difficulty": "Moderate",
+      "tags": [
+        "summary possession"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-055",
+      "question": "A person entitled to possession of specific movable property may recover it under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 5"
+        },
+        {
+          "key": "B",
+          "text": "Section 6"
+        },
+        {
+          "key": "C",
+          "text": "Section 8"
+        },
+        {
+          "key": "D",
+          "text": "Section 7"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 7 permits recovery of specific movable property by a person entitled to immediate possession.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 7",
+      "difficulty": "Easy",
+      "tags": [
+        "movable property"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-056",
+      "question": "A trustee may sue for specific delivery of movable property under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 8"
+        },
+        {
+          "key": "B",
+          "text": "Section 6"
+        },
+        {
+          "key": "C",
+          "text": "Section 7"
+        },
+        {
+          "key": "D",
+          "text": "Section 9"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 8 identifies cases in which a person may obtain specific delivery of movable property held by another.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 8",
+      "difficulty": "Moderate",
+      "tags": [
+        "movable property"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-057",
+      "question": "Specific performance of part of a contract is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 13"
+        },
+        {
+          "key": "B",
+          "text": "Section 12"
+        },
+        {
+          "key": "C",
+          "text": "Section 10"
+        },
+        {
+          "key": "D",
+          "text": "Section 11"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 12 governs the circumstances in which part of a contract may be specifically enforced.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 12",
+      "difficulty": "Easy",
+      "tags": [
+        "part performance"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-058",
+      "question": "Contracts that cannot be specifically enforced are listed in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 13"
+        },
+        {
+          "key": "B",
+          "text": "Section 15"
+        },
+        {
+          "key": "C",
+          "text": "Section 14"
+        },
+        {
+          "key": "D",
+          "text": "Section 12"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 14 lists categories of contracts excluded from specific performance.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 14",
+      "difficulty": "Easy",
+      "tags": [
+        "excluded contracts"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-059",
+      "question": "Persons who may obtain specific performance are listed in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 14"
+        },
+        {
+          "key": "B",
+          "text": "Section 16"
+        },
+        {
+          "key": "C",
+          "text": "Section 17"
+        },
+        {
+          "key": "D",
+          "text": "Section 15"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 15 identifies persons entitled to seek specific performance.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 15",
+      "difficulty": "Easy",
+      "tags": [
+        "persons entitled"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-060",
+      "question": "Persons who cannot obtain specific performance are listed in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 16"
+        },
+        {
+          "key": "B",
+          "text": "Section 15"
+        },
+        {
+          "key": "C",
+          "text": "Section 17"
+        },
+        {
+          "key": "D",
+          "text": "Section 18"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 16 sets out personal bars to relief.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 16",
+      "difficulty": "Easy",
+      "tags": [
+        "personal bars"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-061",
+      "question": "Against whom specific performance may be enforced is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 20"
+        },
+        {
+          "key": "B",
+          "text": "Section 19"
+        },
+        {
+          "key": "C",
+          "text": "Section 17"
+        },
+        {
+          "key": "D",
+          "text": "Section 18"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 19 identifies persons against whom specific performance may be enforced.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 19",
+      "difficulty": "Easy",
+      "tags": [
+        "enforcement"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-062",
+      "question": "The court's power to grant an injunction is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sections 21 to 25"
+        },
+        {
+          "key": "B",
+          "text": "Sections 31 to 35"
+        },
+        {
+          "key": "C",
+          "text": "Sections 36 to 42"
+        },
+        {
+          "key": "D",
+          "text": "Sections 10 to 16"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The injunction provisions are contained in Chapter VII, Sections 36 to 42.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Sections 36-42",
+      "difficulty": "Easy",
+      "tags": [
+        "injunctions"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-063",
+      "question": "Preventive relief is granted by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Awarding criminal punishment"
+        },
+        {
+          "key": "B",
+          "text": "Transferring title automatically"
+        },
+        {
+          "key": "C",
+          "text": "Ordering imprisonment for breach of contract"
+        },
+        {
+          "key": "D",
+          "text": "Granting injunctions, temporary or perpetual"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 36 states that preventive relief is granted at the discretion of the court by injunction, temporary or perpetual.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 36",
+      "difficulty": "Easy",
+      "tags": [
+        "preventive relief"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-064",
+      "question": "Temporary injunctions are regulated by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "The Code of Civil Procedure, 1908"
+        },
+        {
+          "key": "B",
+          "text": "The Indian Contract Act alone"
+        },
+        {
+          "key": "C",
+          "text": "The Registration Act alone"
+        },
+        {
+          "key": "D",
+          "text": "The Companies Act"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 37(1) provides that temporary injunctions are regulated by the CPC.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 37(1)",
+      "difficulty": "Easy",
+      "tags": [
+        "temporary injunction"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-065",
+      "question": "A perpetual injunction can be granted only by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "A preliminary notice without adjudication"
+        },
+        {
+          "key": "B",
+          "text": "A decree made at the hearing and upon the merits of the suit"
+        },
+        {
+          "key": "C",
+          "text": "An oral direction by a private party"
+        },
+        {
+          "key": "D",
+          "text": "A police officer"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 37(2) provides that a perpetual injunction can only be granted by decree after hearing on the merits.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 37(2)",
+      "difficulty": "Moderate",
+      "tags": [
+        "perpetual injunction"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-066",
+      "question": "A perpetual injunction may be granted to prevent breach of an obligation existing in favour of the plaintiff under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 37"
+        },
+        {
+          "key": "B",
+          "text": "Section 39"
+        },
+        {
+          "key": "C",
+          "text": "Section 38"
+        },
+        {
+          "key": "D",
+          "text": "Section 36"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 38 governs perpetual injunctions to prevent breach of an obligation existing in favour of the plaintiff.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 38",
+      "difficulty": "Easy",
+      "tags": [
+        "perpetual injunction"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-067",
+      "question": "A mandatory injunction is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 38"
+        },
+        {
+          "key": "B",
+          "text": "Section 40"
+        },
+        {
+          "key": "C",
+          "text": "Section 41"
+        },
+        {
+          "key": "D",
+          "text": "Section 39"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 39 permits the court to compel performance of certain acts necessary to prevent breach of an obligation.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 39",
+      "difficulty": "Easy",
+      "tags": [
+        "mandatory injunction"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-068",
+      "question": "Damages may be claimed in addition to or in substitution for an injunction under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 40"
+        },
+        {
+          "key": "B",
+          "text": "Section 38"
+        },
+        {
+          "key": "C",
+          "text": "Section 39"
+        },
+        {
+          "key": "D",
+          "text": "Section 41"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 40 permits damages in addition to or in substitution for injunction, subject to the provision.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 40",
+      "difficulty": "Moderate",
+      "tags": [
+        "damages injunction"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-069",
+      "question": "An injunction cannot be granted to restrain a person from prosecuting a judicial proceeding pending at the institution of the suit, except:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only where the suit concerns movable goods"
+        },
+        {
+          "key": "B",
+          "text": "Where necessary to prevent multiplicity of proceedings, subject to Section 41"
+        },
+        {
+          "key": "C",
+          "text": "In every case"
+        },
+        {
+          "key": "D",
+          "text": "Only where the defendant consents"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 41(a) states the restriction and its exception concerning multiplicity of proceedings.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 41(a)",
+      "difficulty": "Difficult",
+      "tags": [
+        "injunction restrictions"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-070",
+      "question": "An injunction cannot be granted to restrain a person from instituting or prosecuting proceedings in a court not subordinate to:",
+      "options": [
+        {
+          "key": "A",
+          "text": "The District Collector"
+        },
+        {
+          "key": "B",
+          "text": "The police station"
+        },
+        {
+          "key": "C",
+          "text": "The court from which the injunction is sought"
+        },
+        {
+          "key": "D",
+          "text": "The Supreme Court only"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 41(b) restricts injunctions against proceedings in courts not subordinate to the court granting the injunction.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 41(b)",
+      "difficulty": "Moderate",
+      "tags": [
+        "injunction restrictions"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-071",
+      "question": "An injunction cannot ordinarily be granted to restrain a person from applying to a legislative body under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 38"
+        },
+        {
+          "key": "B",
+          "text": "Section 39"
+        },
+        {
+          "key": "C",
+          "text": "Section 40"
+        },
+        {
+          "key": "D",
+          "text": "Section 41(c)"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 41(c) excludes injunctions restraining applications to legislative bodies.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 41(c)",
+      "difficulty": "Moderate",
+      "tags": [
+        "injunction restrictions"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-072",
+      "question": "An injunction cannot be granted to prevent breach of a contract that would not be specifically enforced under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 41(e)"
+        },
+        {
+          "key": "B",
+          "text": "Section 38"
+        },
+        {
+          "key": "C",
+          "text": "Section 39"
+        },
+        {
+          "key": "D",
+          "text": "Section 42"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 41(e) bars an injunction to prevent breach of a contract whose performance would not be specifically enforced.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 41(e)",
+      "difficulty": "Moderate",
+      "tags": [
+        "injunction restrictions"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-073",
+      "question": "An injunction cannot be granted where the plaintiff has acquiesced in the continuing breach under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 41(h)"
+        },
+        {
+          "key": "B",
+          "text": "Section 41(g)"
+        },
+        {
+          "key": "C",
+          "text": "Section 41(e)"
+        },
+        {
+          "key": "D",
+          "text": "Section 41(f)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 41(g) addresses cases where the plaintiff has acquiesced in the existing state of things.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 41(g)",
+      "difficulty": "Difficult",
+      "tags": [
+        "injunction restrictions"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-074",
+      "question": "An injunction cannot be granted when equally efficacious relief can certainly be obtained by another usual mode of proceeding, except:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Where the suit is filed in a district court"
+        },
+        {
+          "key": "B",
+          "text": "Where damages are claimed"
+        },
+        {
+          "key": "C",
+          "text": "Where the other mode of proceeding is breach of trust"
+        },
+        {
+          "key": "D",
+          "text": "Where the plaintiff prefers an injunction"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 41(h) contains this restriction and its stated exception.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 41(h)",
+      "difficulty": "Moderate",
+      "tags": [
+        "alternative remedy"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-075",
+      "question": "An injunction cannot be granted to prevent a continuing breach in which the plaintiff has acquiesced under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 40"
+        },
+        {
+          "key": "B",
+          "text": "Section 41(i)"
+        },
+        {
+          "key": "C",
+          "text": "Section 42"
+        },
+        {
+          "key": "D",
+          "text": "Section 41(g)"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 41(g) bars relief where the plaintiff has acquiesced in the continuing breach.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 41(g)",
+      "difficulty": "Moderate",
+      "tags": [
+        "acquiescence"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-076",
+      "question": "An injunction cannot be granted when the conduct of the plaintiff disentitles the plaintiff to assistance of the court under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 41(i)"
+        },
+        {
+          "key": "B",
+          "text": "Section 41(h)"
+        },
+        {
+          "key": "C",
+          "text": "Section 41(j)"
+        },
+        {
+          "key": "D",
+          "text": "Section 42"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 41(i) concerns the plaintiff's conduct and equitable entitlement to relief.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 41(i)",
+      "difficulty": "Moderate",
+      "tags": [
+        "conduct"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-077",
+      "question": "An injunction cannot be granted where the plaintiff has no personal interest in the matter under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 42"
+        },
+        {
+          "key": "B",
+          "text": "Section 41(j)"
+        },
+        {
+          "key": "C",
+          "text": "Section 41(i)"
+        },
+        {
+          "key": "D",
+          "text": "Section 40"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 41(j) bars an injunction where the plaintiff has no personal interest in the matter.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 41(j)",
+      "difficulty": "Easy",
+      "tags": [
+        "personal interest"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-078",
+      "question": "An injunction to perform a negative agreement is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 41"
+        },
+        {
+          "key": "B",
+          "text": "Section 43"
+        },
+        {
+          "key": "C",
+          "text": "Section 42"
+        },
+        {
+          "key": "D",
+          "text": "Section 40"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 42 permits an injunction to enforce a negative agreement where its conditions are met, even if the affirmative part cannot be specifically enforced, subject to the section.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 42",
+      "difficulty": "Difficult",
+      "tags": [
+        "negative covenant"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-079",
+      "question": "A negative covenant injunction under Section 42 requires that:",
+      "options": [
+        {
+          "key": "A",
+          "text": "The plaintiff has breached every obligation"
+        },
+        {
+          "key": "B",
+          "text": "The contract is necessarily void"
+        },
+        {
+          "key": "C",
+          "text": "The defendant has no notice"
+        },
+        {
+          "key": "D",
+          "text": "The plaintiff has not failed to perform the contract so far as it is binding on them"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The proviso to Section 42 requires the plaintiff's performance of the contract so far as it is binding on them.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 42, Proviso",
+      "difficulty": "Difficult",
+      "tags": [
+        "negative covenant"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-080",
+      "question": "A declaratory decree is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 34"
+        },
+        {
+          "key": "B",
+          "text": "Section 31"
+        },
+        {
+          "key": "C",
+          "text": "Section 35"
+        },
+        {
+          "key": "D",
+          "text": "Section 38"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 34 governs declarations of legal character or right to property.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 34",
+      "difficulty": "Easy",
+      "tags": [
+        "declaration"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-081",
+      "question": "Cancellation of instruments is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 33"
+        },
+        {
+          "key": "B",
+          "text": "Section 31"
+        },
+        {
+          "key": "C",
+          "text": "Section 30"
+        },
+        {
+          "key": "D",
+          "text": "Section 32"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 31 empowers the court to cancel void or voidable instruments in the stated circumstances.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 31",
+      "difficulty": "Easy",
+      "tags": [
+        "cancellation"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-082",
+      "question": "The court's power to grant a declaration is not available where:",
+      "options": [
+        {
+          "key": "A",
+          "text": "The plaintiff has a legal character"
+        },
+        {
+          "key": "B",
+          "text": "The right relates to property"
+        },
+        {
+          "key": "C",
+          "text": "The plaintiff, being able to seek further relief, omits to do so"
+        },
+        {
+          "key": "D",
+          "text": "The defendant denies the right"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The proviso to Section 34 bars a bare declaration in the stated circumstances.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 34, Proviso",
+      "difficulty": "Moderate",
+      "tags": [
+        "declaration"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-083",
+      "question": "A suit for recovery of possession under Section 6 is a summary remedy based on:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Final title alone"
+        },
+        {
+          "key": "B",
+          "text": "A criminal conviction"
+        },
+        {
+          "key": "C",
+          "text": "A registered sale deed in every case"
+        },
+        {
+          "key": "D",
+          "text": "Prior possession and unlawful dispossession, not final title adjudication"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 6 protects possession through a summary remedy without finally deciding title.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 6",
+      "difficulty": "Moderate",
+      "tags": [
+        "summary possession"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-084",
+      "question": "A suit under Section 6 must be filed within six months, and the period runs from:",
+      "options": [
+        {
+          "key": "A",
+          "text": "The date of dispossession"
+        },
+        {
+          "key": "B",
+          "text": "The date of discovery of title"
+        },
+        {
+          "key": "C",
+          "text": "The date of police complaint"
+        },
+        {
+          "key": "D",
+          "text": "The date of first legal notice"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 6(2)(a) measures six months from dispossession.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 6(2)(a)",
+      "difficulty": "Easy",
+      "tags": [
+        "limitation"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-085",
+      "question": "A suit under Section 6 is not maintainable against the Government because:",
+      "options": [
+        {
+          "key": "A",
+          "text": "The CPC prohibits all possession suits"
+        },
+        {
+          "key": "B",
+          "text": "Section 6(2)(b) expressly excludes it"
+        },
+        {
+          "key": "C",
+          "text": "The Government cannot own property"
+        },
+        {
+          "key": "D",
+          "text": "The Government is immune from all civil suits"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The statutory bar is limited to the summary remedy under Section 6; other appropriate proceedings may be available.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 6(2)(b)",
+      "difficulty": "Moderate",
+      "tags": [
+        "government"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-086",
+      "question": "A perpetual injunction is distinct from a temporary injunction because:",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is always ex parte"
+        },
+        {
+          "key": "B",
+          "text": "It is limited to 30 days"
+        },
+        {
+          "key": "C",
+          "text": "It is granted by decree after hearing on the merits"
+        },
+        {
+          "key": "D",
+          "text": "It is granted only by police"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 37 distinguishes temporary injunctions regulated by CPC from perpetual injunctions granted by decree.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 37",
+      "difficulty": "Moderate",
+      "tags": [
+        "injunction types"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-087",
+      "question": "A mandatory injunction may be granted to:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Punish a party for contempt without process"
+        },
+        {
+          "key": "B",
+          "text": "Transfer ownership automatically"
+        },
+        {
+          "key": "C",
+          "text": "Replace every claim for damages"
+        },
+        {
+          "key": "D",
+          "text": "Compel performance of certain acts necessary to prevent breach of an obligation"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 39 concerns mandatory injunctions directing performance of acts necessary to prevent or remedy breach.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 39",
+      "difficulty": "Moderate",
+      "tags": [
+        "mandatory injunction"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-088",
+      "question": "A plaintiff may seek damages in addition to an injunction under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 40"
+        },
+        {
+          "key": "B",
+          "text": "Section 39"
+        },
+        {
+          "key": "C",
+          "text": "Section 41"
+        },
+        {
+          "key": "D",
+          "text": "Section 42"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 40 allows damages in addition to or in substitution for injunction.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 40",
+      "difficulty": "Easy",
+      "tags": [
+        "damages"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-089",
+      "question": "A court may refuse an injunction where the plaintiff's conduct is inequitable under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 40"
+        },
+        {
+          "key": "B",
+          "text": "Section 41(i)"
+        },
+        {
+          "key": "C",
+          "text": "Section 38"
+        },
+        {
+          "key": "D",
+          "text": "Section 39"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 41(i) restricts relief where the plaintiff's conduct disentitles them to the assistance of the court.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 41(i)",
+      "difficulty": "Moderate",
+      "tags": [
+        "conduct"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-090",
+      "question": "A negative covenant may be enforced by injunction even where the affirmative promise cannot be specifically enforced, subject to:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 31 only"
+        },
+        {
+          "key": "B",
+          "text": "Section 6 only"
+        },
+        {
+          "key": "C",
+          "text": "Section 42"
+        },
+        {
+          "key": "D",
+          "text": "Section 20 only"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 42 provides a limited exception for negative agreements, subject to its proviso.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 42",
+      "difficulty": "Difficult",
+      "tags": [
+        "negative covenant"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-091",
+      "question": "The Act's provisions on recovery of specific movable property are contained in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sections 5 and 6"
+        },
+        {
+          "key": "B",
+          "text": "Sections 10 and 11"
+        },
+        {
+          "key": "C",
+          "text": "Sections 31 and 34"
+        },
+        {
+          "key": "D",
+          "text": "Sections 7 and 8"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Sections 7 and 8 address recovery and delivery of specific movable property.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Sections 7-8",
+      "difficulty": "Easy",
+      "tags": [
+        "movable property"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-092",
+      "question": "The Act's provisions on recovery of specific immovable property are contained in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sections 5 and 6"
+        },
+        {
+          "key": "B",
+          "text": "Sections 7 and 8"
+        },
+        {
+          "key": "C",
+          "text": "Sections 10 and 12"
+        },
+        {
+          "key": "D",
+          "text": "Sections 36 and 37"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Sections 5 and 6 provide ordinary and summary remedies for recovery of immovable property.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Sections 5-6",
+      "difficulty": "Easy",
+      "tags": [
+        "immovable property"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-093",
+      "question": "A person dispossessed by a decree executed through due process cannot ordinarily use Section 6 to:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Challenge an unlawful independent dispossession"
+        },
+        {
+          "key": "B",
+          "text": "Undo the lawful execution of the decree"
+        },
+        {
+          "key": "C",
+          "text": "Seek title declaration in a regular suit"
+        },
+        {
+          "key": "D",
+          "text": "Rely on other available remedies"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 6 is aimed at dispossession otherwise than in due course of law.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 6",
+      "difficulty": "Moderate",
+      "tags": [
+        "due process"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-094",
+      "question": "The 2018 amendment introduced a framework for:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Replacing the CPC entirely"
+        },
+        {
+          "key": "B",
+          "text": "Creating criminal tribunals for contract disputes"
+        },
+        {
+          "key": "C",
+          "text": "Special courts to dispose of specified suits under the Act"
+        },
+        {
+          "key": "D",
+          "text": "Abolishing civil courts"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 20B provides for designation of civil courts as Special Courts for suits under the Act in the manner prescribed.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 20B",
+      "difficulty": "Moderate",
+      "tags": [
+        "special courts"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-095",
+      "question": "The 2018 amendment provides for expeditious disposal of suits under the Act in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 10"
+        },
+        {
+          "key": "B",
+          "text": "Section 14"
+        },
+        {
+          "key": "C",
+          "text": "Section 34"
+        },
+        {
+          "key": "D",
+          "text": "Section 20C"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 20C prescribes an endeavour to dispose of suits under the Act within twelve months from service of summons, extendable by a further period not exceeding six months for recorded reasons.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 20C",
+      "difficulty": "Difficult",
+      "tags": [
+        "expeditious disposal"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-096",
+      "question": "Under Section 20C, the statutory target for disposal is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Twelve months from service of summons, with a possible extension not exceeding six months"
+        },
+        {
+          "key": "B",
+          "text": "Six months from filing with no extension"
+        },
+        {
+          "key": "C",
+          "text": "Three years from evidence closure"
+        },
+        {
+          "key": "D",
+          "text": "Thirty days from registration"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 20C states the twelve-month period and permits a further extension not exceeding six months for recorded reasons.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 20C",
+      "difficulty": "Difficult",
+      "tags": [
+        "expeditious disposal"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-097",
+      "question": "The 2018 amendment's expert assistance provision is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 20A"
+        },
+        {
+          "key": "B",
+          "text": "Section 14A"
+        },
+        {
+          "key": "C",
+          "text": "Section 13"
+        },
+        {
+          "key": "D",
+          "text": "Section 15"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 14A allows the court to engage experts where technical or specific issues are involved, subject to the section.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 14A",
+      "difficulty": "Moderate",
+      "tags": [
+        "experts"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-098",
+      "question": "A person appointed as an expert under Section 14A may be required to:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Act as the judge"
+        },
+        {
+          "key": "B",
+          "text": "Replace the parties' pleadings"
+        },
+        {
+          "key": "C",
+          "text": "Give evidence and make available relevant material"
+        },
+        {
+          "key": "D",
+          "text": "Decide the suit finally"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 14A permits expert participation and addresses the expert's role and evidentiary assistance.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 14A",
+      "difficulty": "Difficult",
+      "tags": [
+        "experts"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-099",
+      "question": "The 2018 amendment's restriction on injunctions in infrastructure projects is found in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 20"
+        },
+        {
+          "key": "B",
+          "text": "Section 20B"
+        },
+        {
+          "key": "C",
+          "text": "Section 21"
+        },
+        {
+          "key": "D",
+          "text": "Section 20A"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 20A restricts injunctions in suits involving contracts relating to infrastructure projects where granting the injunction would cause impediment or delay in progress or completion.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 20A",
+      "difficulty": "Moderate",
+      "tags": [
+        "infrastructure"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "SRA-100",
+      "question": "The infrastructure project categories are specified in the:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Schedule to the Specific Relief Act"
+        },
+        {
+          "key": "B",
+          "text": "First Schedule to the CPC"
+        },
+        {
+          "key": "C",
+          "text": "Evidence Act"
+        },
+        {
+          "key": "D",
+          "text": "Indian Contract Act"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 20A refers to infrastructure projects specified in the Schedule.",
+      "option_analysis": "The correct option states the applicable statutory rule or legal principle. The other options do not satisfy the cited provision.",
+      "legal_reference": "Section 20A; Schedule",
+      "difficulty": "Moderate",
+      "tags": [
+        "infrastructure"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    }
+  ]
+}

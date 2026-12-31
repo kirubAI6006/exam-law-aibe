@@ -1,0 +1,3977 @@
+{
+  "metadata": {
+    "file_number": 14,
+    "title": "TN Civil Judge Examination 2027 - Limitation Act, 1963 MCQ Set 1",
+    "question_count": 100,
+    "language": "English",
+    "content_type": "original_practice_questions",
+    "previous_year_questions": false,
+    "verification_status": "editorial_review_required",
+    "difficulty_distribution": {
+      "Easy": 30,
+      "Moderate": 45,
+      "Difficult": 25
+    },
+    "topic_distribution": {
+      "Preliminary": 2,
+      "Definitions": 2,
+      "Section 3": 4,
+      "Section 4": 1,
+      "Section 5": 6,
+      "Section 6": 4,
+      "Section 9": 2,
+      "Section 10": 2,
+      "Section 12": 3,
+      "Section 13": 1,
+      "Section 14": 6,
+      "Section 15": 2,
+      "Section 17": 4,
+      "Section 18": 6,
+      "Section 19": 4,
+      "Section 20": 2,
+      "Section 21": 4,
+      "Section 22": 3,
+      "Section 23": 2,
+      "Section 27": 3,
+      "Section 29": 5,
+      "Schedule": 12,
+      "Suits": 1,
+      "Section 7": 2,
+      "Section 8": 2,
+      "Section 11": 1,
+      "Section 16": 1,
+      "Section 24": 1,
+      "Section 25": 4,
+      "Section 26": 1,
+      "Section 30": 1,
+      "Section 31": 1,
+      "Computation": 4,
+      "Sections 18-19": 1
+    },
+    "test_defaults": {
+      "question_pool": 100,
+      "default_mock_size": 20,
+      "duration_minutes": 30,
+      "marks_per_question": 1,
+      "negative_marking": -0.1,
+      "shuffle_questions": true,
+      "shuffle_options": true,
+      "allow_review": true,
+      "show_explanations_after_submission": true,
+      "available_test_sizes": [
+        10,
+        20,
+        25,
+        50,
+        100
+      ]
+    },
+    "notes": [
+      "Original practice questions, not verified verbatim previous-year questions.",
+      "Check each applicable Schedule article against the current official text before production use.",
+      "Difficulty labels are editorial classifications; legal editorial review is required."
+    ]
+  },
+  "questions": [
+    {
+      "id": "LA001",
+      "subject": "Limitation Act, 1963",
+      "topic": "Preliminary",
+      "question": "What is the primary subject dealt with by the Limitation Act, 1963?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Court fees"
+        },
+        {
+          "id": "B",
+          "text": "Limitation of suits, appeals and applications"
+        },
+        {
+          "id": "C",
+          "text": "Execution of decrees only"
+        },
+        {
+          "id": "D",
+          "text": "Jurisdiction of civil courts"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The Act prescribes periods of limitation for suits, appeals and applications and related rules.",
+      "option_analysis": {
+        "A": "Incorrect. The Act prescribes periods of limitation for suits, appeals and applications and related rules.",
+        "B": "Correct. The Act prescribes periods of limitation for suits, appeals and applications and related rules.",
+        "C": "Incorrect. The Act prescribes periods of limitation for suits, appeals and applications and related rules.",
+        "D": "Incorrect. The Act prescribes periods of limitation for suits, appeals and applications and related rules."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "preliminary"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA002",
+      "subject": "Limitation Act, 1963",
+      "topic": "Preliminary",
+      "question": "The Limitation Act, 1963 came into force on:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 January 1964"
+        },
+        {
+          "id": "B",
+          "text": "1 April 1964"
+        },
+        {
+          "id": "C",
+          "text": "1 July 1964"
+        },
+        {
+          "id": "D",
+          "text": "1 January 1965"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The Limitation Act, 1963 came into force on 1 April 1964.",
+      "option_analysis": {
+        "A": "Incorrect. The Limitation Act, 1963 came into force on 1 April 1964.",
+        "B": "Correct. The Limitation Act, 1963 came into force on 1 April 1964.",
+        "C": "Incorrect. The Limitation Act, 1963 came into force on 1 April 1964.",
+        "D": "Incorrect. The Limitation Act, 1963 came into force on 1 April 1964."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "preliminary"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA003",
+      "subject": "Limitation Act, 1963",
+      "topic": "Definitions",
+      "question": "Under Section 2(j), 'period of limitation' means:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The period stated in the Schedule for a suit, appeal or application"
+        },
+        {
+          "id": "B",
+          "text": "The period fixed by the court"
+        },
+        {
+          "id": "C",
+          "text": "The period of court vacation"
+        },
+        {
+          "id": "D",
+          "text": "The period between filing and trial"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 2(j) defines period of limitation by reference to the period prescribed in the Schedule.",
+      "option_analysis": {
+        "A": "Correct. Section 2(j) defines period of limitation by reference to the period prescribed in the Schedule.",
+        "B": "Incorrect. Section 2(j) defines period of limitation by reference to the period prescribed in the Schedule.",
+        "C": "Incorrect. Section 2(j) defines period of limitation by reference to the period prescribed in the Schedule.",
+        "D": "Incorrect. Section 2(j) defines period of limitation by reference to the period prescribed in the Schedule."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "definitions"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA004",
+      "subject": "Limitation Act, 1963",
+      "topic": "Definitions",
+      "question": "Under Section 2(j), 'prescribed period' means:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The period after excluding court holidays"
+        },
+        {
+          "id": "B",
+          "text": "The period of limitation computed in accordance with the Act"
+        },
+        {
+          "id": "C",
+          "text": "Any period fixed by agreement"
+        },
+        {
+          "id": "D",
+          "text": "The period allowed by the registry"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The prescribed period is the period of limitation computed in accordance with the Act.",
+      "option_analysis": {
+        "A": "Incorrect. The prescribed period is the period of limitation computed in accordance with the Act.",
+        "B": "Correct. The prescribed period is the period of limitation computed in accordance with the Act.",
+        "C": "Incorrect. The prescribed period is the period of limitation computed in accordance with the Act.",
+        "D": "Incorrect. The prescribed period is the period of limitation computed in accordance with the Act."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "definitions"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA005",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 3",
+      "question": "Section 3 generally requires dismissal of a suit instituted after:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The prescribed period, even if limitation is not set up as a defence"
+        },
+        {
+          "id": "B",
+          "text": "The defendant files a written statement"
+        },
+        {
+          "id": "C",
+          "text": "The court frames issues"
+        },
+        {
+          "id": "D",
+          "text": "The plaintiff receives notice"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 3 makes dismissal mandatory when a proceeding is time-barred, subject to the Act's provisions.",
+      "option_analysis": {
+        "A": "Correct. Section 3 makes dismissal mandatory when a proceeding is time-barred, subject to the Act's provisions.",
+        "B": "Incorrect. Section 3 makes dismissal mandatory when a proceeding is time-barred, subject to the Act's provisions.",
+        "C": "Incorrect. Section 3 makes dismissal mandatory when a proceeding is time-barred, subject to the Act's provisions.",
+        "D": "Incorrect. Section 3 makes dismissal mandatory when a proceeding is time-barred, subject to the Act's provisions."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "section_3"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA006",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 3",
+      "question": "The court's duty under Section 3 applies even when limitation is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Expressly waived by the defendant"
+        },
+        {
+          "id": "B",
+          "text": "Not pleaded as a defence"
+        },
+        {
+          "id": "C",
+          "text": "Admitted by both parties"
+        },
+        {
+          "id": "D",
+          "text": "Raised only in appeal"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The court must examine limitation even if it is not pleaded by the defendant.",
+      "option_analysis": {
+        "A": "Incorrect. The court must examine limitation even if it is not pleaded by the defendant.",
+        "B": "Correct. The court must examine limitation even if it is not pleaded by the defendant.",
+        "C": "Incorrect. The court must examine limitation even if it is not pleaded by the defendant.",
+        "D": "Incorrect. The court must examine limitation even if it is not pleaded by the defendant."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "section_3"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA007",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 4",
+      "question": "If the prescribed period expires on a day when the court is closed, filing may be made:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only before the closure"
+        },
+        {
+          "id": "B",
+          "text": "On the day the court reopens"
+        },
+        {
+          "id": "C",
+          "text": "Within 30 days after reopening"
+        },
+        {
+          "id": "D",
+          "text": "Only with defendant's consent"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 4 permits institution on the day the court reopens.",
+      "option_analysis": {
+        "A": "Incorrect. Section 4 permits institution on the day the court reopens.",
+        "B": "Correct. Section 4 permits institution on the day the court reopens.",
+        "C": "Incorrect. Section 4 permits institution on the day the court reopens.",
+        "D": "Incorrect. Section 4 permits institution on the day the court reopens."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "section_4"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA008",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 5",
+      "question": "Section 5 primarily provides for extension of limitation in:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Suits"
+        },
+        {
+          "id": "B",
+          "text": "Appeals and certain applications"
+        },
+        {
+          "id": "C",
+          "text": "All criminal trials"
+        },
+        {
+          "id": "D",
+          "text": "Execution of every decree"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 5 applies to appeals and applications, other than applications under Order XXI CPC, subject to its terms.",
+      "option_analysis": {
+        "A": "Incorrect. Section 5 applies to appeals and applications, other than applications under Order XXI CPC, subject to its terms.",
+        "B": "Correct. Section 5 applies to appeals and applications, other than applications under Order XXI CPC, subject to its terms.",
+        "C": "Incorrect. Section 5 applies to appeals and applications, other than applications under Order XXI CPC, subject to its terms.",
+        "D": "Incorrect. Section 5 applies to appeals and applications, other than applications under Order XXI CPC, subject to its terms."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "section_5"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA009",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 5",
+      "question": "Section 5 does not apply to an application under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Order IX CPC"
+        },
+        {
+          "id": "B",
+          "text": "Order XXI CPC"
+        },
+        {
+          "id": "C",
+          "text": "Order XXXIX CPC"
+        },
+        {
+          "id": "D",
+          "text": "Order XL CPC"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Applications under Order XXI CPC are expressly excluded from Section 5.",
+      "option_analysis": {
+        "A": "Incorrect. Applications under Order XXI CPC are expressly excluded from Section 5.",
+        "B": "Correct. Applications under Order XXI CPC are expressly excluded from Section 5.",
+        "C": "Incorrect. Applications under Order XXI CPC are expressly excluded from Section 5.",
+        "D": "Incorrect. Applications under Order XXI CPC are expressly excluded from Section 5."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "section_5"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA010",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 6",
+      "question": "Section 6 concerns legal disability such as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Poverty"
+        },
+        {
+          "id": "B",
+          "text": "Minority"
+        },
+        {
+          "id": "C",
+          "text": "Lack of legal advice"
+        },
+        {
+          "id": "D",
+          "text": "Residence outside India"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 6 addresses legal disability, including minority, insanity and idiocy as stated in the provision.",
+      "option_analysis": {
+        "A": "Incorrect. Section 6 addresses legal disability, including minority, insanity and idiocy as stated in the provision.",
+        "B": "Correct. Section 6 addresses legal disability, including minority, insanity and idiocy as stated in the provision.",
+        "C": "Incorrect. Section 6 addresses legal disability, including minority, insanity and idiocy as stated in the provision.",
+        "D": "Incorrect. Section 6 addresses legal disability, including minority, insanity and idiocy as stated in the provision."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "section_6"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA011",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 6",
+      "question": "A person under legal disability may institute proceedings after the disability ceases, subject to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 6 and the other applicable provisions"
+        },
+        {
+          "id": "B",
+          "text": "The defendant's permission"
+        },
+        {
+          "id": "C",
+          "text": "A fresh cause of action"
+        },
+        {
+          "id": "D",
+          "text": "A court fee exemption"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 6 provides a statutory extension framework, subject to its conditions and limitations.",
+      "option_analysis": {
+        "A": "Correct. Section 6 provides a statutory extension framework, subject to its conditions and limitations.",
+        "B": "Incorrect. Section 6 provides a statutory extension framework, subject to its conditions and limitations.",
+        "C": "Incorrect. Section 6 provides a statutory extension framework, subject to its conditions and limitations.",
+        "D": "Incorrect. Section 6 provides a statutory extension framework, subject to its conditions and limitations."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "section_6"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA012",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 9",
+      "question": "Once time has begun to run, a subsequent disability or inability to institute a suit:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Always stops time"
+        },
+        {
+          "id": "B",
+          "text": "Does not stop time"
+        },
+        {
+          "id": "C",
+          "text": "Restarts limitation"
+        },
+        {
+          "id": "D",
+          "text": "Requires court approval to continue"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 9 states that once time has begun to run, no subsequent disability or inability stops it.",
+      "option_analysis": {
+        "A": "Incorrect. Section 9 states that once time has begun to run, no subsequent disability or inability stops it.",
+        "B": "Correct. Section 9 states that once time has begun to run, no subsequent disability or inability stops it.",
+        "C": "Incorrect. Section 9 states that once time has begun to run, no subsequent disability or inability stops it.",
+        "D": "Incorrect. Section 9 states that once time has begun to run, no subsequent disability or inability stops it."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "section_9"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA013",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 10",
+      "question": "Section 10 deals with suits against persons in whom property is vested:",
+      "options": [
+        {
+          "id": "A",
+          "text": "As trustee for a specific purpose"
+        },
+        {
+          "id": "B",
+          "text": "As a mortgagee only"
+        },
+        {
+          "id": "C",
+          "text": "As a tenant"
+        },
+        {
+          "id": "D",
+          "text": "As a guardian in every case"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 10 provides that no period of limitation applies to specified suits against trustees and their legal representatives.",
+      "option_analysis": {
+        "A": "Correct. Section 10 provides that no period of limitation applies to specified suits against trustees and their legal representatives.",
+        "B": "Incorrect. Section 10 provides that no period of limitation applies to specified suits against trustees and their legal representatives.",
+        "C": "Incorrect. Section 10 provides that no period of limitation applies to specified suits against trustees and their legal representatives.",
+        "D": "Incorrect. Section 10 provides that no period of limitation applies to specified suits against trustees and their legal representatives."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "section_10"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA014",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 12",
+      "question": "In computing the period for an appeal, the day from which the period is to be reckoned is generally:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Included twice"
+        },
+        {
+          "id": "B",
+          "text": "Excluded"
+        },
+        {
+          "id": "C",
+          "text": "Treated as a court holiday"
+        },
+        {
+          "id": "D",
+          "text": "Added at the end"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 12 provides for exclusion of the day from which the period is reckoned.",
+      "option_analysis": {
+        "A": "Incorrect. Section 12 provides for exclusion of the day from which the period is reckoned.",
+        "B": "Correct. Section 12 provides for exclusion of the day from which the period is reckoned.",
+        "C": "Incorrect. Section 12 provides for exclusion of the day from which the period is reckoned.",
+        "D": "Incorrect. Section 12 provides for exclusion of the day from which the period is reckoned."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "section_12"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA015",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 12",
+      "question": "In computing limitation for an appeal, the time requisite for obtaining a copy of the decree or order is generally:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Excluded"
+        },
+        {
+          "id": "B",
+          "text": "Included twice"
+        },
+        {
+          "id": "C",
+          "text": "Ignored only by consent"
+        },
+        {
+          "id": "D",
+          "text": "Added as a penalty"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 12(2) provides for exclusion of the time requisite for obtaining the copy.",
+      "option_analysis": {
+        "A": "Correct. Section 12(2) provides for exclusion of the time requisite for obtaining the copy.",
+        "B": "Incorrect. Section 12(2) provides for exclusion of the time requisite for obtaining the copy.",
+        "C": "Incorrect. Section 12(2) provides for exclusion of the time requisite for obtaining the copy.",
+        "D": "Incorrect. Section 12(2) provides for exclusion of the time requisite for obtaining the copy."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "section_12"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA016",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 13",
+      "question": "Section 13 provides exclusion of time where leave to sue or appeal as a pauper is sought and:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The application is rejected"
+        },
+        {
+          "id": "B",
+          "text": "The application is allowed"
+        },
+        {
+          "id": "C",
+          "text": "The defendant objects"
+        },
+        {
+          "id": "D",
+          "text": "The suit is transferred"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Where the application is rejected, the time during which the applicant prosecuted it in good faith may be excluded as provided.",
+      "option_analysis": {
+        "A": "Correct. Where the application is rejected, the time during which the applicant prosecuted it in good faith may be excluded as provided.",
+        "B": "Incorrect. Where the application is rejected, the time during which the applicant prosecuted it in good faith may be excluded as provided.",
+        "C": "Incorrect. Where the application is rejected, the time during which the applicant prosecuted it in good faith may be excluded as provided.",
+        "D": "Incorrect. Where the application is rejected, the time during which the applicant prosecuted it in good faith may be excluded as provided."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "section_13"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA017",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 14",
+      "question": "Section 14 concerns exclusion of time spent in:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Negotiation in every dispute"
+        },
+        {
+          "id": "B",
+          "text": "Proceeding bona fide in a court without jurisdiction"
+        },
+        {
+          "id": "C",
+          "text": "Waiting for a legal opinion"
+        },
+        {
+          "id": "D",
+          "text": "Private mediation in all cases"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 14 addresses bona fide prosecution of civil proceedings in a court unable to entertain them for defect of jurisdiction or similar cause.",
+      "option_analysis": {
+        "A": "Incorrect. Section 14 addresses bona fide prosecution of civil proceedings in a court unable to entertain them for defect of jurisdiction or similar cause.",
+        "B": "Correct. Section 14 addresses bona fide prosecution of civil proceedings in a court unable to entertain them for defect of jurisdiction or similar cause.",
+        "C": "Incorrect. Section 14 addresses bona fide prosecution of civil proceedings in a court unable to entertain them for defect of jurisdiction or similar cause.",
+        "D": "Incorrect. Section 14 addresses bona fide prosecution of civil proceedings in a court unable to entertain them for defect of jurisdiction or similar cause."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "section_14"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA018",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 15",
+      "question": "Section 15(1) concerns exclusion of time during which institution or execution is stayed by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A court injunction or order"
+        },
+        {
+          "id": "B",
+          "text": "A private agreement"
+        },
+        {
+          "id": "C",
+          "text": "A police complaint"
+        },
+        {
+          "id": "D",
+          "text": "A legal notice"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Time during which institution or execution is stayed by injunction or order is excluded under Section 15(1).",
+      "option_analysis": {
+        "A": "Correct. Time during which institution or execution is stayed by injunction or order is excluded under Section 15(1).",
+        "B": "Incorrect. Time during which institution or execution is stayed by injunction or order is excluded under Section 15(1).",
+        "C": "Incorrect. Time during which institution or execution is stayed by injunction or order is excluded under Section 15(1).",
+        "D": "Incorrect. Time during which institution or execution is stayed by injunction or order is excluded under Section 15(1)."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "section_15"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA019",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 17",
+      "question": "Section 17 deals with effect of:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fraud or mistake"
+        },
+        {
+          "id": "B",
+          "text": "Court holidays only"
+        },
+        {
+          "id": "C",
+          "text": "Change of advocate"
+        },
+        {
+          "id": "D",
+          "text": "Change of address"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 17 addresses fraud, mistake and specified concealment or fraudulent conduct affecting limitation.",
+      "option_analysis": {
+        "A": "Correct. Section 17 addresses fraud, mistake and specified concealment or fraudulent conduct affecting limitation.",
+        "B": "Incorrect. Section 17 addresses fraud, mistake and specified concealment or fraudulent conduct affecting limitation.",
+        "C": "Incorrect. Section 17 addresses fraud, mistake and specified concealment or fraudulent conduct affecting limitation.",
+        "D": "Incorrect. Section 17 addresses fraud, mistake and specified concealment or fraudulent conduct affecting limitation."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "section_17"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA020",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 18",
+      "question": "Section 18 concerns the effect of:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Acknowledgment in writing"
+        },
+        {
+          "id": "B",
+          "text": "Oral promise alone"
+        },
+        {
+          "id": "C",
+          "text": "Payment of court fee"
+        },
+        {
+          "id": "D",
+          "text": "Issue of summons"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A qualifying written and signed acknowledgment made before expiry of limitation gives rise to a fresh period under Section 18.",
+      "option_analysis": {
+        "A": "Correct. A qualifying written and signed acknowledgment made before expiry of limitation gives rise to a fresh period under Section 18.",
+        "B": "Incorrect. A qualifying written and signed acknowledgment made before expiry of limitation gives rise to a fresh period under Section 18.",
+        "C": "Incorrect. A qualifying written and signed acknowledgment made before expiry of limitation gives rise to a fresh period under Section 18.",
+        "D": "Incorrect. A qualifying written and signed acknowledgment made before expiry of limitation gives rise to a fresh period under Section 18."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "section_18"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA021",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 19",
+      "question": "Section 19 concerns the effect of:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Part payment of debt or interest"
+        },
+        {
+          "id": "B",
+          "text": "Oral denial of liability"
+        },
+        {
+          "id": "C",
+          "text": "Filing of written statement"
+        },
+        {
+          "id": "D",
+          "text": "Change of court"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 19 provides for a fresh period in cases of qualifying payment on account of a debt or interest.",
+      "option_analysis": {
+        "A": "Correct. Section 19 provides for a fresh period in cases of qualifying payment on account of a debt or interest.",
+        "B": "Incorrect. Section 19 provides for a fresh period in cases of qualifying payment on account of a debt or interest.",
+        "C": "Incorrect. Section 19 provides for a fresh period in cases of qualifying payment on account of a debt or interest.",
+        "D": "Incorrect. Section 19 provides for a fresh period in cases of qualifying payment on account of a debt or interest."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "section_19"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA022",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 20",
+      "question": "Section 20 includes provisions concerning acknowledgment or payment by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Agents and certain persons"
+        },
+        {
+          "id": "B",
+          "text": "Any stranger"
+        },
+        {
+          "id": "C",
+          "text": "A court clerk"
+        },
+        {
+          "id": "D",
+          "text": "A witness"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 20 addresses who may make qualifying acknowledgments or payments in specified relationships.",
+      "option_analysis": {
+        "A": "Correct. Section 20 addresses who may make qualifying acknowledgments or payments in specified relationships.",
+        "B": "Incorrect. Section 20 addresses who may make qualifying acknowledgments or payments in specified relationships.",
+        "C": "Incorrect. Section 20 addresses who may make qualifying acknowledgments or payments in specified relationships.",
+        "D": "Incorrect. Section 20 addresses who may make qualifying acknowledgments or payments in specified relationships."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "section_20"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA023",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 21",
+      "question": "Section 21 deals with the effect of adding or substituting:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A new plaintiff or defendant"
+        },
+        {
+          "id": "B",
+          "text": "A new judge"
+        },
+        {
+          "id": "C",
+          "text": "A new court building"
+        },
+        {
+          "id": "D",
+          "text": "A new cause title font"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 21 addresses the date of institution as regards a new plaintiff or defendant added or substituted.",
+      "option_analysis": {
+        "A": "Correct. Section 21 addresses the date of institution as regards a new plaintiff or defendant added or substituted.",
+        "B": "Incorrect. Section 21 addresses the date of institution as regards a new plaintiff or defendant added or substituted.",
+        "C": "Incorrect. Section 21 addresses the date of institution as regards a new plaintiff or defendant added or substituted.",
+        "D": "Incorrect. Section 21 addresses the date of institution as regards a new plaintiff or defendant added or substituted."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "section_21"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA024",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 22",
+      "question": "In the case of a continuing breach of contract or continuing tort, a fresh period of limitation:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Begins at every moment during which the breach or tort continues"
+        },
+        {
+          "id": "B",
+          "text": "Begins only after written notice"
+        },
+        {
+          "id": "C",
+          "text": "Never begins"
+        },
+        {
+          "id": "D",
+          "text": "Begins only after judgment"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 22 provides a fresh period at every moment during which the breach or tort continues.",
+      "option_analysis": {
+        "A": "Correct. Section 22 provides a fresh period at every moment during which the breach or tort continues.",
+        "B": "Incorrect. Section 22 provides a fresh period at every moment during which the breach or tort continues.",
+        "C": "Incorrect. Section 22 provides a fresh period at every moment during which the breach or tort continues.",
+        "D": "Incorrect. Section 22 provides a fresh period at every moment during which the breach or tort continues."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "section_22"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA025",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 23",
+      "question": "For an act that does not give rise to a cause of action unless special damage results, limitation generally runs from:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The date of the act in all cases"
+        },
+        {
+          "id": "B",
+          "text": "The time the injury or damage results"
+        },
+        {
+          "id": "C",
+          "text": "The date of the defendant's reply"
+        },
+        {
+          "id": "D",
+          "text": "The date of legal advice"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 23 ties commencement to the time when the injury resulting from the act occurs.",
+      "option_analysis": {
+        "A": "Incorrect. Section 23 ties commencement to the time when the injury resulting from the act occurs.",
+        "B": "Correct. Section 23 ties commencement to the time when the injury resulting from the act occurs.",
+        "C": "Incorrect. Section 23 ties commencement to the time when the injury resulting from the act occurs.",
+        "D": "Incorrect. Section 23 ties commencement to the time when the injury resulting from the act occurs."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "section_23"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA026",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 27",
+      "question": "Section 27 is concerned with extinguishment of:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The right to property in specified cases"
+        },
+        {
+          "id": "B",
+          "text": "Every contractual debt"
+        },
+        {
+          "id": "C",
+          "text": "All appeal rights"
+        },
+        {
+          "id": "D",
+          "text": "Every remedy for damages"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 27 provides for extinguishment of the right to property in certain suits for possession after limitation expires.",
+      "option_analysis": {
+        "A": "Correct. Section 27 provides for extinguishment of the right to property in certain suits for possession after limitation expires.",
+        "B": "Incorrect. Section 27 provides for extinguishment of the right to property in certain suits for possession after limitation expires.",
+        "C": "Incorrect. Section 27 provides for extinguishment of the right to property in certain suits for possession after limitation expires.",
+        "D": "Incorrect. Section 27 provides for extinguishment of the right to property in certain suits for possession after limitation expires."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "section_27"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA027",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 29",
+      "question": "Section 29(2) concerns periods of limitation prescribed by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Special or local laws"
+        },
+        {
+          "id": "B",
+          "text": "Only the Constitution"
+        },
+        {
+          "id": "C",
+          "text": "Private contracts"
+        },
+        {
+          "id": "D",
+          "text": "Court rules only"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 29(2) addresses limitation periods prescribed by special or local laws.",
+      "option_analysis": {
+        "A": "Correct. Section 29(2) addresses limitation periods prescribed by special or local laws.",
+        "B": "Incorrect. Section 29(2) addresses limitation periods prescribed by special or local laws.",
+        "C": "Incorrect. Section 29(2) addresses limitation periods prescribed by special or local laws.",
+        "D": "Incorrect. Section 29(2) addresses limitation periods prescribed by special or local laws."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "section_29"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA028",
+      "subject": "Limitation Act, 1963",
+      "topic": "Schedule",
+      "question": "The Schedule to the Limitation Act primarily contains:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Periods of limitation for specified suits, appeals and applications"
+        },
+        {
+          "id": "B",
+          "text": "Court fee rates"
+        },
+        {
+          "id": "C",
+          "text": "Rules of evidence"
+        },
+        {
+          "id": "D",
+          "text": "Civil court pecuniary jurisdiction"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Schedule sets out prescribed periods and starting points for specified proceedings.",
+      "option_analysis": {
+        "A": "Correct. The Schedule sets out prescribed periods and starting points for specified proceedings.",
+        "B": "Incorrect. The Schedule sets out prescribed periods and starting points for specified proceedings.",
+        "C": "Incorrect. The Schedule sets out prescribed periods and starting points for specified proceedings.",
+        "D": "Incorrect. The Schedule sets out prescribed periods and starting points for specified proceedings."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "schedule"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA029",
+      "subject": "Limitation Act, 1963",
+      "topic": "Suits",
+      "question": "The limitation period for a suit for recovery of money lent under an agreement that is payable on demand is generally governed by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The relevant Schedule article"
+        },
+        {
+          "id": "B",
+          "text": "Section 5"
+        },
+        {
+          "id": "C",
+          "text": "Section 27 only"
+        },
+        {
+          "id": "D",
+          "text": "Order VII CPC"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The applicable Schedule article must be identified from the nature and terms of the loan; Section 5 does not extend limitation for suits.",
+      "option_analysis": {
+        "A": "Correct. The applicable Schedule article must be identified from the nature and terms of the loan; Section 5 does not extend limitation for suits.",
+        "B": "Incorrect. The applicable Schedule article must be identified from the nature and terms of the loan; Section 5 does not extend limitation for suits.",
+        "C": "Incorrect. The applicable Schedule article must be identified from the nature and terms of the loan; Section 5 does not extend limitation for suits.",
+        "D": "Incorrect. The applicable Schedule article must be identified from the nature and terms of the loan; Section 5 does not extend limitation for suits."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "suits"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA030",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 3",
+      "question": "A time-barred suit is ordinarily:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dismissed by the court"
+        },
+        {
+          "id": "B",
+          "text": "Automatically decreed"
+        },
+        {
+          "id": "C",
+          "text": "Transferred to arbitration"
+        },
+        {
+          "id": "D",
+          "text": "Kept pending until limitation is pleaded"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 3 directs dismissal of proceedings instituted after the prescribed period, subject to statutory exceptions.",
+      "option_analysis": {
+        "A": "Correct. Section 3 directs dismissal of proceedings instituted after the prescribed period, subject to statutory exceptions.",
+        "B": "Incorrect. Section 3 directs dismissal of proceedings instituted after the prescribed period, subject to statutory exceptions.",
+        "C": "Incorrect. Section 3 directs dismissal of proceedings instituted after the prescribed period, subject to statutory exceptions.",
+        "D": "Incorrect. Section 3 directs dismissal of proceedings instituted after the prescribed period, subject to statutory exceptions."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "section_3"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA031",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 5",
+      "question": "An appellant files an appeal 20 days late and seeks condonation. The court's power under Section 5 depends principally on whether:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sufficient cause is shown"
+        },
+        {
+          "id": "B",
+          "text": "The respondent consents"
+        },
+        {
+          "id": "C",
+          "text": "The decree is ex parte"
+        },
+        {
+          "id": "D",
+          "text": "The appeal raises a constitutional issue"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 5 permits admission after the prescribed period if the appellant satisfies the court that sufficient cause prevented timely filing.",
+      "option_analysis": {
+        "A": "Correct. Section 5 permits admission after the prescribed period if the appellant satisfies the court that sufficient cause prevented timely filing.",
+        "B": "Incorrect. Section 5 permits admission after the prescribed period if the appellant satisfies the court that sufficient cause prevented timely filing.",
+        "C": "Incorrect. Section 5 permits admission after the prescribed period if the appellant satisfies the court that sufficient cause prevented timely filing.",
+        "D": "Incorrect. Section 5 permits admission after the prescribed period if the appellant satisfies the court that sufficient cause prevented timely filing."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_5"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA032",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 5",
+      "question": "The expression 'sufficient cause' under Section 5 is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Exhaustively defined in the Act"
+        },
+        {
+          "id": "B",
+          "text": "A factual standard assessed by the court"
+        },
+        {
+          "id": "C",
+          "text": "Automatically established by illness"
+        },
+        {
+          "id": "D",
+          "text": "The same as fraud in every case"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The Act does not exhaustively define sufficient cause; the court assesses the facts and explanation for delay.",
+      "option_analysis": {
+        "A": "Incorrect. The Act does not exhaustively define sufficient cause; the court assesses the facts and explanation for delay.",
+        "B": "Correct. The Act does not exhaustively define sufficient cause; the court assesses the facts and explanation for delay.",
+        "C": "Incorrect. The Act does not exhaustively define sufficient cause; the court assesses the facts and explanation for delay.",
+        "D": "Incorrect. The Act does not exhaustively define sufficient cause; the court assesses the facts and explanation for delay."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_5"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA033",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 5",
+      "question": "A delay in filing a suit can ordinarily be condoned under Section 5:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Yes, in every case"
+        },
+        {
+          "id": "B",
+          "text": "No, Section 5 does not apply to suits"
+        },
+        {
+          "id": "C",
+          "text": "Only if the defendant agrees"
+        },
+        {
+          "id": "D",
+          "text": "Only by the High Court"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 5 applies to appeals and specified applications, not suits.",
+      "option_analysis": {
+        "A": "Incorrect. Section 5 applies to appeals and specified applications, not suits.",
+        "B": "Correct. Section 5 applies to appeals and specified applications, not suits.",
+        "C": "Incorrect. Section 5 applies to appeals and specified applications, not suits.",
+        "D": "Incorrect. Section 5 applies to appeals and specified applications, not suits."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_5"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA034",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 6",
+      "question": "Where a person entitled to institute a suit is under disability when limitation begins, Section 6 generally permits institution:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Within the statutory period after disability ceases, subject to the section"
+        },
+        {
+          "id": "B",
+          "text": "At any time without restriction"
+        },
+        {
+          "id": "C",
+          "text": "Only during the disability"
+        },
+        {
+          "id": "D",
+          "text": "Only after obtaining defendant's consent"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 6 provides an extended period after the disability ceases, subject to its text and the other provisions of the Act.",
+      "option_analysis": {
+        "A": "Correct. Section 6 provides an extended period after the disability ceases, subject to its text and the other provisions of the Act.",
+        "B": "Incorrect. Section 6 provides an extended period after the disability ceases, subject to its text and the other provisions of the Act.",
+        "C": "Incorrect. Section 6 provides an extended period after the disability ceases, subject to its text and the other provisions of the Act.",
+        "D": "Incorrect. Section 6 provides an extended period after the disability ceases, subject to its text and the other provisions of the Act."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_6"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA035",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 7",
+      "question": "Where one of several persons jointly entitled to institute a suit is under disability, Section 7 examines whether:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A valid discharge can be given without the disabled person's concurrence"
+        },
+        {
+          "id": "B",
+          "text": "All persons are minors"
+        },
+        {
+          "id": "C",
+          "text": "The property is movable"
+        },
+        {
+          "id": "D",
+          "text": "The defendant is absent"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 7 turns on whether a valid discharge can be given without the concurrence of the person under disability.",
+      "option_analysis": {
+        "A": "Correct. Section 7 turns on whether a valid discharge can be given without the concurrence of the person under disability.",
+        "B": "Incorrect. Section 7 turns on whether a valid discharge can be given without the concurrence of the person under disability.",
+        "C": "Incorrect. Section 7 turns on whether a valid discharge can be given without the concurrence of the person under disability.",
+        "D": "Incorrect. Section 7 turns on whether a valid discharge can be given without the concurrence of the person under disability."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_7"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA036",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 8",
+      "question": "The proviso to Section 6 restricts the extension under that section so that it shall not extend:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Beyond three years from cessation of disability or death, as specified"
+        },
+        {
+          "id": "B",
+          "text": "Beyond 30 days"
+        },
+        {
+          "id": "C",
+          "text": "Beyond one year in every case"
+        },
+        {
+          "id": "D",
+          "text": "Beyond the date of notice"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 8 limits the extension under Sections 6 and 7, subject to the statutory exceptions stated there.",
+      "option_analysis": {
+        "A": "Correct. Section 8 limits the extension under Sections 6 and 7, subject to the statutory exceptions stated there.",
+        "B": "Incorrect. Section 8 limits the extension under Sections 6 and 7, subject to the statutory exceptions stated there.",
+        "C": "Incorrect. Section 8 limits the extension under Sections 6 and 7, subject to the statutory exceptions stated there.",
+        "D": "Incorrect. Section 8 limits the extension under Sections 6 and 7, subject to the statutory exceptions stated there."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_8"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA037",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 9",
+      "question": "A cause of action accrues while the claimant is legally capable. The claimant later becomes a minor. The later minority:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stops limitation automatically"
+        },
+        {
+          "id": "B",
+          "text": "Does not stop time already running"
+        },
+        {
+          "id": "C",
+          "text": "Restarts limitation"
+        },
+        {
+          "id": "D",
+          "text": "Makes the claim perpetual"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Under Section 9, once time has begun to run, subsequent disability does not stop it.",
+      "option_analysis": {
+        "A": "Incorrect. Under Section 9, once time has begun to run, subsequent disability does not stop it.",
+        "B": "Correct. Under Section 9, once time has begun to run, subsequent disability does not stop it.",
+        "C": "Incorrect. Under Section 9, once time has begun to run, subsequent disability does not stop it.",
+        "D": "Incorrect. Under Section 9, once time has begun to run, subsequent disability does not stop it."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_9"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA038",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 10",
+      "question": "A suit to follow trust property against a trustee for a specific purpose is brought under Section 10. The provision is subject to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The statutory conditions and exceptions in Section 10"
+        },
+        {
+          "id": "B",
+          "text": "No conditions at all"
+        },
+        {
+          "id": "C",
+          "text": "Consent of all beneficiaries in every case"
+        },
+        {
+          "id": "D",
+          "text": "A six-month limit"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 10 applies only to the specified trust property and trustee relationships and contains defined exceptions.",
+      "option_analysis": {
+        "A": "Correct. Section 10 applies only to the specified trust property and trustee relationships and contains defined exceptions.",
+        "B": "Incorrect. Section 10 applies only to the specified trust property and trustee relationships and contains defined exceptions.",
+        "C": "Incorrect. Section 10 applies only to the specified trust property and trustee relationships and contains defined exceptions.",
+        "D": "Incorrect. Section 10 applies only to the specified trust property and trustee relationships and contains defined exceptions."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_10"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA039",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 11",
+      "question": "A contract is made outside India and a suit is brought in India. Limitation is generally governed by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The law of the place of contract only"
+        },
+        {
+          "id": "B",
+          "text": "The Limitation Act, 1963, subject to Section 11"
+        },
+        {
+          "id": "C",
+          "text": "The defendant's nationality"
+        },
+        {
+          "id": "D",
+          "text": "The law chosen by the plaintiff after filing"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 11 generally applies the Indian limitation law to suits instituted in India on contracts entered into outside India, subject to its terms.",
+      "option_analysis": {
+        "A": "Incorrect. Section 11 generally applies the Indian limitation law to suits instituted in India on contracts entered into outside India, subject to its terms.",
+        "B": "Correct. Section 11 generally applies the Indian limitation law to suits instituted in India on contracts entered into outside India, subject to its terms.",
+        "C": "Incorrect. Section 11 generally applies the Indian limitation law to suits instituted in India on contracts entered into outside India, subject to its terms.",
+        "D": "Incorrect. Section 11 generally applies the Indian limitation law to suits instituted in India on contracts entered into outside India, subject to its terms."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_11"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA040",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 12",
+      "question": "For an appeal, the time requisite for obtaining a copy of the judgment is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Excluded where Section 12 applies"
+        },
+        {
+          "id": "B",
+          "text": "Always included"
+        },
+        {
+          "id": "C",
+          "text": "Excluded only if the respondent agrees"
+        },
+        {
+          "id": "D",
+          "text": "Excluded only after decree execution"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 12 provides for exclusion of the time requisite for obtaining the relevant copy or copies, as specified.",
+      "option_analysis": {
+        "A": "Correct. Section 12 provides for exclusion of the time requisite for obtaining the relevant copy or copies, as specified.",
+        "B": "Incorrect. Section 12 provides for exclusion of the time requisite for obtaining the relevant copy or copies, as specified.",
+        "C": "Incorrect. Section 12 provides for exclusion of the time requisite for obtaining the relevant copy or copies, as specified.",
+        "D": "Incorrect. Section 12 provides for exclusion of the time requisite for obtaining the relevant copy or copies, as specified."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_12"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA041",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 14",
+      "question": "A plaintiff prosecuted a civil proceeding with due diligence and good faith in a court that could not entertain it due to a jurisdictional defect. Section 14 may allow:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Exclusion of the qualifying period"
+        },
+        {
+          "id": "B",
+          "text": "Automatic decree"
+        },
+        {
+          "id": "C",
+          "text": "A fresh cause of action"
+        },
+        {
+          "id": "D",
+          "text": "Permanent exemption from limitation"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 14 permits exclusion of qualifying time spent in a prior civil proceeding prosecuted with due diligence and good faith.",
+      "option_analysis": {
+        "A": "Correct. Section 14 permits exclusion of qualifying time spent in a prior civil proceeding prosecuted with due diligence and good faith.",
+        "B": "Incorrect. Section 14 permits exclusion of qualifying time spent in a prior civil proceeding prosecuted with due diligence and good faith.",
+        "C": "Incorrect. Section 14 permits exclusion of qualifying time spent in a prior civil proceeding prosecuted with due diligence and good faith.",
+        "D": "Incorrect. Section 14 permits exclusion of qualifying time spent in a prior civil proceeding prosecuted with due diligence and good faith."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_14"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA042",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 14",
+      "question": "For Section 14, the earlier and later proceedings must generally relate to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The same matter in issue"
+        },
+        {
+          "id": "B",
+          "text": "Different parties and unrelated causes only"
+        },
+        {
+          "id": "C",
+          "text": "The same judge"
+        },
+        {
+          "id": "D",
+          "text": "The same court fee"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The statutory requirement includes identity of the matter in issue, along with the other conditions.",
+      "option_analysis": {
+        "A": "Correct. The statutory requirement includes identity of the matter in issue, along with the other conditions.",
+        "B": "Incorrect. The statutory requirement includes identity of the matter in issue, along with the other conditions.",
+        "C": "Incorrect. The statutory requirement includes identity of the matter in issue, along with the other conditions.",
+        "D": "Incorrect. The statutory requirement includes identity of the matter in issue, along with the other conditions."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_14"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA043",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 14",
+      "question": "A proceeding pursued in a wrong court due to a deliberate choice, without good faith, is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Automatically protected by Section 14"
+        },
+        {
+          "id": "B",
+          "text": "Not entitled to exclusion under Section 14"
+        },
+        {
+          "id": "C",
+          "text": "Always condoned under Section 5"
+        },
+        {
+          "id": "D",
+          "text": "Treated as an acknowledgment"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Good faith and due diligence are essential conditions for Section 14 exclusion.",
+      "option_analysis": {
+        "A": "Incorrect. Good faith and due diligence are essential conditions for Section 14 exclusion.",
+        "B": "Correct. Good faith and due diligence are essential conditions for Section 14 exclusion.",
+        "C": "Incorrect. Good faith and due diligence are essential conditions for Section 14 exclusion.",
+        "D": "Incorrect. Good faith and due diligence are essential conditions for Section 14 exclusion."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_14"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA044",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 15",
+      "question": "Time during which a defendant is absent from India may be excluded under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 15(5), subject to its conditions"
+        },
+        {
+          "id": "B",
+          "text": "Section 18"
+        },
+        {
+          "id": "C",
+          "text": "Section 22"
+        },
+        {
+          "id": "D",
+          "text": "Section 27"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 15(5) provides for exclusion of time during which a defendant is absent from India and from the territories outside India under the specified conditions.",
+      "option_analysis": {
+        "A": "Correct. Section 15(5) provides for exclusion of time during which a defendant is absent from India and from the territories outside India under the specified conditions.",
+        "B": "Incorrect. Section 15(5) provides for exclusion of time during which a defendant is absent from India and from the territories outside India under the specified conditions.",
+        "C": "Incorrect. Section 15(5) provides for exclusion of time during which a defendant is absent from India and from the territories outside India under the specified conditions.",
+        "D": "Incorrect. Section 15(5) provides for exclusion of time during which a defendant is absent from India and from the territories outside India under the specified conditions."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_15"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA045",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 16",
+      "question": "Section 16 addresses the effect of death occurring:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Before the right to sue accrues"
+        },
+        {
+          "id": "B",
+          "text": "Only after final judgment"
+        },
+        {
+          "id": "C",
+          "text": "Only during appeal"
+        },
+        {
+          "id": "D",
+          "text": "Only after execution"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 16 deals with cases where a person who would have been entitled to institute a suit or make an application dies before the right accrues.",
+      "option_analysis": {
+        "A": "Correct. Section 16 deals with cases where a person who would have been entitled to institute a suit or make an application dies before the right accrues.",
+        "B": "Incorrect. Section 16 deals with cases where a person who would have been entitled to institute a suit or make an application dies before the right accrues.",
+        "C": "Incorrect. Section 16 deals with cases where a person who would have been entitled to institute a suit or make an application dies before the right accrues.",
+        "D": "Incorrect. Section 16 deals with cases where a person who would have been entitled to institute a suit or make an application dies before the right accrues."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_16"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA046",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 17",
+      "question": "Where a suit is based on fraud, limitation may be postponed until:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The plaintiff discovers the fraud or could with reasonable diligence have discovered it"
+        },
+        {
+          "id": "B",
+          "text": "The defendant admits fraud"
+        },
+        {
+          "id": "C",
+          "text": "The first hearing"
+        },
+        {
+          "id": "D",
+          "text": "The date of legal notice"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 17 postpones commencement in the circumstances and subject to the conditions stated in the provision.",
+      "option_analysis": {
+        "A": "Correct. Section 17 postpones commencement in the circumstances and subject to the conditions stated in the provision.",
+        "B": "Incorrect. Section 17 postpones commencement in the circumstances and subject to the conditions stated in the provision.",
+        "C": "Incorrect. Section 17 postpones commencement in the circumstances and subject to the conditions stated in the provision.",
+        "D": "Incorrect. Section 17 postpones commencement in the circumstances and subject to the conditions stated in the provision."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_17"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA047",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 17",
+      "question": "A defendant fraudulently conceals a right of action. The plaintiff discovers it later. Section 17 may affect:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The commencement of limitation"
+        },
+        {
+          "id": "B",
+          "text": "The court's territorial jurisdiction"
+        },
+        {
+          "id": "C",
+          "text": "The burden of proof in every issue"
+        },
+        {
+          "id": "D",
+          "text": "The valuation of the suit"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 17 provides rules for postponement where fraud or specified concealment prevents knowledge of the right or title.",
+      "option_analysis": {
+        "A": "Correct. Section 17 provides rules for postponement where fraud or specified concealment prevents knowledge of the right or title.",
+        "B": "Incorrect. Section 17 provides rules for postponement where fraud or specified concealment prevents knowledge of the right or title.",
+        "C": "Incorrect. Section 17 provides rules for postponement where fraud or specified concealment prevents knowledge of the right or title.",
+        "D": "Incorrect. Section 17 provides rules for postponement where fraud or specified concealment prevents knowledge of the right or title."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_17"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA048",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 18",
+      "question": "For acknowledgment under Section 18, the acknowledgment must be made:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Before expiry of the prescribed period"
+        },
+        {
+          "id": "B",
+          "text": "At any time after expiry"
+        },
+        {
+          "id": "C",
+          "text": "Only after a decree"
+        },
+        {
+          "id": "D",
+          "text": "Only before a notary"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A fresh period is computed from a qualifying acknowledgment made before the expiration of the current period.",
+      "option_analysis": {
+        "A": "Correct. A fresh period is computed from a qualifying acknowledgment made before the expiration of the current period.",
+        "B": "Incorrect. A fresh period is computed from a qualifying acknowledgment made before the expiration of the current period.",
+        "C": "Incorrect. A fresh period is computed from a qualifying acknowledgment made before the expiration of the current period.",
+        "D": "Incorrect. A fresh period is computed from a qualifying acknowledgment made before the expiration of the current period."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_18"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA049",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 18",
+      "question": "An acknowledgment under Section 18 must be:",
+      "options": [
+        {
+          "id": "A",
+          "text": "In writing and signed by the party against whom the right is claimed or an authorised agent"
+        },
+        {
+          "id": "B",
+          "text": "Oral and witnessed by two persons"
+        },
+        {
+          "id": "C",
+          "text": "Registered in every case"
+        },
+        {
+          "id": "D",
+          "text": "Made only before a court"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 18 requires a written acknowledgment signed by the specified person or authorised agent.",
+      "option_analysis": {
+        "A": "Correct. Section 18 requires a written acknowledgment signed by the specified person or authorised agent.",
+        "B": "Incorrect. Section 18 requires a written acknowledgment signed by the specified person or authorised agent.",
+        "C": "Incorrect. Section 18 requires a written acknowledgment signed by the specified person or authorised agent.",
+        "D": "Incorrect. Section 18 requires a written acknowledgment signed by the specified person or authorised agent."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_18"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA050",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 18",
+      "question": "An acknowledgment may be sufficient even if it does not:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Contain an express promise to pay"
+        },
+        {
+          "id": "B",
+          "text": "Be in writing"
+        },
+        {
+          "id": "C",
+          "text": "Be signed"
+        },
+        {
+          "id": "D",
+          "text": "Be made before limitation expires"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "An acknowledgment need not contain an express promise to pay, provided it acknowledges the subsisting jural relationship or liability in the required manner.",
+      "option_analysis": {
+        "A": "Correct. An acknowledgment need not contain an express promise to pay, provided it acknowledges the subsisting jural relationship or liability in the required manner.",
+        "B": "Incorrect. An acknowledgment need not contain an express promise to pay, provided it acknowledges the subsisting jural relationship or liability in the required manner.",
+        "C": "Incorrect. An acknowledgment need not contain an express promise to pay, provided it acknowledges the subsisting jural relationship or liability in the required manner.",
+        "D": "Incorrect. An acknowledgment need not contain an express promise to pay, provided it acknowledges the subsisting jural relationship or liability in the required manner."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_18"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA051",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 19",
+      "question": "For part payment to attract Section 19, payment must generally be made:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Before expiry of the prescribed period by the person liable or authorised agent"
+        },
+        {
+          "id": "B",
+          "text": "After limitation has expired in every case"
+        },
+        {
+          "id": "C",
+          "text": "Only by cash"
+        },
+        {
+          "id": "D",
+          "text": "Only after filing suit"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 19 requires qualifying payment before expiration and compliance with the statutory conditions, including the required acknowledgment of payment in the prescribed manner.",
+      "option_analysis": {
+        "A": "Correct. Section 19 requires qualifying payment before expiration and compliance with the statutory conditions, including the required acknowledgment of payment in the prescribed manner.",
+        "B": "Incorrect. Section 19 requires qualifying payment before expiration and compliance with the statutory conditions, including the required acknowledgment of payment in the prescribed manner.",
+        "C": "Incorrect. Section 19 requires qualifying payment before expiration and compliance with the statutory conditions, including the required acknowledgment of payment in the prescribed manner.",
+        "D": "Incorrect. Section 19 requires qualifying payment before expiration and compliance with the statutory conditions, including the required acknowledgment of payment in the prescribed manner."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_19"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA052",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 19",
+      "question": "A written acknowledgment of payment under Section 19 must generally appear in the:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Handwriting of, or writing signed by, the person making the payment"
+        },
+        {
+          "id": "B",
+          "text": "Handwriting of the creditor only"
+        },
+        {
+          "id": "C",
+          "text": "Court's order sheet"
+        },
+        {
+          "id": "D",
+          "text": "Police record"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The proviso to Section 19 prescribes the required written acknowledgment of the payment.",
+      "option_analysis": {
+        "A": "Correct. The proviso to Section 19 prescribes the required written acknowledgment of the payment.",
+        "B": "Incorrect. The proviso to Section 19 prescribes the required written acknowledgment of the payment.",
+        "C": "Incorrect. The proviso to Section 19 prescribes the required written acknowledgment of the payment.",
+        "D": "Incorrect. The proviso to Section 19 prescribes the required written acknowledgment of the payment."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_19"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA053",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 20",
+      "question": "A payment by one of several joint contractors generally binds the others for Section 19 purposes:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Automatically in every case"
+        },
+        {
+          "id": "B",
+          "text": "Only where the statutory agency or authority conditions are met"
+        },
+        {
+          "id": "C",
+          "text": "Never, even with authority"
+        },
+        {
+          "id": "D",
+          "text": "Only after a decree"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 20 governs the effect of acknowledgment or payment by agents and specified persons; authority must be established under its terms.",
+      "option_analysis": {
+        "A": "Incorrect. Section 20 governs the effect of acknowledgment or payment by agents and specified persons; authority must be established under its terms.",
+        "B": "Correct. Section 20 governs the effect of acknowledgment or payment by agents and specified persons; authority must be established under its terms.",
+        "C": "Incorrect. Section 20 governs the effect of acknowledgment or payment by agents and specified persons; authority must be established under its terms.",
+        "D": "Incorrect. Section 20 governs the effect of acknowledgment or payment by agents and specified persons; authority must be established under its terms."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_20"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA054",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 21",
+      "question": "Where a new defendant is added after institution, the suit is generally deemed instituted against that defendant:",
+      "options": [
+        {
+          "id": "A",
+          "text": "When the defendant is so made a party"
+        },
+        {
+          "id": "B",
+          "text": "On the original filing date in every case"
+        },
+        {
+          "id": "C",
+          "text": "When summons is served"
+        },
+        {
+          "id": "D",
+          "text": "When issues are framed"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 21 generally treats the suit as instituted against a new defendant when added, subject to the court's power where omission was due to a mistake made in good faith.",
+      "option_analysis": {
+        "A": "Correct. Section 21 generally treats the suit as instituted against a new defendant when added, subject to the court's power where omission was due to a mistake made in good faith.",
+        "B": "Incorrect. Section 21 generally treats the suit as instituted against a new defendant when added, subject to the court's power where omission was due to a mistake made in good faith.",
+        "C": "Incorrect. Section 21 generally treats the suit as instituted against a new defendant when added, subject to the court's power where omission was due to a mistake made in good faith.",
+        "D": "Incorrect. Section 21 generally treats the suit as instituted against a new defendant when added, subject to the court's power where omission was due to a mistake made in good faith."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_21"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA055",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 21",
+      "question": "The court may direct that a new party be treated as joined on an earlier date where the omission was due to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A mistake made in good faith"
+        },
+        {
+          "id": "B",
+          "text": "A deliberate strategy"
+        },
+        {
+          "id": "C",
+          "text": "Lack of court fee"
+        },
+        {
+          "id": "D",
+          "text": "A change in advocate"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The proviso to Section 21 permits an earlier date in the specified case of a good-faith mistake.",
+      "option_analysis": {
+        "A": "Correct. The proviso to Section 21 permits an earlier date in the specified case of a good-faith mistake.",
+        "B": "Incorrect. The proviso to Section 21 permits an earlier date in the specified case of a good-faith mistake.",
+        "C": "Incorrect. The proviso to Section 21 permits an earlier date in the specified case of a good-faith mistake.",
+        "D": "Incorrect. The proviso to Section 21 permits an earlier date in the specified case of a good-faith mistake."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_21"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA056",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 22",
+      "question": "A continuing nuisance causes injury every day. Section 22 generally treats limitation as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giving rise to a fresh period at every moment of continuance"
+        },
+        {
+          "id": "B",
+          "text": "Running only once from the first day"
+        },
+        {
+          "id": "C",
+          "text": "Starting only after notice"
+        },
+        {
+          "id": "D",
+          "text": "Suspended until the nuisance ends"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "For a continuing breach or tort, a fresh period begins at every moment during which it continues.",
+      "option_analysis": {
+        "A": "Correct. For a continuing breach or tort, a fresh period begins at every moment during which it continues.",
+        "B": "Incorrect. For a continuing breach or tort, a fresh period begins at every moment during which it continues.",
+        "C": "Incorrect. For a continuing breach or tort, a fresh period begins at every moment during which it continues.",
+        "D": "Incorrect. For a continuing breach or tort, a fresh period begins at every moment during which it continues."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_22"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA057",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 23",
+      "question": "An act is not actionable unless special damage occurs. Limitation runs from:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The time the injury resulting from the act occurs"
+        },
+        {
+          "id": "B",
+          "text": "The date of the act regardless of injury"
+        },
+        {
+          "id": "C",
+          "text": "The date the defendant is identified"
+        },
+        {
+          "id": "D",
+          "text": "The date of a legal opinion"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 23 fixes commencement when the injury resulting from the act occurs.",
+      "option_analysis": {
+        "A": "Correct. Section 23 fixes commencement when the injury resulting from the act occurs.",
+        "B": "Incorrect. Section 23 fixes commencement when the injury resulting from the act occurs.",
+        "C": "Incorrect. Section 23 fixes commencement when the injury resulting from the act occurs.",
+        "D": "Incorrect. Section 23 fixes commencement when the injury resulting from the act occurs."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_23"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA058",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 24",
+      "question": "In computing limitation in a suit for possession of immovable property, the property is deemed to be possessed by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The person who has the title, subject to the statutory rule"
+        },
+        {
+          "id": "B",
+          "text": "The person paying the highest tax"
+        },
+        {
+          "id": "C",
+          "text": "The person living nearest"
+        },
+        {
+          "id": "D",
+          "text": "The person who first issues notice"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 24 provides a rule concerning computation of time in suits for possession of immovable property and deemed possession in the stated circumstances.",
+      "option_analysis": {
+        "A": "Correct. Section 24 provides a rule concerning computation of time in suits for possession of immovable property and deemed possession in the stated circumstances.",
+        "B": "Incorrect. Section 24 provides a rule concerning computation of time in suits for possession of immovable property and deemed possession in the stated circumstances.",
+        "C": "Incorrect. Section 24 provides a rule concerning computation of time in suits for possession of immovable property and deemed possession in the stated circumstances.",
+        "D": "Incorrect. Section 24 provides a rule concerning computation of time in suits for possession of immovable property and deemed possession in the stated circumstances."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_24"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA059",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 25",
+      "question": "A right of easement acquired by prescription under Section 25 generally requires enjoyment:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Peaceably and openly as an easement, as of right and without interruption for the statutory period"
+        },
+        {
+          "id": "B",
+          "text": "Under a revocable licence"
+        },
+        {
+          "id": "C",
+          "text": "Only with written consent"
+        },
+        {
+          "id": "D",
+          "text": "For any period chosen by the claimant"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 25 specifies the nature and duration of enjoyment required to acquire an easement by prescription.",
+      "option_analysis": {
+        "A": "Correct. Section 25 specifies the nature and duration of enjoyment required to acquire an easement by prescription.",
+        "B": "Incorrect. Section 25 specifies the nature and duration of enjoyment required to acquire an easement by prescription.",
+        "C": "Incorrect. Section 25 specifies the nature and duration of enjoyment required to acquire an easement by prescription.",
+        "D": "Incorrect. Section 25 specifies the nature and duration of enjoyment required to acquire an easement by prescription."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_25"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA060",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 25",
+      "question": "The ordinary statutory period for acquisition of an easement under Section 25 is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 years"
+        },
+        {
+          "id": "B",
+          "text": "12 years"
+        },
+        {
+          "id": "C",
+          "text": "20 years"
+        },
+        {
+          "id": "D",
+          "text": "30 years"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 25 generally prescribes 20 years, with a 30-year period where the property belongs to Government.",
+      "option_analysis": {
+        "A": "Incorrect. Section 25 generally prescribes 20 years, with a 30-year period where the property belongs to Government.",
+        "B": "Incorrect. Section 25 generally prescribes 20 years, with a 30-year period where the property belongs to Government.",
+        "C": "Correct. Section 25 generally prescribes 20 years, with a 30-year period where the property belongs to Government.",
+        "D": "Incorrect. Section 25 generally prescribes 20 years, with a 30-year period where the property belongs to Government."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_25"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA061",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 26",
+      "question": "Section 26 concerns exclusion of time in computing the period for acquisition of an easement where:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The servient owner is under disability"
+        },
+        {
+          "id": "B",
+          "text": "The dominant owner changes advocate"
+        },
+        {
+          "id": "C",
+          "text": "The land is sold"
+        },
+        {
+          "id": "D",
+          "text": "A notice is published"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 26 deals with the effect of certain periods of disability on acquisition of easements under Section 25.",
+      "option_analysis": {
+        "A": "Correct. Section 26 deals with the effect of certain periods of disability on acquisition of easements under Section 25.",
+        "B": "Incorrect. Section 26 deals with the effect of certain periods of disability on acquisition of easements under Section 25.",
+        "C": "Incorrect. Section 26 deals with the effect of certain periods of disability on acquisition of easements under Section 25.",
+        "D": "Incorrect. Section 26 deals with the effect of certain periods of disability on acquisition of easements under Section 25."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_26"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA062",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 27",
+      "question": "After expiry of the limitation period for a suit for possession of property, Section 27 may:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Extinguish the right to the property"
+        },
+        {
+          "id": "B",
+          "text": "Only bar the remedy while preserving title in every case"
+        },
+        {
+          "id": "C",
+          "text": "Transfer title to the court"
+        },
+        {
+          "id": "D",
+          "text": "Create a lease"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 27 is an exception to the general rule that limitation bars the remedy, as it extinguishes the right to property in specified possession suits.",
+      "option_analysis": {
+        "A": "Correct. Section 27 is an exception to the general rule that limitation bars the remedy, as it extinguishes the right to property in specified possession suits.",
+        "B": "Incorrect. Section 27 is an exception to the general rule that limitation bars the remedy, as it extinguishes the right to property in specified possession suits.",
+        "C": "Incorrect. Section 27 is an exception to the general rule that limitation bars the remedy, as it extinguishes the right to property in specified possession suits.",
+        "D": "Incorrect. Section 27 is an exception to the general rule that limitation bars the remedy, as it extinguishes the right to property in specified possession suits."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_27"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA063",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 29",
+      "question": "Where a special law prescribes a different period of limitation, Section 29(2) generally applies Sections 4 to 24 unless:",
+      "options": [
+        {
+          "id": "A",
+          "text": "They are expressly excluded by the special or local law"
+        },
+        {
+          "id": "B",
+          "text": "The plaintiff objects"
+        },
+        {
+          "id": "C",
+          "text": "The court is closed"
+        },
+        {
+          "id": "D",
+          "text": "The suit is valued below a threshold"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 29(2) applies the specified provisions unless expressly excluded by the special or local law.",
+      "option_analysis": {
+        "A": "Correct. Section 29(2) applies the specified provisions unless expressly excluded by the special or local law.",
+        "B": "Incorrect. Section 29(2) applies the specified provisions unless expressly excluded by the special or local law.",
+        "C": "Incorrect. Section 29(2) applies the specified provisions unless expressly excluded by the special or local law.",
+        "D": "Incorrect. Section 29(2) applies the specified provisions unless expressly excluded by the special or local law."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_29"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA064",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 29",
+      "question": "Section 29(2) applies to a special or local law prescribing a period different from the Schedule where:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The special law creates a period of limitation for a suit, appeal or application"
+        },
+        {
+          "id": "B",
+          "text": "The special law deals only with evidence"
+        },
+        {
+          "id": "C",
+          "text": "The parties agree orally"
+        },
+        {
+          "id": "D",
+          "text": "No court has jurisdiction"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 29(2) governs periods prescribed by special or local laws for suits, appeals and applications.",
+      "option_analysis": {
+        "A": "Correct. Section 29(2) governs periods prescribed by special or local laws for suits, appeals and applications.",
+        "B": "Incorrect. Section 29(2) governs periods prescribed by special or local laws for suits, appeals and applications.",
+        "C": "Incorrect. Section 29(2) governs periods prescribed by special or local laws for suits, appeals and applications.",
+        "D": "Incorrect. Section 29(2) governs periods prescribed by special or local laws for suits, appeals and applications."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_29"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA065",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 30",
+      "question": "Section 30 contains transitional provisions for cases where the 1963 Act prescribed:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A shorter period than the 1908 Act"
+        },
+        {
+          "id": "B",
+          "text": "A longer court vacation"
+        },
+        {
+          "id": "C",
+          "text": "A new court fee"
+        },
+        {
+          "id": "D",
+          "text": "A new pecuniary jurisdiction"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 30 provides transitional arrangements where the new Act prescribed a shorter limitation period than the former Act.",
+      "option_analysis": {
+        "A": "Correct. Section 30 provides transitional arrangements where the new Act prescribed a shorter limitation period than the former Act.",
+        "B": "Incorrect. Section 30 provides transitional arrangements where the new Act prescribed a shorter limitation period than the former Act.",
+        "C": "Incorrect. Section 30 provides transitional arrangements where the new Act prescribed a shorter limitation period than the former Act.",
+        "D": "Incorrect. Section 30 provides transitional arrangements where the new Act prescribed a shorter limitation period than the former Act."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_30"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA066",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 31",
+      "question": "Section 31 generally preserves the operation of the 1963 Act in relation to proceedings:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Already barred under the 1908 Act before commencement, subject to the provision"
+        },
+        {
+          "id": "B",
+          "text": "Filed after 100 years"
+        },
+        {
+          "id": "C",
+          "text": "Pending in every foreign court"
+        },
+        {
+          "id": "D",
+          "text": "Arising only under criminal law"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 31 addresses proceedings that were already barred under the Limitation Act, 1908 before commencement of the 1963 Act.",
+      "option_analysis": {
+        "A": "Correct. Section 31 addresses proceedings that were already barred under the Limitation Act, 1908 before commencement of the 1963 Act.",
+        "B": "Incorrect. Section 31 addresses proceedings that were already barred under the Limitation Act, 1908 before commencement of the 1963 Act.",
+        "C": "Incorrect. Section 31 addresses proceedings that were already barred under the Limitation Act, 1908 before commencement of the 1963 Act.",
+        "D": "Incorrect. Section 31 addresses proceedings that were already barred under the Limitation Act, 1908 before commencement of the 1963 Act."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "section_31"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA067",
+      "subject": "Limitation Act, 1963",
+      "topic": "Schedule",
+      "question": "A suit for possession based on title must be matched with:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The relevant article in the Schedule and its starting point"
+        },
+        {
+          "id": "B",
+          "text": "Section 5 alone"
+        },
+        {
+          "id": "C",
+          "text": "Section 18 alone"
+        },
+        {
+          "id": "D",
+          "text": "The date of legal advice"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The applicable Schedule article determines the prescribed period and the event from which it begins.",
+      "option_analysis": {
+        "A": "Correct. The applicable Schedule article determines the prescribed period and the event from which it begins.",
+        "B": "Incorrect. The applicable Schedule article determines the prescribed period and the event from which it begins.",
+        "C": "Incorrect. The applicable Schedule article determines the prescribed period and the event from which it begins.",
+        "D": "Incorrect. The applicable Schedule article determines the prescribed period and the event from which it begins."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "schedule"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA068",
+      "subject": "Limitation Act, 1963",
+      "topic": "Schedule",
+      "question": "For a suit for specific performance, the Schedule generally makes limitation depend on:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The date fixed for performance or notice of refusal, as applicable"
+        },
+        {
+          "id": "B",
+          "text": "The date of filing written statement"
+        },
+        {
+          "id": "C",
+          "text": "The date of decree"
+        },
+        {
+          "id": "D",
+          "text": "The date of payment of court fee"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Article 54 provides three years from the date fixed for performance, or where no date is fixed, when the plaintiff has notice that performance is refused.",
+      "option_analysis": {
+        "A": "Correct. Article 54 provides three years from the date fixed for performance, or where no date is fixed, when the plaintiff has notice that performance is refused.",
+        "B": "Incorrect. Article 54 provides three years from the date fixed for performance, or where no date is fixed, when the plaintiff has notice that performance is refused.",
+        "C": "Incorrect. Article 54 provides three years from the date fixed for performance, or where no date is fixed, when the plaintiff has notice that performance is refused.",
+        "D": "Incorrect. Article 54 provides three years from the date fixed for performance, or where no date is fixed, when the plaintiff has notice that performance is refused."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "schedule"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA069",
+      "subject": "Limitation Act, 1963",
+      "topic": "Schedule",
+      "question": "Under Article 58, limitation for a suit to obtain any other declaration generally begins when:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The right to sue first accrues"
+        },
+        {
+          "id": "B",
+          "text": "The defendant files appearance"
+        },
+        {
+          "id": "C",
+          "text": "The plaintiff obtains legal advice"
+        },
+        {
+          "id": "D",
+          "text": "The first appeal is decided"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Article 58 prescribes three years from when the right to sue first accrues.",
+      "option_analysis": {
+        "A": "Correct. Article 58 prescribes three years from when the right to sue first accrues.",
+        "B": "Incorrect. Article 58 prescribes three years from when the right to sue first accrues.",
+        "C": "Incorrect. Article 58 prescribes three years from when the right to sue first accrues.",
+        "D": "Incorrect. Article 58 prescribes three years from when the right to sue first accrues."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "schedule"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA070",
+      "subject": "Limitation Act, 1963",
+      "topic": "Schedule",
+      "question": "Under Article 59, a suit to cancel or set aside an instrument or decree generally has a limitation period of:",
+      "options": [
+        {
+          "id": "A",
+          "text": "One year"
+        },
+        {
+          "id": "B",
+          "text": "Two years"
+        },
+        {
+          "id": "C",
+          "text": "Three years"
+        },
+        {
+          "id": "D",
+          "text": "Twelve years"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Article 59 generally prescribes three years from when the facts entitling the plaintiff to have the instrument or decree cancelled or set aside first become known.",
+      "option_analysis": {
+        "A": "Incorrect. Article 59 generally prescribes three years from when the facts entitling the plaintiff to have the instrument or decree cancelled or set aside first become known.",
+        "B": "Incorrect. Article 59 generally prescribes three years from when the facts entitling the plaintiff to have the instrument or decree cancelled or set aside first become known.",
+        "C": "Correct. Article 59 generally prescribes three years from when the facts entitling the plaintiff to have the instrument or decree cancelled or set aside first become known.",
+        "D": "Incorrect. Article 59 generally prescribes three years from when the facts entitling the plaintiff to have the instrument or decree cancelled or set aside first become known."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "schedule"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA071",
+      "subject": "Limitation Act, 1963",
+      "topic": "Schedule",
+      "question": "Article 65 generally prescribes the limitation period for a suit for possession of immovable property based on title as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 years"
+        },
+        {
+          "id": "B",
+          "text": "6 years"
+        },
+        {
+          "id": "C",
+          "text": "12 years"
+        },
+        {
+          "id": "D",
+          "text": "30 years"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Article 65 prescribes 12 years from when the defendant's possession becomes adverse to the plaintiff.",
+      "option_analysis": {
+        "A": "Incorrect. Article 65 prescribes 12 years from when the defendant's possession becomes adverse to the plaintiff.",
+        "B": "Incorrect. Article 65 prescribes 12 years from when the defendant's possession becomes adverse to the plaintiff.",
+        "C": "Correct. Article 65 prescribes 12 years from when the defendant's possession becomes adverse to the plaintiff.",
+        "D": "Incorrect. Article 65 prescribes 12 years from when the defendant's possession becomes adverse to the plaintiff."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "schedule"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA072",
+      "subject": "Limitation Act, 1963",
+      "topic": "Schedule",
+      "question": "Article 113 is generally described as the residual article for:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Suits for which no period is provided elsewhere in the Schedule"
+        },
+        {
+          "id": "B",
+          "text": "All appeals"
+        },
+        {
+          "id": "C",
+          "text": "Execution applications only"
+        },
+        {
+          "id": "D",
+          "text": "Criminal complaints"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Article 113 prescribes three years for suits for which no period is provided elsewhere in the Schedule.",
+      "option_analysis": {
+        "A": "Correct. Article 113 prescribes three years for suits for which no period is provided elsewhere in the Schedule.",
+        "B": "Incorrect. Article 113 prescribes three years for suits for which no period is provided elsewhere in the Schedule.",
+        "C": "Incorrect. Article 113 prescribes three years for suits for which no period is provided elsewhere in the Schedule.",
+        "D": "Incorrect. Article 113 prescribes three years for suits for which no period is provided elsewhere in the Schedule."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "schedule"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA073",
+      "subject": "Limitation Act, 1963",
+      "topic": "Computation",
+      "question": "Where the last day of limitation falls on a day the court is closed, Section 4 permits filing:",
+      "options": [
+        {
+          "id": "A",
+          "text": "On the day the court reopens"
+        },
+        {
+          "id": "B",
+          "text": "At any time within one month"
+        },
+        {
+          "id": "C",
+          "text": "Only with condonation under Section 5"
+        },
+        {
+          "id": "D",
+          "text": "Only by electronic filing"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 4 permits institution on the day the court reopens; it is not an extension under Section 5.",
+      "option_analysis": {
+        "A": "Correct. Section 4 permits institution on the day the court reopens; it is not an extension under Section 5.",
+        "B": "Incorrect. Section 4 permits institution on the day the court reopens; it is not an extension under Section 5.",
+        "C": "Incorrect. Section 4 permits institution on the day the court reopens; it is not an extension under Section 5.",
+        "D": "Incorrect. Section 4 permits institution on the day the court reopens; it is not an extension under Section 5."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "computation"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA074",
+      "subject": "Limitation Act, 1963",
+      "topic": "Computation",
+      "question": "Section 12(1) excludes the day from which the period is to be reckoned when computing:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The prescribed period"
+        },
+        {
+          "id": "B",
+          "text": "Court fees"
+        },
+        {
+          "id": "C",
+          "text": "The value of the suit"
+        },
+        {
+          "id": "D",
+          "text": "The period of service"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 12(1) provides for exclusion of the day from which the period is reckoned.",
+      "option_analysis": {
+        "A": "Correct. Section 12(1) provides for exclusion of the day from which the period is reckoned.",
+        "B": "Incorrect. Section 12(1) provides for exclusion of the day from which the period is reckoned.",
+        "C": "Incorrect. Section 12(1) provides for exclusion of the day from which the period is reckoned.",
+        "D": "Incorrect. Section 12(1) provides for exclusion of the day from which the period is reckoned."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "computation"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA075",
+      "subject": "Limitation Act, 1963",
+      "topic": "Computation",
+      "question": "A copy application is made promptly, but the applicant delays in taking delivery after it is ready. Section 12 excludes:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only the time requisite for obtaining the copy, not avoidable delay"
+        },
+        {
+          "id": "B",
+          "text": "Every day until the applicant chooses to collect it"
+        },
+        {
+          "id": "C",
+          "text": "No time in any case"
+        },
+        {
+          "id": "D",
+          "text": "The entire limitation period"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Only the time requisite for obtaining the copy is excluded; avoidable delay after readiness is not automatically excluded.",
+      "option_analysis": {
+        "A": "Correct. Only the time requisite for obtaining the copy is excluded; avoidable delay after readiness is not automatically excluded.",
+        "B": "Incorrect. Only the time requisite for obtaining the copy is excluded; avoidable delay after readiness is not automatically excluded.",
+        "C": "Incorrect. Only the time requisite for obtaining the copy is excluded; avoidable delay after readiness is not automatically excluded.",
+        "D": "Incorrect. Only the time requisite for obtaining the copy is excluded; avoidable delay after readiness is not automatically excluded."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "computation"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA076",
+      "subject": "Limitation Act, 1963",
+      "topic": "Computation",
+      "question": "For Section 14, the earlier proceeding must have been prosecuted:",
+      "options": [
+        {
+          "id": "A",
+          "text": "With due diligence and in good faith"
+        },
+        {
+          "id": "B",
+          "text": "Only by a senior advocate"
+        },
+        {
+          "id": "C",
+          "text": "For at least one year"
+        },
+        {
+          "id": "D",
+          "text": "With the defendant's consent"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Due diligence and good faith are express requirements of Section 14.",
+      "option_analysis": {
+        "A": "Correct. Due diligence and good faith are express requirements of Section 14.",
+        "B": "Incorrect. Due diligence and good faith are express requirements of Section 14.",
+        "C": "Incorrect. Due diligence and good faith are express requirements of Section 14.",
+        "D": "Incorrect. Due diligence and good faith are express requirements of Section 14."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "computation"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA077",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 14",
+      "question": "A plaintiff first sues in a civil court lacking territorial jurisdiction, then files in the competent court. The plaintiff must establish, among other things:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Due diligence, good faith and identity of matter in issue"
+        },
+        {
+          "id": "B",
+          "text": "Only that the first suit was dismissed"
+        },
+        {
+          "id": "C",
+          "text": "That the defendant consented to the first court"
+        },
+        {
+          "id": "D",
+          "text": "That the first suit lasted at least one year"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 14 requires prosecution with due diligence and in good faith, in a court unable to entertain it for jurisdictional defect or similar cause, and identity of matter in issue.",
+      "option_analysis": {
+        "A": "Correct. Section 14 requires prosecution with due diligence and in good faith, in a court unable to entertain it for jurisdictional defect or similar cause, and identity of matter in issue.",
+        "B": "Incorrect. Section 14 requires prosecution with due diligence and in good faith, in a court unable to entertain it for jurisdictional defect or similar cause, and identity of matter in issue.",
+        "C": "Incorrect. Section 14 requires prosecution with due diligence and in good faith, in a court unable to entertain it for jurisdictional defect or similar cause, and identity of matter in issue.",
+        "D": "Incorrect. Section 14 requires prosecution with due diligence and in good faith, in a court unable to entertain it for jurisdictional defect or similar cause, and identity of matter in issue."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "section_14"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA078",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 14",
+      "question": "A prior proceeding fails because the plaintiff deliberately selected a court known to lack jurisdiction. The strongest objection to Section 14 exclusion is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Absence of good faith and due diligence"
+        },
+        {
+          "id": "B",
+          "text": "Absence of court fee"
+        },
+        {
+          "id": "C",
+          "text": "The plaintiff's age"
+        },
+        {
+          "id": "D",
+          "text": "The defendant's residence"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A deliberate choice of a forum known to lack jurisdiction may defeat the statutory requirements of good faith and due diligence.",
+      "option_analysis": {
+        "A": "Correct. A deliberate choice of a forum known to lack jurisdiction may defeat the statutory requirements of good faith and due diligence.",
+        "B": "Incorrect. A deliberate choice of a forum known to lack jurisdiction may defeat the statutory requirements of good faith and due diligence.",
+        "C": "Incorrect. A deliberate choice of a forum known to lack jurisdiction may defeat the statutory requirements of good faith and due diligence.",
+        "D": "Incorrect. A deliberate choice of a forum known to lack jurisdiction may defeat the statutory requirements of good faith and due diligence."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "section_14"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA079",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 17",
+      "question": "A plaintiff discovers fraud only after limitation would ordinarily expire. The defendant argues that the plaintiff could have discovered it earlier by reasonable diligence. The issue is governed by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 17 and its reasonable-diligence qualification"
+        },
+        {
+          "id": "B",
+          "text": "Section 4 only"
+        },
+        {
+          "id": "C",
+          "text": "Section 27 only"
+        },
+        {
+          "id": "D",
+          "text": "Order VI CPC"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 17 postpones commencement in specified cases but includes a reasonable-diligence qualification concerning discovery.",
+      "option_analysis": {
+        "A": "Correct. Section 17 postpones commencement in specified cases but includes a reasonable-diligence qualification concerning discovery.",
+        "B": "Incorrect. Section 17 postpones commencement in specified cases but includes a reasonable-diligence qualification concerning discovery.",
+        "C": "Incorrect. Section 17 postpones commencement in specified cases but includes a reasonable-diligence qualification concerning discovery.",
+        "D": "Incorrect. Section 17 postpones commencement in specified cases but includes a reasonable-diligence qualification concerning discovery."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "section_17"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA080",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 18",
+      "question": "A debtor writes before limitation expires: 'I owe you money, but I dispute the amount and will verify the account.' The creditor relies on Section 18. The key question is whether the writing:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Acknowledges a subsisting jural relationship, despite disputing the amount"
+        },
+        {
+          "id": "B",
+          "text": "Contains an unconditional promise to pay"
+        },
+        {
+          "id": "C",
+          "text": "Is registered"
+        },
+        {
+          "id": "D",
+          "text": "Is notarised"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "An acknowledgment can be valid despite a dispute as to amount or refusal to pay, if it acknowledges a subsisting liability or jural relationship.",
+      "option_analysis": {
+        "A": "Correct. An acknowledgment can be valid despite a dispute as to amount or refusal to pay, if it acknowledges a subsisting liability or jural relationship.",
+        "B": "Incorrect. An acknowledgment can be valid despite a dispute as to amount or refusal to pay, if it acknowledges a subsisting liability or jural relationship.",
+        "C": "Incorrect. An acknowledgment can be valid despite a dispute as to amount or refusal to pay, if it acknowledges a subsisting liability or jural relationship.",
+        "D": "Incorrect. An acknowledgment can be valid despite a dispute as to amount or refusal to pay, if it acknowledges a subsisting liability or jural relationship."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "section_18"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA081",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 18",
+      "question": "A signed acknowledgment is made after the original limitation period has expired. Under Section 18, it ordinarily:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Starts a fresh period under Section 18"
+        },
+        {
+          "id": "B",
+          "text": "Revives the barred claim under Section 18"
+        },
+        {
+          "id": "C",
+          "text": "Has no effect under Section 18 as an acknowledgment for a fresh period"
+        },
+        {
+          "id": "D",
+          "text": "Automatically amounts to a decree"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 18 requires acknowledgment before expiry of the prescribed period; a post-expiry acknowledgment does not create a fresh period under that section.",
+      "option_analysis": {
+        "A": "Incorrect. Section 18 requires acknowledgment before expiry of the prescribed period; a post-expiry acknowledgment does not create a fresh period under that section.",
+        "B": "Incorrect. Section 18 requires acknowledgment before expiry of the prescribed period; a post-expiry acknowledgment does not create a fresh period under that section.",
+        "C": "Correct. Section 18 requires acknowledgment before expiry of the prescribed period; a post-expiry acknowledgment does not create a fresh period under that section.",
+        "D": "Incorrect. Section 18 requires acknowledgment before expiry of the prescribed period; a post-expiry acknowledgment does not create a fresh period under that section."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "section_18"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA082",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 19",
+      "question": "A debtor makes a part payment before limitation expires, but there is no qualifying written acknowledgment of the payment. The creditor invokes Section 19. The main difficulty is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Failure to satisfy the statutory written-acknowledgment requirement"
+        },
+        {
+          "id": "B",
+          "text": "Absence of registration"
+        },
+        {
+          "id": "C",
+          "text": "Absence of a witness in every case"
+        },
+        {
+          "id": "D",
+          "text": "The payment was made in cash"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 19 requires the payment to be acknowledged in the handwriting of, or in a writing signed by, the person making the payment, subject to the provision.",
+      "option_analysis": {
+        "A": "Correct. Section 19 requires the payment to be acknowledged in the handwriting of, or in a writing signed by, the person making the payment, subject to the provision.",
+        "B": "Incorrect. Section 19 requires the payment to be acknowledged in the handwriting of, or in a writing signed by, the person making the payment, subject to the provision.",
+        "C": "Incorrect. Section 19 requires the payment to be acknowledged in the handwriting of, or in a writing signed by, the person making the payment, subject to the provision.",
+        "D": "Incorrect. Section 19 requires the payment to be acknowledged in the handwriting of, or in a writing signed by, the person making the payment, subject to the provision."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "section_19"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA083",
+      "subject": "Limitation Act, 1963",
+      "topic": "Sections 18-19",
+      "question": "A creditor receives a written acknowledgment after the debt is already time-barred, followed by a payment. The correct approach is to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Treat either event as automatically reviving the claim"
+        },
+        {
+          "id": "B",
+          "text": "Apply Sections 18 and 19 strictly, including their pre-expiry requirements"
+        },
+        {
+          "id": "C",
+          "text": "Ignore all evidence of acknowledgment"
+        },
+        {
+          "id": "D",
+          "text": "Treat the events as extending limitation under Section 5"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Sections 18 and 19 contain conditions tied to the expiry of the prescribed period; they are not general revival provisions for already barred claims.",
+      "option_analysis": {
+        "A": "Incorrect. Sections 18 and 19 contain conditions tied to the expiry of the prescribed period; they are not general revival provisions for already barred claims.",
+        "B": "Correct. Sections 18 and 19 contain conditions tied to the expiry of the prescribed period; they are not general revival provisions for already barred claims.",
+        "C": "Incorrect. Sections 18 and 19 contain conditions tied to the expiry of the prescribed period; they are not general revival provisions for already barred claims.",
+        "D": "Incorrect. Sections 18 and 19 contain conditions tied to the expiry of the prescribed period; they are not general revival provisions for already barred claims."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "sections_18-19"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA084",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 21",
+      "question": "A necessary defendant was omitted because of a genuine mistake. The plaintiff later applies to add that defendant. The court's power to give an earlier institution date is found in:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The proviso to Section 21"
+        },
+        {
+          "id": "B",
+          "text": "Section 22"
+        },
+        {
+          "id": "C",
+          "text": "Section 27"
+        },
+        {
+          "id": "D",
+          "text": "Section 29(1)"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The proviso to Section 21 permits the court, in the specified good-faith mistake situation, to direct that the suit be deemed instituted on an earlier date.",
+      "option_analysis": {
+        "A": "Correct. The proviso to Section 21 permits the court, in the specified good-faith mistake situation, to direct that the suit be deemed instituted on an earlier date.",
+        "B": "Incorrect. The proviso to Section 21 permits the court, in the specified good-faith mistake situation, to direct that the suit be deemed instituted on an earlier date.",
+        "C": "Incorrect. The proviso to Section 21 permits the court, in the specified good-faith mistake situation, to direct that the suit be deemed instituted on an earlier date.",
+        "D": "Incorrect. The proviso to Section 21 permits the court, in the specified good-faith mistake situation, to direct that the suit be deemed instituted on an earlier date."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "section_21"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA085",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 22",
+      "question": "A continuing breach ends on a particular date. For a claim based on that continuing breach, Section 22 means:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A fresh period ran during continuance; after cessation, the continuing-breach rule no longer generates new periods"
+        },
+        {
+          "id": "B",
+          "text": "Limitation never begins"
+        },
+        {
+          "id": "C",
+          "text": "Only the first day matters"
+        },
+        {
+          "id": "D",
+          "text": "The period starts after a decree"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 22 gives a fresh period at every moment during continuance; it does not make the claim perpetual after the breach ceases.",
+      "option_analysis": {
+        "A": "Correct. Section 22 gives a fresh period at every moment during continuance; it does not make the claim perpetual after the breach ceases.",
+        "B": "Incorrect. Section 22 gives a fresh period at every moment during continuance; it does not make the claim perpetual after the breach ceases.",
+        "C": "Incorrect. Section 22 gives a fresh period at every moment during continuance; it does not make the claim perpetual after the breach ceases.",
+        "D": "Incorrect. Section 22 gives a fresh period at every moment during continuance; it does not make the claim perpetual after the breach ceases."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "section_22"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA086",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 25",
+      "question": "A claimed easement has been enjoyed for 20 years, but the use was permissive under a revocable licence. The claim under Section 25 is weak because enjoyment must be:",
+      "options": [
+        {
+          "id": "A",
+          "text": "As of right, not merely permissive"
+        },
+        {
+          "id": "B",
+          "text": "Registered every year"
+        },
+        {
+          "id": "C",
+          "text": "Approved by the district collector"
+        },
+        {
+          "id": "D",
+          "text": "For 30 years in every case"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 25 requires enjoyment as an easement, as of right, peaceably and openly, without interruption for the prescribed period.",
+      "option_analysis": {
+        "A": "Correct. Section 25 requires enjoyment as an easement, as of right, peaceably and openly, without interruption for the prescribed period.",
+        "B": "Incorrect. Section 25 requires enjoyment as an easement, as of right, peaceably and openly, without interruption for the prescribed period.",
+        "C": "Incorrect. Section 25 requires enjoyment as an easement, as of right, peaceably and openly, without interruption for the prescribed period.",
+        "D": "Incorrect. Section 25 requires enjoyment as an easement, as of right, peaceably and openly, without interruption for the prescribed period."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "section_25"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA087",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 25",
+      "question": "An easement is claimed over Government property. The relevant statutory period under Section 25 is generally:",
+      "options": [
+        {
+          "id": "A",
+          "text": "12 years"
+        },
+        {
+          "id": "B",
+          "text": "20 years"
+        },
+        {
+          "id": "C",
+          "text": "30 years"
+        },
+        {
+          "id": "D",
+          "text": "60 years"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 25 prescribes 30 years where the property belongs to Government.",
+      "option_analysis": {
+        "A": "Incorrect. Section 25 prescribes 30 years where the property belongs to Government.",
+        "B": "Incorrect. Section 25 prescribes 30 years where the property belongs to Government.",
+        "C": "Correct. Section 25 prescribes 30 years where the property belongs to Government.",
+        "D": "Incorrect. Section 25 prescribes 30 years where the property belongs to Government."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "section_25"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA088",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 27",
+      "question": "A defendant has been in adverse possession for the full limitation period applicable to a title-based possession suit. Section 27 may result in:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Extinguishment of the plaintiff's right to the property"
+        },
+        {
+          "id": "B",
+          "text": "A mere procedural adjournment"
+        },
+        {
+          "id": "C",
+          "text": "Automatic transfer to the State in every case"
+        },
+        {
+          "id": "D",
+          "text": "A new lease in favour of the defendant"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 27 extinguishes the right to property upon expiry of the limitation period for instituting a suit for possession, in the circumstances covered.",
+      "option_analysis": {
+        "A": "Correct. Section 27 extinguishes the right to property upon expiry of the limitation period for instituting a suit for possession, in the circumstances covered.",
+        "B": "Incorrect. Section 27 extinguishes the right to property upon expiry of the limitation period for instituting a suit for possession, in the circumstances covered.",
+        "C": "Incorrect. Section 27 extinguishes the right to property upon expiry of the limitation period for instituting a suit for possession, in the circumstances covered.",
+        "D": "Incorrect. Section 27 extinguishes the right to property upon expiry of the limitation period for instituting a suit for possession, in the circumstances covered."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "section_27"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA089",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 29",
+      "question": "A special statute prescribes a limitation period and expressly excludes Section 5. A party seeks condonation under Section 5. The correct position is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 5 applies despite express exclusion"
+        },
+        {
+          "id": "B",
+          "text": "The express exclusion must be given effect"
+        },
+        {
+          "id": "C",
+          "text": "The Limitation Act overrides every special law"
+        },
+        {
+          "id": "D",
+          "text": "The court may ignore the exclusion without reasons"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 29(2) applies Sections 4 to 24 unless expressly excluded by the special or local law; an express exclusion is effective.",
+      "option_analysis": {
+        "A": "Incorrect. Section 29(2) applies Sections 4 to 24 unless expressly excluded by the special or local law; an express exclusion is effective.",
+        "B": "Correct. Section 29(2) applies Sections 4 to 24 unless expressly excluded by the special or local law; an express exclusion is effective.",
+        "C": "Incorrect. Section 29(2) applies Sections 4 to 24 unless expressly excluded by the special or local law; an express exclusion is effective.",
+        "D": "Incorrect. Section 29(2) applies Sections 4 to 24 unless expressly excluded by the special or local law; an express exclusion is effective."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "section_29"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA090",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 29",
+      "question": "A special law prescribes a different limitation period but is silent about Sections 4 to 24. Subject to Section 29(2), the general position is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sections 4 to 24 apply unless expressly excluded"
+        },
+        {
+          "id": "B",
+          "text": "No provision of the Limitation Act applies"
+        },
+        {
+          "id": "C",
+          "text": "Only Section 27 applies"
+        },
+        {
+          "id": "D",
+          "text": "Section 5 alone applies"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 29(2) generally imports Sections 4 to 24 unless the special or local law expressly excludes them.",
+      "option_analysis": {
+        "A": "Correct. Section 29(2) generally imports Sections 4 to 24 unless the special or local law expressly excludes them.",
+        "B": "Incorrect. Section 29(2) generally imports Sections 4 to 24 unless the special or local law expressly excludes them.",
+        "C": "Incorrect. Section 29(2) generally imports Sections 4 to 24 unless the special or local law expressly excludes them.",
+        "D": "Incorrect. Section 29(2) generally imports Sections 4 to 24 unless the special or local law expressly excludes them."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "section_29"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA091",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 5",
+      "question": "An application under Order XXI CPC is filed late. The applicant seeks condonation under Section 5. The statutory obstacle is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The express exclusion of Order XXI applications from Section 5"
+        },
+        {
+          "id": "B",
+          "text": "The absence of a written statement"
+        },
+        {
+          "id": "C",
+          "text": "The applicant's lack of legal representation"
+        },
+        {
+          "id": "D",
+          "text": "The fact that execution is civil"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The explanation to Section 5 excludes applications under Order XXI CPC from its operation.",
+      "option_analysis": {
+        "A": "Correct. The explanation to Section 5 excludes applications under Order XXI CPC from its operation.",
+        "B": "Incorrect. The explanation to Section 5 excludes applications under Order XXI CPC from its operation.",
+        "C": "Incorrect. The explanation to Section 5 excludes applications under Order XXI CPC from its operation.",
+        "D": "Incorrect. The explanation to Section 5 excludes applications under Order XXI CPC from its operation."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "section_5"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA092",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 6",
+      "question": "A person suffers a legal disability only after limitation has already commenced. The proper starting point is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 9, which says subsequent disability does not stop time"
+        },
+        {
+          "id": "B",
+          "text": "Section 6 automatically restarts limitation"
+        },
+        {
+          "id": "C",
+          "text": "Section 17 always applies"
+        },
+        {
+          "id": "D",
+          "text": "Section 27 suspends limitation"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 9 provides that once time has begun to run, subsequent disability does not stop it.",
+      "option_analysis": {
+        "A": "Correct. Section 9 provides that once time has begun to run, subsequent disability does not stop it.",
+        "B": "Incorrect. Section 9 provides that once time has begun to run, subsequent disability does not stop it.",
+        "C": "Incorrect. Section 9 provides that once time has begun to run, subsequent disability does not stop it.",
+        "D": "Incorrect. Section 9 provides that once time has begun to run, subsequent disability does not stop it."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "section_6"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA093",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 7",
+      "question": "Two persons jointly entitled to sue are one under disability. Whether limitation is postponed depends on whether:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A valid discharge can be given without the concurrence of the disabled person"
+        },
+        {
+          "id": "B",
+          "text": "The other person is older"
+        },
+        {
+          "id": "C",
+          "text": "The defendant has assets"
+        },
+        {
+          "id": "D",
+          "text": "The cause of action is contractual"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 7 makes the ability to give a valid discharge without the disabled person's concurrence central to the analysis.",
+      "option_analysis": {
+        "A": "Correct. Section 7 makes the ability to give a valid discharge without the disabled person's concurrence central to the analysis.",
+        "B": "Incorrect. Section 7 makes the ability to give a valid discharge without the disabled person's concurrence central to the analysis.",
+        "C": "Incorrect. Section 7 makes the ability to give a valid discharge without the disabled person's concurrence central to the analysis.",
+        "D": "Incorrect. Section 7 makes the ability to give a valid discharge without the disabled person's concurrence central to the analysis."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "section_7"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA094",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 8",
+      "question": "A claimant relies on Sections 6 and 7 to extend limitation. The extension is subject to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The restriction in Section 8"
+        },
+        {
+          "id": "B",
+          "text": "No statutory ceiling"
+        },
+        {
+          "id": "C",
+          "text": "The defendant's written consent"
+        },
+        {
+          "id": "D",
+          "text": "A mandatory 12-year extension"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 8 places a limit on the extension available under Sections 6 and 7, subject to its terms and exceptions.",
+      "option_analysis": {
+        "A": "Correct. Section 8 places a limit on the extension available under Sections 6 and 7, subject to its terms and exceptions.",
+        "B": "Incorrect. Section 8 places a limit on the extension available under Sections 6 and 7, subject to its terms and exceptions.",
+        "C": "Incorrect. Section 8 places a limit on the extension available under Sections 6 and 7, subject to its terms and exceptions.",
+        "D": "Incorrect. Section 8 places a limit on the extension available under Sections 6 and 7, subject to its terms and exceptions."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "section_8"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA095",
+      "subject": "Limitation Act, 1963",
+      "topic": "Schedule",
+      "question": "A suit for specific performance is filed more than three years after a fixed performance date, but before three years from a later refusal. Article 54 generally requires limitation to be calculated from:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The date fixed for performance"
+        },
+        {
+          "id": "B",
+          "text": "The later refusal in every case"
+        },
+        {
+          "id": "C",
+          "text": "The date of legal notice"
+        },
+        {
+          "id": "D",
+          "text": "The date of filing the plaint"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Where a date is fixed for performance, Article 54 runs from that date; the alternative trigger applies where no date is fixed.",
+      "option_analysis": {
+        "A": "Correct. Where a date is fixed for performance, Article 54 runs from that date; the alternative trigger applies where no date is fixed.",
+        "B": "Incorrect. Where a date is fixed for performance, Article 54 runs from that date; the alternative trigger applies where no date is fixed.",
+        "C": "Incorrect. Where a date is fixed for performance, Article 54 runs from that date; the alternative trigger applies where no date is fixed.",
+        "D": "Incorrect. Where a date is fixed for performance, Article 54 runs from that date; the alternative trigger applies where no date is fixed."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "schedule"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA096",
+      "subject": "Limitation Act, 1963",
+      "topic": "Schedule",
+      "question": "No date is fixed for performance under a contract. The plaintiff receives clear notice that performance is refused. Article 54 generally runs from:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The date the plaintiff has notice of refusal"
+        },
+        {
+          "id": "B",
+          "text": "The date the contract was signed in every case"
+        },
+        {
+          "id": "C",
+          "text": "The date the defendant changes address"
+        },
+        {
+          "id": "D",
+          "text": "The date of the first negotiation"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Where no date is fixed for performance, Article 54 runs from when the plaintiff has notice that performance is refused.",
+      "option_analysis": {
+        "A": "Correct. Where no date is fixed for performance, Article 54 runs from when the plaintiff has notice that performance is refused.",
+        "B": "Incorrect. Where no date is fixed for performance, Article 54 runs from when the plaintiff has notice that performance is refused.",
+        "C": "Incorrect. Where no date is fixed for performance, Article 54 runs from when the plaintiff has notice that performance is refused.",
+        "D": "Incorrect. Where no date is fixed for performance, Article 54 runs from when the plaintiff has notice that performance is refused."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "schedule"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA097",
+      "subject": "Limitation Act, 1963",
+      "topic": "Schedule",
+      "question": "A plaintiff seeks cancellation of an instrument after discovering the facts entitling cancellation. Article 59 generally measures three years from:",
+      "options": [
+        {
+          "id": "A",
+          "text": "When those facts first become known to the plaintiff"
+        },
+        {
+          "id": "B",
+          "text": "The date the instrument was registered in every case"
+        },
+        {
+          "id": "C",
+          "text": "The date of the defendant's written statement"
+        },
+        {
+          "id": "D",
+          "text": "The date of the first hearing"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Article 59 starts the period when the facts entitling cancellation or setting aside first become known to the plaintiff.",
+      "option_analysis": {
+        "A": "Correct. Article 59 starts the period when the facts entitling cancellation or setting aside first become known to the plaintiff.",
+        "B": "Incorrect. Article 59 starts the period when the facts entitling cancellation or setting aside first become known to the plaintiff.",
+        "C": "Incorrect. Article 59 starts the period when the facts entitling cancellation or setting aside first become known to the plaintiff.",
+        "D": "Incorrect. Article 59 starts the period when the facts entitling cancellation or setting aside first become known to the plaintiff."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "schedule"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA098",
+      "subject": "Limitation Act, 1963",
+      "topic": "Schedule",
+      "question": "A suit for declaration is filed after a prior and continuing series of disputes. Under Article 58, the critical statutory phrase is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "When the right to sue first accrues"
+        },
+        {
+          "id": "B",
+          "text": "When the last hearing occurs"
+        },
+        {
+          "id": "C",
+          "text": "When the defendant files evidence"
+        },
+        {
+          "id": "D",
+          "text": "When the plaintiff obtains a certified copy"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Article 58 uses the point when the right to sue first accrues, which is not necessarily renewed by repeated assertions of the same claim.",
+      "option_analysis": {
+        "A": "Correct. Article 58 uses the point when the right to sue first accrues, which is not necessarily renewed by repeated assertions of the same claim.",
+        "B": "Incorrect. Article 58 uses the point when the right to sue first accrues, which is not necessarily renewed by repeated assertions of the same claim.",
+        "C": "Incorrect. Article 58 uses the point when the right to sue first accrues, which is not necessarily renewed by repeated assertions of the same claim.",
+        "D": "Incorrect. Article 58 uses the point when the right to sue first accrues, which is not necessarily renewed by repeated assertions of the same claim."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "schedule"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA099",
+      "subject": "Limitation Act, 1963",
+      "topic": "Schedule",
+      "question": "A title-based possession suit is met with a plea of adverse possession. Under Article 65, the limitation period begins when:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The defendant's possession becomes adverse to the plaintiff"
+        },
+        {
+          "id": "B",
+          "text": "The plaintiff purchases the property in every case"
+        },
+        {
+          "id": "C",
+          "text": "The defendant enters possession in every case"
+        },
+        {
+          "id": "D",
+          "text": "The first tax receipt is issued"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Article 65 runs for 12 years from when the defendant's possession becomes adverse to the plaintiff.",
+      "option_analysis": {
+        "A": "Correct. Article 65 runs for 12 years from when the defendant's possession becomes adverse to the plaintiff.",
+        "B": "Incorrect. Article 65 runs for 12 years from when the defendant's possession becomes adverse to the plaintiff.",
+        "C": "Incorrect. Article 65 runs for 12 years from when the defendant's possession becomes adverse to the plaintiff.",
+        "D": "Incorrect. Article 65 runs for 12 years from when the defendant's possession becomes adverse to the plaintiff."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "schedule"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LA100",
+      "subject": "Limitation Act, 1963",
+      "topic": "Section 3",
+      "question": "The defendant does not plead limitation, but the plaint and admitted dates show the suit is barred. The court should:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dismiss it under Section 3, subject to applicable statutory provisions"
+        },
+        {
+          "id": "B",
+          "text": "Decree it because limitation was not pleaded"
+        },
+        {
+          "id": "C",
+          "text": "Ignore limitation until appeal"
+        },
+        {
+          "id": "D",
+          "text": "Refer the issue to arbitration"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 3 imposes a duty on the court to dismiss a time-barred proceeding even if limitation is not set up as a defence.",
+      "option_analysis": {
+        "A": "Correct. Section 3 imposes a duty on the court to dismiss a time-barred proceeding even if limitation is not set up as a defence.",
+        "B": "Incorrect. Section 3 imposes a duty on the court to dismiss a time-barred proceeding even if limitation is not set up as a defence.",
+        "C": "Incorrect. Section 3 imposes a duty on the court to dismiss a time-barred proceeding even if limitation is not set up as a defence.",
+        "D": "Incorrect. Section 3 imposes a duty on the court to dismiss a time-barred proceeding even if limitation is not set up as a defence."
+      },
+      "legal_reference": "Limitation Act, 1963",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "section_3"
+      ],
+      "verification_status": "editorial_review_required"
+    }
+  ]
+}

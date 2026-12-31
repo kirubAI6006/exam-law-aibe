@@ -1,0 +1,3237 @@
+{
+  "metadata": {
+    "file_number": 6,
+    "subject": "Transfer of Property Act, 1882",
+    "title": "Tamil Nadu Civil Judge Examination 2027 - TPA MCQ Set 1",
+    "question_count": 100,
+    "content_type": "original_practice_questions",
+    "not_previous_year_verbatim": true,
+    "law_version": "Transfer of Property Act, 1882, as amended and applicable in India",
+    "editorial_note": "Original practice questions, not verbatim previous-year questions. Verify the current central and applicable state amendments, registration/stamp requirements and case law before production use.",
+    "difficulty_distribution": {
+      "Easy": 24,
+      "Moderate": 45,
+      "Difficult": 31
+    },
+    "test_configuration": {
+      "question_pool_size": 100,
+      "default_test_size": 20,
+      "available_test_sizes": [
+        10,
+        20,
+        25,
+        50,
+        100
+      ],
+      "default_duration_minutes": 30,
+      "marks_per_question": 1,
+      "negative_marking": 0.1,
+      "shuffle_questions": true,
+      "shuffle_options": true,
+      "allow_review": true,
+      "show_explanations_after_submission": true
+    }
+  },
+  "questions": [
+    {
+      "id": "TPA-001",
+      "question": "What is the primary subject of the Transfer of Property Act, 1882?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Registration of companies"
+        },
+        {
+          "key": "B",
+          "text": "Transfer of property by act of parties"
+        },
+        {
+          "key": "C",
+          "text": "Transfer by inheritance only"
+        },
+        {
+          "key": "D",
+          "text": "Criminal liability for trespass"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The Act primarily regulates transfers of property by act of parties, subject to its provisions and other applicable laws.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 5",
+      "difficulty": "Easy",
+      "tags": [
+        "scope"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-002",
+      "question": "A transfer of property under Section 5 means an act by which a living person conveys property:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only by testamentary succession"
+        },
+        {
+          "key": "B",
+          "text": "Only to a court"
+        },
+        {
+          "key": "C",
+          "text": "To one or more other living persons"
+        },
+        {
+          "key": "D",
+          "text": "Only to the Government"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 5 defines transfer of property as a conveyance by a living person to one or more other living persons.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 5",
+      "difficulty": "Easy",
+      "tags": [
+        "definition"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-003",
+      "question": "The term 'living person' under Section 5 includes:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only a natural person"
+        },
+        {
+          "key": "B",
+          "text": "Only a citizen of India"
+        },
+        {
+          "key": "C",
+          "text": "Only an adult individual"
+        },
+        {
+          "key": "D",
+          "text": "A company, association or body of individuals"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The statutory explanation includes companies, associations and bodies of individuals, whether incorporated or not.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 5, Explanation",
+      "difficulty": "Moderate",
+      "tags": [
+        "living person"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-004",
+      "question": "The Transfer of Property Act generally applies to transfers by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Act of parties"
+        },
+        {
+          "key": "B",
+          "text": "Operation of law alone"
+        },
+        {
+          "key": "C",
+          "text": "Inheritance alone"
+        },
+        {
+          "key": "D",
+          "text": "Judicial decree alone"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act deals principally with transfers by act of parties and does not generally govern transfers by operation of law.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 5",
+      "difficulty": "Moderate",
+      "tags": [
+        "scope"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-005",
+      "question": "Which property may generally be transferred under Section 6?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A public office"
+        },
+        {
+          "key": "B",
+          "text": "Property of any kind, subject to statutory exceptions"
+        },
+        {
+          "key": "C",
+          "text": "Every possible right without exception"
+        },
+        {
+          "key": "D",
+          "text": "A mere chance of succession"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 6 states the general rule of transferability and lists exceptions.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 6",
+      "difficulty": "Easy",
+      "tags": [
+        "transferability"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-006",
+      "question": "A mere chance of an heir-apparent succeeding to an estate is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Transferable after notice"
+        },
+        {
+          "key": "B",
+          "text": "Transferable only by registered deed"
+        },
+        {
+          "key": "C",
+          "text": "Not transferable"
+        },
+        {
+          "key": "D",
+          "text": "Freely transferable"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Such a chance is spes successionis and is expressly excluded by Section 6(a).",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 6(a)",
+      "difficulty": "Moderate",
+      "tags": [
+        "spes successionis"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-007",
+      "question": "A mere right of re-entry for breach of a condition subsequent is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Always transferable separately"
+        },
+        {
+          "key": "B",
+          "text": "A movable asset"
+        },
+        {
+          "key": "C",
+          "text": "A negotiable instrument"
+        },
+        {
+          "key": "D",
+          "text": "Not transferable apart from the property affected"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 6(b) restricts transfer of a mere right of re-entry apart from the ownership of the property affected.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 6(b)",
+      "difficulty": "Difficult",
+      "tags": [
+        "right of re-entry"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-008",
+      "question": "An easement cannot be transferred apart from:",
+      "options": [
+        {
+          "key": "A",
+          "text": "The dominant heritage"
+        },
+        {
+          "key": "B",
+          "text": "The servient owner personally"
+        },
+        {
+          "key": "C",
+          "text": "Any neighbouring land"
+        },
+        {
+          "key": "D",
+          "text": "A mortgage debt"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 6(c) prevents transfer of an easement apart from the dominant heritage.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 6(c)",
+      "difficulty": "Moderate",
+      "tags": [
+        "easement"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-009",
+      "question": "An interest restricted in its enjoyment to the owner personally is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Automatically heritable in every case"
+        },
+        {
+          "key": "B",
+          "text": "Not transferable"
+        },
+        {
+          "key": "C",
+          "text": "Always transferable"
+        },
+        {
+          "key": "D",
+          "text": "Transferable by oral notice"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 6(d) excludes an interest restricted in its enjoyment to the owner personally.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 6(d)",
+      "difficulty": "Moderate",
+      "tags": [
+        "personal interest"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-010",
+      "question": "A right to future maintenance is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Transferable with court permission in every case"
+        },
+        {
+          "key": "B",
+          "text": "A mortgage"
+        },
+        {
+          "key": "C",
+          "text": "Not transferable"
+        },
+        {
+          "key": "D",
+          "text": "Freely transferable"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 6(dd) prohibits transfer of a right to future maintenance, however arising or secured.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 6(dd)",
+      "difficulty": "Moderate",
+      "tags": [
+        "maintenance"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-011",
+      "question": "A mere right to sue is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Always transferable"
+        },
+        {
+          "key": "B",
+          "text": "Transferable with possession"
+        },
+        {
+          "key": "C",
+          "text": "A leasehold interest"
+        },
+        {
+          "key": "D",
+          "text": "Not transferable"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 6(e) excludes a mere right to sue from transferable property.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 6(e)",
+      "difficulty": "Easy",
+      "tags": [
+        "right to sue"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-012",
+      "question": "A public office cannot be transferred under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 6(f)"
+        },
+        {
+          "key": "B",
+          "text": "Section 5"
+        },
+        {
+          "key": "C",
+          "text": "Section 7"
+        },
+        {
+          "key": "D",
+          "text": "Section 8"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 6(f) excludes public offices and the salary of a public officer, whether before or after it becomes payable.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 6(f)",
+      "difficulty": "Moderate",
+      "tags": [
+        "public office"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-013",
+      "question": "A transfer of property may be made by a person competent to contract and:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Any creditor of the owner"
+        },
+        {
+          "key": "B",
+          "text": "Entitled to transferable property or authorised to dispose of it"
+        },
+        {
+          "key": "C",
+          "text": "Any person in physical possession"
+        },
+        {
+          "key": "D",
+          "text": "Any witness to the transaction"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 7 requires capacity and entitlement or authority to dispose of the transferable property.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 7",
+      "difficulty": "Easy",
+      "tags": [
+        "competence"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-014",
+      "question": "Unless a different intention is expressed or necessarily implied, a transfer passes:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only the right to collect rent"
+        },
+        {
+          "key": "B",
+          "text": "No interest until registration in every case"
+        },
+        {
+          "key": "C",
+          "text": "All the interest the transferor is then capable of passing"
+        },
+        {
+          "key": "D",
+          "text": "Only possession"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 8 states the operation of transfer, subject to contrary intention and the nature of the property.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 8",
+      "difficulty": "Moderate",
+      "tags": [
+        "operation of transfer"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-015",
+      "question": "An oral transfer is permissible under the TPA:",
+      "options": [
+        {
+          "key": "A",
+          "text": "For every sale of immovable property"
+        },
+        {
+          "key": "B",
+          "text": "For every mortgage"
+        },
+        {
+          "key": "C",
+          "text": "For every gift of immovable property"
+        },
+        {
+          "key": "D",
+          "text": "Where writing is not expressly required by law"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 9 permits oral transfer except where a law expressly requires writing.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 9",
+      "difficulty": "Moderate",
+      "tags": [
+        "oral transfer"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-016",
+      "question": "A condition absolutely restraining the transferee from parting with an interest is generally:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Void, subject to statutory exceptions"
+        },
+        {
+          "key": "B",
+          "text": "Always valid"
+        },
+        {
+          "key": "C",
+          "text": "A criminal offence"
+        },
+        {
+          "key": "D",
+          "text": "Valid if the transfer is registered"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 10 invalidates an absolute restraint on alienation, subject to stated exceptions.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 10",
+      "difficulty": "Moderate",
+      "tags": [
+        "restraint on alienation"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-017",
+      "question": "A condition restraining a transferee from transferring property to a particular person is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Valid only if oral"
+        },
+        {
+          "key": "B",
+          "text": "Generally void if it amounts to an absolute restraint"
+        },
+        {
+          "key": "C",
+          "text": "Always valid"
+        },
+        {
+          "key": "D",
+          "text": "Automatically a mortgage"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The substance and effect of the restraint are examined under Section 10.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 10",
+      "difficulty": "Difficult",
+      "tags": [
+        "restraint on alienation"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-018",
+      "question": "A condition making an interest cease on insolvency or attempted alienation is generally governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 11"
+        },
+        {
+          "key": "B",
+          "text": "Section 13"
+        },
+        {
+          "key": "C",
+          "text": "Section 12"
+        },
+        {
+          "key": "D",
+          "text": "Section 10"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 12 invalidates certain conditions making an interest cease on insolvency or attempted alienation, subject to exceptions.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 12",
+      "difficulty": "Difficult",
+      "tags": [
+        "determinable interest"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-019",
+      "question": "A transfer for the benefit of an unborn person must be preceded by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "A criminal complaint"
+        },
+        {
+          "key": "B",
+          "text": "A mortgage by the unborn person"
+        },
+        {
+          "key": "C",
+          "text": "A decree against the unborn person"
+        },
+        {
+          "key": "D",
+          "text": "A prior interest created by the same transfer"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 13 requires a prior interest in favour of a living person and compliance with the statutory rule for the unborn beneficiary.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 13",
+      "difficulty": "Moderate",
+      "tags": [
+        "unborn person"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-020",
+      "question": "An interest created for an unborn person must extend to:",
+      "options": [
+        {
+          "key": "A",
+          "text": "The whole of the remaining interest of the transferor"
+        },
+        {
+          "key": "B",
+          "text": "A life interest only in every case"
+        },
+        {
+          "key": "C",
+          "text": "A revocable licence only"
+        },
+        {
+          "key": "D",
+          "text": "Any fraction selected without restriction"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 13 invalidates a transfer to an unborn person where the interest does not comprise the whole remaining interest of the transferor.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 13",
+      "difficulty": "Difficult",
+      "tags": [
+        "unborn person"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-021",
+      "question": "The rule against perpetuity is contained in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 16"
+        },
+        {
+          "key": "B",
+          "text": "Section 14"
+        },
+        {
+          "key": "C",
+          "text": "Section 13"
+        },
+        {
+          "key": "D",
+          "text": "Section 15"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 14 restricts creation of interests that take effect beyond the permitted lives in being and minority period.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 14",
+      "difficulty": "Easy",
+      "tags": [
+        "perpetuity"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-022",
+      "question": "The rule against perpetuity does not apply in the same manner to:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Every commercial lease"
+        },
+        {
+          "key": "B",
+          "text": "Every private gift"
+        },
+        {
+          "key": "C",
+          "text": "Transfers for the benefit of the public"
+        },
+        {
+          "key": "D",
+          "text": "Every private family settlement"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 18 provides an exception for transfers for the benefit of the public in advancement of religion, knowledge, commerce, health, safety or another object beneficial to mankind.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 18",
+      "difficulty": "Difficult",
+      "tags": [
+        "public benefit"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-023",
+      "question": "A transfer to a class, some of whom fail the requirements of Sections 13 and 14, is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 14"
+        },
+        {
+          "key": "B",
+          "text": "Section 16"
+        },
+        {
+          "key": "C",
+          "text": "Section 17"
+        },
+        {
+          "key": "D",
+          "text": "Section 15"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 15 addresses transfers to a class where interests of some members fail the statutory requirements.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 15",
+      "difficulty": "Difficult",
+      "tags": [
+        "class transfer"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-024",
+      "question": "A transfer made to take effect on failure of a prior interest is generally void to the extent stated in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 16"
+        },
+        {
+          "key": "B",
+          "text": "Section 15"
+        },
+        {
+          "key": "C",
+          "text": "Section 17"
+        },
+        {
+          "key": "D",
+          "text": "Section 18"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 16 deals with ulterior dispositions that fail because the preceding disposition is invalid under Sections 13 or 14.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 16",
+      "difficulty": "Difficult",
+      "tags": [
+        "ulterior disposition"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-025",
+      "question": "A direction that property income be accumulated beyond the permitted period is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 19"
+        },
+        {
+          "key": "B",
+          "text": "Section 17"
+        },
+        {
+          "key": "C",
+          "text": "Section 16"
+        },
+        {
+          "key": "D",
+          "text": "Section 18"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 17 restricts directions for accumulation, subject to specified exceptions.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 17",
+      "difficulty": "Difficult",
+      "tags": [
+        "accumulation"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-026",
+      "question": "A vested interest is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 20"
+        },
+        {
+          "key": "B",
+          "text": "Section 21"
+        },
+        {
+          "key": "C",
+          "text": "Section 19"
+        },
+        {
+          "key": "D",
+          "text": "Section 18"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 19 explains when an interest is vested and distinguishes vesting from the right to immediate possession.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 19",
+      "difficulty": "Moderate",
+      "tags": [
+        "vested interest"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-027",
+      "question": "An unborn person acquires a vested interest on birth under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 19"
+        },
+        {
+          "key": "B",
+          "text": "Section 21"
+        },
+        {
+          "key": "C",
+          "text": "Section 22"
+        },
+        {
+          "key": "D",
+          "text": "Section 20"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Unless a contrary intention appears, an unborn person acquires a vested interest upon birth, although enjoyment may be postponed.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 20",
+      "difficulty": "Difficult",
+      "tags": [
+        "unborn person"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-028",
+      "question": "A contingent interest is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 21"
+        },
+        {
+          "key": "B",
+          "text": "Section 19"
+        },
+        {
+          "key": "C",
+          "text": "Section 20"
+        },
+        {
+          "key": "D",
+          "text": "Section 22"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 21 describes an interest dependent on an uncertain event or specified contingency.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 21",
+      "difficulty": "Moderate",
+      "tags": [
+        "contingent interest"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-029",
+      "question": "A transfer to a person who is to attain a particular age creates an interest governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 24"
+        },
+        {
+          "key": "B",
+          "text": "Section 22"
+        },
+        {
+          "key": "C",
+          "text": "Section 21"
+        },
+        {
+          "key": "D",
+          "text": "Section 23"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 22 deals with transfers to members of a class who attain a specified age.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 22",
+      "difficulty": "Difficult",
+      "tags": [
+        "class interest"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-030",
+      "question": "A transfer dependent on the happening of a specified uncertain event is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 24"
+        },
+        {
+          "key": "B",
+          "text": "Section 25"
+        },
+        {
+          "key": "C",
+          "text": "Section 23"
+        },
+        {
+          "key": "D",
+          "text": "Section 22"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 23 addresses transfers contingent on an uncertain specified event happening.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 23",
+      "difficulty": "Moderate",
+      "tags": [
+        "contingency"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-031",
+      "question": "A transfer dependent on an event not happening is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 23"
+        },
+        {
+          "key": "B",
+          "text": "Section 25"
+        },
+        {
+          "key": "C",
+          "text": "Section 26"
+        },
+        {
+          "key": "D",
+          "text": "Section 24"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 24 deals with transfers to take effect when a specified uncertain event does not happen.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 24",
+      "difficulty": "Moderate",
+      "tags": [
+        "contingency"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-032",
+      "question": "A condition precedent is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 26"
+        },
+        {
+          "key": "B",
+          "text": "Section 25"
+        },
+        {
+          "key": "C",
+          "text": "Section 27"
+        },
+        {
+          "key": "D",
+          "text": "Section 28"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 26 provides that a condition precedent may be treated as fulfilled where substantial compliance occurs in the manner described.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 26",
+      "difficulty": "Difficult",
+      "tags": [
+        "condition precedent"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-033",
+      "question": "A condition subsequent is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 30"
+        },
+        {
+          "key": "B",
+          "text": "Section 29"
+        },
+        {
+          "key": "C",
+          "text": "Section 27"
+        },
+        {
+          "key": "D",
+          "text": "Section 28"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 29 addresses the effect of non-fulfilment of a condition subsequent.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 29",
+      "difficulty": "Moderate",
+      "tags": [
+        "condition subsequent"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-034",
+      "question": "A transfer made subject to a condition that is impossible or forbidden by law is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 26"
+        },
+        {
+          "key": "B",
+          "text": "Section 27"
+        },
+        {
+          "key": "C",
+          "text": "Section 25"
+        },
+        {
+          "key": "D",
+          "text": "Section 24"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 25 makes an interest conditional on an impossible, forbidden or legally defeating condition invalid.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 25",
+      "difficulty": "Moderate",
+      "tags": [
+        "invalid condition"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-035",
+      "question": "A transfer for the benefit of a person not yet in existence at the date of transfer is subject to:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 6 only"
+        },
+        {
+          "key": "B",
+          "text": "Section 52 only"
+        },
+        {
+          "key": "C",
+          "text": "Section 123 only"
+        },
+        {
+          "key": "D",
+          "text": "Sections 13 and 14"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The creation of an interest for an unborn person must satisfy both the prior-interest and perpetuity rules.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Sections 13-14",
+      "difficulty": "Difficult",
+      "tags": [
+        "unborn person"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-036",
+      "question": "A transfer by ostensible owner is protected when the transferee:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Takes reasonable care to ascertain the transferor's power and acts in good faith"
+        },
+        {
+          "key": "B",
+          "text": "Pays no consideration and knows the true owner objects"
+        },
+        {
+          "key": "C",
+          "text": "Acts in bad faith"
+        },
+        {
+          "key": "D",
+          "text": "Obtains only a verbal assurance from a stranger"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 41 protects a transferee for consideration who takes reasonable care and acts in good faith with the consent, express or implied, of the real interested persons.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 41",
+      "difficulty": "Difficult",
+      "tags": [
+        "ostensible owner"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-037",
+      "question": "The doctrine of feeding the grant by estoppel is contained in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 44"
+        },
+        {
+          "key": "B",
+          "text": "Section 43"
+        },
+        {
+          "key": "C",
+          "text": "Section 41"
+        },
+        {
+          "key": "D",
+          "text": "Section 42"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 43 may benefit a transferee where a transferor fraudulently or erroneously represents authority and later acquires the interest, subject to statutory conditions.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 43",
+      "difficulty": "Difficult",
+      "tags": [
+        "feeding the grant"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-038",
+      "question": "A transfer by a co-owner is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 45"
+        },
+        {
+          "key": "B",
+          "text": "Section 46"
+        },
+        {
+          "key": "C",
+          "text": "Section 44"
+        },
+        {
+          "key": "D",
+          "text": "Section 43"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 44 deals with transfer by one of two or more co-owners.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 44",
+      "difficulty": "Moderate",
+      "tags": [
+        "co-owner"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-039",
+      "question": "A transferee of a co-owner's share in a dwelling house belonging to an undivided family:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Automatically becomes a family member"
+        },
+        {
+          "key": "B",
+          "text": "Can demand partition and immediate joint possession in every case"
+        },
+        {
+          "key": "C",
+          "text": "Acquires ownership of the entire house"
+        },
+        {
+          "key": "D",
+          "text": "Does not thereby acquire a right to joint possession or common enjoyment of the house"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The proviso to Section 44 restricts a stranger transferee's right to joint possession or common enjoyment of an undivided family dwelling house.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 44, Proviso",
+      "difficulty": "Difficult",
+      "tags": [
+        "dwelling house"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-040",
+      "question": "A transfer of property by a person authorised to transfer only on a particular occasion is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 46"
+        },
+        {
+          "key": "B",
+          "text": "Section 44"
+        },
+        {
+          "key": "C",
+          "text": "Section 45"
+        },
+        {
+          "key": "D",
+          "text": "Section 47"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 46 deals with transfers by persons jointly or severally entitled to property in specified circumstances.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 46",
+      "difficulty": "Difficult",
+      "tags": [
+        "joint transfer"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-041",
+      "question": "A transfer by co-owners of shares in common property is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 49"
+        },
+        {
+          "key": "B",
+          "text": "Section 47"
+        },
+        {
+          "key": "C",
+          "text": "Section 46"
+        },
+        {
+          "key": "D",
+          "text": "Section 48"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 47 addresses transfer by co-owners of shares in common property.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 47",
+      "difficulty": "Moderate",
+      "tags": [
+        "co-owner"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-042",
+      "question": "Where a person transfers property more than once and cannot confer full rights on all transferees, priority is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 49"
+        },
+        {
+          "key": "B",
+          "text": "Section 50"
+        },
+        {
+          "key": "C",
+          "text": "Section 48"
+        },
+        {
+          "key": "D",
+          "text": "Section 47"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 48 embodies the rule that a later-created right is subject to an earlier-created right unless a special contract or reservation applies.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 48",
+      "difficulty": "Easy",
+      "tags": [
+        "priority"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-043",
+      "question": "A transfer for consideration by a person having a right to revoke a prior transfer is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 41"
+        },
+        {
+          "key": "B",
+          "text": "Section 43"
+        },
+        {
+          "key": "C",
+          "text": "Section 44"
+        },
+        {
+          "key": "D",
+          "text": "Section 42"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 42 deals with a transfer by a person with power to revoke an earlier transfer.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 42",
+      "difficulty": "Difficult",
+      "tags": [
+        "revocation"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-044",
+      "question": "The doctrine of lis pendens is contained in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 52"
+        },
+        {
+          "key": "B",
+          "text": "Section 51"
+        },
+        {
+          "key": "C",
+          "text": "Section 53"
+        },
+        {
+          "key": "D",
+          "text": "Section 54"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 52 makes a transfer during specified litigation subject to the rights determined by the court, provided statutory conditions are met.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 52",
+      "difficulty": "Easy",
+      "tags": [
+        "lis pendens"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-045",
+      "question": "For Section 52 to apply, the suit or proceeding must be:",
+      "options": [
+        {
+          "key": "A",
+          "text": "A private family discussion"
+        },
+        {
+          "key": "B",
+          "text": "A non-collusive proceeding in which a right to immovable property is directly and specifically in question"
+        },
+        {
+          "key": "C",
+          "text": "Any criminal case"
+        },
+        {
+          "key": "D",
+          "text": "A suit only for money with no property issue"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The statutory conditions include pendency of a non-collusive suit or proceeding and a directly and specifically disputed right to immovable property.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 52",
+      "difficulty": "Difficult",
+      "tags": [
+        "lis pendens"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-046",
+      "question": "The doctrine of part performance is contained in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 53"
+        },
+        {
+          "key": "B",
+          "text": "Section 54"
+        },
+        {
+          "key": "C",
+          "text": "Section 53A"
+        },
+        {
+          "key": "D",
+          "text": "Section 52"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 53A protects a transferee in possession who has performed or is willing to perform the contract, subject to statutory requirements.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 53A",
+      "difficulty": "Easy",
+      "tags": [
+        "part performance"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-047",
+      "question": "Section 53A generally operates as:",
+      "options": [
+        {
+          "key": "A",
+          "text": "A method of automatic ownership transfer"
+        },
+        {
+          "key": "B",
+          "text": "A criminal remedy"
+        },
+        {
+          "key": "C",
+          "text": "A substitute for every registration requirement"
+        },
+        {
+          "key": "D",
+          "text": "A shield or defence, not an independent source of title"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Part performance protects possession defensively; it does not itself convey title.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 53A",
+      "difficulty": "Difficult",
+      "tags": [
+        "part performance"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-048",
+      "question": "A fraudulent transfer intended to defeat or delay creditors is addressed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 53"
+        },
+        {
+          "key": "B",
+          "text": "Section 52"
+        },
+        {
+          "key": "C",
+          "text": "Section 53A"
+        },
+        {
+          "key": "D",
+          "text": "Section 54"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 53 deals with fraudulent transfers, subject to the rights of transferees in good faith and for consideration.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 53",
+      "difficulty": "Moderate",
+      "tags": [
+        "fraudulent transfer"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-049",
+      "question": "A sale of immovable property is a transfer of ownership in exchange for:",
+      "options": [
+        {
+          "key": "A",
+          "text": "A right to sue"
+        },
+        {
+          "key": "B",
+          "text": "A price paid, promised, or part-paid and part-promised"
+        },
+        {
+          "key": "C",
+          "text": "Possession alone"
+        },
+        {
+          "key": "D",
+          "text": "A promise of future maintenance"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 54 defines sale as transfer of ownership for a price.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 54",
+      "difficulty": "Easy",
+      "tags": [
+        "sale"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-050",
+      "question": "A sale of tangible immovable property of value one hundred rupees and upwards can be made only by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Delivery of possession alone"
+        },
+        {
+          "key": "B",
+          "text": "Unregistered memorandum in every case"
+        },
+        {
+          "key": "C",
+          "text": "Registered instrument"
+        },
+        {
+          "key": "D",
+          "text": "Oral agreement alone"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 54 prescribes a registered instrument for tangible immovable property of the specified value and for reversion or other intangible things.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 54",
+      "difficulty": "Moderate",
+      "tags": [
+        "sale formalities"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-051",
+      "question": "A contract for sale of immovable property by itself:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Transfers ownership immediately"
+        },
+        {
+          "key": "B",
+          "text": "Creates a mortgage automatically"
+        },
+        {
+          "key": "C",
+          "text": "Creates an easement"
+        },
+        {
+          "key": "D",
+          "text": "Does not create any interest in or charge on the property"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 54 expressly states that a contract for sale does not of itself create an interest in or charge on the property.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 54",
+      "difficulty": "Easy",
+      "tags": [
+        "contract for sale"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-052",
+      "question": "The seller's duty to disclose material defects in property or title is under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 55(1)(a)"
+        },
+        {
+          "key": "B",
+          "text": "Section 54"
+        },
+        {
+          "key": "C",
+          "text": "Section 55(2)"
+        },
+        {
+          "key": "D",
+          "text": "Section 56"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 55(1)(a) requires disclosure of material defects in property or title known to the seller and not discoverable with ordinary care by the buyer.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 55(1)(a)",
+      "difficulty": "Moderate",
+      "tags": [
+        "seller duties"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-053",
+      "question": "The seller's duty to answer relevant questions about title is under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 56"
+        },
+        {
+          "key": "B",
+          "text": "Section 55(1)(b)"
+        },
+        {
+          "key": "C",
+          "text": "Section 55(1)(a)"
+        },
+        {
+          "key": "D",
+          "text": "Section 55(1)(c)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The seller must answer relevant questions put by the buyer about the property or title.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 55(1)(b)",
+      "difficulty": "Easy",
+      "tags": [
+        "seller duties"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-054",
+      "question": "The seller's duty to execute a proper conveyance on payment or tender is under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 55(1)(e)"
+        },
+        {
+          "key": "B",
+          "text": "Section 57"
+        },
+        {
+          "key": "C",
+          "text": "Section 55(1)(d)"
+        },
+        {
+          "key": "D",
+          "text": "Section 55(1)(c)"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The seller must execute a proper conveyance when the buyer tenders the amount due at the proper time and place.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 55(1)(d)",
+      "difficulty": "Moderate",
+      "tags": [
+        "seller duties"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-055",
+      "question": "The buyer's duty to disclose facts materially increasing the value of the seller's interest is under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 55(1)(a)"
+        },
+        {
+          "key": "B",
+          "text": "Section 55(5)(b)"
+        },
+        {
+          "key": "C",
+          "text": "Section 56"
+        },
+        {
+          "key": "D",
+          "text": "Section 55(5)(a)"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 55(5)(a) requires disclosure of such facts where the buyer knows them and the seller does not.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 55(5)(a)",
+      "difficulty": "Difficult",
+      "tags": [
+        "buyer duties"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-056",
+      "question": "The seller is entitled to rents and profits until:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ownership passes to the buyer"
+        },
+        {
+          "key": "B",
+          "text": "The buyer first visits the property"
+        },
+        {
+          "key": "C",
+          "text": "The sale agreement is discussed"
+        },
+        {
+          "key": "D",
+          "text": "The buyer obtains a loan sanction"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 55(1)(f) provides the seller's entitlement to rents and profits until ownership passes.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 55(1)(f)",
+      "difficulty": "Moderate",
+      "tags": [
+        "sale incidents"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-057",
+      "question": "The buyer is entitled to the benefit of improvements and increase in value after:",
+      "options": [
+        {
+          "key": "A",
+          "text": "The buyer's inspection"
+        },
+        {
+          "key": "B",
+          "text": "Ownership passes to the buyer"
+        },
+        {
+          "key": "C",
+          "text": "The first negotiation"
+        },
+        {
+          "key": "D",
+          "text": "The seller's oral promise"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 55(6)(a) gives the buyer the benefit of improvements and increase in value after ownership passes, subject to the section.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 55(6)(a)",
+      "difficulty": "Moderate",
+      "tags": [
+        "buyer rights"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-058",
+      "question": "A mortgage is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 58(b)"
+        },
+        {
+          "key": "B",
+          "text": "Section 60"
+        },
+        {
+          "key": "C",
+          "text": "Section 58(a)"
+        },
+        {
+          "key": "D",
+          "text": "Section 54"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A mortgage is transfer of an interest in specific immovable property to secure payment of money or performance of an engagement giving rise to a pecuniary liability.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 58(a)",
+      "difficulty": "Easy",
+      "tags": [
+        "mortgage"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-059",
+      "question": "The person who transfers or creates the mortgage interest is the:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mortgagee"
+        },
+        {
+          "key": "B",
+          "text": "Lessee"
+        },
+        {
+          "key": "C",
+          "text": "Lessor"
+        },
+        {
+          "key": "D",
+          "text": "Mortgagor"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 58 identifies the mortgagor as the transferor and mortgagee as the transferee.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 58(a)",
+      "difficulty": "Easy",
+      "tags": [
+        "mortgage parties"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-060",
+      "question": "The person in whose favour the mortgage is created is the:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mortgagee"
+        },
+        {
+          "key": "B",
+          "text": "Mortgagor"
+        },
+        {
+          "key": "C",
+          "text": "Vendor"
+        },
+        {
+          "key": "D",
+          "text": "Donee"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The mortgagee receives the mortgage interest as security.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 58(a)",
+      "difficulty": "Easy",
+      "tags": [
+        "mortgage parties"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-061",
+      "question": "A simple mortgage is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 58(d)"
+        },
+        {
+          "key": "B",
+          "text": "Section 58(b)"
+        },
+        {
+          "key": "C",
+          "text": "Section 58(a)"
+        },
+        {
+          "key": "D",
+          "text": "Section 58(c)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "In a simple mortgage, possession is not delivered and the mortgagor binds personally to pay, with a right to cause sale through court in default.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 58(b)",
+      "difficulty": "Moderate",
+      "tags": [
+        "simple mortgage"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-062",
+      "question": "A mortgage by conditional sale is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 58(d)"
+        },
+        {
+          "key": "B",
+          "text": "Section 58(e)"
+        },
+        {
+          "key": "C",
+          "text": "Section 58(c)"
+        },
+        {
+          "key": "D",
+          "text": "Section 58(b)"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "It is structured as an ostensible sale subject to a condition that may make the sale absolute or void or require retransfer on payment.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 58(c)",
+      "difficulty": "Moderate",
+      "tags": [
+        "conditional sale"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-063",
+      "question": "A usufructuary mortgage is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 58(c)"
+        },
+        {
+          "key": "B",
+          "text": "Section 58(e)"
+        },
+        {
+          "key": "C",
+          "text": "Section 58(f)"
+        },
+        {
+          "key": "D",
+          "text": "Section 58(d)"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The mortgagor delivers or binds to deliver possession and authorises the mortgagee to retain possession and receive rents or profits towards the mortgage money.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 58(d)",
+      "difficulty": "Moderate",
+      "tags": [
+        "usufructuary mortgage"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-064",
+      "question": "An English mortgage is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 58(e)"
+        },
+        {
+          "key": "B",
+          "text": "Section 58(d)"
+        },
+        {
+          "key": "C",
+          "text": "Section 58(f)"
+        },
+        {
+          "key": "D",
+          "text": "Section 58(g)"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "An English mortgage involves an absolute transfer subject to a covenant for retransfer on payment and a personal covenant to repay.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 58(e)",
+      "difficulty": "Difficult",
+      "tags": [
+        "English mortgage"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-065",
+      "question": "A mortgage by deposit of title deeds is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 59"
+        },
+        {
+          "key": "B",
+          "text": "Section 58(f)"
+        },
+        {
+          "key": "C",
+          "text": "Section 58(e)"
+        },
+        {
+          "key": "D",
+          "text": "Section 58(g)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "It is created by delivery of title deeds to a creditor or agent with intent to create security in a notified town or other place covered by law.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 58(f)",
+      "difficulty": "Moderate",
+      "tags": [
+        "equitable mortgage"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-066",
+      "question": "An anomalous mortgage is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 58(f)"
+        },
+        {
+          "key": "B",
+          "text": "Section 59"
+        },
+        {
+          "key": "C",
+          "text": "Section 58(g)"
+        },
+        {
+          "key": "D",
+          "text": "Section 58(e)"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "An anomalous mortgage is a mortgage other than the types specifically defined in Section 58.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 58(g)",
+      "difficulty": "Easy",
+      "tags": [
+        "anomalous mortgage"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-067",
+      "question": "A mortgage other than a mortgage by deposit of title deeds, where the principal money is one hundred rupees or more, generally requires:",
+      "options": [
+        {
+          "key": "A",
+          "text": "An oral statement only"
+        },
+        {
+          "key": "B",
+          "text": "A sale certificate only"
+        },
+        {
+          "key": "C",
+          "text": "A notice to the village officer only"
+        },
+        {
+          "key": "D",
+          "text": "A registered instrument signed by the mortgagor and attested by at least two witnesses"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 59 sets out the form and attestation requirements, subject to its terms.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 59",
+      "difficulty": "Moderate",
+      "tags": [
+        "mortgage formalities"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-068",
+      "question": "The mortgagor's right to redeem is preserved by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 60"
+        },
+        {
+          "key": "B",
+          "text": "Section 58"
+        },
+        {
+          "key": "C",
+          "text": "Section 59"
+        },
+        {
+          "key": "D",
+          "text": "Section 61"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 60 gives the mortgagor the right, on payment or tender at the proper time and place, to require return of documents and retransfer or acknowledgement of extinction of the mortgage.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 60",
+      "difficulty": "Easy",
+      "tags": [
+        "redemption"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-069",
+      "question": "A clog on the equity of redemption is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "A registration fee"
+        },
+        {
+          "key": "B",
+          "text": "A term that unlawfully prevents or fetters the mortgagor's right to redeem"
+        },
+        {
+          "key": "C",
+          "text": "A valid ordinary repayment date"
+        },
+        {
+          "key": "D",
+          "text": "A mortgagee's right to inspect title"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A term that makes redemption illusory or unduly restricts it may be invalid as a clog on redemption.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 60; equitable doctrine",
+      "difficulty": "Difficult",
+      "tags": [
+        "clog on redemption"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-070",
+      "question": "The right of a usufructuary mortgagor to recover possession is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 61"
+        },
+        {
+          "key": "B",
+          "text": "Section 63"
+        },
+        {
+          "key": "C",
+          "text": "Section 62"
+        },
+        {
+          "key": "D",
+          "text": "Section 60"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 62 provides the right to recover possession in the cases specified for usufructuary mortgages.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 62",
+      "difficulty": "Moderate",
+      "tags": [
+        "usufructuary mortgage"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-071",
+      "question": "A mortgagee's right to foreclosure or sale is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 66"
+        },
+        {
+          "key": "B",
+          "text": "Section 68"
+        },
+        {
+          "key": "C",
+          "text": "Section 69"
+        },
+        {
+          "key": "D",
+          "text": "Section 67"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 67 sets out the mortgagee's right to obtain a decree for foreclosure or sale, subject to mortgage type and statutory exceptions.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 67",
+      "difficulty": "Difficult",
+      "tags": [
+        "mortgagee remedies"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-072",
+      "question": "A mortgagee's power of sale without court intervention is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 69"
+        },
+        {
+          "key": "B",
+          "text": "Section 67"
+        },
+        {
+          "key": "C",
+          "text": "Section 68"
+        },
+        {
+          "key": "D",
+          "text": "Section 70"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 69 permits sale without court intervention only in specified cases and subject to statutory conditions.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 69",
+      "difficulty": "Difficult",
+      "tags": [
+        "power of sale"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-073",
+      "question": "A mortgagee's right to sue for mortgage money is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 70"
+        },
+        {
+          "key": "B",
+          "text": "Section 68"
+        },
+        {
+          "key": "C",
+          "text": "Section 67"
+        },
+        {
+          "key": "D",
+          "text": "Section 69"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 68 lists circumstances in which the mortgagee may sue for the mortgage money.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 68",
+      "difficulty": "Moderate",
+      "tags": [
+        "mortgage money"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-074",
+      "question": "A mortgagee's right to accession to mortgaged property is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 71"
+        },
+        {
+          "key": "B",
+          "text": "Section 72"
+        },
+        {
+          "key": "C",
+          "text": "Section 70"
+        },
+        {
+          "key": "D",
+          "text": "Section 69"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 70 provides that an accession to mortgaged property is, in the absence of a contract to the contrary, deemed to be comprised in the security.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 70",
+      "difficulty": "Moderate",
+      "tags": [
+        "accession"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-075",
+      "question": "The doctrine of marshalling securities is contained in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 80"
+        },
+        {
+          "key": "B",
+          "text": "Section 82"
+        },
+        {
+          "key": "C",
+          "text": "Section 83"
+        },
+        {
+          "key": "D",
+          "text": "Section 81"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 81 allows a subsequent mortgagee, in the circumstances stated, to require the prior mortgagee to resort to other properties first, without prejudicing the prior mortgagee.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 81",
+      "difficulty": "Difficult",
+      "tags": [
+        "marshalling"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-076",
+      "question": "Contribution to mortgage debt is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 82"
+        },
+        {
+          "key": "B",
+          "text": "Section 81"
+        },
+        {
+          "key": "C",
+          "text": "Section 83"
+        },
+        {
+          "key": "D",
+          "text": "Section 84"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 82 addresses contribution between properties or interests subject to a common mortgage.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 82",
+      "difficulty": "Difficult",
+      "tags": [
+        "contribution"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-077",
+      "question": "A charge on immovable property is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 102"
+        },
+        {
+          "key": "B",
+          "text": "Section 100"
+        },
+        {
+          "key": "C",
+          "text": "Section 99"
+        },
+        {
+          "key": "D",
+          "text": "Section 101"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A charge arises where immovable property is made security for payment of money without the transaction amounting to a mortgage.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 100",
+      "difficulty": "Easy",
+      "tags": [
+        "charge"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-078",
+      "question": "A charge may be enforced against a transferee for consideration without notice:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only if the transferee is a minor"
+        },
+        {
+          "key": "B",
+          "text": "Only through criminal proceedings"
+        },
+        {
+          "key": "C",
+          "text": "Generally not"
+        },
+        {
+          "key": "D",
+          "text": "Always, without exception"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 100 protects a transferee for consideration without notice, subject to the statutory text and exceptions.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 100",
+      "difficulty": "Moderate",
+      "tags": [
+        "charge"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-079",
+      "question": "A lease of immovable property is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 104"
+        },
+        {
+          "key": "B",
+          "text": "Section 106"
+        },
+        {
+          "key": "C",
+          "text": "Section 107"
+        },
+        {
+          "key": "D",
+          "text": "Section 105"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A lease transfers a right to enjoy immovable property for a certain time or in perpetuity for consideration.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 105",
+      "difficulty": "Easy",
+      "tags": [
+        "lease"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-080",
+      "question": "The transferor of a lease is called the:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lessor"
+        },
+        {
+          "key": "B",
+          "text": "Lessee"
+        },
+        {
+          "key": "C",
+          "text": "Mortgagor"
+        },
+        {
+          "key": "D",
+          "text": "Licensor"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 105 calls the transferor the lessor and the transferee the lessee.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 105",
+      "difficulty": "Easy",
+      "tags": [
+        "lease parties"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-081",
+      "question": "The transferee of a lease is called the:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vendor"
+        },
+        {
+          "key": "B",
+          "text": "Lessee"
+        },
+        {
+          "key": "C",
+          "text": "Lessor"
+        },
+        {
+          "key": "D",
+          "text": "Mortgagee"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The lessee obtains the right to enjoy the property under the lease.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 105",
+      "difficulty": "Easy",
+      "tags": [
+        "lease parties"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-082",
+      "question": "A lease from year to year or for a term exceeding one year generally requires:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Possession alone"
+        },
+        {
+          "key": "B",
+          "text": "A notarised letter only"
+        },
+        {
+          "key": "C",
+          "text": "A registered instrument"
+        },
+        {
+          "key": "D",
+          "text": "Oral agreement only"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 107 prescribes a registered instrument for leases from year to year, exceeding one year, or reserving yearly rent.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 107",
+      "difficulty": "Moderate",
+      "tags": [
+        "lease formalities"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-083",
+      "question": "In the absence of a contract, local law or usage, a lease for agricultural or manufacturing purposes is deemed to be:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Month to month, terminable by fifteen days' notice"
+        },
+        {
+          "key": "B",
+          "text": "For 99 years"
+        },
+        {
+          "key": "C",
+          "text": "At will without notice"
+        },
+        {
+          "key": "D",
+          "text": "From year to year, terminable by six months' notice"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 106 provides the default duration and notice period for agricultural or manufacturing leases.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 106",
+      "difficulty": "Moderate",
+      "tags": [
+        "lease duration"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-084",
+      "question": "In the absence of a contract, local law or usage, a lease for a purpose other than agriculture or manufacture is deemed to be:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Month to month, terminable by fifteen days' notice"
+        },
+        {
+          "key": "B",
+          "text": "Year to year, terminable by six months' notice"
+        },
+        {
+          "key": "C",
+          "text": "For five years"
+        },
+        {
+          "key": "D",
+          "text": "Perpetual"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 106 provides the default rule for leases for purposes other than agriculture or manufacture.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 106",
+      "difficulty": "Moderate",
+      "tags": [
+        "lease duration"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-085",
+      "question": "A lease may be determined by efflux of time under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 112"
+        },
+        {
+          "key": "B",
+          "text": "Section 111(a)"
+        },
+        {
+          "key": "C",
+          "text": "Section 110"
+        },
+        {
+          "key": "D",
+          "text": "Section 111(b)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 111 lists modes by which a lease is determined, including expiry of the term.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 111(a)",
+      "difficulty": "Easy",
+      "tags": [
+        "determination of lease"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-086",
+      "question": "Forfeiture of a lease for breach of an express condition is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 112"
+        },
+        {
+          "key": "B",
+          "text": "Section 113"
+        },
+        {
+          "key": "C",
+          "text": "Section 111(g)"
+        },
+        {
+          "key": "D",
+          "text": "Section 111(a)"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 111(g) provides for forfeiture in specified circumstances, including breach of an express condition for re-entry.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 111(g)",
+      "difficulty": "Difficult",
+      "tags": [
+        "forfeiture"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-087",
+      "question": "Waiver of forfeiture is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 111"
+        },
+        {
+          "key": "B",
+          "text": "Section 113"
+        },
+        {
+          "key": "C",
+          "text": "Section 114"
+        },
+        {
+          "key": "D",
+          "text": "Section 112"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 112 addresses waiver of forfeiture by acceptance of rent or other conduct indicating intention to treat the lease as subsisting.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 112",
+      "difficulty": "Moderate",
+      "tags": [
+        "waiver"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-088",
+      "question": "Waiver of notice to quit is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 113"
+        },
+        {
+          "key": "B",
+          "text": "Section 112"
+        },
+        {
+          "key": "C",
+          "text": "Section 114"
+        },
+        {
+          "key": "D",
+          "text": "Section 115"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 113 provides for waiver of notice to quit by express or implied consent.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 113",
+      "difficulty": "Moderate",
+      "tags": [
+        "notice to quit"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-089",
+      "question": "Relief against forfeiture for non-payment of rent is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 115"
+        },
+        {
+          "key": "B",
+          "text": "Section 114"
+        },
+        {
+          "key": "C",
+          "text": "Section 113"
+        },
+        {
+          "key": "D",
+          "text": "Section 114A"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 114 permits relief on payment or tender of rent and costs in the circumstances specified.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 114",
+      "difficulty": "Difficult",
+      "tags": [
+        "relief against forfeiture"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-090",
+      "question": "Relief against forfeiture in certain other cases is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 115"
+        },
+        {
+          "key": "B",
+          "text": "Section 116"
+        },
+        {
+          "key": "C",
+          "text": "Section 114A"
+        },
+        {
+          "key": "D",
+          "text": "Section 114"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 114A provides relief for certain breaches of express conditions, subject to its scope and requirements.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 114A",
+      "difficulty": "Difficult",
+      "tags": [
+        "relief against forfeiture"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-091",
+      "question": "Holding over after determination of a lease is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 115"
+        },
+        {
+          "key": "B",
+          "text": "Section 117"
+        },
+        {
+          "key": "C",
+          "text": "Section 118"
+        },
+        {
+          "key": "D",
+          "text": "Section 116"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 116 applies where the lessee remains in possession and the lessor accepts rent or otherwise assents.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 116",
+      "difficulty": "Moderate",
+      "tags": [
+        "holding over"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-092",
+      "question": "A lease may be surrendered expressly or impliedly under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 111(e) and (f)"
+        },
+        {
+          "key": "B",
+          "text": "Section 110 only"
+        },
+        {
+          "key": "C",
+          "text": "Section 112 only"
+        },
+        {
+          "key": "D",
+          "text": "Section 118 only"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 111 recognises express surrender and implied surrender by operation of law.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 111(e)-(f)",
+      "difficulty": "Moderate",
+      "tags": [
+        "surrender"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-093",
+      "question": "A gift is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 124"
+        },
+        {
+          "key": "B",
+          "text": "Section 122"
+        },
+        {
+          "key": "C",
+          "text": "Section 121"
+        },
+        {
+          "key": "D",
+          "text": "Section 123"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A gift is transfer of certain existing movable or immovable property made voluntarily and without consideration, accepted by or on behalf of the donee.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 122",
+      "difficulty": "Easy",
+      "tags": [
+        "gift"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-094",
+      "question": "Acceptance of a gift must be made:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only after registration of a will"
+        },
+        {
+          "key": "B",
+          "text": "Only by a court"
+        },
+        {
+          "key": "C",
+          "text": "During the donor's lifetime and while the donor is capable of giving"
+        },
+        {
+          "key": "D",
+          "text": "At any time after the donor's death"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 122 requires acceptance during the donor's lifetime and while the donor is capable of giving.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 122",
+      "difficulty": "Moderate",
+      "tags": [
+        "gift acceptance"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-095",
+      "question": "A gift of immovable property must be effected by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Oral declaration alone"
+        },
+        {
+          "key": "B",
+          "text": "Delivery of possession alone"
+        },
+        {
+          "key": "C",
+          "text": "A notarised receipt only"
+        },
+        {
+          "key": "D",
+          "text": "A registered instrument signed by or on behalf of the donor and attested by at least two witnesses"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 123 prescribes the formalities for a gift of immovable property.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 123",
+      "difficulty": "Easy",
+      "tags": [
+        "gift formalities"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-096",
+      "question": "A gift of movable property may be effected by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Registered instrument or delivery"
+        },
+        {
+          "key": "B",
+          "text": "Only a registered instrument"
+        },
+        {
+          "key": "C",
+          "text": "Only a court decree"
+        },
+        {
+          "key": "D",
+          "text": "Only a testamentary document"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 123 permits a gift of movable property by registered instrument or delivery.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 123",
+      "difficulty": "Moderate",
+      "tags": [
+        "movable gift"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-097",
+      "question": "A gift comprising existing and future property is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Automatically converted into a lease"
+        },
+        {
+          "key": "B",
+          "text": "Void as to the future property"
+        },
+        {
+          "key": "C",
+          "text": "Valid in full"
+        },
+        {
+          "key": "D",
+          "text": "Void only as to existing property"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 124 makes a gift of existing and future property void as to the latter.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 124",
+      "difficulty": "Moderate",
+      "tags": [
+        "future property"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-098",
+      "question": "A gift may be suspended or revoked on an agreed specified event not depending solely on the donor's will under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 125"
+        },
+        {
+          "key": "B",
+          "text": "Section 127"
+        },
+        {
+          "key": "C",
+          "text": "Section 126"
+        },
+        {
+          "key": "D",
+          "text": "Section 124"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 126 permits suspension or revocation on a specified event agreed by donor and donee, subject to statutory limits.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 126",
+      "difficulty": "Difficult",
+      "tags": [
+        "revocation of gift"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-099",
+      "question": "A gift revocable at the donor's mere will is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Always valid"
+        },
+        {
+          "key": "B",
+          "text": "A mortgage"
+        },
+        {
+          "key": "C",
+          "text": "A lease"
+        },
+        {
+          "key": "D",
+          "text": "Invalid to that extent"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 126 does not permit revocation at the mere will of the donor.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 126",
+      "difficulty": "Moderate",
+      "tags": [
+        "revocation of gift"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TPA-100",
+      "question": "A onerous gift to a person who is not competent to contract is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 127"
+        },
+        {
+          "key": "B",
+          "text": "Section 126"
+        },
+        {
+          "key": "C",
+          "text": "Section 128"
+        },
+        {
+          "key": "D",
+          "text": "Section 129"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 127 addresses onerous gifts and the rule for a donee not competent to contract.",
+      "option_analysis": "The correct option reflects the cited TPA provision. The remaining options do not state the applicable statutory rule.",
+      "legal_reference": "Section 127",
+      "difficulty": "Difficult",
+      "tags": [
+        "onerous gift"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    }
+  ]
+}

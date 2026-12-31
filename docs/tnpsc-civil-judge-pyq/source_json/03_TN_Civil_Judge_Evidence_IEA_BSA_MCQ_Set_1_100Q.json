@@ -1,0 +1,3241 @@
+{
+  "schema_version": "1.0.0",
+  "exam": {
+    "name": "Tamil Nadu Civil Judge Examination",
+    "stage": "Preliminary",
+    "target_year": 2027,
+    "subject": "Evidence Law",
+    "subject_code": "EVIDENCE_IEA_BSA"
+  },
+  "bundle": {
+    "bundle_id": "TN-CJ-EVIDENCE-001",
+    "title": "Evidence Law MCQ Bank - 100 Question Set 1",
+    "question_count": 100,
+    "question_type": "single_correct_mcq",
+    "language": "en",
+    "status": "practice_content",
+    "source_note": "Original practice questions. Not represented as verbatim previous-year questions.",
+    "version_note": "Historical references use the Indian Evidence Act, 1872. Current-law treatment must be checked against the Bharatiya Sakshya Adhiniyam, 2023, which commenced on 1 July 2024. Exact BSA section mappings require editorial verification."
+  },
+  "mock_test_defaults": {
+    "pool_size": 100,
+    "questions_per_test": 20,
+    "duration_minutes": 30,
+    "marks_per_question": 1,
+    "negative_marking": 0.1,
+    "shuffle_questions": true,
+    "shuffle_options": true,
+    "allow_review": true,
+    "show_explanation": "after_submission",
+    "dynamic_split_supported": true,
+    "suggested_test_sizes": [
+      10,
+      20,
+      25,
+      50,
+      100
+    ]
+  },
+  "questions": [
+    {
+      "id": "EVID-001",
+      "subject": "Evidence Law",
+      "topic": "Relevancy",
+      "subtopic": "Sections 5-16 IEA",
+      "question": "Under the Indian Evidence Act, evidence may generally be given of:",
+      "options": {
+        "A": "Facts in issue and facts declared relevant by the Act.",
+        "B": "Every fact known to a witness, whether relevant or not.",
+        "C": "Only facts admitted by both parties.",
+        "D": "Only facts recorded in writing."
+      },
+      "correct_answer": "A",
+      "explanation": "Sections 5 onwards regulate evidence of facts in issue and relevant facts. The Act does not permit proof of every known fact merely because a witness knows it.",
+      "option_analysis": "B overstates admissibility. C and D impose restrictions not found in the general rule.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Sections 5-16"
+      },
+      "difficulty": "easy",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "relevancy"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-002",
+      "subject": "Evidence Law",
+      "topic": "Res gestae",
+      "subtopic": "Section 6 IEA",
+      "question": "A fact forming part of the same transaction as a fact in issue may be relevant under:",
+      "options": {
+        "A": "Section 6 IEA.",
+        "B": "Section 32 IEA only.",
+        "C": "Section 45 IEA.",
+        "D": "Section 115 IEA."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 6 embodies the res gestae principle, making facts forming part of the same transaction relevant.",
+      "option_analysis": "The other provisions concern statements by unavailable persons, expert opinion and estoppel.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 6"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "res-gestae"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-003",
+      "subject": "Evidence Law",
+      "topic": "Motive and preparation",
+      "subtopic": "Section 8 IEA",
+      "question": "Under Section 8 IEA, which of the following may be relevant?",
+      "options": {
+        "A": "Motive, preparation and conduct, where the statutory conditions are met.",
+        "B": "A person's unrelated character in every civil case.",
+        "C": "Every rumour about the accused.",
+        "D": "A witness's political opinion."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 8 makes motive, preparation and relevant conduct admissible in the circumstances specified by the section.",
+      "option_analysis": "B, C and D are not general categories made relevant by Section 8.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 8"
+      },
+      "difficulty": "easy",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "motive-and-preparation"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-004",
+      "subject": "Evidence Law",
+      "topic": "Conspiracy",
+      "subtopic": "Section 10 IEA",
+      "question": "Under Section 10 IEA, things said, done or written by one conspirator may be relevant against others when:",
+      "options": {
+        "A": "There is reasonable ground to believe that a conspiracy existed and the acts or statements relate to the common intention, within the section's limits.",
+        "B": "Any two persons are acquainted.",
+        "C": "The alleged conspiracy has ended and the statement is unrelated.",
+        "D": "A witness merely suspects a conspiracy."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 10 applies where reasonable ground exists to believe in a conspiracy and the acts, statements or writings are in reference to the common intention, during the continuance of the conspiracy.",
+      "option_analysis": "B and D are insufficient. C ignores the statutory connection and timing.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 10"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "conspiracy"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-005",
+      "subject": "Evidence Law",
+      "topic": "Admissions",
+      "subtopic": "Section 17 IEA",
+      "question": "An admission under Section 17 IEA is generally:",
+      "options": {
+        "A": "A statement, oral or documentary or contained in electronic form, suggesting an inference as to a fact in issue or relevant fact, made by a person and in the circumstances specified by the Act.",
+        "B": "A final judicial finding in every case.",
+        "C": "Any statement made by a stranger, whether authorised or not.",
+        "D": "A statement admissible only if made on oath."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 17 defines admission broadly as a statement suggesting an inference as to a fact in issue or relevant fact, made by specified persons in specified circumstances.",
+      "option_analysis": "B, C and D misstate the statutory definition and conditions.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 17"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "admissions"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-006",
+      "subject": "Evidence Law",
+      "topic": "Admissions",
+      "subtopic": "Section 21 IEA",
+      "question": "Admissions are generally relevant and may be proved against the person who makes them, but:",
+      "options": {
+        "A": "They are conclusive proof in every case.",
+        "B": "They are not generally conclusive proof, though they may operate as estoppels in the circumstances recognised by law.",
+        "C": "They are never relevant against the maker.",
+        "D": "They are admissible only in criminal trials."
+      },
+      "correct_answer": "B",
+      "explanation": "Section 31 states admissions are not conclusive proof, but may operate as estoppels. Section 21 addresses proof of admissions against their makers and specified persons.",
+      "option_analysis": "A and C contradict the Act. D wrongly limits admissions to criminal proceedings.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Sections 21 and 31"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "admissions"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-007",
+      "subject": "Evidence Law",
+      "topic": "Confessions",
+      "subtopic": "Section 24 IEA",
+      "question": "A confession caused by inducement, threat or promise from a person in authority is irrelevant under Section 24 when:",
+      "options": {
+        "A": "It relates to the charge and is sufficient, in the court's opinion, to give the accused reasonable grounds to suppose that making it would gain an advantage or avoid an evil of a temporal nature in reference to the proceedings.",
+        "B": "It is made in open court in every case.",
+        "C": "It is written in the accused's handwriting.",
+        "D": "It is made after sunset."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 24 sets out the conditions under which a confession caused by inducement, threat or promise from a person in authority becomes irrelevant.",
+      "option_analysis": "B, C and D are not the statutory test.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 24"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "confessions"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-008",
+      "subject": "Evidence Law",
+      "topic": "Police confession",
+      "subtopic": "Section 25 IEA",
+      "question": "A confession made to a police officer is:",
+      "options": {
+        "A": "Generally not provable against a person accused of an offence under Section 25.",
+        "B": "Always admissible if signed.",
+        "C": "Admissible whenever the officer records it in a diary.",
+        "D": "Conclusive proof of guilt."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 25 excludes proof of a confession made to a police officer against a person accused of an offence, subject to the separate statutory framework including Section 27.",
+      "option_analysis": "B, C and D contradict the exclusionary rule.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 25"
+      },
+      "difficulty": "easy",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "police-confession"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-009",
+      "subject": "Evidence Law",
+      "topic": "Custodial confession",
+      "subtopic": "Section 26 IEA",
+      "question": "A confession made by a person while in police custody is generally inadmissible unless:",
+      "options": {
+        "A": "It is made in the immediate presence of a Magistrate, subject to the section.",
+        "B": "It is repeated by the investigating officer.",
+        "C": "It is written on official letterhead.",
+        "D": "It is witnessed by two police constables."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 26 excludes a confession made by a person in police custody unless made in the immediate presence of a Magistrate.",
+      "option_analysis": "B, C and D do not satisfy the statutory exception.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 26"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "custodial-confession"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-010",
+      "subject": "Evidence Law",
+      "topic": "Discovery",
+      "subtopic": "Section 27 IEA",
+      "question": "Under Section 27 IEA, which portion of information received from an accused in police custody may be proved?",
+      "options": {
+        "A": "So much of the information as relates distinctly to the fact thereby discovered.",
+        "B": "The entire confession without limitation.",
+        "C": "Only the accused's motive.",
+        "D": "Any statement made by any witness."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 27 permits proof of so much of the information, whether amounting to a confession or not, as relates distinctly to the fact discovered.",
+      "option_analysis": "B ignores the limited scope. C and D are not the statutory rule.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 27"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "discovery"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-011",
+      "subject": "Evidence Law",
+      "topic": "Confession of co-accused",
+      "subtopic": "Section 30 IEA",
+      "question": "A confession of a co-accused may be taken into consideration under Section 30 when:",
+      "options": {
+        "A": "Persons are being tried jointly for the same offence and the confession affects the maker and the other accused, within the section's conditions.",
+        "B": "The accused are tried in unrelated proceedings.",
+        "C": "The confession is made by a witness who is not an accused.",
+        "D": "The confession is made after the trial has ended."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 30 applies to a confession affecting its maker and another person jointly tried for the same offence, subject to its terms.",
+      "option_analysis": "B, C and D fall outside the section's conditions.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 30"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "confession-of-co-accused"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-012",
+      "subject": "Evidence Law",
+      "topic": "Dying declaration",
+      "subtopic": "Section 32(1) IEA",
+      "question": "A statement by a deceased person about the cause of their death or circumstances of the transaction resulting in death is relevant:",
+      "options": {
+        "A": "Only when the maker expected death.",
+        "B": "When the statement relates to the cause of death or circumstances of the transaction resulting in death, in cases where the cause of that person's death comes into question.",
+        "C": "Only if recorded by a Magistrate.",
+        "D": "Only if corroborated by two eyewitnesses."
+      },
+      "correct_answer": "B",
+      "explanation": "Section 32(1) does not require that the maker expected death. It applies where the cause of the person's death comes into question and the statement concerns the cause or relevant circumstances.",
+      "option_analysis": "A adds a condition absent from Indian law. C and D are not universal statutory requirements.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 32(1)"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "dying-declaration"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-013",
+      "subject": "Evidence Law",
+      "topic": "Expert opinion",
+      "subtopic": "Section 45 IEA",
+      "question": "Opinions of persons specially skilled in foreign law, science, art, identity of handwriting or finger impressions are relevant under:",
+      "options": {
+        "A": "Section 45 IEA.",
+        "B": "Section 8 IEA.",
+        "C": "Section 27 IEA.",
+        "D": "Section 114 IEA."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 45 makes specified expert opinions relevant when the court has to form an opinion on the listed matters.",
+      "option_analysis": "The other sections concern motive/conduct, discovery and presumptions.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 45"
+      },
+      "difficulty": "easy",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "expert-opinion"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-014",
+      "subject": "Evidence Law",
+      "topic": "Handwriting",
+      "subtopic": "Section 47 IEA",
+      "question": "An opinion as to handwriting may be relevant when given by a person:",
+      "options": {
+        "A": "Acquainted with the handwriting of the person alleged to have written or signed the document.",
+        "B": "Who has merely heard of the writer.",
+        "C": "Who is related to the opposing party, regardless of knowledge.",
+        "D": "Who has no basis to identify the handwriting."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 47 recognises the opinion of a person acquainted with the handwriting of the person concerned.",
+      "option_analysis": "B, C and D do not meet the statutory basis of acquaintance.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 47"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "handwriting"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-015",
+      "subject": "Evidence Law",
+      "topic": "Character evidence",
+      "subtopic": "Section 52 IEA",
+      "question": "In civil cases, the fact that a person's character is such as to make conduct imputed probable or improbable is generally:",
+      "options": {
+        "A": "Irrelevant, except as provided by the Act.",
+        "B": "Always relevant to prove liability.",
+        "C": "Conclusive proof of the disputed act.",
+        "D": "Admissible only through expert evidence."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 52 generally excludes character evidence in civil cases when offered to show that conduct imputed is probable or improbable, subject to statutory exceptions.",
+      "option_analysis": "B and C overstate its effect. D is not the rule under Section 52.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 52"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "character-evidence"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-016",
+      "subject": "Evidence Law",
+      "topic": "Oral evidence",
+      "subtopic": "Section 59 IEA",
+      "question": "Under Section 59 IEA, all facts except the contents of documents may generally be proved by:",
+      "options": {
+        "A": "Oral evidence.",
+        "B": "Expert evidence alone.",
+        "C": "Affidavit alone in every proceeding.",
+        "D": "Judicial notice only."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 59 states that all facts, except the contents of documents, may be proved by oral evidence.",
+      "option_analysis": "B, C and D impose unsupported limitations.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 59"
+      },
+      "difficulty": "easy",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "oral-evidence"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-017",
+      "subject": "Evidence Law",
+      "topic": "Direct oral evidence",
+      "subtopic": "Section 60 IEA",
+      "question": "Oral evidence must, in all cases, be:",
+      "options": {
+        "A": "Direct, as required by Section 60.",
+        "B": "Based only on what another person reported.",
+        "C": "A summary prepared by counsel.",
+        "D": "In the form of an unsigned note."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 60 requires oral evidence to be direct, with the nature of directness depending on whether the fact could be seen, heard or otherwise perceived.",
+      "option_analysis": "B is hearsay in the ordinary sense. C and D are not the statutory requirement.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 60"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "direct-oral-evidence"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-018",
+      "subject": "Evidence Law",
+      "topic": "Primary evidence",
+      "subtopic": "Section 62 IEA",
+      "question": "Primary evidence means:",
+      "options": {
+        "A": "The document itself produced for the inspection of the court, subject to the statutory explanation.",
+        "B": "Any oral account of a document.",
+        "C": "A photocopy in every circumstance.",
+        "D": "A summary prepared by a party."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 62 defines primary evidence as the document itself produced for the inspection of the court, subject to the explanations in the section.",
+      "option_analysis": "B and D are not the document itself. C may be secondary evidence depending on the circumstances.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 62"
+      },
+      "difficulty": "easy",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "primary-evidence"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-019",
+      "subject": "Evidence Law",
+      "topic": "Secondary evidence",
+      "subtopic": "Section 63 IEA",
+      "question": "Which of the following is a recognised category of secondary evidence under Section 63 IEA?",
+      "options": {
+        "A": "Certified copies and copies made from or compared with the original in the manner recognised by the section.",
+        "B": "Any unverified recollection of a witness.",
+        "C": "A legal argument in written submissions.",
+        "D": "A document created after the dispute solely to support a claim."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 63 lists recognised forms of secondary evidence, including certified copies and specified copies made from the original.",
+      "option_analysis": "B, C and D are not recognised categories merely by their description.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 63"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "secondary-evidence"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-020",
+      "subject": "Evidence Law",
+      "topic": "Proof of documents",
+      "subtopic": "Section 67 IEA",
+      "question": "If a document is alleged to have been signed or written wholly or in part by a person, the signature or handwriting must be proved under:",
+      "options": {
+        "A": "Section 67 IEA.",
+        "B": "Section 32 IEA.",
+        "C": "Section 45 IEA only.",
+        "D": "Section 115 IEA."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 67 requires proof of the signature or handwriting of the person alleged to have signed or written the document.",
+      "option_analysis": "Section 32 concerns statements by unavailable persons. Section 45 concerns expert opinion. Section 115 concerns estoppel.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 67"
+      },
+      "difficulty": "easy",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "proof-of-documents"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-021",
+      "subject": "Evidence Law",
+      "topic": "Attested documents",
+      "subtopic": "Section 68 IEA",
+      "question": "A document required by law to be attested shall generally not be used as evidence until:",
+      "options": {
+        "A": "At least one attesting witness has been called to prove its execution, if an attesting witness is alive, subject to the statutory proviso and exceptions.",
+        "B": "All attesting witnesses have testified in every case.",
+        "C": "The scribe gives evidence, whether or not attestation is proved.",
+        "D": "The document is registered, which always removes the need for proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 68 generally requires at least one attesting witness to be called, where available and capable, subject to the proviso and statutory exceptions.",
+      "option_analysis": "B overstates the requirement. C and D do not replace the statutory rule in all cases.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 68"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "attested-documents"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-022",
+      "subject": "Evidence Law",
+      "topic": "Public documents",
+      "subtopic": "Section 74 IEA",
+      "question": "Which is a public document under Section 74 IEA?",
+      "options": {
+        "A": "Documents forming the acts or records of acts of sovereign authority, official bodies and tribunals, and public officers in legislative, judicial or executive acts, as specified.",
+        "B": "Every private contract signed by two persons.",
+        "C": "Every newspaper article.",
+        "D": "Every document stored on a personal laptop."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 74 defines public documents by reference to official acts and records of public authorities and officers.",
+      "option_analysis": "B, C and D are not public documents merely because of their form or storage.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 74"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "public-documents"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-023",
+      "subject": "Evidence Law",
+      "topic": "Certified copies",
+      "subtopic": "Section 76 IEA",
+      "question": "A public officer having custody of a public document which a person has a right to inspect shall, on demand and payment of legal fees, generally issue:",
+      "options": {
+        "A": "A certified copy in the manner prescribed by Section 76.",
+        "B": "An oral summary only.",
+        "C": "An original document in every case.",
+        "D": "A copy without certification or signature."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 76 provides for certified copies of public documents to persons entitled to inspect them, subject to the statutory requirements.",
+      "option_analysis": "B, C and D do not state the provision's general rule.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 76"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "certified-copies"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-024",
+      "subject": "Evidence Law",
+      "topic": "Presumption as to documents",
+      "subtopic": "Section 79 IEA",
+      "question": "Section 79 provides a presumption regarding:",
+      "options": {
+        "A": "Genuineness of certified copies and specified certificates or documents, when the statutory conditions are met.",
+        "B": "Truth of every statement in every private letter.",
+        "C": "Validity of every oral statement.",
+        "D": "Correctness of every expert opinion."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 79 concerns presumptions as to genuineness of certified copies and specified documents produced as evidence.",
+      "option_analysis": "B, C and D extend the presumption beyond its scope.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 79"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "presumption-as-to-documents"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-025",
+      "subject": "Evidence Law",
+      "topic": "Burden of proof",
+      "subtopic": "Section 101 IEA",
+      "question": "Whoever desires a court to give judgment as to a legal right or liability dependent on the existence of facts which that person asserts must prove that those facts exist. This is the rule in:",
+      "options": {
+        "A": "Section 101 IEA.",
+        "B": "Section 106 IEA only.",
+        "C": "Section 114 IEA only.",
+        "D": "Section 165 IEA."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 101 states the general burden-of-proof rule: the person asserting facts necessary for the judgment must prove them.",
+      "option_analysis": "Sections 106 and 114 address other evidentiary principles. Section 165 concerns the judge's power to ask questions and order production.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 101"
+      },
+      "difficulty": "easy",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "burden-of-proof"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-026",
+      "subject": "Evidence Law",
+      "topic": "Burden of proof",
+      "subtopic": "Section 102 IEA",
+      "question": "The burden of proof in a suit or proceeding lies on the person who would fail if:",
+      "options": {
+        "A": "No evidence at all were given on either side.",
+        "B": "The opposing party called one witness.",
+        "C": "The court asked a question.",
+        "D": "A document was marked as an exhibit."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 102 provides the test based on who would fail if no evidence were given on either side.",
+      "option_analysis": "B, C and D do not state the statutory test.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 102"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "burden-of-proof"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-027",
+      "subject": "Evidence Law",
+      "topic": "Particular knowledge",
+      "subtopic": "Section 106 IEA",
+      "question": "Section 106 IEA provides that the burden of proving a fact especially within the knowledge of a person is upon:",
+      "options": {
+        "A": "That person, subject to the general principles governing burden of proof.",
+        "B": "The judge in every case.",
+        "C": "The opposing party in every case.",
+        "D": "The police officer automatically."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 106 places the burden of proving a fact especially within a person's knowledge on that person, without displacing the general burden rules.",
+      "option_analysis": "B, C and D are not what the provision says.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 106"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "particular-knowledge"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-028",
+      "subject": "Evidence Law",
+      "topic": "Estoppel",
+      "subtopic": "Section 115 IEA",
+      "question": "The principle of estoppel under Section 115 generally prevents a person from:",
+      "options": {
+        "A": "Denying a thing they intentionally caused or permitted another to believe and act upon, in the circumstances specified by the section.",
+        "B": "Giving evidence in court.",
+        "C": "Filing any civil suit.",
+        "D": "Relying on a written document."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 115 applies where a person, by declaration, act or omission, intentionally causes or permits another to believe a thing to be true and act upon that belief, subject to the provision.",
+      "option_analysis": "B, C and D are not the rule of estoppel.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 115"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "estoppel"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-029",
+      "subject": "Evidence Law",
+      "topic": "Presumption of legitimacy",
+      "subtopic": "Section 112 IEA",
+      "question": "Birth during a valid marriage, or within the statutory period after its dissolution while the mother remains unmarried, is conclusive proof of legitimacy under Section 112, subject to:",
+      "options": {
+        "A": "Proof that the parties had no access to each other at any time when the child could have been begotten.",
+        "B": "A mere allegation of non-paternity.",
+        "C": "A DNA request in every case automatically rebutting the presumption.",
+        "D": "A statement by a neighbour."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 112 contains a strong presumption of legitimacy, subject to proof of non-access as stated in the section.",
+      "option_analysis": "B and D are insufficient. C incorrectly treats a DNA request as an automatic statutory rebuttal.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 112"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "presumption-of-legitimacy"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-030",
+      "subject": "Evidence Law",
+      "topic": "Judge's power",
+      "subtopic": "Section 165 IEA",
+      "question": "Section 165 empowers the judge to:",
+      "options": {
+        "A": "Ask questions, in any form, at any time, of any witness or party about relevant or irrelevant facts, and order production of documents or things, subject to the Act's limits.",
+        "B": "Act as prosecutor and decide the case before evidence.",
+        "C": "Ignore the rules of admissibility entirely.",
+        "D": "Prevent parties from cross-examining in every case."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 165 gives the judge broad truth-seeking powers, subject to the statutory provisos and safeguards.",
+      "option_analysis": "B and C overstate the power. D is not a general consequence of Section 165.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 165"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "judge's-power"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-031",
+      "subject": "Evidence Law",
+      "topic": "Electronic records",
+      "subtopic": "Section 65B IEA",
+      "question": "For admissibility of computer output under Section 65B IEA, the certificate requirement is generally addressed by:",
+      "options": {
+        "A": "Section 65B(4), subject to the law declared by the Supreme Court and the applicable evidentiary context.",
+        "B": "Section 8 only.",
+        "C": "Section 115 only.",
+        "D": "No provision of the Evidence Act."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 65B(4) sets out certificate particulars for computer output. Its application must be read with binding judicial interpretation.",
+      "option_analysis": "B, C and D do not govern electronic-record certification.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 65B(4)"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "electronic-records"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-032",
+      "subject": "Evidence Law",
+      "topic": "Electronic records",
+      "subtopic": "Section 65B IEA",
+      "question": "A printout of an electronic record is automatically admissible without considering Section 65B whenever:",
+      "options": {
+        "A": "It is relevant.",
+        "B": "It is signed by a private party.",
+        "C": "It is filed in court before trial.",
+        "D": "None of these statements creates an automatic exemption from the applicable electronic-evidence rules."
+      },
+      "correct_answer": "D",
+      "explanation": "Relevance alone or filing timing does not automatically dispense with statutory requirements for proving electronic records. The governing law and judicial interpretation must be applied.",
+      "option_analysis": "A, B and C each incorrectly create an automatic exemption.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 65B"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "electronic-records"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-033",
+      "subject": "Evidence Law",
+      "topic": "Electronic signatures",
+      "subtopic": "Section 47A IEA",
+      "question": "An opinion as to the electronic signature of a person may be relevant under:",
+      "options": {
+        "A": "Section 47A IEA.",
+        "B": "Section 6 IEA.",
+        "C": "Section 24 IEA.",
+        "D": "Section 112 IEA."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 47A deals with opinion as to electronic signature when the court has to form an opinion on that issue.",
+      "option_analysis": "The other sections concern same transaction, involuntary confession and legitimacy.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 47A"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "electronic-signatures"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-034",
+      "subject": "Evidence Law",
+      "topic": "Presumption as to electronic agreements",
+      "subtopic": "Section 85A IEA",
+      "question": "Section 85A provides a presumption relating to:",
+      "options": {
+        "A": "Electronic agreements, subject to the statutory conditions.",
+        "B": "Every unsigned handwritten note.",
+        "C": "All oral contracts without exception.",
+        "D": "Every website statement."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 85A concerns presumptions as to electronic agreements, subject to its conditions.",
+      "option_analysis": "B, C and D are outside the defined scope.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 85A"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "presumption-as-to-electronic-agreements"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-035",
+      "subject": "Evidence Law",
+      "topic": "Presumption as to electronic records",
+      "subtopic": "Section 85B IEA",
+      "question": "Section 85B addresses presumptions concerning:",
+      "options": {
+        "A": "Secure electronic records and secure electronic signatures.",
+        "B": "All photographs regardless of origin.",
+        "C": "Every private diary entry.",
+        "D": "Oral testimony by experts."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 85B sets out presumptions concerning secure electronic records and secure electronic signatures.",
+      "option_analysis": "B, C and D do not identify the subject of the section.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 85B"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "presumption-as-to-electronic-records"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-036",
+      "subject": "Evidence Law",
+      "topic": "Presumption as to electronic messages",
+      "subtopic": "Section 88A IEA",
+      "question": "Under Section 88A, the court may presume that an electronic message forwarded by the originator through an electronic mail server corresponds with the message fed into the computer for transmission, but:",
+      "options": {
+        "A": "The court does not presume who sent the message.",
+        "B": "The sender's identity is conclusively established.",
+        "C": "The message is always true.",
+        "D": "The message cannot be challenged."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 88A concerns correspondence of the electronic message with the message fed for transmission, but does not create a presumption as to the person who sent it.",
+      "option_analysis": "B, C and D extend the presumption beyond its statutory scope.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 88A"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "presumption-as-to-electronic-messages"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-037",
+      "subject": "Evidence Law",
+      "topic": "Witness competence",
+      "subtopic": "Section 118 IEA",
+      "question": "Who is competent to testify under Section 118 IEA?",
+      "options": {
+        "A": "All persons are competent unless the court considers that they are prevented from understanding questions or giving rational answers by tender years, extreme old age, disease or similar cause.",
+        "B": "Only adults above 21 years.",
+        "C": "Only persons with formal education.",
+        "D": "Only parties to the suit."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 118 makes all persons competent unless the stated inability prevents understanding or rational answers. Tender years alone do not automatically disqualify a child.",
+      "option_analysis": "B, C and D impose restrictions not present in the section.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 118"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "witness-competence"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-038",
+      "subject": "Evidence Law",
+      "topic": "Number of witnesses",
+      "subtopic": "Section 134 IEA",
+      "question": "Under Section 134 IEA, no particular number of witnesses is required for proof of any fact. This means:",
+      "options": {
+        "A": "Quality and sufficiency of evidence matter; a fact may be proved by one reliable witness where legally sufficient.",
+        "B": "Every fact requires at least two witnesses.",
+        "C": "A conviction always requires three witnesses.",
+        "D": "Documentary evidence is never enough."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 134 states that no particular number of witnesses is required. The court assesses the quality and sufficiency of the evidence.",
+      "option_analysis": "B and C impose numerical requirements absent from the section. D is incorrect.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 134"
+      },
+      "difficulty": "easy",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "number-of-witnesses"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-039",
+      "subject": "Evidence Law",
+      "topic": "Accomplice",
+      "subtopic": "Section 133 IEA",
+      "question": "An accomplice is a competent witness against an accused, and a conviction is not illegal merely because it proceeds on uncorroborated accomplice testimony. The relevant section is:",
+      "options": {
+        "A": "Section 133 IEA.",
+        "B": "Section 32 IEA.",
+        "C": "Section 60 IEA.",
+        "D": "Section 145 IEA."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 133 makes an accomplice a competent witness and states that a conviction is not illegal merely because it proceeds on uncorroborated accomplice testimony. Prudential caution is addressed through the illustration to Section 114.",
+      "option_analysis": "The other sections address statements, direct oral evidence and cross-examination on prior statements.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 133; Illustration (b) to Section 114"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "accomplice"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-040",
+      "subject": "Evidence Law",
+      "topic": "Hostile witness",
+      "subtopic": "Hostile witness",
+      "question": "When a party is permitted by the court to cross-examine its own witness, the party may do so under:",
+      "options": {
+        "A": "Section 154 IEA.",
+        "B": "Section 101 IEA.",
+        "C": "Section 68 IEA.",
+        "D": "Section 27 IEA."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 154 allows the court, in its discretion, to permit the party calling a witness to put questions that might be put in cross-examination by the adverse party.",
+      "option_analysis": "The other sections concern burden, attestation and discovery.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 154"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "hostile-witness"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-041",
+      "subject": "Evidence Law",
+      "topic": "Leading questions",
+      "subtopic": "Section 141 IEA",
+      "question": "A leading question is one which:",
+      "options": {
+        "A": "Suggests the answer which the person putting it wishes or expects to receive.",
+        "B": "Can be answered only by a judge.",
+        "C": "Is always prohibited in cross-examination.",
+        "D": "Contains more than ten words."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 141 defines a leading question by reference to whether it suggests the answer desired or expected by the questioner.",
+      "option_analysis": "B, C and D are not part of the statutory definition.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 141"
+      },
+      "difficulty": "easy",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "leading-questions"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-042",
+      "subject": "Evidence Law",
+      "topic": "Leading questions",
+      "subtopic": "Section 143 IEA",
+      "question": "Leading questions may generally be asked in:",
+      "options": {
+        "A": "Cross-examination, subject to the statutory rules.",
+        "B": "Examination-in-chief as of right in every circumstance.",
+        "C": "Every examination without court control.",
+        "D": "Only re-examination."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 143 permits leading questions in cross-examination, subject to the Act's provisions.",
+      "option_analysis": "B and C ignore restrictions applicable to examination-in-chief. D is too narrow.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 143"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "leading-questions"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-043",
+      "subject": "Evidence Law",
+      "topic": "Contradiction by prior statement",
+      "subtopic": "Section 145 IEA",
+      "question": "A witness may be cross-examined as to previous written statements relevant to matters in question, and if the intention is to contradict the witness:",
+      "options": {
+        "A": "The witness's attention must be drawn to the parts intended for contradiction before they are proved.",
+        "B": "The entire document is automatically admitted.",
+        "C": "The witness need not be shown the relevant passage.",
+        "D": "The statement conclusively replaces oral testimony."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 145 requires the witness's attention to be drawn to the specific parts of the writing intended for contradiction before those parts are proved.",
+      "option_analysis": "B, C and D do not comply with the statutory method.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 145"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "contradiction-by-prior-statement"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-044",
+      "subject": "Evidence Law",
+      "topic": "Refreshing memory",
+      "subtopic": "Section 159 IEA",
+      "question": "A witness may, while under examination, refresh memory by referring to:",
+      "options": {
+        "A": "A writing made by the witness at the time of the transaction or soon afterwards, or read by the witness at that time and known to be correct, subject to the section.",
+        "B": "Any anonymous note created after the dispute.",
+        "C": "A document prepared by counsel during cross-examination.",
+        "D": "Any internet post selected by a party."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 159 permits refreshing memory by reference to a qualifying writing made or read at the relevant time, subject to its conditions.",
+      "option_analysis": "B, C and D do not satisfy the statutory conditions merely by existing.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 159"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "refreshing-memory"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-045",
+      "subject": "Evidence Law",
+      "topic": "Production of documents",
+      "subtopic": "Section 162 IEA",
+      "question": "A witness summoned to produce a document must generally:",
+      "options": {
+        "A": "Bring it to court if it is in the witness's possession or power, subject to objections and the court's determination.",
+        "B": "Automatically disclose every privileged document without objection.",
+        "C": "Refuse production whenever a party objects.",
+        "D": "Produce only a summary."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 162 governs production of documents by a witness and the court's handling of objections to production or admissibility.",
+      "option_analysis": "B and C overstate privilege or objection effects. D is not the statutory requirement.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 162"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "production-of-documents"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-046",
+      "subject": "Evidence Law",
+      "topic": "Professional communications",
+      "subtopic": "Section 126 IEA",
+      "question": "Section 126 generally protects professional communications between:",
+      "options": {
+        "A": "A legal professional adviser and client, subject to the statutory exceptions.",
+        "B": "Any two business competitors.",
+        "C": "A witness and any person who asks a question.",
+        "D": "A police officer and every informant in all circumstances."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 126 protects specified professional communications made in the course and for the purpose of professional employment, subject to exceptions.",
+      "option_analysis": "B and C are unrelated. D confuses other privilege rules with Section 126.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 126"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "professional-communications"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-047",
+      "subject": "Evidence Law",
+      "topic": "Marital communications",
+      "subtopic": "Section 122 IEA",
+      "question": "Under Section 122 IEA, a person who is or has been married shall not be compelled or permitted to disclose communications made during marriage, except:",
+      "options": {
+        "A": "In suits between married persons or proceedings in which one married person is prosecuted for a crime against the other, subject to the section.",
+        "B": "Whenever a neighbour requests disclosure.",
+        "C": "In every civil case involving a third party.",
+        "D": "Only when the communication was written."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 122 protects marital communications, with specified exceptions including suits between married persons and prosecutions for crimes against the other spouse.",
+      "option_analysis": "B, C and D do not state the statutory exceptions.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 122"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "marital-communications"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-048",
+      "subject": "Evidence Law",
+      "topic": "Official communications",
+      "subtopic": "Section 123 IEA",
+      "question": "Section 123 concerns evidence derived from:",
+      "options": {
+        "A": "Unpublished official records relating to affairs of State, subject to the statutory conditions.",
+        "B": "Every public document without exception.",
+        "C": "Private commercial correspondence.",
+        "D": "A witness's personal diary."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 123 protects specified unpublished official records relating to affairs of State, subject to the statutory framework and claim of privilege.",
+      "option_analysis": "B overstates the scope. C and D are not the subject of the section.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 123"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "official-communications"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-049",
+      "subject": "Evidence Law",
+      "topic": "Accomplice corroboration",
+      "subtopic": "Section 114 illustration (b) IEA",
+      "question": "The court may presume that an accomplice is unworthy of credit unless corroborated in material particulars. This is found in:",
+      "options": {
+        "A": "Illustration (b) to Section 114 IEA.",
+        "B": "Section 133 alone as an express corroboration mandate.",
+        "C": "Section 45 IEA.",
+        "D": "Section 67 IEA."
+      },
+      "correct_answer": "A",
+      "explanation": "Illustration (b) to Section 114 contains the permissive presumption concerning accomplice evidence. Section 133 separately states that a conviction is not illegal merely because it proceeds on uncorroborated accomplice testimony.",
+      "option_analysis": "B wrongly treats corroboration as a statutory legal requirement. C and D concern other topics.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 114, Illustration (b); Section 133"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "accomplice-corroboration"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-050",
+      "subject": "Evidence Law",
+      "topic": "Presumption of death",
+      "subtopic": "Section 108 IEA",
+      "question": "When the question is whether a person is alive or dead and it is proved that the person has not been heard of for seven years by those who would naturally have heard of them, the burden of proving that the person is alive shifts under:",
+      "options": {
+        "A": "Section 108 IEA.",
+        "B": "Section 101 IEA only.",
+        "C": "Section 45 IEA.",
+        "D": "Section 6 IEA."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 108 addresses the burden of proving that a person is alive after the statutory seven-year period without being heard of by those who would naturally have heard of them.",
+      "option_analysis": "The other sections do not create this presumption.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 108"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "presumption-of-death"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-051",
+      "subject": "Evidence Law",
+      "topic": "Judicial notice",
+      "subtopic": "Section 56 IEA",
+      "question": "Facts of which the court will take judicial notice need not be proved under:",
+      "options": {
+        "A": "Section 56 IEA.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 56 states that facts of which the court will take judicial notice need not be proved.",
+      "option_analysis": "Section 57 lists facts of which judicial notice is taken; Section 56 states the no-proof rule.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 56"
+      },
+      "difficulty": "easy",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "judicial-notice"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-052",
+      "subject": "Evidence Law",
+      "topic": "Judicial notice",
+      "subtopic": "Section 57 IEA",
+      "question": "Which provision lists matters of which the court shall take judicial notice?",
+      "options": {
+        "A": "Section 57 IEA.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 57 lists matters of which the court shall take judicial notice.",
+      "option_analysis": "Section 56 provides the general no-proof rule; Section 57 identifies categories.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 57"
+      },
+      "difficulty": "easy",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "judicial-notice"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-053",
+      "subject": "Evidence Law",
+      "topic": "Facts admitted",
+      "subtopic": "Section 58 IEA",
+      "question": "Facts admitted by the parties at the hearing, or before the hearing in the prescribed manner, need not be proved under:",
+      "options": {
+        "A": "Section 58 IEA.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 58 provides that admitted facts need not be proved, though the court retains power to require proof.",
+      "option_analysis": "The other provisions do not govern the general effect of admissions of fact at trial.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 58"
+      },
+      "difficulty": "easy",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "facts-admitted"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-054",
+      "subject": "Evidence Law",
+      "topic": "Documentary evidence",
+      "subtopic": "Section 61 IEA",
+      "question": "The contents of documents may be proved by:",
+      "options": {
+        "A": "Primary or secondary evidence as permitted by the Act.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 61 provides that contents of documents may be proved by primary or secondary evidence.",
+      "option_analysis": "Oral evidence cannot freely replace documentary proof; the Act governs when secondary evidence is permitted.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 61"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "documentary-evidence"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-055",
+      "subject": "Evidence Law",
+      "topic": "Secondary evidence conditions",
+      "subtopic": "Section 65 IEA",
+      "question": "Secondary evidence of a document may be given:",
+      "options": {
+        "A": "Only in the cases and under the conditions specified in Section 65 IEA.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 65 sets out the circumstances in which secondary evidence relating to documents may be given.",
+      "option_analysis": "Secondary evidence is not freely interchangeable with primary evidence.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 65"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "secondary-evidence-conditions"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-056",
+      "subject": "Evidence Law",
+      "topic": "Public documents",
+      "subtopic": "Section 75 IEA",
+      "question": "Documents other than those mentioned in Section 74 are generally classified as:",
+      "options": {
+        "A": "Private documents under Section 75 IEA.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 75 defines all documents other than public documents as private documents.",
+      "option_analysis": "The classification follows the distinction between Sections 74 and 75.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 75"
+      },
+      "difficulty": "easy",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "public-documents"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-057",
+      "subject": "Evidence Law",
+      "topic": "Proof of public documents",
+      "subtopic": "Section 77 IEA",
+      "question": "Certified copies may be produced to prove the contents of public documents under:",
+      "options": {
+        "A": "Section 77 IEA.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 77 permits certified copies to prove the contents of public documents.",
+      "option_analysis": "Section 76 concerns issuance of certified copies; Section 77 concerns their use to prove contents.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 77"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "proof-of-public-documents"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-058",
+      "subject": "Evidence Law",
+      "topic": "Presumption as to maps",
+      "subtopic": "Section 83 IEA",
+      "question": "The court may presume that maps or plans purporting to be made by authority of Government were so made and are accurate under:",
+      "options": {
+        "A": "Section 83 IEA.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 83 provides a rebuttable presumption concerning maps or plans made by authority of Government.",
+      "option_analysis": "The provision is not a general presumption for every privately prepared map.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 83"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "presumption-as-to-maps"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-059",
+      "subject": "Evidence Law",
+      "topic": "Presumption as to collections of laws",
+      "subtopic": "Section 84 IEA",
+      "question": "The court shall presume the genuineness of books purporting to be printed or published under government authority and containing laws of a country under:",
+      "options": {
+        "A": "Section 84 IEA.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 84 provides a presumption as to genuineness of specified law books and reports.",
+      "option_analysis": "The presumption is limited to the categories described by the section.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 84"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "presumption-as-to-collections-of-laws"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-060",
+      "subject": "Evidence Law",
+      "topic": "Presumption as to powers of attorney",
+      "subtopic": "Section 85 IEA",
+      "question": "A document purporting to be a power of attorney and executed before and authenticated by specified authorities attracts a presumption under:",
+      "options": {
+        "A": "Section 85 IEA.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 85 concerns the presumption as to powers of attorney executed and authenticated in the manner stated.",
+      "option_analysis": "The provision does not apply to every informal authorisation.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 85"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "presumption-as-to-powers-of-attorney"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-061",
+      "subject": "Evidence Law",
+      "topic": "Presumption as to foreign judicial records",
+      "subtopic": "Section 86 IEA",
+      "question": "The court may presume the genuineness of certified copies of foreign judicial records when certified in the manner stated in:",
+      "options": {
+        "A": "Section 86 IEA.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 86 concerns certified copies of foreign judicial records and the conditions for presuming genuineness.",
+      "option_analysis": "It does not create a blanket presumption for all foreign documents.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 86"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "presumption-as-to-foreign-judicial-records"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-062",
+      "subject": "Evidence Law",
+      "topic": "Presumption as to books and maps",
+      "subtopic": "Section 87 IEA",
+      "question": "The court may presume that a book to which it may refer for information on matters of public or general interest, and a published map or chart, was written and published by the person and at the time and place it purports to have been under:",
+      "options": {
+        "A": "Section 87 IEA.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 87 provides a limited presumption regarding specified books, maps and charts.",
+      "option_analysis": "It is not a presumption of the truth of every statement in every publication.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 87"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "presumption-as-to-books-and-maps"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-063",
+      "subject": "Evidence Law",
+      "topic": "Presumption as to electronic records",
+      "subtopic": "Section 90A IEA",
+      "question": "Section 90A concerns a presumption in relation to:",
+      "options": {
+        "A": "Electronic records five years old, subject to the section's conditions.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 90A addresses a presumption as to electronic records that are five years old, subject to statutory conditions.",
+      "option_analysis": "It does not apply to all electronic records regardless of age or custody.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 90A"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "presumption-as-to-electronic-records"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-064",
+      "subject": "Evidence Law",
+      "topic": "Presumption as to documents",
+      "subtopic": "Section 90 IEA",
+      "question": "The court may presume a document purporting or proved to be thirty years old and produced from proper custody to be genuine under:",
+      "options": {
+        "A": "Section 90 IEA.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 90 provides a discretionary presumption for documents thirty years old produced from proper custody.",
+      "option_analysis": "The provision is discretionary and subject to age and custody conditions.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 90"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "presumption-as-to-documents"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-065",
+      "subject": "Evidence Law",
+      "topic": "Presumption as to electronic records",
+      "subtopic": "Section 90A and BSA",
+      "question": "Which approach is safest when dealing with an electronic record under current law?",
+      "options": {
+        "A": "Identify the applicable statute, record type, method of proof and statutory certificate or presumption requirements before relying on it.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Electronic evidence rules depend on the applicable statute and the nature and manner of production of the record.",
+      "option_analysis": "A generic assumption that every screenshot or printout is automatically admissible is unsafe.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 65B; BSA provisions to be separately verified"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "presumption-as-to-electronic-records"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-066",
+      "subject": "Evidence Law",
+      "topic": "Burden as to particular fact",
+      "subtopic": "Section 103 IEA",
+      "question": "The burden of proof as to a particular fact lies on the person who wishes the court to believe in its existence, unless another law provides otherwise. This is:",
+      "options": {
+        "A": "Section 103 IEA.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 103 allocates the burden of proving a particular fact to the party asserting it, subject to the statutory framework.",
+      "option_analysis": "Section 101 states the general burden; Section 103 deals with a particular fact.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 103"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "burden-as-to-particular-fact"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-067",
+      "subject": "Evidence Law",
+      "topic": "Burden to prove admissibility",
+      "subtopic": "Section 104 IEA",
+      "question": "The burden of proving a fact necessary to make evidence admissible lies on:",
+      "options": {
+        "A": "The party who wishes to give that evidence.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 104 places the burden of proving facts necessary to make evidence admissible on the party seeking to introduce it.",
+      "option_analysis": "The opposing party does not bear this burden merely because it objects.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 104"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "burden-to-prove-admissibility"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-068",
+      "subject": "Evidence Law",
+      "topic": "Accused within exceptions",
+      "subtopic": "Section 105 IEA",
+      "question": "When an accused relies on a general or special exception in the Indian Penal Code, the burden of proving the circumstances bringing the case within the exception is addressed by:",
+      "options": {
+        "A": "Section 105 IEA.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 105 provides the burden rule for an accused relying on an exception, with the court presuming the absence of such circumstances subject to the provision.",
+      "option_analysis": "This does not remove the prosecution's burden to prove the offence as required by law.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 105"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "accused-within-exceptions"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-069",
+      "subject": "Evidence Law",
+      "topic": "Presumption of dowry death",
+      "subtopic": "Section 113B IEA",
+      "question": "When the statutory conditions for dowry death are established, the court shall presume that the person caused the dowry death under:",
+      "options": {
+        "A": "Section 113B IEA.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 113B creates a mandatory presumption when the statutory foundational facts are established.",
+      "option_analysis": "The presumption does not arise without proof of the required foundational facts.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 113B"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "presumption-of-dowry-death"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-070",
+      "subject": "Evidence Law",
+      "topic": "Presumption as to abetment of suicide",
+      "subtopic": "Section 113A IEA",
+      "question": "Section 113A concerns a presumption relating to:",
+      "options": {
+        "A": "Abetment of suicide by a married woman, subject to the statutory conditions and judicial discretion.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 113A permits the court to presume abetment where the statutory conditions are met, including the relevant period and cruelty.",
+      "option_analysis": "It is a discretionary presumption and is not triggered by every suicide.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 113A"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "presumption-as-to-abetment-of-suicide"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-071",
+      "subject": "Evidence Law",
+      "topic": "Presumption as to absence of consent",
+      "subtopic": "Section 114A IEA",
+      "question": "Section 114A provides a presumption as to absence of consent in specified prosecutions when:",
+      "options": {
+        "A": "The statutory foundational facts, including the woman's statement of absence of consent in the circumstances specified, are established.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 114A applies in specified prosecutions and only when its conditions are satisfied.",
+      "option_analysis": "It is not a universal presumption applicable to every sexual offence prosecution.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 114A"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "presumption-as-to-absence-of-consent"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-072",
+      "subject": "Evidence Law",
+      "topic": "Witness examination",
+      "subtopic": "Section 137 IEA",
+      "question": "The examination of a witness by the party who calls the witness is called:",
+      "options": {
+        "A": "Examination-in-chief.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 137 defines examination-in-chief as examination of a witness by the party who calls the witness.",
+      "option_analysis": "Cross-examination is by the adverse party; re-examination follows cross-examination.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 137"
+      },
+      "difficulty": "easy",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "witness-examination"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-073",
+      "subject": "Evidence Law",
+      "topic": "Witness examination",
+      "subtopic": "Section 137 IEA",
+      "question": "The examination of a witness by the adverse party is called:",
+      "options": {
+        "A": "Cross-examination.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 137 defines cross-examination as examination of a witness by the adverse party.",
+      "option_analysis": "Examination-in-chief is by the calling party; re-examination is subsequent examination by the calling party.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 137"
+      },
+      "difficulty": "easy",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "witness-examination"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-074",
+      "subject": "Evidence Law",
+      "topic": "Witness examination",
+      "subtopic": "Section 137 IEA",
+      "question": "The examination of a witness, subsequent to cross-examination, by the party who called the witness is called:",
+      "options": {
+        "A": "Re-examination.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 137 defines re-examination in these terms.",
+      "option_analysis": "It is distinct from examination-in-chief and cross-examination.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 137"
+      },
+      "difficulty": "easy",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "witness-examination"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-075",
+      "subject": "Evidence Law",
+      "topic": "Order of examination",
+      "subtopic": "Section 138 IEA",
+      "question": "Witnesses are generally first examined-in-chief, then cross-examined, and then re-examined, subject to:",
+      "options": {
+        "A": "The court's control and the rules governing the scope of re-examination.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 138 sets out the order of examinations and limits re-examination to explanation of matters referred to in cross-examination, unless the court permits otherwise.",
+      "option_analysis": "The sequence is not freely reversible by a party as of right.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 138"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "order-of-examination"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-076",
+      "subject": "Evidence Law",
+      "topic": "Questions lawful in cross-examination",
+      "subtopic": "Section 146 IEA",
+      "question": "Under Section 146, questions may be asked in cross-examination to test a witness's veracity, discover who the witness is and what is their position in life, or:",
+      "options": {
+        "A": "Shake the witness's credit, subject to statutory protections and restrictions.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 146 lists these purposes and must be read with provisions restricting improper or indecent questions.",
+      "option_analysis": "The section does not permit unlimited harassment or irrelevant questioning.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 146"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "questions-lawful-in-cross-examination"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-077",
+      "subject": "Evidence Law",
+      "topic": "Indecent questions",
+      "subtopic": "Section 151 IEA",
+      "question": "The court may forbid questions which are indecent or scandalous, although they may have some bearing on the questions before the court, under:",
+      "options": {
+        "A": "Section 151 IEA.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 151 empowers the court to forbid indecent or scandalous questions unless they relate to facts in issue or matters necessary to determine them.",
+      "option_analysis": "The power is not an automatic prohibition of every sensitive question.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 151"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "indecent-questions"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-078",
+      "subject": "Evidence Law",
+      "topic": "Insulting questions",
+      "subtopic": "Section 152 IEA",
+      "question": "The court shall forbid questions intended to insult or annoy, or which although proper in themselves appear needlessly offensive in form, under:",
+      "options": {
+        "A": "Section 152 IEA.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 152 requires the court to forbid questions of the described insulting, annoying or needlessly offensive nature.",
+      "option_analysis": "This is a control on questioning, not a general bar on cross-examination.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 152"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "insulting-questions"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-079",
+      "subject": "Evidence Law",
+      "topic": "Impeaching credit",
+      "subtopic": "Section 155 IEA",
+      "question": "The credit of a witness may be impeached by the adverse party under:",
+      "options": {
+        "A": "Section 155 IEA.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 155 identifies recognised methods of impeaching the credit of a witness.",
+      "option_analysis": "It does not permit arbitrary attacks unrelated to the statutory grounds.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 155"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "impeaching-credit"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-080",
+      "subject": "Evidence Law",
+      "topic": "Corroboration",
+      "subtopic": "Section 157 IEA",
+      "question": "A former statement made by a witness relating to the same fact, at or about the time when the fact took place, or before an authority legally competent to investigate, may be proved to corroborate testimony under:",
+      "options": {
+        "A": "Section 157 IEA.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 157 permits proof of specified former statements to corroborate later testimony.",
+      "option_analysis": "The former statement must meet the statutory conditions; any prior statement is not automatically corroborative.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 157"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "corroboration"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-081",
+      "subject": "Evidence Law",
+      "topic": "Refreshing memory",
+      "subtopic": "Section 160 IEA",
+      "question": "A witness may testify to facts mentioned in a document used to refresh memory even if the witness has no specific recollection of the facts, if:",
+      "options": {
+        "A": "The witness is sure that the facts were correctly recorded in the document.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 160 permits testimony from a document used to refresh memory where the witness is sure the facts were correctly recorded.",
+      "option_analysis": "A mere unverified document does not satisfy the condition.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 160"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "refreshing-memory"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-082",
+      "subject": "Evidence Law",
+      "topic": "Right of adverse party",
+      "subtopic": "Section 161 IEA",
+      "question": "Any writing used by a witness to refresh memory must be produced and shown to the adverse party if that party requires it, and the adverse party may:",
+      "options": {
+        "A": "Cross-examine the witness upon it.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 161 gives the adverse party the right to inspect and cross-examine on the writing used to refresh memory.",
+      "option_analysis": "The provision protects the ability to test the basis of the witness's recollection.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 161"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "right-of-adverse-party"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-083",
+      "subject": "Evidence Law",
+      "topic": "Improper admission or rejection",
+      "subtopic": "Section 167 IEA",
+      "question": "The improper admission or rejection of evidence is not by itself a ground for a new trial or reversal if:",
+      "options": {
+        "A": "The decision can be supported without the improperly admitted evidence, or the excluded evidence could not have affected the decision, as provided by the section.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 167 applies a materiality test to improper admission or rejection of evidence.",
+      "option_analysis": "It does not make every evidentiary error harmless automatically.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 167"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "improper-admission-or-rejection"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-084",
+      "subject": "Evidence Law",
+      "topic": "Estoppel of tenant",
+      "subtopic": "Section 116 IEA",
+      "question": "A tenant of immovable property, or a person claiming through the tenant, is generally estopped during the tenancy from denying that:",
+      "options": {
+        "A": "The landlord had title to the immovable property at the beginning of the tenancy.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 116 creates a tenant estoppel concerning the landlord's title at the beginning of the tenancy, subject to the provision.",
+      "option_analysis": "It does not establish the landlord's title for all purposes against the world.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 116"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "estoppel-of-tenant"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-085",
+      "subject": "Evidence Law",
+      "topic": "Estoppel of licensee",
+      "subtopic": "Section 116 IEA",
+      "question": "A licensee of a person in possession of immovable property is generally estopped from denying that the licensor had title to such possession when the licence was given under:",
+      "options": {
+        "A": "Section 116 IEA.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 116 includes an estoppel applicable to a licensee of a person in possession of immovable property.",
+      "option_analysis": "The estoppel is tied to the statutory relationship and circumstances.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 116"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "estoppel-of-licensee"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-086",
+      "subject": "Evidence Law",
+      "topic": "Estoppel of acceptor",
+      "subtopic": "Section 117 IEA",
+      "question": "An acceptor of a bill of exchange is generally estopped from denying that the drawer had authority to draw or endorse it, subject to the provision, under:",
+      "options": {
+        "A": "Section 117 IEA.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 117 sets out estoppels applicable to acceptors, bailees and licensees, as specified.",
+      "option_analysis": "The provision does not govern ordinary civil pleadings generally.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 117"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "estoppel-of-acceptor"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-087",
+      "subject": "Evidence Law",
+      "topic": "Professional privilege exception",
+      "subtopic": "Section 126 IEA",
+      "question": "The protection under Section 126 does not extend to communications made in furtherance of:",
+      "options": {
+        "A": "An illegal purpose.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 126 contains an exception for communications made in furtherance of an illegal purpose.",
+      "option_analysis": "The privilege is not a shield for communications used to advance illegality.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 126"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "professional-privilege-exception"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-088",
+      "subject": "Evidence Law",
+      "topic": "Confidential communications with legal adviser",
+      "subtopic": "Section 129 IEA",
+      "question": "A client cannot be compelled to disclose confidential communications with their legal professional adviser, subject to the statutory terms, under:",
+      "options": {
+        "A": "Section 129 IEA.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 129 protects confidential communications between a client and legal professional adviser, subject to its conditions.",
+      "option_analysis": "It is distinct from the professional obligation under Section 126.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 129"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "confidential-communications-with-legal-adviser"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-089",
+      "subject": "Evidence Law",
+      "topic": "Witness not excused from answering",
+      "subtopic": "Section 132 IEA",
+      "question": "A witness is not excused from answering a relevant question on the ground that the answer may incriminate them, but the answer is protected in the manner stated by:",
+      "options": {
+        "A": "Section 132 IEA.",
+        "B": "Section 32 IEA, concerning statements by persons who cannot be called as witnesses.",
+        "C": "Section 45 IEA, concerning expert opinion.",
+        "D": "Section 101 IEA, concerning the general burden of proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 132 requires answers to relevant questions while providing protection against arrest or prosecution based solely on the compelled answer, subject to the statutory exception for false evidence.",
+      "option_analysis": "The protection is not a blanket immunity for perjury.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 132"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "witness-not-excused-from-answering"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-090",
+      "subject": "Evidence Law",
+      "topic": "Accomplice evidence",
+      "subtopic": "Section 133 IEA",
+      "question": "Under Section 133 IEA, an accomplice is:",
+      "options": {
+        "A": "A competent witness against an accused person.",
+        "B": "An incompetent witness in every case.",
+        "C": "Competent only if pardoned.",
+        "D": "A judge in the proceeding."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 133 expressly provides that an accomplice is a competent witness against an accused person.",
+      "option_analysis": "B and C contradict the section. D is unrelated.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 133"
+      },
+      "difficulty": "easy",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "accomplice-evidence"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-091",
+      "subject": "Evidence Law",
+      "topic": "Leading questions in examination-in-chief",
+      "subtopic": "Section 142 IEA",
+      "question": "Leading questions must not, if objected to by the adverse party, be asked in examination-in-chief or re-examination without the court's permission, except:",
+      "options": {
+        "A": "With regard to matters which are introductory or undisputed, or have in the court's opinion been sufficiently proved.",
+        "B": "In every question about the accused.",
+        "C": "Only when the witness is hostile.",
+        "D": "Only when the witness is an expert."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 142 sets out the restriction and exceptions for leading questions in examination-in-chief and re-examination.",
+      "option_analysis": "B, C and D are not the statutory exceptions.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 142"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "leading-questions-in-examination-in-chief"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-092",
+      "subject": "Evidence Law",
+      "topic": "Cross-examination",
+      "subtopic": "Section 146 IEA",
+      "question": "A question in cross-examination about a matter relevant to the suit or proceeding is:",
+      "options": {
+        "A": "Permitted subject to the Act's restrictions and the court's control.",
+        "B": "Always prohibited if it affects credibility.",
+        "C": "Admissible only if asked by the judge.",
+        "D": "Automatically conclusive proof."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 146 permits specified questions in cross-examination, subject to restrictions elsewhere in the Act and judicial control.",
+      "option_analysis": "B and C are incorrect. D confuses questioning with proof.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 146"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "cross-examination"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-093",
+      "subject": "Evidence Law",
+      "topic": "Previous statements",
+      "subtopic": "Section 157 IEA",
+      "question": "A former statement made by a witness before an authority legally competent to investigate the fact may be proved to corroborate the witness under:",
+      "options": {
+        "A": "Section 157 IEA.",
+        "B": "Section 115 IEA.",
+        "C": "Section 68 IEA.",
+        "D": "Section 24 IEA."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 157 permits specified former statements before an authority legally competent to investigate to corroborate testimony.",
+      "option_analysis": "The other sections concern estoppel, attestation and involuntary confessions.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 157"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "previous-statements"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-094",
+      "subject": "Evidence Law",
+      "topic": "Refreshing memory by copy",
+      "subtopic": "Section 159 IEA",
+      "question": "A witness may refresh memory from a copy of a document if the witness has examined the original and is sure the copy is correct, subject to:",
+      "options": {
+        "A": "The conditions in Section 159 IEA.",
+        "B": "Automatic acceptance without inspection.",
+        "C": "Permission of the opposing party in every case.",
+        "D": "A requirement that the copy be notarised."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 159 allows use of a copy where the statutory conditions concerning examination of the original and correctness of the copy are met.",
+      "option_analysis": "B, C and D add or remove conditions not stated as universal rules.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 159"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "refreshing-memory-by-copy"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-095",
+      "subject": "Evidence Law",
+      "topic": "BSA commencement",
+      "subtopic": "Bharatiya Sakshya Adhiniyam, 2023",
+      "question": "The Bharatiya Sakshya Adhiniyam, 2023 came into force on:",
+      "options": {
+        "A": "1 July 2024.",
+        "B": "1 January 2023.",
+        "C": "26 January 2024.",
+        "D": "1 April 2025."
+      },
+      "correct_answer": "A",
+      "explanation": "The BSA came into force on 1 July 2024. Historical examinations before commencement must be analysed under the Indian Evidence Act as then applicable, subject to savings and transition provisions.",
+      "option_analysis": "The other dates are not the commencement date.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "BSA commencement"
+      },
+      "difficulty": "easy",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "bsa-commencement"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-096",
+      "subject": "Evidence Law",
+      "topic": "Historical law",
+      "subtopic": "IEA to BSA transition",
+      "question": "A question asked in a 2023 TNPSC Civil Judge preliminary paper about the Indian Evidence Act should ordinarily be answered by reference to:",
+      "options": {
+        "A": "The Indian Evidence Act, 1872 as applicable on the 2023 examination date.",
+        "B": "The BSA as if it had already commenced.",
+        "C": "A future amendment not in force at the time.",
+        "D": "Foreign evidence law."
+      },
+      "correct_answer": "A",
+      "explanation": "The BSA commenced on 1 July 2024. A 2023 historical question must be interpreted under the law applicable at that time.",
+      "option_analysis": "B and C apply later law retrospectively without basis. D is unrelated.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA 1872; BSA commencement"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "historical-law"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-097",
+      "subject": "Evidence Law",
+      "topic": "BSA electronic evidence",
+      "subtopic": "Electronic evidence under BSA",
+      "question": "When preparing a current-law question on electronic records under the BSA, the question bank should:",
+      "options": {
+        "A": "Use BSA provisions and verify the current statutory text rather than automatically copying IEA section numbers.",
+        "B": "Label every IEA section number as the matching BSA section without checking.",
+        "C": "Ignore electronic evidence provisions.",
+        "D": "Assume every digital file is self-proving."
+      },
+      "correct_answer": "A",
+      "explanation": "The BSA has its own section numbering and provisions. A correct crosswalk must be checked against the enacted text rather than assumed.",
+      "option_analysis": "B risks incorrect section mapping. C and D are legally unsound.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "BSA 2023"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "bsa-electronic-evidence"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-098",
+      "subject": "Evidence Law",
+      "topic": "Presumption as to documents",
+      "subtopic": "Section 90 IEA",
+      "question": "The thirty-year document presumption under Section 90 is:",
+      "options": {
+        "A": "Discretionary and dependent on age and production from proper custody.",
+        "B": "Mandatory for every document older than ten years.",
+        "C": "Available for oral testimony.",
+        "D": "A presumption that every statement in the document is true."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 90 uses the expression 'may presume' and requires a document thirty years old produced from proper custody. The presumption concerns execution and related matters, not blanket truth of contents.",
+      "option_analysis": "B and C are incorrect. D overstates the presumption.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 90"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "presumption-as-to-documents"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-099",
+      "subject": "Evidence Law",
+      "topic": "Presumption as to dowry death",
+      "subtopic": "Section 113B IEA",
+      "question": "For Section 113B to apply, the woman must have been subjected to cruelty or harassment for, or in connection with, a demand for dowry:",
+      "options": {
+        "A": "Soon before her death, in addition to the other statutory requirements.",
+        "B": "At any time in childhood, regardless of connection.",
+        "C": "Only after the death.",
+        "D": "Only if a written demand exists."
+      },
+      "correct_answer": "A",
+      "explanation": "Section 113B requires proof of dowry-related cruelty or harassment soon before death and the other statutory foundational facts.",
+      "option_analysis": "B and C do not meet the timing requirement. D adds a written-demand requirement not found in the section.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "IEA Section 113B"
+      },
+      "difficulty": "difficult",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "presumption-as-to-dowry-death"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    },
+    {
+      "id": "EVID-100",
+      "subject": "Evidence Law",
+      "topic": "Evidence principles",
+      "subtopic": "Admissibility and weight",
+      "question": "Which statement best distinguishes admissibility from evidentiary weight?",
+      "options": {
+        "A": "Admissibility concerns whether evidence may be received by the court; weight concerns the persuasive value assigned to admitted evidence.",
+        "B": "Admissibility and weight always mean the same thing.",
+        "C": "Any admitted evidence must be accepted as true.",
+        "D": "Evidence with low weight is automatically inadmissible."
+      },
+      "correct_answer": "A",
+      "explanation": "Admissibility concerns legal reception of evidence. Weight concerns the degree of reliance or persuasion the court gives it after considering the material.",
+      "option_analysis": "B conflates distinct concepts. C and D wrongly treat admission and weight as automatic outcomes.",
+      "legal_reference": {
+        "act": "Indian Evidence Act, 1872",
+        "provision": "General evidence principle"
+      },
+      "difficulty": "moderate",
+      "question_type": "single_correct_mcq",
+      "previous_year_reference": null,
+      "tags": [
+        "evidence",
+        "evidence-principles"
+      ],
+      "verification": {
+        "answer_verified": true,
+        "source_verified": false,
+        "status": "editorial_review_required"
+      }
+    }
+  ]
+}

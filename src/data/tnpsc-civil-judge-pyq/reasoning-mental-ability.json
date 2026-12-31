@@ -1,0 +1,3902 @@
+[
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM001",
+    "question": "Find the next number: 2, 4, 6, 8, 10, __.",
+    "options": {
+      "A": "11",
+      "B": "12",
+      "C": "13",
+      "D": "14"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Number series",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 1,
+    "questionType": "single_correct_mcq",
+    "explanation": "The sequence increases by 2 each time.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. The sequence increases by 2 each time.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "number_series"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM001",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM002",
+    "question": "Find the next number: 3, 6, 9, 12, __.",
+    "options": {
+      "A": "14",
+      "B": "15",
+      "C": "16",
+      "D": "18"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Number series",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 2,
+    "questionType": "single_correct_mcq",
+    "explanation": "Each term increases by 3.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. Each term increases by 3.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "number_series"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM002",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM003",
+    "question": "Find the next number: 5, 10, 20, 40, __.",
+    "options": {
+      "A": "60",
+      "B": "70",
+      "C": "80",
+      "D": "100"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Number series",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 3,
+    "questionType": "single_correct_mcq",
+    "explanation": "Each term is multiplied by 2.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. Each term is multiplied by 2.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "number_series"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM003",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM004",
+    "question": "Find the next number: 1, 4, 9, 16, __.",
+    "options": {
+      "A": "20",
+      "B": "24",
+      "C": "25",
+      "D": "36"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Number series",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 4,
+    "questionType": "single_correct_mcq",
+    "explanation": "These are squares of 1, 2, 3, 4; the next is 5² = 25.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. These are squares of 1, 2, 3, 4; the next is 5² = 25.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "number_series"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM004",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM005",
+    "question": "Find the next number: 20, 18, 16, 14, __.",
+    "options": {
+      "A": "10",
+      "B": "11",
+      "C": "12",
+      "D": "13"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Number series",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 5,
+    "questionType": "single_correct_mcq",
+    "explanation": "Each term decreases by 2.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. Each term decreases by 2.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "number_series"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM005",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM006",
+    "question": "Find the next letter: A, C, E, G, __.",
+    "options": {
+      "A": "H",
+      "B": "I",
+      "C": "J",
+      "D": "K"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Letter series",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 6,
+    "questionType": "single_correct_mcq",
+    "explanation": "The series skips one letter each time. G is followed by I after skipping H.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. The series skips one letter each time. G is followed by I after skipping H.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "letter_series"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM006",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM007",
+    "question": "Find the next letter: Z, X, V, T, __.",
+    "options": {
+      "A": "R",
+      "B": "S",
+      "C": "Q",
+      "D": "P"
+    },
+    "correctAnswer": "A",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Letter series",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 7,
+    "questionType": "single_correct_mcq",
+    "explanation": "The sequence moves backward by two alphabet positions: Z, X, V, T, R.",
+    "optionAnalysis": {
+      "A": "Correct. The sequence moves backward by two alphabet positions: Z, X, V, T, R.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "letter_series"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM007",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM008",
+    "question": "Book is to reading as fork is to __.",
+    "options": {
+      "A": "writing",
+      "B": "eating",
+      "C": "drawing",
+      "D": "cutting"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Analogy",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 8,
+    "questionType": "single_correct_mcq",
+    "explanation": "A book is used for reading; a fork is used for eating.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. A book is used for reading; a fork is used for eating.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "analogy"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM008",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM009",
+    "question": "Bird is to nest as bee is to __.",
+    "options": {
+      "A": "web",
+      "B": "hive",
+      "C": "den",
+      "D": "stable"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Analogy",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 9,
+    "questionType": "single_correct_mcq",
+    "explanation": "A nest is a bird's home; a hive is a bee's home.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. A nest is a bird's home; a hive is a bee's home.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "analogy"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM009",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM010",
+    "question": "Choose the odd one out.",
+    "options": {
+      "A": "Triangle",
+      "B": "Square",
+      "C": "Circle",
+      "D": "Rectangle"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Classification",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 10,
+    "questionType": "single_correct_mcq",
+    "explanation": "Circle has no straight sides or vertices; the others are polygons.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. Circle has no straight sides or vertices; the others are polygons.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "classification"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM010",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM011",
+    "question": "Choose the odd one out.",
+    "options": {
+      "A": "January",
+      "B": "March",
+      "C": "Monday",
+      "D": "July"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Classification",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 11,
+    "questionType": "single_correct_mcq",
+    "explanation": "Monday is a day; the others are months.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. Monday is a day; the others are months.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "classification"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM011",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM012",
+    "question": "If CAT is coded as DBU by shifting each letter one step forward, DOG is coded as __.",
+    "options": {
+      "A": "EPH",
+      "B": "EOG",
+      "C": "CNG",
+      "D": "FPH"
+    },
+    "correctAnswer": "A",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Coding-decoding",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 12,
+    "questionType": "single_correct_mcq",
+    "explanation": "D→E, O→P and G→H, giving EPH.",
+    "optionAnalysis": {
+      "A": "Correct. D→E, O→P and G→H, giving EPH.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "coding-decoding"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM012",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM013",
+    "question": "A person walks 5 km north and then 5 km south. Where is the person relative to the starting point?",
+    "options": {
+      "A": "5 km north",
+      "B": "5 km south",
+      "C": "At the starting point",
+      "D": "5 km east"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Direction sense",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 13,
+    "questionType": "single_correct_mcq",
+    "explanation": "The opposite movements cancel each other.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. The opposite movements cancel each other.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "direction_sense"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM013",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM014",
+    "question": "Facing east, a person turns left. Which direction is the person facing?",
+    "options": {
+      "A": "North",
+      "B": "South",
+      "C": "West",
+      "D": "East"
+    },
+    "correctAnswer": "A",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Direction sense",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 14,
+    "questionType": "single_correct_mcq",
+    "explanation": "A left turn from east points north.",
+    "optionAnalysis": {
+      "A": "Correct. A left turn from east points north.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "direction_sense"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM014",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM015",
+    "question": "A is the mother of B. B is the brother of C. How is A related to C?",
+    "options": {
+      "A": "Sister",
+      "B": "Mother",
+      "C": "Aunt",
+      "D": "Grandmother"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Blood relations",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 15,
+    "questionType": "single_correct_mcq",
+    "explanation": "A is the mother of B, and B and C are siblings, so A is C's mother.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. A is the mother of B, and B and C are siblings, so A is C's mother.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "blood_relations"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM015",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM016",
+    "question": "In a row of 20 people, Ravi is 7th from the left. What is his position from the right?",
+    "options": {
+      "A": "12th",
+      "B": "13th",
+      "C": "14th",
+      "D": "15th"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Ranking",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 16,
+    "questionType": "single_correct_mcq",
+    "explanation": "Position from right = 20 − 7 + 1 = 14.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. Position from right = 20 − 7 + 1 = 14.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "ranking"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM016",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM017",
+    "question": "If + means × and × means +, what is 3 + 4 × 2?",
+    "options": {
+      "A": "14",
+      "B": "18",
+      "C": "20",
+      "D": "24"
+    },
+    "correctAnswer": "A",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Mathematical operations",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 17,
+    "questionType": "single_correct_mcq",
+    "explanation": "Replace the symbols: 3 × 4 + 2 = 12 + 2 = 14.",
+    "optionAnalysis": {
+      "A": "Correct. Replace the symbols: 3 × 4 + 2 = 12 + 2 = 14.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "mathematical_operations"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM017",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM018",
+    "question": "How many days are there in a leap year?",
+    "options": {
+      "A": "364",
+      "B": "365",
+      "C": "366",
+      "D": "367"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Calendar",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 18,
+    "questionType": "single_correct_mcq",
+    "explanation": "A leap year has 366 days.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. A leap year has 366 days.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "calendar"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM018",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM019",
+    "question": "How many minutes are there in 2 hours?",
+    "options": {
+      "A": "60",
+      "B": "100",
+      "C": "120",
+      "D": "180"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Clock",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 19,
+    "questionType": "single_correct_mcq",
+    "explanation": "Two hours contain 2 × 60 = 120 minutes.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. Two hours contain 2 × 60 = 120 minutes.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "clock"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM019",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM020",
+    "question": "Statements: All roses are flowers. All flowers are plants. Conclusion: All roses are plants.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow",
+      "C": "Only some roses are plants",
+      "D": "Cannot be determined"
+    },
+    "correctAnswer": "A",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Syllogism",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 20,
+    "questionType": "single_correct_mcq",
+    "explanation": "If every rose is a flower and every flower is a plant, every rose is a plant.",
+    "optionAnalysis": {
+      "A": "Correct. If every rose is a flower and every flower is a plant, every rose is a plant.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "syllogism"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM020",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM021",
+    "question": "Find the next number: 7, 14, 21, 28, __.",
+    "options": {
+      "A": "32",
+      "B": "35",
+      "C": "36",
+      "D": "42"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Number series",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 21,
+    "questionType": "single_correct_mcq",
+    "explanation": "Each term is a multiple of 7, increasing by 7.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. Each term is a multiple of 7, increasing by 7.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "number_series"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM021",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM022",
+    "question": "Find the next letter: B, D, F, H, __.",
+    "options": {
+      "A": "I",
+      "B": "J",
+      "C": "K",
+      "D": "L"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Letter series",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 22,
+    "questionType": "single_correct_mcq",
+    "explanation": "Every second letter is selected: B, D, F, H, J.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. Every second letter is selected: B, D, F, H, J.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "letter_series"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM022",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM023",
+    "question": "Doctor is to hospital as teacher is to __.",
+    "options": {
+      "A": "court",
+      "B": "school",
+      "C": "bank",
+      "D": "factory"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Analogy",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 23,
+    "questionType": "single_correct_mcq",
+    "explanation": "A doctor commonly works in a hospital; a teacher commonly works in a school.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. A doctor commonly works in a hospital; a teacher commonly works in a school.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "analogy"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM023",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM024",
+    "question": "Which number is different?",
+    "options": {
+      "A": "4",
+      "B": "9",
+      "C": "16",
+      "D": "20"
+    },
+    "correctAnswer": "D",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Classification",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 24,
+    "questionType": "single_correct_mcq",
+    "explanation": "4, 9 and 16 are perfect squares; 20 is not.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Correct. 4, 9 and 16 are perfect squares; 20 is not."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "classification"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM024",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM025",
+    "question": "If PEN is coded as QFO, how is MAP coded?",
+    "options": {
+      "A": "NBQ",
+      "B": "NBO",
+      "C": "LBQ",
+      "D": "MBQ"
+    },
+    "correctAnswer": "A",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Coding-decoding",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 25,
+    "questionType": "single_correct_mcq",
+    "explanation": "Each letter moves one position forward: M→N, A→B, P→Q.",
+    "optionAnalysis": {
+      "A": "Correct. Each letter moves one position forward: M→N, A→B, P→Q.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "coding-decoding"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM025",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM026",
+    "question": "A person faces south and turns right. Which direction is faced?",
+    "options": {
+      "A": "East",
+      "B": "West",
+      "C": "North",
+      "D": "South"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Direction sense",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 26,
+    "questionType": "single_correct_mcq",
+    "explanation": "A right turn from south points west.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. A right turn from south points west.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "direction_sense"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM026",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM027",
+    "question": "P is the father of Q. Q is the mother of R. How is P related to R?",
+    "options": {
+      "A": "Father",
+      "B": "Maternal grandfather",
+      "C": "Uncle",
+      "D": "Brother"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Blood relations",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 27,
+    "questionType": "single_correct_mcq",
+    "explanation": "P is Q's father, and Q is R's mother; P is R's maternal grandfather.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. P is Q's father, and Q is R's mother; P is R's maternal grandfather.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "blood_relations"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM027",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM028",
+    "question": "Meena is 5th from the top in a class of 18. What is her rank from the bottom?",
+    "options": {
+      "A": "12th",
+      "B": "13th",
+      "C": "14th",
+      "D": "15th"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Ranking",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 28,
+    "questionType": "single_correct_mcq",
+    "explanation": "18 − 5 + 1 = 14.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. 18 − 5 + 1 = 14.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "ranking"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM028",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM029",
+    "question": "A dozen pencils cost ₹60. What is the cost of one pencil?",
+    "options": {
+      "A": "₹4",
+      "B": "₹5",
+      "C": "₹6",
+      "D": "₹10"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Arithmetic reasoning",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 29,
+    "questionType": "single_correct_mcq",
+    "explanation": "₹60 ÷ 12 = ₹5.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. ₹60 ÷ 12 = ₹5.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "arithmetic_reasoning"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM029",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM030",
+    "question": "A shop sold 12 pens on Monday and 18 on Tuesday. How many pens were sold in total?",
+    "options": {
+      "A": "20",
+      "B": "25",
+      "C": "30",
+      "D": "36"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Data interpretation",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 30,
+    "questionType": "single_correct_mcq",
+    "explanation": "12 + 18 = 30.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. 12 + 18 = 30.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Easy",
+    "tags": [
+      "data_interpretation"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM030",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM031",
+    "question": "Find the next number: 2, 6, 12, 20, 30, __.",
+    "options": {
+      "A": "36",
+      "B": "40",
+      "C": "42",
+      "D": "44"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Number series",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 31,
+    "questionType": "single_correct_mcq",
+    "explanation": "The terms are n(n+1): 1×2, 2×3, 3×4, 4×5, 5×6; next is 6×7 = 42.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. The terms are n(n+1): 1×2, 2×3, 3×4, 4×5, 5×6; next is 6×7 = 42.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "number_series"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM031",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM032",
+    "question": "Find the missing number: 4, 9, 19, 39, __.",
+    "options": {
+      "A": "59",
+      "B": "69",
+      "C": "79",
+      "D": "89"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Number series",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 32,
+    "questionType": "single_correct_mcq",
+    "explanation": "Each term is previous term × 2 + 1. Thus 39 × 2 + 1 = 79.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. Each term is previous term × 2 + 1. Thus 39 × 2 + 1 = 79.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "number_series"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM032",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM033",
+    "question": "Find the next number: 81, 27, 9, 3, __.",
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "2",
+      "D": "6"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Number series",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 33,
+    "questionType": "single_correct_mcq",
+    "explanation": "Each term is divided by 3.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. Each term is divided by 3.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "number_series"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM033",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM034",
+    "question": "Find the next number: 1, 1, 2, 3, 5, 8, __.",
+    "options": {
+      "A": "11",
+      "B": "12",
+      "C": "13",
+      "D": "15"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Number series",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 34,
+    "questionType": "single_correct_mcq",
+    "explanation": "Each term is the sum of the previous two terms; 5 + 8 = 13.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. Each term is the sum of the previous two terms; 5 + 8 = 13.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "number_series"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM034",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM035",
+    "question": "Find the missing number: 6, 11, 21, 41, __.",
+    "options": {
+      "A": "61",
+      "B": "71",
+      "C": "81",
+      "D": "91"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Number series",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 35,
+    "questionType": "single_correct_mcq",
+    "explanation": "Differences are 5, 10, 20, so the next difference is 40; 41 + 40 = 81.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. Differences are 5, 10, 20, so the next difference is 40; 41 + 40 = 81.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "number_series"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM035",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM036",
+    "question": "Find the next pair: AZ, BY, CX, DW, __.",
+    "options": {
+      "A": "EV",
+      "B": "EU",
+      "C": "FV",
+      "D": "EW"
+    },
+    "correctAnswer": "A",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Letter series",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 36,
+    "questionType": "single_correct_mcq",
+    "explanation": "The first letter moves forward and the second moves backward; next is EV.",
+    "optionAnalysis": {
+      "A": "Correct. The first letter moves forward and the second moves backward; next is EV.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "letter_series"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM036",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM037",
+    "question": "Find the next letter: C, F, J, O, __.",
+    "options": {
+      "A": "S",
+      "B": "T",
+      "C": "U",
+      "D": "V"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Letter series",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 37,
+    "questionType": "single_correct_mcq",
+    "explanation": "The forward jumps are +3, +4, +5; next is +6, giving U.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. The forward jumps are +3, +4, +5; next is +6, giving U.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "letter_series"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM037",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM038",
+    "question": "If TABLE is coded as UBCMF, how is CHAIR coded?",
+    "options": {
+      "A": "DIBJS",
+      "B": "DIBIR",
+      "C": "BGZHQ",
+      "D": "DHBJS"
+    },
+    "correctAnswer": "A",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Coding-decoding",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 38,
+    "questionType": "single_correct_mcq",
+    "explanation": "Each letter is shifted one step forward: C→D, H→I, A→B, I→J, R→S.",
+    "optionAnalysis": {
+      "A": "Correct. Each letter is shifted one step forward: C→D, H→I, A→B, I→J, R→S.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "coding-decoding"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM038",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM039",
+    "question": "In a code, ROAD is written as URDG. How is MILK written using the same rule?",
+    "options": {
+      "A": "PLON",
+      "B": "NJML",
+      "C": "PLNK",
+      "D": "OLNM"
+    },
+    "correctAnswer": "A",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Coding-decoding",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 39,
+    "questionType": "single_correct_mcq",
+    "explanation": "Each letter is shifted three positions forward: M→P, I→L, L→O, K→N.",
+    "optionAnalysis": {
+      "A": "Correct. Each letter is shifted three positions forward: M→P, I→L, L→O, K→N.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "coding-decoding"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM039",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM040",
+    "question": "3 is to 27 as 4 is to __.",
+    "options": {
+      "A": "16",
+      "B": "32",
+      "C": "64",
+      "D": "81"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Analogy",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 40,
+    "questionType": "single_correct_mcq",
+    "explanation": "The relation is cube: 3³ = 27, so 4³ = 64.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. The relation is cube: 3³ = 27, so 4³ = 64.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "analogy"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM040",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM041",
+    "question": "6 is to 36 as 9 is to __.",
+    "options": {
+      "A": "18",
+      "B": "45",
+      "C": "72",
+      "D": "81"
+    },
+    "correctAnswer": "D",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Analogy",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 41,
+    "questionType": "single_correct_mcq",
+    "explanation": "The second number is the square of the first.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Correct. The second number is the square of the first."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "analogy"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM041",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM042",
+    "question": "Choose the odd pair.",
+    "options": {
+      "A": "2–4",
+      "B": "3–9",
+      "C": "4–16",
+      "D": "5–20"
+    },
+    "correctAnswer": "D",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Classification",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 42,
+    "questionType": "single_correct_mcq",
+    "explanation": "In the first three pairs, the second number is the square of the first. 5² is 25, not 20.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Correct. In the first three pairs, the second number is the square of the first. 5² is 25, not 20."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "classification"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM042",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM043",
+    "question": "A walks 8 m east, turns left and walks 6 m, then turns left and walks 8 m. How far and in which direction is A from the starting point?",
+    "options": {
+      "A": "6 m north",
+      "B": "6 m south",
+      "C": "8 m west",
+      "D": "14 m north"
+    },
+    "correctAnswer": "A",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Direction sense",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 43,
+    "questionType": "single_correct_mcq",
+    "explanation": "The east and west movements cancel; A remains 6 m north of the start.",
+    "optionAnalysis": {
+      "A": "Correct. The east and west movements cancel; A remains 6 m north of the start.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "direction_sense"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM043",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM044",
+    "question": "A person walks 10 m north, 6 m east, and 10 m south. What is the final position relative to the start?",
+    "options": {
+      "A": "6 m east",
+      "B": "6 m west",
+      "C": "10 m north",
+      "D": "16 m south"
+    },
+    "correctAnswer": "A",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Direction sense",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 44,
+    "questionType": "single_correct_mcq",
+    "explanation": "The north and south movements cancel; the person is 6 m east.",
+    "optionAnalysis": {
+      "A": "Correct. The north and south movements cancel; the person is 6 m east.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "direction_sense"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM044",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM045",
+    "question": "Introducing a woman, Arun says, 'She is the daughter of my father's only son.' How is the woman related to Arun?",
+    "options": {
+      "A": "Sister",
+      "B": "Daughter",
+      "C": "Niece",
+      "D": "Mother"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Blood relations",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 45,
+    "questionType": "single_correct_mcq",
+    "explanation": "Arun's father's only son is Arun; that man's daughter is Arun's daughter.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. Arun's father's only son is Arun; that man's daughter is Arun's daughter.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "blood_relations"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM045",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM046",
+    "question": "X is the brother of Y. Y is the daughter of Z. Z is the wife of W. How is W related to X?",
+    "options": {
+      "A": "Father",
+      "B": "Brother",
+      "C": "Uncle",
+      "D": "Grandfather"
+    },
+    "correctAnswer": "A",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Blood relations",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 46,
+    "questionType": "single_correct_mcq",
+    "explanation": "Z is Y's mother and W's wife; W is the father of Y and therefore X, assuming X and Y are siblings.",
+    "optionAnalysis": {
+      "A": "Correct. Z is Y's mother and W's wife; W is the father of Y and therefore X, assuming X and Y are siblings.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "blood_relations"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM046",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM047",
+    "question": "In a row, K is 12th from the left and 9th from the right. How many people are in the row?",
+    "options": {
+      "A": "19",
+      "B": "20",
+      "C": "21",
+      "D": "22"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Ranking",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 47,
+    "questionType": "single_correct_mcq",
+    "explanation": "Total = 12 + 9 − 1 = 20.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. Total = 12 + 9 − 1 = 20.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "ranking"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM047",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM048",
+    "question": "A student is 18th from the top and 25th from the bottom. How many students are there?",
+    "options": {
+      "A": "41",
+      "B": "42",
+      "C": "43",
+      "D": "44"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Ranking",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 48,
+    "questionType": "single_correct_mcq",
+    "explanation": "Total = 18 + 25 − 1 = 42.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. Total = 18 + 25 − 1 = 42.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "ranking"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM048",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM049",
+    "question": "Statements: Some books are journals. All journals are printed. Conclusions: I. Some books are printed. II. All books are printed.",
+    "options": {
+      "A": "Only I follows",
+      "B": "Only II follows",
+      "C": "Both follow",
+      "D": "Neither follows"
+    },
+    "correctAnswer": "A",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Syllogism",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 49,
+    "questionType": "single_correct_mcq",
+    "explanation": "The books that are journals must be printed, so I follows. Nothing establishes that all books are journals.",
+    "optionAnalysis": {
+      "A": "Correct. The books that are journals must be printed, so I follows. Nothing establishes that all books are journals.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "syllogism"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM049",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM050",
+    "question": "Statements: No pen is a pencil. Some pencils are erasers. Conclusion: Some erasers are not pens.",
+    "options": {
+      "A": "Follows",
+      "B": "Does not follow",
+      "C": "Only if all erasers are pencils",
+      "D": "Cannot be evaluated"
+    },
+    "correctAnswer": "A",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Syllogism",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 50,
+    "questionType": "single_correct_mcq",
+    "explanation": "The pencils that are erasers are not pens, so at least some erasers are not pens.",
+    "optionAnalysis": {
+      "A": "Correct. The pencils that are erasers are not pens, so at least some erasers are not pens.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "syllogism"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM050",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM051",
+    "question": "Statement: All applicants must submit proof of age. Rani submitted proof of age. Conclusion: Rani is an applicant.",
+    "options": {
+      "A": "Conclusion follows",
+      "B": "Conclusion does not follow",
+      "C": "Rani is definitely eligible",
+      "D": "Proof is unnecessary"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Statement and conclusion",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 51,
+    "questionType": "single_correct_mcq",
+    "explanation": "Submitting proof of age does not establish that Rani is an applicant; the rule does not say only applicants submit it.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. Submitting proof of age does not establish that Rani is an applicant; the rule does not say only applicants submit it.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "statement_and_conclusion"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM051",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM052",
+    "question": "Statement: 'Use the footbridge to cross the highway safely.' Assumption: Crossing the highway at road level may be unsafe.",
+    "options": {
+      "A": "Assumption is implicit",
+      "B": "Assumption is not implicit",
+      "C": "The statement is a legal prohibition",
+      "D": "The footbridge is closed"
+    },
+    "correctAnswer": "A",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Statement and assumption",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 52,
+    "questionType": "single_correct_mcq",
+    "explanation": "The safety advice assumes that crossing at road level can pose a danger.",
+    "optionAnalysis": {
+      "A": "Correct. The safety advice assumes that crossing at road level can pose a danger.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "statement_and_assumption"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM052",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM053",
+    "question": "Arrange in a logical order: 1. Seed 2. Fruit 3. Flower 4. Plant 5. Sapling.",
+    "options": {
+      "A": "1,5,4,3,2",
+      "B": "1,4,5,2,3",
+      "C": "5,1,4,3,2",
+      "D": "1,5,3,4,2"
+    },
+    "correctAnswer": "A",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Logical order",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 53,
+    "questionType": "single_correct_mcq",
+    "explanation": "A seed germinates, becomes a sapling/plant, flowers, and then bears fruit. The best sequence is seed, sapling, plant, flower, fruit.",
+    "optionAnalysis": {
+      "A": "Correct. A seed germinates, becomes a sapling/plant, flowers, and then bears fruit. The best sequence is seed, sapling, plant, flower, fruit.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "logical_order"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM053",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM054",
+    "question": "If 1 January of a non-leap year is Monday, what day is 1 February?",
+    "options": {
+      "A": "Tuesday",
+      "B": "Wednesday",
+      "C": "Thursday",
+      "D": "Friday"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Calendar",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 54,
+    "questionType": "single_correct_mcq",
+    "explanation": "January has 31 days; 31 mod 7 = 3. Monday + 3 days is Thursday.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. January has 31 days; 31 mod 7 = 3. Monday + 3 days is Thursday.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "calendar"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM054",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM055",
+    "question": "If today is Wednesday, what day will it be after 100 days?",
+    "options": {
+      "A": "Thursday",
+      "B": "Friday",
+      "C": "Saturday",
+      "D": "Sunday"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Calendar",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 55,
+    "questionType": "single_correct_mcq",
+    "explanation": "100 mod 7 = 2; two days after Wednesday is Friday.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. 100 mod 7 = 2; two days after Wednesday is Friday.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "calendar"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM055",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM056",
+    "question": "What is the angle between the hands of a clock at 3:30?",
+    "options": {
+      "A": "60°",
+      "B": "75°",
+      "C": "90°",
+      "D": "105°"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Clock",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 56,
+    "questionType": "single_correct_mcq",
+    "explanation": "At 3:30, the minute hand is at 180° and the hour hand at 105°; difference is 75°.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. At 3:30, the minute hand is at 180° and the hour hand at 105°; difference is 75°.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "clock"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM056",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM057",
+    "question": "How many times do the hands of a clock coincide in 12 hours?",
+    "options": {
+      "A": "10",
+      "B": "11",
+      "C": "12",
+      "D": "24"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Clock",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 57,
+    "questionType": "single_correct_mcq",
+    "explanation": "The hands coincide 11 times in a 12-hour period.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. The hands coincide 11 times in a 12-hour period.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "clock"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM057",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM058",
+    "question": "A number is increased by 20% and becomes 180. What was the original number?",
+    "options": {
+      "A": "140",
+      "B": "145",
+      "C": "150",
+      "D": "160"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Arithmetic reasoning",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 58,
+    "questionType": "single_correct_mcq",
+    "explanation": "Original × 1.20 = 180, so original = 150.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. Original × 1.20 = 180, so original = 150.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "arithmetic_reasoning"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM058",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM059",
+    "question": "A shopkeeper gives a 10% discount on a marked price of ₹800. What is the selling price?",
+    "options": {
+      "A": "₹700",
+      "B": "₹710",
+      "C": "₹720",
+      "D": "₹740"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Arithmetic reasoning",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 59,
+    "questionType": "single_correct_mcq",
+    "explanation": "Discount = ₹80; selling price = ₹800 − ₹80 = ₹720.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. Discount = ₹80; selling price = ₹800 − ₹80 = ₹720.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "arithmetic_reasoning"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM059",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM060",
+    "question": "A train travels 150 km in 2.5 hours. What is its average speed?",
+    "options": {
+      "A": "50 km/h",
+      "B": "55 km/h",
+      "C": "60 km/h",
+      "D": "65 km/h"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Arithmetic reasoning",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 60,
+    "questionType": "single_correct_mcq",
+    "explanation": "Average speed = distance ÷ time = 150 ÷ 2.5 = 60 km/h.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. Average speed = distance ÷ time = 150 ÷ 2.5 = 60 km/h.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "arithmetic_reasoning"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM060",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM061",
+    "question": "The average of 12, 16, 20 and 24 is __.",
+    "options": {
+      "A": "16",
+      "B": "18",
+      "C": "20",
+      "D": "22"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Arithmetic reasoning",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 61,
+    "questionType": "single_correct_mcq",
+    "explanation": "Sum is 72; 72 ÷ 4 = 18.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. Sum is 72; 72 ÷ 4 = 18.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "arithmetic_reasoning"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM061",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM062",
+    "question": "A class has 40 students. If 60% are girls, how many boys are there?",
+    "options": {
+      "A": "12",
+      "B": "14",
+      "C": "16",
+      "D": "24"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Data interpretation",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 62,
+    "questionType": "single_correct_mcq",
+    "explanation": "Girls = 60% of 40 = 24; boys = 40 − 24 = 16.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. Girls = 60% of 40 = 24; boys = 40 − 24 = 16.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "data_interpretation"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM062",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM063",
+    "question": "A company produced 120 units in January and 150 in February. What is the percentage increase?",
+    "options": {
+      "A": "20%",
+      "B": "25%",
+      "C": "30%",
+      "D": "35%"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Data interpretation",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 63,
+    "questionType": "single_correct_mcq",
+    "explanation": "Increase is 30; percentage increase = 30/120 × 100 = 25%.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. Increase is 30; percentage increase = 30/120 × 100 = 25%.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "data_interpretation"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM063",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM064",
+    "question": "Five persons P, Q, R, S and T sit in a row. P is left of Q, R is right of Q, S is left of P, and T is right of R. Who sits in the middle?",
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Seating arrangement",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 64,
+    "questionType": "single_correct_mcq",
+    "explanation": "The order is S, P, Q, R, T; Q is in the middle.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. The order is S, P, Q, R, T; Q is in the middle.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "seating_arrangement"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM064",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM065",
+    "question": "Four persons A, B, C and D sit around a square table facing the centre. A sits opposite C. B sits immediately clockwise from A. Who sits opposite B?",
+    "options": {
+      "A": "A",
+      "B": "C",
+      "C": "D",
+      "D": "Cannot be determined"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Seating arrangement",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 65,
+    "questionType": "single_correct_mcq",
+    "explanation": "With A opposite C and B adjacent clockwise to A, D occupies the seat opposite B.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. With A opposite C and B adjacent clockwise to A, D occupies the seat opposite B.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "seating_arrangement"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM065",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM066",
+    "question": "If − means ÷, ÷ means +, + means × and × means −, evaluate 18 − 3 ÷ 2.",
+    "options": {
+      "A": "6",
+      "B": "8",
+      "C": "10",
+      "D": "12"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Mathematical operations",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 66,
+    "questionType": "single_correct_mcq",
+    "explanation": "Replace symbols: 18 ÷ 3 + 2 = 6 + 2 = 8. Correct answer is B.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. Replace symbols: 18 ÷ 3 + 2 = 6 + 2 = 8. Correct answer is B.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "mathematical_operations"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM066",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM067",
+    "question": "Choose the number related to 7 in the same way as 5 is related to 125.",
+    "options": {
+      "A": "216",
+      "B": "243",
+      "C": "343",
+      "D": "512"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Number analogy",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 67,
+    "questionType": "single_correct_mcq",
+    "explanation": "5³ = 125; therefore 7³ = 343.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. 5³ = 125; therefore 7³ = 343.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "number_analogy"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM067",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM068",
+    "question": "Which one does not belong to the group?",
+    "options": {
+      "A": "Mercury",
+      "B": "Venus",
+      "C": "Earth",
+      "D": "Moon"
+    },
+    "correctAnswer": "D",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Classification",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 68,
+    "questionType": "single_correct_mcq",
+    "explanation": "Mercury, Venus and Earth are planets; the Moon is a natural satellite.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Correct. Mercury, Venus and Earth are planets; the Moon is a natural satellite."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "classification"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM068",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM069",
+    "question": "All judges are law graduates. Some law graduates are teachers. Which conclusion is definitely true?",
+    "options": {
+      "A": "All teachers are judges",
+      "B": "Some judges are teachers",
+      "C": "All judges are law graduates",
+      "D": "No teacher is a judge"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Logical deduction",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 69,
+    "questionType": "single_correct_mcq",
+    "explanation": "The first statement directly establishes that all judges are law graduates; the other relationships are not certain.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. The first statement directly establishes that all judges are law graduates; the other relationships are not certain.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "logical_deduction"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM069",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM070",
+    "question": "A library has 240 books. 25% are law books. How many are not law books?",
+    "options": {
+      "A": "60",
+      "B": "120",
+      "C": "180",
+      "D": "200"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Data interpretation",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 70,
+    "questionType": "single_correct_mcq",
+    "explanation": "Law books = 60; non-law books = 240 − 60 = 180.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. Law books = 60; non-law books = 240 − 60 = 180.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "data_interpretation"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM070",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM071",
+    "question": "A person faces north, turns 135° clockwise, and then 90° anticlockwise. Which direction is faced?",
+    "options": {
+      "A": "North-east",
+      "B": "East",
+      "C": "South-east",
+      "D": "South"
+    },
+    "correctAnswer": "A",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Direction sense",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 71,
+    "questionType": "single_correct_mcq",
+    "explanation": "North + 135° clockwise is south-east; 90° anticlockwise from there is north-east.",
+    "optionAnalysis": {
+      "A": "Correct. North + 135° clockwise is south-east; 90° anticlockwise from there is north-east.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "direction_sense"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM071",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM072",
+    "question": "A is the sister of B. B is the father of C. D is the mother of A. How is D related to C?",
+    "options": {
+      "A": "Paternal grandmother",
+      "B": "Maternal grandmother",
+      "C": "Aunt",
+      "D": "Mother"
+    },
+    "correctAnswer": "A",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Blood relations",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 72,
+    "questionType": "single_correct_mcq",
+    "explanation": "D is the mother of B as well as A; since B is C's father, D is C's paternal grandmother.",
+    "optionAnalysis": {
+      "A": "Correct. D is the mother of B as well as A; since B is C's father, D is C's paternal grandmother.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "blood_relations"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM072",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM073",
+    "question": "Statement: Every registered vehicle must have a valid registration certificate. Vehicle X has no valid registration certificate. Conclusion: Vehicle X is not registered.",
+    "options": {
+      "A": "Definitely follows",
+      "B": "Does not definitely follow",
+      "C": "Vehicle X is stolen",
+      "D": "Vehicle X is exempt"
+    },
+    "correctAnswer": "A",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Statement and conclusion",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 73,
+    "questionType": "single_correct_mcq",
+    "explanation": "The statement says registered vehicles must have a valid certificate. By contraposition, a vehicle without one cannot be treated as registered under that rule.",
+    "optionAnalysis": {
+      "A": "Correct. The statement says registered vehicles must have a valid certificate. By contraposition, a vehicle without one cannot be treated as registered under that rule.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "statement_and_conclusion"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM073",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM074",
+    "question": "Arrange from smallest to largest: 1. District 2. Village 3. State 4. Country 5. Taluk.",
+    "options": {
+      "A": "2,5,1,3,4",
+      "B": "5,2,1,3,4",
+      "C": "2,1,5,3,4",
+      "D": "2,5,3,1,4"
+    },
+    "correctAnswer": "A",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Logical order",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 74,
+    "questionType": "single_correct_mcq",
+    "explanation": "The general administrative scale is village, taluk, district, state, country.",
+    "optionAnalysis": {
+      "A": "Correct. The general administrative scale is village, taluk, district, state, country.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "logical_order"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM074",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM075",
+    "question": "Find the next number: 2, 5, 11, 23, 47, __.",
+    "options": {
+      "A": "92",
+      "B": "94",
+      "C": "95",
+      "D": "96"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Number series",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 75,
+    "questionType": "single_correct_mcq",
+    "explanation": "Each term is previous term × 2 + 1; 47 × 2 + 1 = 95.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. Each term is previous term × 2 + 1; 47 × 2 + 1 = 95.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Difficult",
+    "tags": [
+      "number_series"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM075",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM076",
+    "question": "Find the missing number: 3, 8, 18, 38, 78, __.",
+    "options": {
+      "A": "148",
+      "B": "156",
+      "C": "158",
+      "D": "160"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Number series",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 76,
+    "questionType": "single_correct_mcq",
+    "explanation": "Each term is previous term × 2 + 2; 78 × 2 + 2 = 158.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. Each term is previous term × 2 + 2; 78 × 2 + 2 = 158.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Difficult",
+    "tags": [
+      "number_series"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM076",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM077",
+    "question": "Find the next number: 1, 2, 6, 24, 120, __.",
+    "options": {
+      "A": "600",
+      "B": "620",
+      "C": "720",
+      "D": "840"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Number series",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 77,
+    "questionType": "single_correct_mcq",
+    "explanation": "The terms are factorials: 1!, 2!, 3!, 4!, 5!; next is 6! = 720.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. The terms are factorials: 1!, 2!, 3!, 4!, 5!; next is 6! = 720.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Difficult",
+    "tags": [
+      "number_series"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM077",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM078",
+    "question": "Find the next number: 4, 7, 13, 25, 49, __.",
+    "options": {
+      "A": "73",
+      "B": "89",
+      "C": "97",
+      "D": "101"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Number series",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 78,
+    "questionType": "single_correct_mcq",
+    "explanation": "Differences are 3, 6, 12, 24; next difference is 48, so 49 + 48 = 97.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. Differences are 3, 6, 12, 24; next difference is 48, so 49 + 48 = 97.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Difficult",
+    "tags": [
+      "number_series"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM078",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM079",
+    "question": "Find the missing number: 2, 3, 5, 9, 17, 33, __.",
+    "options": {
+      "A": "49",
+      "B": "57",
+      "C": "63",
+      "D": "65"
+    },
+    "correctAnswer": "D",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Number series",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 79,
+    "questionType": "single_correct_mcq",
+    "explanation": "Differences are 1, 2, 4, 8, 16; next difference is 32, giving 65.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Correct. Differences are 1, 2, 4, 8, 16; next difference is 32, giving 65."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Difficult",
+    "tags": [
+      "number_series"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM079",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM080",
+    "question": "Find the next term: AB, DE, GH, JK, __.",
+    "options": {
+      "A": "LM",
+      "B": "MN",
+      "C": "NO",
+      "D": "OP"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Letter series",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 80,
+    "questionType": "single_correct_mcq",
+    "explanation": "The first letters advance by three positions A, D, G, J, M; each pair contains consecutive letters. Next is MN.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. The first letters advance by three positions A, D, G, J, M; each pair contains consecutive letters. Next is MN.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Difficult",
+    "tags": [
+      "letter_series"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM080",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM081",
+    "question": "Find the next term: B, E, J, Q, __.",
+    "options": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z",
+      "D": "A"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Letter series",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 81,
+    "questionType": "single_correct_mcq",
+    "explanation": "Alphabet positions are 2, 5, 10, 17, increasing by 3, 5, 7; next increase is 9, giving 26 = Z.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. Alphabet positions are 2, 5, 10, 17, increasing by 3, 5, 7; next increase is 9, giving 26 = Z.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Difficult",
+    "tags": [
+      "letter_series"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM081",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM082",
+    "question": "If COURT is coded as FRXUW by shifting each letter three places forward, how is JUDGE coded?",
+    "options": {
+      "A": "MXGJH",
+      "B": "MXGJH",
+      "C": "MXGJH",
+      "D": "MXGJH"
+    },
+    "correctAnswer": "A",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Coding-decoding",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 82,
+    "questionType": "single_correct_mcq",
+    "explanation": "J→M, U→X, D→G, G→J, E→H, giving MXGJH.",
+    "optionAnalysis": {
+      "A": "Correct. J→M, U→X, D→G, G→J, E→H, giving MXGJH.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Difficult",
+    "tags": [
+      "coding-decoding"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM082",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM083",
+    "question": "In a code, each word is reversed and then each letter is shifted one step forward. How is LAW coded?",
+    "options": {
+      "A": "XBM",
+      "B": "XBN",
+      "C": "ZBM",
+      "D": "MAL"
+    },
+    "correctAnswer": "A",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Coding-decoding",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 83,
+    "questionType": "single_correct_mcq",
+    "explanation": "Reverse LAW to WAL; shift each letter forward: W→X, A→B, L→M, giving XBM.",
+    "optionAnalysis": {
+      "A": "Correct. Reverse LAW to WAL; shift each letter forward: W→X, A→B, L→M, giving XBM.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Difficult",
+    "tags": [
+      "coding-decoding"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM083",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM084",
+    "question": "Statements: All A are B. No B is C. Some D are A. Conclusions: I. Some D are not C. II. No A is C.",
+    "options": {
+      "A": "Only I follows",
+      "B": "Only II follows",
+      "C": "Both I and II follow",
+      "D": "Neither follows"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Syllogism",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 84,
+    "questionType": "single_correct_mcq",
+    "explanation": "Some D are A, and all A are B; no B is C. Therefore those D are not C, and no A is C.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. Some D are A, and all A are B; no B is C. Therefore those D are not C, and no A is C.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Difficult",
+    "tags": [
+      "syllogism"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM084",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM085",
+    "question": "Statements: Some lawyers are writers. All writers are readers. No reader is careless. Conclusions: I. Some lawyers are readers. II. Some lawyers are not careless.",
+    "options": {
+      "A": "Only I follows",
+      "B": "Only II follows",
+      "C": "Both I and II follow",
+      "D": "Neither follows"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Syllogism",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 85,
+    "questionType": "single_correct_mcq",
+    "explanation": "The lawyers who are writers are readers and therefore not careless. Both conclusions follow.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. The lawyers who are writers are readers and therefore not careless. Both conclusions follow.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Difficult",
+    "tags": [
+      "syllogism"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM085",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM086",
+    "question": "Statement: A city authority proposes a congestion charge for vehicles entering the central business district. Assumptions: I. Traffic congestion is a concern in that district. II. A charge may influence some drivers' travel choices.",
+    "options": {
+      "A": "Only I is implicit",
+      "B": "Only II is implicit",
+      "C": "Both I and II are implicit",
+      "D": "Neither is implicit"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Statement and assumption",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 86,
+    "questionType": "single_correct_mcq",
+    "explanation": "The proposal presupposes a congestion problem and that a charge could affect travel behaviour.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. The proposal presupposes a congestion problem and that a charge could affect travel behaviour.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Difficult",
+    "tags": [
+      "statement_and_assumption"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM086",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM087",
+    "question": "Statement: The audit found that every invoice in the sample lacked the required purchase-order reference. Conclusions: I. Every invoice in the organisation lacks a purchase-order reference. II. Every sampled invoice lacks the reference.",
+    "options": {
+      "A": "Only I follows",
+      "B": "Only II follows",
+      "C": "Both follow",
+      "D": "Neither follows"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Statement and conclusion",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 87,
+    "questionType": "single_correct_mcq",
+    "explanation": "The finding is limited to the sample. It supports II, not a conclusion about every invoice in the organisation.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. The finding is limited to the sample. It supports II, not a conclusion about every invoice in the organisation.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Difficult",
+    "tags": [
+      "statement_and_conclusion"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM087",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM088",
+    "question": "Six persons A, B, C, D, E and F sit in a row facing north. A is second to the left of D. B is immediately right of A. C is at one end and is to the left of A. E is immediately left of F. D is not at an end. Who is at the right end?",
+    "options": {
+      "A": "B",
+      "B": "D",
+      "C": "E",
+      "D": "F"
+    },
+    "correctAnswer": "D",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Seating arrangement",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 88,
+    "questionType": "single_correct_mcq",
+    "explanation": "C must be at the left end. The A-B-D sequence occupies positions 2, 3 and 4; E-F occupy 5 and 6. Thus F is at the right end.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Correct. C must be at the left end. The A-B-D sequence occupies positions 2, 3 and 4; E-F occupy 5 and 6. Thus F is at the right end."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Difficult",
+    "tags": [
+      "seating_arrangement"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM088",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM089",
+    "question": "Five persons P, Q, R, S and T sit in a circle facing the centre. P is opposite the seat between Q and R? The arrangement has five seats, so an exact opposite seat does not exist. Which conclusion is valid?",
+    "options": {
+      "A": "P is opposite Q",
+      "B": "P is opposite R",
+      "C": "The condition is geometrically invalid for five equally spaced seats",
+      "D": "P must sit between Q and R"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Seating arrangement",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 89,
+    "questionType": "single_correct_mcq",
+    "explanation": "With five equally spaced seats, no seat is exactly opposite another. The stated condition cannot define a valid exact-opposite relation.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. With five equally spaced seats, no seat is exactly opposite another. The stated condition cannot define a valid exact-opposite relation.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Difficult",
+    "tags": [
+      "seating_arrangement"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM089",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM090",
+    "question": "A starts at O, walks 12 m north, 5 m east, 12 m south, and 9 m west. How far and in which direction is A from O?",
+    "options": {
+      "A": "4 m east",
+      "B": "4 m west",
+      "C": "5 m west",
+      "D": "9 m west"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Direction sense",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 90,
+    "questionType": "single_correct_mcq",
+    "explanation": "North and south cancel. East-west displacement is 5 m east then 9 m west, leaving 4 m west.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. North and south cancel. East-west displacement is 5 m east then 9 m west, leaving 4 m west.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Difficult",
+    "tags": [
+      "direction_sense"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM090",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM091",
+    "question": "Pointing to a man, Nila says, 'His mother's only daughter is my mother.' How is the man related to Nila?",
+    "options": {
+      "A": "Brother",
+      "B": "Maternal uncle",
+      "C": "Father",
+      "D": "Cousin"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Blood relations",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 91,
+    "questionType": "single_correct_mcq",
+    "explanation": "The man's mother's only daughter is Nila's mother. That daughter is the man's sister, so the man is Nila's maternal uncle.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. The man's mother's only daughter is Nila's mother. That daughter is the man's sister, so the man is Nila's maternal uncle.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Difficult",
+    "tags": [
+      "blood_relations"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM091",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM092",
+    "question": "In a queue, A is 14th from the front and B is 17th from the back. If 6 people stand between A and B and A is ahead of B, how many people are in the queue?",
+    "options": {
+      "A": "35",
+      "B": "36",
+      "C": "37",
+      "D": "38"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Ranking",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 92,
+    "questionType": "single_correct_mcq",
+    "explanation": "B's position from the front is 14 + 6 + 1 = 21. Total = 21 + 17 − 1 = 37.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. B's position from the front is 14 + 6 + 1 = 21. Total = 21 + 17 − 1 = 37.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Difficult",
+    "tags": [
+      "ranking"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM092",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM093",
+    "question": "If 1 March 2024 was Friday, what day was 1 March 2025?",
+    "options": {
+      "A": "Friday",
+      "B": "Saturday",
+      "C": "Sunday",
+      "D": "Monday"
+    },
+    "correctAnswer": "C",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Calendar",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 93,
+    "questionType": "single_correct_mcq",
+    "explanation": "2024 was a leap year, so the date advances by two weekdays: Friday to Sunday.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Correct. 2024 was a leap year, so the date advances by two weekdays: Friday to Sunday.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Difficult",
+    "tags": [
+      "calendar"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM093",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM094",
+    "question": "At what time between 4 and 5 o'clock will the hands of a clock coincide?",
+    "options": {
+      "A": "21 9/11 minutes past 4",
+      "B": "22 minutes past 4",
+      "C": "23 7/11 minutes past 4",
+      "D": "24 minutes past 4"
+    },
+    "correctAnswer": "A",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Clock",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 94,
+    "questionType": "single_correct_mcq",
+    "explanation": "At 4:m, hour hand is 120 + 0.5m degrees and minute hand is 6m. Equating gives 120 = 5.5m, so m = 21 9/11.",
+    "optionAnalysis": {
+      "A": "Correct. At 4:m, hour hand is 120 + 0.5m degrees and minute hand is 6m. Equating gives 120 = 5.5m, so m = 21 9/11.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Difficult",
+    "tags": [
+      "clock"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM094",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM095",
+    "question": "A can complete a task in 12 days and B in 18 days. Working together at constant rates, how many days will they take?",
+    "options": {
+      "A": "6 days",
+      "B": "7 1/5 days",
+      "C": "7 1/2 days",
+      "D": "8 days"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Arithmetic reasoning",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 95,
+    "questionType": "single_correct_mcq",
+    "explanation": "Combined daily work = 1/12 + 1/18 = 5/36; time = 36/5 = 7.2 days.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. Combined daily work = 1/12 + 1/18 = 5/36; time = 36/5 = 7.2 days.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Difficult",
+    "tags": [
+      "arithmetic_reasoning"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM095",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM096",
+    "question": "A sum amounts to ₹1,260 in 2 years at 10% simple interest per annum. What is the principal?",
+    "options": {
+      "A": "₹1,000",
+      "B": "₹1,050",
+      "C": "₹1,100",
+      "D": "₹1,150"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Arithmetic reasoning",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 96,
+    "questionType": "single_correct_mcq",
+    "explanation": "Simple interest for 2 years is 20%; amount = 1.2P, so P = ₹1,260 ÷ 1.2 = ₹1,050.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. Simple interest for 2 years is 20%; amount = 1.2P, so P = ₹1,260 ÷ 1.2 = ₹1,050.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Difficult",
+    "tags": [
+      "arithmetic_reasoning"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM096",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM097",
+    "question": "A firm's annual sales were ₹40 lakh, ₹50 lakh, ₹45 lakh and ₹65 lakh over four years. What is the average annual sales?",
+    "options": {
+      "A": "₹48 lakh",
+      "B": "₹50 lakh",
+      "C": "₹52.5 lakh",
+      "D": "₹55 lakh"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Data interpretation",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 97,
+    "questionType": "single_correct_mcq",
+    "explanation": "Total sales = 40 + 50 + 45 + 65 = ₹200 lakh; average = ₹50 lakh.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. Total sales = 40 + 50 + 45 + 65 = ₹200 lakh; average = ₹50 lakh.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Difficult",
+    "tags": [
+      "data_interpretation"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM097",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM098",
+    "question": "Five files K, L, M, N and O are arranged in a stack. K is above L. M is below N but above O. L is above M. Which file must be at the top?",
+    "options": {
+      "A": "K",
+      "B": "N",
+      "C": "L",
+      "D": "Cannot be determined"
+    },
+    "correctAnswer": "D",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Logical deduction",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 98,
+    "questionType": "single_correct_mcq",
+    "explanation": "The relations establish K above L above M above O and N above M, but do not determine whether K or N is higher.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Correct. The relations establish K above L above M above O and N above M, but do not determine whether K or N is higher."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Difficult",
+    "tags": [
+      "logical_deduction"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM098",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM099",
+    "question": "In a group of 80 candidates, 45 know English, 38 know Tamil and 20 know both. How many know neither language?",
+    "options": {
+      "A": "15",
+      "B": "17",
+      "C": "20",
+      "D": "23"
+    },
+    "correctAnswer": "B",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Data interpretation",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 99,
+    "questionType": "single_correct_mcq",
+    "explanation": "At least one = 45 + 38 − 20 = 63; neither = 80 − 63 = 17.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Correct. At least one = 45 + 38 − 20 = 63; neither = 80 − 63 = 17.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Incorrect. This does not satisfy the stated pattern or condition."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Difficult",
+    "tags": [
+      "data_interpretation"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM099",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  },
+  {
+    "id": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q::RM100",
+    "question": "A number is divided by 4 and then 7 is added. The result is 19. What is the number?",
+    "options": {
+      "A": "36",
+      "B": "40",
+      "C": "44",
+      "D": "48"
+    },
+    "correctAnswer": "D",
+    "subjectId": "tn-cj-reasoning",
+    "subjectName": "Reasoning & Mental Ability",
+    "topicId": "Mathematical reasoning",
+    "year": 2027,
+    "examId": "TN-CJ-REASONING-MENTAL-ABILITY-SET1",
+    "examName": "TN Civil Judge — Reasoning & Mental Ability (Set 1)",
+    "examTrack": "tn-civil-judge",
+    "set": "Set 1",
+    "questionNumber": 100,
+    "questionType": "single_correct_mcq",
+    "explanation": "Let the number be x. x/4 + 7 = 19, so x/4 = 12 and x = 48.",
+    "optionAnalysis": {
+      "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+      "D": "Correct. Let the number be x. x/4 + 7 = 19, so x/4 = 12 and x = 48."
+    },
+    "legalProvision": "Reasoning and Mental Ability",
+    "difficulty": "Moderate",
+    "tags": [
+      "mathematical_reasoning"
+    ],
+    "sourceFile": "13_TN_Civil_Judge_Reasoning_Mental_Ability_MCQ_Set_1_100Q.json",
+    "sourceQuestionId": "RM100",
+    "verified": false,
+    "verificationStatus": "editorial_review_required",
+    "status": "active",
+    "scorable": true
+  }
+]

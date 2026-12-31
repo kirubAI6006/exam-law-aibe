@@ -1,17 +1,20 @@
 import React, { useState, useMemo } from 'react';
-import type { Exam, Question } from '../types';
+import type { Exam, Question, ExamTrack } from '../types';
 import { Play, CheckCircle2, LayoutGrid, List, Search, Filter } from 'lucide-react';
 
 interface PreviousPapersViewProps {
   exams: Exam[];
   questions: Question[];
+  examTrack?: ExamTrack;
   onStartExam: (exam: Exam) => void;
 }
 
 export const PreviousPapersView: React.FC<PreviousPapersViewProps> = ({
   exams,
+  examTrack = 'aibe',
   onStartExam
 }) => {
+  const isCJ = examTrack === 'tn-civil-judge';
   const [viewMode, setViewMode] = useState<'card' | 'list'>('card');
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedYear, setSelectedYear] = useState<string>('all');
@@ -40,18 +43,28 @@ export const PreviousPapersView: React.FC<PreviousPapersViewProps> = ({
       {/* Header */}
       <div className="pb-6 border-b border-[#DADCE0]">
         <div className="flex items-center gap-2 mb-1.5">
-          <span className="text-[11px] font-mono font-bold uppercase tracking-widest text-[#C70234] bg-[#FCE8EF] px-2 py-0.5 rounded border border-[#C70234]/20">
-            01 · OFFICIAL PAPERS
+          <span className={`text-[11px] font-mono font-bold uppercase tracking-widest px-2 py-0.5 rounded border ${
+            isCJ
+              ? 'text-[#1A365D] bg-blue-50 border-blue-200'
+              : 'text-[#C70234] bg-[#FCE8EF] border-[#C70234]/20'
+          }`}>
+            {isCJ ? '01 · TN CIVIL JUDGE SETS' : '01 · OFFICIAL PAPERS'}
           </span>
           <span className="text-[11px] font-bold uppercase tracking-widest text-[#80868B]">
-            ALL INDIA BAR EXAMINATION
+            {isCJ ? 'TNPSC CIVIL JUDGE PRELIMINARY' : 'ALL INDIA BAR EXAMINATION'}
           </span>
         </div>
         <h1 className="text-2xl sm:text-3xl font-serif font-bold text-[#202124]">
-          Previous-Year <span className="text-[#C70234]">Papers</span>
+          {isCJ ? (
+            <>PYQ & Subject <span className="text-[#1A365D]">Question Sets</span></>
+          ) : (
+            <>Previous-Year <span className="text-[#C70234]">Papers</span></>
+          )}
         </h1>
         <p className="text-xs sm:text-sm text-[#5F6368] mt-1 font-serif max-w-2xl leading-relaxed">
-          Simulate timed Bar Council examinations under official exam constraints with verified question sets.
+          {isCJ
+            ? 'Practice all 14 subject-wise TN Civil Judge question sets (1,240 MCQs) with timed evaluation and detailed explanations.'
+            : 'Simulate timed Bar Council examinations under official exam constraints with verified question sets.'}
         </p>
       </div>
 

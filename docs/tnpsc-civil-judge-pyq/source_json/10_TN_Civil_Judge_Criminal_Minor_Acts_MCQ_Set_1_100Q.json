@@ -1,0 +1,4151 @@
+{
+  "metadata": {
+    "file_number": 10,
+    "title": "Tamil Nadu Civil Judge Examination: Criminal Minor Acts MCQ Set 1",
+    "question_count": 100,
+    "language": "English",
+    "content_type": "original_practice_questions",
+    "previous_year_questions": false,
+    "legal_cutoff_note": "Original practice questions. Verify current consolidated statutes, amendments, rules, notifications and binding judgments before publication. Criminal procedure and evidence references must be applied with the BNS, BNSS and BSA commencement and savings provisions effective from 1 July 2024.",
+    "verification_status": "editorial_review_required",
+    "test_defaults": {
+      "pool_size": 100,
+      "default_question_count": 20,
+      "duration_minutes": 30,
+      "marks_per_question": 1,
+      "negative_marking": 0.1,
+      "shuffle_questions": true,
+      "shuffle_options": true,
+      "allow_review": true,
+      "show_explanations": "after_submission",
+      "supported_test_sizes": [
+        10,
+        20,
+        25,
+        50,
+        100
+      ]
+    },
+    "difficulty_distribution": {
+      "Easy": 38,
+      "Moderate": 39,
+      "Difficult": 23
+    },
+    "topic_distribution": {
+      "POCSO Act": 14,
+      "Juvenile Justice Act": 10,
+      "SC/ST Act": 9,
+      "Domestic Violence Act": 11,
+      "Dowry Prohibition Act": 6,
+      "Information Technology Act": 11,
+      "NDPS Act": 8,
+      "Prevention of Corruption Act": 7,
+      "Immoral Traffic Prevention Act": 4,
+      "Prohibition of Child Marriage Act": 8,
+      "Tamil Nadu Prohibition Act": 4,
+      "General special-statute principles": 8
+    }
+  },
+  "questions": [
+    {
+      "id": "MINOR001",
+      "subject": "Criminal Minor Acts",
+      "topic": "POCSO Act",
+      "question": "The Protection of Children from Sexual Offences Act, 2012 defines a child as a person below:",
+      "options": [
+        {
+          "id": "A",
+          "text": "18 years of age"
+        },
+        {
+          "id": "B",
+          "text": "16 years of age"
+        },
+        {
+          "id": "C",
+          "text": "14 years of age"
+        },
+        {
+          "id": "D",
+          "text": "21 years of age"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A child is any person below eighteen years. The Act is gender-neutral in its protection of children.",
+      "option_analysis": {
+        "A": "Correct. A child is any person below eighteen years. The Act is gender-neutral in its protection of children.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "POCSO Act, Section 2(1)(d)",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "POCSO Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR002",
+      "subject": "Criminal Minor Acts",
+      "topic": "POCSO Act",
+      "question": "The POCSO Act is principally intended to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Protect children from sexual assault, sexual harassment and pornography and provide special courts"
+        },
+        {
+          "id": "B",
+          "text": "Regulate adoption only"
+        },
+        {
+          "id": "C",
+          "text": "Deal exclusively with online fraud"
+        },
+        {
+          "id": "D",
+          "text": "Replace all provisions of the Bharatiya Nyaya Sanhita"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act creates offences, child-sensitive procedures and special courts for sexual offences against children.",
+      "option_analysis": {
+        "A": "Correct. The Act creates offences, child-sensitive procedures and special courts for sexual offences against children.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "POCSO Act, Sections 3-12 and 28",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "POCSO Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR003",
+      "subject": "Criminal Minor Acts",
+      "topic": "POCSO Act",
+      "question": "Penetrative sexual assault is defined under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 3"
+        },
+        {
+          "id": "B",
+          "text": "Section 7"
+        },
+        {
+          "id": "C",
+          "text": "Section 11"
+        },
+        {
+          "id": "D",
+          "text": "Section 19"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 3 defines penetrative sexual assault. Punishment is dealt with in Section 4 and related provisions.",
+      "option_analysis": {
+        "A": "Correct. Section 3 defines penetrative sexual assault. Punishment is dealt with in Section 4 and related provisions.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "POCSO Act, Sections 3 and 4",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "POCSO Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR004",
+      "subject": "Criminal Minor Acts",
+      "topic": "POCSO Act",
+      "question": "Sexual assault without penetration is defined under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 7"
+        },
+        {
+          "id": "B",
+          "text": "Section 3"
+        },
+        {
+          "id": "C",
+          "text": "Section 19"
+        },
+        {
+          "id": "D",
+          "text": "Section 28"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 7 defines sexual assault, including specified physical contact with sexual intent without penetration.",
+      "option_analysis": {
+        "A": "Correct. Section 7 defines sexual assault, including specified physical contact with sexual intent without penetration.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "POCSO Act, Section 7",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "POCSO Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR005",
+      "subject": "Criminal Minor Acts",
+      "topic": "POCSO Act",
+      "question": "Sexual harassment of a child is defined under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 11"
+        },
+        {
+          "id": "B",
+          "text": "Section 5"
+        },
+        {
+          "id": "C",
+          "text": "Section 9"
+        },
+        {
+          "id": "D",
+          "text": "Section 15"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 11 defines sexual harassment of a child. Section 12 prescribes punishment.",
+      "option_analysis": {
+        "A": "Correct. Section 11 defines sexual harassment of a child. Section 12 prescribes punishment.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "POCSO Act, Sections 11 and 12",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "POCSO Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR006",
+      "subject": "Criminal Minor Acts",
+      "topic": "POCSO Act",
+      "question": "The POCSO Act requires a person who apprehends that an offence is likely to be committed or has knowledge of an offence to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Report it to the Special Juvenile Police Unit or local police as provided by the Act"
+        },
+        {
+          "id": "B",
+          "text": "Report only to the media"
+        },
+        {
+          "id": "C",
+          "text": "Wait for a written complaint from the child"
+        },
+        {
+          "id": "D",
+          "text": "Report only after obtaining a court order"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 19 provides for reporting to the Special Juvenile Police Unit or local police. Section 21 addresses failure to report, subject to its terms and exceptions.",
+      "option_analysis": {
+        "A": "Correct. Section 19 provides for reporting to the Special Juvenile Police Unit or local police. Section 21 addresses failure to report, subject to its terms and exceptions.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "POCSO Act, Sections 19 and 21",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "POCSO Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR007",
+      "subject": "Criminal Minor Acts",
+      "topic": "POCSO Act",
+      "question": "A child's statement under POCSO should ordinarily be recorded:",
+      "options": [
+        {
+          "id": "A",
+          "text": "At the child's residence or place of choice, as far as practicable, by a woman police officer not below the prescribed rank"
+        },
+        {
+          "id": "B",
+          "text": "Only inside a police station lock-up"
+        },
+        {
+          "id": "C",
+          "text": "Only in the presence of the accused"
+        },
+        {
+          "id": "D",
+          "text": "Only after a medical examination"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 24 lays down child-friendly safeguards for recording the child's statement, including location and officer requirements.",
+      "option_analysis": {
+        "A": "Correct. Section 24 lays down child-friendly safeguards for recording the child's statement, including location and officer requirements.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "POCSO Act, Section 24",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "POCSO Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR008",
+      "subject": "Criminal Minor Acts",
+      "topic": "POCSO Act",
+      "question": "The identity of a child victim under POCSO:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Must not be disclosed except as permitted by the Act and the Special Court"
+        },
+        {
+          "id": "B",
+          "text": "Must always be published in the charge sheet available to the public"
+        },
+        {
+          "id": "C",
+          "text": "May be disclosed by any media outlet"
+        },
+        {
+          "id": "D",
+          "text": "Is protected only if the child requests it"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 23 restricts reporting of a child's identity, subject to the statutory exceptions and the Special Court's permission in the child's interest.",
+      "option_analysis": {
+        "A": "Correct. Section 23 restricts reporting of a child's identity, subject to the statutory exceptions and the Special Court's permission in the child's interest.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "POCSO Act, Section 23",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "POCSO Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR009",
+      "subject": "Criminal Minor Acts",
+      "topic": "POCSO Act",
+      "question": "Special Courts under POCSO are designated under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 28"
+        },
+        {
+          "id": "B",
+          "text": "Section 11"
+        },
+        {
+          "id": "C",
+          "text": "Section 19"
+        },
+        {
+          "id": "D",
+          "text": "Section 42A"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 28 provides for designation of Special Courts for speedy trial of offences under the Act.",
+      "option_analysis": {
+        "A": "Correct. Section 28 provides for designation of Special Courts for speedy trial of offences under the Act.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "POCSO Act, Section 28",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "POCSO Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR010",
+      "subject": "Criminal Minor Acts",
+      "topic": "POCSO Act",
+      "question": "The POCSO Act provides that a child's evidence should ordinarily be recorded within:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A period of thirty days from the Special Court taking cognizance, with reasons recorded for delay"
+        },
+        {
+          "id": "B",
+          "text": "One year in every case"
+        },
+        {
+          "id": "C",
+          "text": "Seven days from FIR in every case"
+        },
+        {
+          "id": "D",
+          "text": "The period fixed by the accused"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 35 provides a target for recording the child's evidence within thirty days of the Special Court taking cognizance, with reasons for delay to be recorded.",
+      "option_analysis": {
+        "A": "Correct. Section 35 provides a target for recording the child's evidence within thirty days of the Special Court taking cognizance, with reasons for delay to be recorded.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "POCSO Act, Section 35",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "POCSO Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR011",
+      "subject": "Criminal Minor Acts",
+      "topic": "POCSO Act",
+      "question": "The trial under POCSO should, as far as possible, be completed within:",
+      "options": [
+        {
+          "id": "A",
+          "text": "One year from the date the Special Court takes cognizance"
+        },
+        {
+          "id": "B",
+          "text": "Five years in every case"
+        },
+        {
+          "id": "C",
+          "text": "Thirty days from FIR"
+        },
+        {
+          "id": "D",
+          "text": "Six months from arrest in every case"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 35 provides that the Special Court shall complete the trial, as far as possible, within one year from taking cognizance.",
+      "option_analysis": {
+        "A": "Correct. Section 35 provides that the Special Court shall complete the trial, as far as possible, within one year from taking cognizance.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "POCSO Act, Section 35",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "POCSO Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR012",
+      "subject": "Criminal Minor Acts",
+      "topic": "POCSO Act",
+      "question": "The POCSO Act contains a presumption regarding certain offences under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sections 29 and 30"
+        },
+        {
+          "id": "B",
+          "text": "Sections 2 and 3 only"
+        },
+        {
+          "id": "C",
+          "text": "Sections 19 and 20 only"
+        },
+        {
+          "id": "D",
+          "text": "Section 42A only"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Sections 29 and 30 provide statutory presumptions concerning specified offences and culpable mental state, subject to their text and constitutional application.",
+      "option_analysis": {
+        "A": "Correct. Sections 29 and 30 provide statutory presumptions concerning specified offences and culpable mental state, subject to their text and constitutional application.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "POCSO Act, Sections 29 and 30",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "POCSO Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR013",
+      "subject": "Criminal Minor Acts",
+      "topic": "POCSO Act",
+      "question": "A Special Court may take cognizance of an offence under POCSO:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Without the accused being committed to it for trial, as provided by the Act"
+        },
+        {
+          "id": "B",
+          "text": "Only after a Sessions Court committal in every case"
+        },
+        {
+          "id": "C",
+          "text": "Only on a private complaint by the child"
+        },
+        {
+          "id": "D",
+          "text": "Only after a civil court decree"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 33(1) empowers the Special Court to take cognizance directly, without committal, as provided by the Act.",
+      "option_analysis": {
+        "A": "Correct. Section 33(1) empowers the Special Court to take cognizance directly, without committal, as provided by the Act.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "POCSO Act, Section 33(1)",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "POCSO Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR014",
+      "subject": "Criminal Minor Acts",
+      "topic": "POCSO Act",
+      "question": "The POCSO Act's overriding effect is addressed in:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 42A"
+        },
+        {
+          "id": "B",
+          "text": "Section 4"
+        },
+        {
+          "id": "C",
+          "text": "Section 19"
+        },
+        {
+          "id": "D",
+          "text": "Section 35"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 42A gives the Act overriding effect in case of inconsistency, while preserving the operation of other laws to the extent stated in the section.",
+      "option_analysis": {
+        "A": "Correct. Section 42A gives the Act overriding effect in case of inconsistency, while preserving the operation of other laws to the extent stated in the section.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "POCSO Act, Section 42A",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "POCSO Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR015",
+      "subject": "Criminal Minor Acts",
+      "topic": "Juvenile Justice Act",
+      "question": "Under the Juvenile Justice (Care and Protection of Children) Act, 2015, a child in conflict with law is a child who is alleged or found to have committed an offence and had not completed:",
+      "options": [
+        {
+          "id": "A",
+          "text": "18 years of age on the date of commission of the offence"
+        },
+        {
+          "id": "B",
+          "text": "16 years of age on the date of arrest"
+        },
+        {
+          "id": "C",
+          "text": "21 years of age on the date of trial"
+        },
+        {
+          "id": "D",
+          "text": "14 years of age on the date of FIR"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The relevant age is the age on the date of commission of the alleged offence, not the date of arrest or trial.",
+      "option_analysis": {
+        "A": "Correct. The relevant age is the age on the date of commission of the alleged offence, not the date of arrest or trial.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "JJ Act, Section 2(13)",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Juvenile Justice Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR016",
+      "subject": "Criminal Minor Acts",
+      "topic": "Juvenile Justice Act",
+      "question": "The Juvenile Justice Board primarily deals with:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Children in conflict with law"
+        },
+        {
+          "id": "B",
+          "text": "All adult accused persons"
+        },
+        {
+          "id": "C",
+          "text": "Civil property disputes"
+        },
+        {
+          "id": "D",
+          "text": "Adoption by foreign nationals only"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Board exercises statutory functions concerning children in conflict with law.",
+      "option_analysis": {
+        "A": "Correct. The Board exercises statutory functions concerning children in conflict with law.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "JJ Act, Sections 4 and 8",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Juvenile Justice Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR017",
+      "subject": "Criminal Minor Acts",
+      "topic": "Juvenile Justice Act",
+      "question": "The Child Welfare Committee primarily deals with:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Children in need of care and protection"
+        },
+        {
+          "id": "B",
+          "text": "All accused adults"
+        },
+        {
+          "id": "C",
+          "text": "Only matrimonial disputes"
+        },
+        {
+          "id": "D",
+          "text": "Only juvenile traffic violations"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Committee is the competent authority for children in need of care and protection under the Act.",
+      "option_analysis": {
+        "A": "Correct. The Committee is the competent authority for children in need of care and protection under the Act.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "JJ Act, Sections 27 and 29",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Juvenile Justice Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR018",
+      "subject": "Criminal Minor Acts",
+      "topic": "Juvenile Justice Act",
+      "question": "A heinous offence under the JJ Act is an offence for which the minimum punishment under the applicable law is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Imprisonment for seven years or more"
+        },
+        {
+          "id": "B",
+          "text": "Imprisonment for three years or more"
+        },
+        {
+          "id": "C",
+          "text": "A fine only"
+        },
+        {
+          "id": "D",
+          "text": "Death in every case"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The statutory definition uses a minimum punishment of seven years or more, with the Act also addressing offences where no minimum or a minimum below seven years is prescribed but maximum exceeds seven years.",
+      "option_analysis": {
+        "A": "Correct. The statutory definition uses a minimum punishment of seven years or more, with the Act also addressing offences where no minimum or a minimum below seven years is prescribed but maximum exceeds seven years.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "JJ Act, Section 2(33), as amended",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Juvenile Justice Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR019",
+      "subject": "Criminal Minor Acts",
+      "topic": "Juvenile Justice Act",
+      "question": "A child aged 16 to 18 alleged to have committed a heinous offence is subject to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A preliminary assessment by the Juvenile Justice Board under the Act"
+        },
+        {
+          "id": "B",
+          "text": "Automatic trial as an adult in every case"
+        },
+        {
+          "id": "C",
+          "text": "Automatic acquittal"
+        },
+        {
+          "id": "D",
+          "text": "Trial by a Magistrate without any juvenile process"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 15 requires the Board to conduct a preliminary assessment of the child's mental and physical capacity, ability to understand consequences and circumstances of the offence.",
+      "option_analysis": {
+        "A": "Correct. Section 15 requires the Board to conduct a preliminary assessment of the child's mental and physical capacity, ability to understand consequences and circumstances of the offence.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "JJ Act, Section 15",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Juvenile Justice Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR020",
+      "subject": "Criminal Minor Acts",
+      "topic": "Juvenile Justice Act",
+      "question": "The preliminary assessment under Section 15 is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Not a trial and is intended to assess the statutory factors"
+        },
+        {
+          "id": "B",
+          "text": "A final determination of guilt"
+        },
+        {
+          "id": "C",
+          "text": "A substitute for evidence at trial"
+        },
+        {
+          "id": "D",
+          "text": "A sentencing hearing in every case"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The assessment is not a trial; it assists the Board in deciding the statutory route for a child aged 16 to 18 alleged to have committed a heinous offence.",
+      "option_analysis": {
+        "A": "Correct. The assessment is not a trial; it assists the Board in deciding the statutory route for a child aged 16 to 18 alleged to have committed a heinous offence.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "JJ Act, Section 15",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Juvenile Justice Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR021",
+      "subject": "Criminal Minor Acts",
+      "topic": "Juvenile Justice Act",
+      "question": "The age of a person claiming to be a child in conflict with law is determined under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 94"
+        },
+        {
+          "id": "B",
+          "text": "Section 15"
+        },
+        {
+          "id": "C",
+          "text": "Section 27"
+        },
+        {
+          "id": "D",
+          "text": "Section 74"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 94 provides the procedure for presumption and determination of age, including the hierarchy of documents and medical assessment where needed.",
+      "option_analysis": {
+        "A": "Correct. Section 94 provides the procedure for presumption and determination of age, including the hierarchy of documents and medical assessment where needed.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "JJ Act, Section 94",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Juvenile Justice Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR022",
+      "subject": "Criminal Minor Acts",
+      "topic": "Juvenile Justice Act",
+      "question": "The identity of a child in conflict with law must be protected under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 74"
+        },
+        {
+          "id": "B",
+          "text": "Section 15"
+        },
+        {
+          "id": "C",
+          "text": "Section 94"
+        },
+        {
+          "id": "D",
+          "text": "Section 101"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 74 prohibits disclosure of the identity of a child in conflict with law or a child in need of care and protection, subject to statutory exceptions.",
+      "option_analysis": {
+        "A": "Correct. Section 74 prohibits disclosure of the identity of a child in conflict with law or a child in need of care and protection, subject to statutory exceptions.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "JJ Act, Section 74",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Juvenile Justice Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR023",
+      "subject": "Criminal Minor Acts",
+      "topic": "Juvenile Justice Act",
+      "question": "The JJ Act prohibits joint proceedings of a child in conflict with law with a person who is not a child because:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The child must be dealt with under the special juvenile process"
+        },
+        {
+          "id": "B",
+          "text": "The adult must always be tried by the Board"
+        },
+        {
+          "id": "C",
+          "text": "The child is automatically exempt from inquiry"
+        },
+        {
+          "id": "D",
+          "text": "The adult's trial must be transferred to a family court"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act requires separate treatment and prohibits joint proceedings in the circumstances stated by its provisions.",
+      "option_analysis": {
+        "A": "Correct. The Act requires separate treatment and prohibits joint proceedings in the circumstances stated by its provisions.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "JJ Act, Section 23",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Juvenile Justice Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR024",
+      "subject": "Criminal Minor Acts",
+      "topic": "Juvenile Justice Act",
+      "question": "An order of the Juvenile Justice Board may be appealed as provided under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 101"
+        },
+        {
+          "id": "B",
+          "text": "Section 74"
+        },
+        {
+          "id": "C",
+          "text": "Section 94"
+        },
+        {
+          "id": "D",
+          "text": "Section 15"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 101 provides the statutory appellate mechanism against orders of the Board and Committee, subject to its terms.",
+      "option_analysis": {
+        "A": "Correct. Section 101 provides the statutory appellate mechanism against orders of the Board and Committee, subject to its terms.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "JJ Act, Section 101",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Juvenile Justice Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR025",
+      "subject": "Criminal Minor Acts",
+      "topic": "SC/ST Act",
+      "question": "The Scheduled Castes and the Scheduled Tribes (Prevention of Atrocities) Act, 1989 is intended to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Prevent atrocities against members of Scheduled Castes and Scheduled Tribes and provide special courts and relief"
+        },
+        {
+          "id": "B",
+          "text": "Regulate tenancy agreements"
+        },
+        {
+          "id": "C",
+          "text": "Replace the Bharatiya Sakshya Adhiniyam"
+        },
+        {
+          "id": "D",
+          "text": "Govern company incorporation"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act creates specified offences, special courts, victim protections and relief and rehabilitation measures.",
+      "option_analysis": {
+        "A": "Correct. The Act creates specified offences, special courts, victim protections and relief and rehabilitation measures.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "SC/ST Act, Preamble and Sections 3, 14 and 15A",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "SC/ST Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR026",
+      "subject": "Criminal Minor Acts",
+      "topic": "SC/ST Act",
+      "question": "An offence under Section 3(1) of the SC/ST Act generally requires the victim to be a member of an SC or ST and the accused to be:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A person not being a member of a Scheduled Caste or Scheduled Tribe, as specified by the provision"
+        },
+        {
+          "id": "B",
+          "text": "A member of the same SC community in every case"
+        },
+        {
+          "id": "C",
+          "text": "A public servant in every case"
+        },
+        {
+          "id": "D",
+          "text": "A police officer in every case"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 3(1) applies to a person not being a member of an SC or ST who commits an enumerated act against a member of an SC or ST, subject to the specific ingredients.",
+      "option_analysis": {
+        "A": "Correct. Section 3(1) applies to a person not being a member of an SC or ST who commits an enumerated act against a member of an SC or ST, subject to the specific ingredients.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "SC/ST Act, Section 3(1)",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "SC/ST Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR027",
+      "subject": "Criminal Minor Acts",
+      "topic": "SC/ST Act",
+      "question": "The expression 'public view' in certain offences under Section 3(1) is relevant to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The statutory ingredient of specified acts of insult or intimidation"
+        },
+        {
+          "id": "B",
+          "text": "Every offence under the Act"
+        },
+        {
+          "id": "C",
+          "text": "Only offences committed inside a police station"
+        },
+        {
+          "id": "D",
+          "text": "The victim's residence status"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Certain clauses expressly require the act to occur in a place within public view. The ingredient must be examined clause by clause.",
+      "option_analysis": {
+        "A": "Correct. Certain clauses expressly require the act to occur in a place within public view. The ingredient must be examined clause by clause.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "SC/ST Act, Section 3(1)(r) and (s)",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "SC/ST Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR028",
+      "subject": "Criminal Minor Acts",
+      "topic": "SC/ST Act",
+      "question": "Special Courts under the SC/ST Act are provided for under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 14"
+        },
+        {
+          "id": "B",
+          "text": "Section 3"
+        },
+        {
+          "id": "C",
+          "text": "Section 18"
+        },
+        {
+          "id": "D",
+          "text": "Section 21"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 14 provides for Special Courts and Exclusive Special Courts for speedy trial of offences under the Act.",
+      "option_analysis": {
+        "A": "Correct. Section 14 provides for Special Courts and Exclusive Special Courts for speedy trial of offences under the Act.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "SC/ST Act, Section 14",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "SC/ST Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR029",
+      "subject": "Criminal Minor Acts",
+      "topic": "SC/ST Act",
+      "question": "Section 18 of the SC/ST Act concerns:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bar on anticipatory bail in the circumstances covered by the Act"
+        },
+        {
+          "id": "B",
+          "text": "Compensation to victims"
+        },
+        {
+          "id": "C",
+          "text": "Appointment of special public prosecutors"
+        },
+        {
+          "id": "D",
+          "text": "Appeals from Special Courts"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 18 excludes application of Section 438 CrPC in relation to arrests for offences under the Act, subject to judicial interpretation and the statutory framework.",
+      "option_analysis": {
+        "A": "Correct. Section 18 excludes application of Section 438 CrPC in relation to arrests for offences under the Act, subject to judicial interpretation and the statutory framework.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "SC/ST Act, Section 18",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "SC/ST Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR030",
+      "subject": "Criminal Minor Acts",
+      "topic": "SC/ST Act",
+      "question": "Section 18A was introduced to address:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The application and non-requirement of preliminary inquiry or prior approval for registration of FIR and arrest, subject to law"
+        },
+        {
+          "id": "B",
+          "text": "The creation of a Rent Tribunal"
+        },
+        {
+          "id": "C",
+          "text": "The definition of a child"
+        },
+        {
+          "id": "D",
+          "text": "The limitation period for cheque complaints"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 18A clarifies that a preliminary inquiry is not required for registration of an FIR and prior approval is not required for arrest, subject to constitutional and judicial interpretation.",
+      "option_analysis": {
+        "A": "Correct. Section 18A clarifies that a preliminary inquiry is not required for registration of an FIR and prior approval is not required for arrest, subject to constitutional and judicial interpretation.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "SC/ST Act, Section 18A",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "SC/ST Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR031",
+      "subject": "Criminal Minor Acts",
+      "topic": "SC/ST Act",
+      "question": "The victim and dependent rights under the SC/ST Act are specifically addressed in:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 15A"
+        },
+        {
+          "id": "B",
+          "text": "Section 18"
+        },
+        {
+          "id": "C",
+          "text": "Section 3 only"
+        },
+        {
+          "id": "D",
+          "text": "Section 23"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 15A sets out rights of victims and witnesses, including protection and participation rights.",
+      "option_analysis": {
+        "A": "Correct. Section 15A sets out rights of victims and witnesses, including protection and participation rights.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "SC/ST Act, Section 15A",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "SC/ST Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR032",
+      "subject": "Criminal Minor Acts",
+      "topic": "SC/ST Act",
+      "question": "A Special Public Prosecutor under the SC/ST Act is appointed under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 15"
+        },
+        {
+          "id": "B",
+          "text": "Section 18A"
+        },
+        {
+          "id": "C",
+          "text": "Section 3"
+        },
+        {
+          "id": "D",
+          "text": "Section 21"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 15 provides for appointment of Special Public Prosecutors for cases under the Act.",
+      "option_analysis": {
+        "A": "Correct. Section 15 provides for appointment of Special Public Prosecutors for cases under the Act.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "SC/ST Act, Section 15",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "SC/ST Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR033",
+      "subject": "Criminal Minor Acts",
+      "topic": "SC/ST Act",
+      "question": "The bar on anticipatory bail under Section 18 should be applied:",
+      "options": [
+        {
+          "id": "A",
+          "text": "After examining whether the complaint prima facie makes out an offence under the Act"
+        },
+        {
+          "id": "B",
+          "text": "Automatically whenever the complainant belongs to an SC or ST"
+        },
+        {
+          "id": "C",
+          "text": "Without reading the allegations"
+        },
+        {
+          "id": "D",
+          "text": "Only after conviction"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Courts examine whether the allegations prima facie attract the Act. The statutory bar does not operate where no prima facie offence is made out.",
+      "option_analysis": {
+        "A": "Correct. Courts examine whether the allegations prima facie attract the Act. The statutory bar does not operate where no prima facie offence is made out.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "SC/ST Act, Section 18; judicial interpretation",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "SC/ST Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR034",
+      "subject": "Criminal Minor Acts",
+      "topic": "Domestic Violence Act",
+      "question": "The Protection of Women from Domestic Violence Act, 2005 is primarily:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A civil-protective statute providing remedies to women facing domestic violence"
+        },
+        {
+          "id": "B",
+          "text": "A statute dealing only with divorce"
+        },
+        {
+          "id": "C",
+          "text": "A criminal code replacing the BNS"
+        },
+        {
+          "id": "D",
+          "text": "A law governing company disputes"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act provides civil remedies such as protection, residence, monetary and custody orders, with breach of a protection order criminalised.",
+      "option_analysis": {
+        "A": "Correct. The Act provides civil remedies such as protection, residence, monetary and custody orders, with breach of a protection order criminalised.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "PWDVA, Sections 12, 18-23 and 31",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Domestic Violence Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR035",
+      "subject": "Criminal Minor Acts",
+      "topic": "Domestic Violence Act",
+      "question": "An application under Section 12 of the Domestic Violence Act may be presented by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The aggrieved person, a Protection Officer or any other person on her behalf, as provided by law"
+        },
+        {
+          "id": "B",
+          "text": "Only the police commissioner"
+        },
+        {
+          "id": "C",
+          "text": "Only the husband"
+        },
+        {
+          "id": "D",
+          "text": "Only a civil court judge"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 12 permits an application by the aggrieved person, a Protection Officer or any other person on her behalf.",
+      "option_analysis": {
+        "A": "Correct. Section 12 permits an application by the aggrieved person, a Protection Officer or any other person on her behalf.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "PWDVA, Section 12",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Domestic Violence Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR036",
+      "subject": "Criminal Minor Acts",
+      "topic": "Domestic Violence Act",
+      "question": "A 'shared household' under the Domestic Violence Act is relevant mainly to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The woman's statutory residence rights"
+        },
+        {
+          "id": "B",
+          "text": "Ownership transfer to the woman"
+        },
+        {
+          "id": "C",
+          "text": "Automatic dissolution of marriage"
+        },
+        {
+          "id": "D",
+          "text": "Criminal sentencing only"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The concept is central to the residence protections and orders under the Act; it does not automatically confer ownership.",
+      "option_analysis": {
+        "A": "Correct. The concept is central to the residence protections and orders under the Act; it does not automatically confer ownership.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "PWDVA, Sections 2(s) and 17",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Domestic Violence Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR037",
+      "subject": "Criminal Minor Acts",
+      "topic": "Domestic Violence Act",
+      "question": "The right to reside in a shared household is provided under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 17"
+        },
+        {
+          "id": "B",
+          "text": "Section 31"
+        },
+        {
+          "id": "C",
+          "text": "Section 12"
+        },
+        {
+          "id": "D",
+          "text": "Section 23"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 17 recognises the right of every woman in a domestic relationship to reside in the shared household, subject to the Act.",
+      "option_analysis": {
+        "A": "Correct. Section 17 recognises the right of every woman in a domestic relationship to reside in the shared household, subject to the Act.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "PWDVA, Section 17",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Domestic Violence Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR038",
+      "subject": "Criminal Minor Acts",
+      "topic": "Domestic Violence Act",
+      "question": "A protection order is made under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 18"
+        },
+        {
+          "id": "B",
+          "text": "Section 19"
+        },
+        {
+          "id": "C",
+          "text": "Section 20"
+        },
+        {
+          "id": "D",
+          "text": "Section 22"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 18 empowers the Magistrate to grant protection orders prohibiting specified acts of domestic violence.",
+      "option_analysis": {
+        "A": "Correct. Section 18 empowers the Magistrate to grant protection orders prohibiting specified acts of domestic violence.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "PWDVA, Section 18",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Domestic Violence Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR039",
+      "subject": "Criminal Minor Acts",
+      "topic": "Domestic Violence Act",
+      "question": "A residence order is dealt with under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 19"
+        },
+        {
+          "id": "B",
+          "text": "Section 18"
+        },
+        {
+          "id": "C",
+          "text": "Section 31"
+        },
+        {
+          "id": "D",
+          "text": "Section 12"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 19 provides for residence orders, including specified restraints and directions concerning the shared household.",
+      "option_analysis": {
+        "A": "Correct. Section 19 provides for residence orders, including specified restraints and directions concerning the shared household.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "PWDVA, Section 19",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Domestic Violence Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR040",
+      "subject": "Criminal Minor Acts",
+      "topic": "Domestic Violence Act",
+      "question": "Monetary relief under the Domestic Violence Act is provided under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 20"
+        },
+        {
+          "id": "B",
+          "text": "Section 22"
+        },
+        {
+          "id": "C",
+          "text": "Section 23"
+        },
+        {
+          "id": "D",
+          "text": "Section 31"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 20 authorises monetary relief for expenses and losses suffered as a result of domestic violence.",
+      "option_analysis": {
+        "A": "Correct. Section 20 authorises monetary relief for expenses and losses suffered as a result of domestic violence.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "PWDVA, Section 20",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Domestic Violence Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR041",
+      "subject": "Criminal Minor Acts",
+      "topic": "Domestic Violence Act",
+      "question": "Compensation and damages may be awarded under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 22"
+        },
+        {
+          "id": "B",
+          "text": "Section 17"
+        },
+        {
+          "id": "C",
+          "text": "Section 18"
+        },
+        {
+          "id": "D",
+          "text": "Section 31"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 22 empowers the Magistrate to award compensation and damages for injuries, including mental torture and emotional distress.",
+      "option_analysis": {
+        "A": "Correct. Section 22 empowers the Magistrate to award compensation and damages for injuries, including mental torture and emotional distress.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "PWDVA, Section 22",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Domestic Violence Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR042",
+      "subject": "Criminal Minor Acts",
+      "topic": "Domestic Violence Act",
+      "question": "An interim or ex parte order may be granted under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 23"
+        },
+        {
+          "id": "B",
+          "text": "Section 20"
+        },
+        {
+          "id": "C",
+          "text": "Section 31"
+        },
+        {
+          "id": "D",
+          "text": "Section 12"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 23 empowers the Magistrate to grant interim and ex parte orders on the basis of the prescribed affidavit and circumstances.",
+      "option_analysis": {
+        "A": "Correct. Section 23 empowers the Magistrate to grant interim and ex parte orders on the basis of the prescribed affidavit and circumstances.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "PWDVA, Section 23",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Domestic Violence Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR043",
+      "subject": "Criminal Minor Acts",
+      "topic": "Domestic Violence Act",
+      "question": "Breach of a protection order or interim protection order is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "An offence under Section 31"
+        },
+        {
+          "id": "B",
+          "text": "Only a civil wrong"
+        },
+        {
+          "id": "C",
+          "text": "Not punishable"
+        },
+        {
+          "id": "D",
+          "text": "An offence only if property damage occurs"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 31 makes breach of a protection order or interim protection order an offence, with punishment prescribed in the section.",
+      "option_analysis": {
+        "A": "Correct. Section 31 makes breach of a protection order or interim protection order an offence, with punishment prescribed in the section.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "PWDVA, Section 31",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Domestic Violence Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR044",
+      "subject": "Criminal Minor Acts",
+      "topic": "Domestic Violence Act",
+      "question": "An application under Section 12 should ordinarily be dealt with by the Magistrate within:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The first date of hearing should ordinarily be fixed within three days of receipt, and the court shall endeavour to dispose of the application within sixty days from the first hearing"
+        },
+        {
+          "id": "B",
+          "text": "Seven days from filing in every case"
+        },
+        {
+          "id": "C",
+          "text": "One year from filing"
+        },
+        {
+          "id": "D",
+          "text": "Thirty days from police report"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 12(4) and (5) prescribe the first-hearing timeline and an endeavour to dispose of the application within sixty days from the first hearing.",
+      "option_analysis": {
+        "A": "Correct. Section 12(4) and (5) prescribe the first-hearing timeline and an endeavour to dispose of the application within sixty days from the first hearing.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "PWDVA, Section 12(4)-(5)",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Domestic Violence Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR045",
+      "subject": "Criminal Minor Acts",
+      "topic": "Dowry Prohibition Act",
+      "question": "The Dowry Prohibition Act, 1961 prohibits:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giving, taking or abetting the giving or taking of dowry"
+        },
+        {
+          "id": "B",
+          "text": "All gifts exchanged at weddings without exception"
+        },
+        {
+          "id": "C",
+          "text": "Payment of maintenance"
+        },
+        {
+          "id": "D",
+          "text": "Registration of marriage"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act prohibits giving, taking and abetting dowry, while distinguishing presents given at the time of marriage in accordance with the statutory rules.",
+      "option_analysis": {
+        "A": "Correct. The Act prohibits giving, taking and abetting dowry, while distinguishing presents given at the time of marriage in accordance with the statutory rules.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "Dowry Prohibition Act, Sections 3 and 4",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Dowry Prohibition Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR046",
+      "subject": "Criminal Minor Acts",
+      "topic": "Dowry Prohibition Act",
+      "question": "The statutory definition of dowry is found in:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 2"
+        },
+        {
+          "id": "B",
+          "text": "Section 3"
+        },
+        {
+          "id": "C",
+          "text": "Section 4"
+        },
+        {
+          "id": "D",
+          "text": "Section 6"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 2 defines dowry by reference to property or valuable security given or agreed to be given in connection with marriage, subject to the statutory wording.",
+      "option_analysis": {
+        "A": "Correct. Section 2 defines dowry by reference to property or valuable security given or agreed to be given in connection with marriage, subject to the statutory wording.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "Dowry Prohibition Act, Section 2",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Dowry Prohibition Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR047",
+      "subject": "Criminal Minor Acts",
+      "topic": "Dowry Prohibition Act",
+      "question": "The penalty for demanding dowry is provided under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 4"
+        },
+        {
+          "id": "B",
+          "text": "Section 2"
+        },
+        {
+          "id": "C",
+          "text": "Section 6"
+        },
+        {
+          "id": "D",
+          "text": "Section 8"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 4 prescribes punishment for directly or indirectly demanding dowry from the parents, relatives or guardian of a bride or bridegroom.",
+      "option_analysis": {
+        "A": "Correct. Section 4 prescribes punishment for directly or indirectly demanding dowry from the parents, relatives or guardian of a bride or bridegroom.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "Dowry Prohibition Act, Section 4",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Dowry Prohibition Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR048",
+      "subject": "Criminal Minor Acts",
+      "topic": "Dowry Prohibition Act",
+      "question": "Dowry received by a person other than the woman is required to be transferred to her within:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The period prescribed by the Rules, depending on whether it was received before, at or after marriage"
+        },
+        {
+          "id": "B",
+          "text": "One year in every case"
+        },
+        {
+          "id": "C",
+          "text": "Thirty days in every case"
+        },
+        {
+          "id": "D",
+          "text": "No time limit"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 6 and the Dowry Prohibition Rules prescribe the time and manner for transferring dowry to the woman. The applicable category must be checked.",
+      "option_analysis": {
+        "A": "Correct. Section 6 and the Dowry Prohibition Rules prescribe the time and manner for transferring dowry to the woman. The applicable category must be checked.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "Dowry Prohibition Act, Section 6; Dowry Prohibition Rules, 1985",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Dowry Prohibition Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR049",
+      "subject": "Criminal Minor Acts",
+      "topic": "Dowry Prohibition Act",
+      "question": "The burden of proof in certain prosecutions under the Dowry Prohibition Act is addressed in:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 8A"
+        },
+        {
+          "id": "B",
+          "text": "Section 2"
+        },
+        {
+          "id": "C",
+          "text": "Section 6"
+        },
+        {
+          "id": "D",
+          "text": "Section 10"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 8A places the burden of proof on the person prosecuted for taking or abetting the taking of dowry, subject to the section's scope.",
+      "option_analysis": {
+        "A": "Correct. Section 8A places the burden of proof on the person prosecuted for taking or abetting the taking of dowry, subject to the section's scope.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "Dowry Prohibition Act, Section 8A",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Dowry Prohibition Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR050",
+      "subject": "Criminal Minor Acts",
+      "topic": "Dowry Prohibition Act",
+      "question": "Offences under the Dowry Prohibition Act are treated as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cognizable, non-bailable and non-compoundable, subject to the statutory text"
+        },
+        {
+          "id": "B",
+          "text": "Always bailable and compoundable"
+        },
+        {
+          "id": "C",
+          "text": "Non-cognizable in every case"
+        },
+        {
+          "id": "D",
+          "text": "Civil disputes only"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 8 specifies the cognizable and non-bailable character and restricts compounding, subject to the precise statutory provisions.",
+      "option_analysis": {
+        "A": "Correct. Section 8 specifies the cognizable and non-bailable character and restricts compounding, subject to the precise statutory provisions.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "Dowry Prohibition Act, Section 8",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Dowry Prohibition Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR051",
+      "subject": "Criminal Minor Acts",
+      "topic": "Information Technology Act",
+      "question": "The Information Technology Act, 2000 gives legal recognition to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Electronic records and electronic signatures, subject to the Act"
+        },
+        {
+          "id": "B",
+          "text": "Only handwritten contracts"
+        },
+        {
+          "id": "C",
+          "text": "Only registered sale deeds"
+        },
+        {
+          "id": "D",
+          "text": "Only oral agreements"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act recognises electronic records and electronic signatures and provides a legal framework for electronic transactions.",
+      "option_analysis": {
+        "A": "Correct. The Act recognises electronic records and electronic signatures and provides a legal framework for electronic transactions.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "IT Act, Sections 4 and 5",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Information Technology Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR052",
+      "subject": "Criminal Minor Acts",
+      "topic": "Information Technology Act",
+      "question": "Unauthorised access to or damage of a computer resource may attract civil liability under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 43"
+        },
+        {
+          "id": "B",
+          "text": "Section 66A"
+        },
+        {
+          "id": "C",
+          "text": "Section 69A"
+        },
+        {
+          "id": "D",
+          "text": "Section 79"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 43 lists acts such as unauthorised access, downloading, introducing contaminants and damaging computer resources, with compensation liability.",
+      "option_analysis": {
+        "A": "Correct. Section 43 lists acts such as unauthorised access, downloading, introducing contaminants and damaging computer resources, with compensation liability.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "IT Act, Section 43",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Information Technology Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR053",
+      "subject": "Criminal Minor Acts",
+      "topic": "Information Technology Act",
+      "question": "When an act referred to in Section 43 is done dishonestly or fraudulently, it may constitute an offence under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 66"
+        },
+        {
+          "id": "B",
+          "text": "Section 43A"
+        },
+        {
+          "id": "C",
+          "text": "Section 67B"
+        },
+        {
+          "id": "D",
+          "text": "Section 79"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 66 criminalises specified Section 43 acts when done dishonestly or fraudulently.",
+      "option_analysis": {
+        "A": "Correct. Section 66 criminalises specified Section 43 acts when done dishonestly or fraudulently.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "IT Act, Sections 43 and 66",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Information Technology Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR054",
+      "subject": "Criminal Minor Acts",
+      "topic": "Information Technology Act",
+      "question": "Section 66A of the Information Technology Act is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Struck down by the Supreme Court and not enforceable"
+        },
+        {
+          "id": "B",
+          "text": "A valid provision for all online speech"
+        },
+        {
+          "id": "C",
+          "text": "A provision governing electronic signatures"
+        },
+        {
+          "id": "D",
+          "text": "A provision on data protection audits"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Supreme Court struck down Section 66A in Shreya Singhal v. Union of India (2015). It cannot be treated as an operative offence.",
+      "option_analysis": {
+        "A": "Correct. The Supreme Court struck down Section 66A in Shreya Singhal v. Union of India (2015). It cannot be treated as an operative offence.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "IT Act, Section 66A; Shreya Singhal v. Union of India (2015)",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Information Technology Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR055",
+      "subject": "Criminal Minor Acts",
+      "topic": "Information Technology Act",
+      "question": "Violation of privacy by capturing, publishing or transmitting images of a private area without consent may be punishable under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 66E"
+        },
+        {
+          "id": "B",
+          "text": "Section 43A"
+        },
+        {
+          "id": "C",
+          "text": "Section 69"
+        },
+        {
+          "id": "D",
+          "text": "Section 79"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 66E addresses violation of privacy by intentionally or knowingly capturing, publishing or transmitting images of a private area without consent in circumstances violating privacy.",
+      "option_analysis": {
+        "A": "Correct. Section 66E addresses violation of privacy by intentionally or knowingly capturing, publishing or transmitting images of a private area without consent in circumstances violating privacy.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "IT Act, Section 66E",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Information Technology Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR056",
+      "subject": "Criminal Minor Acts",
+      "topic": "Information Technology Act",
+      "question": "Publishing or transmitting obscene material in electronic form is addressed under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 67"
+        },
+        {
+          "id": "B",
+          "text": "Section 66C"
+        },
+        {
+          "id": "C",
+          "text": "Section 70"
+        },
+        {
+          "id": "D",
+          "text": "Section 79"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 67 criminalises publishing or transmitting obscene material in electronic form, subject to its ingredients and exceptions.",
+      "option_analysis": {
+        "A": "Correct. Section 67 criminalises publishing or transmitting obscene material in electronic form, subject to its ingredients and exceptions.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "IT Act, Section 67",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Information Technology Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR057",
+      "subject": "Criminal Minor Acts",
+      "topic": "Information Technology Act",
+      "question": "Publishing or transmitting material depicting children in sexually explicit acts in electronic form is addressed under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 67B"
+        },
+        {
+          "id": "B",
+          "text": "Section 66D"
+        },
+        {
+          "id": "C",
+          "text": "Section 69A"
+        },
+        {
+          "id": "D",
+          "text": "Section 72"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 67B deals with specified electronic material involving children in sexually explicit acts and related conduct.",
+      "option_analysis": {
+        "A": "Correct. Section 67B deals with specified electronic material involving children in sexually explicit acts and related conduct.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "IT Act, Section 67B",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Information Technology Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR058",
+      "subject": "Criminal Minor Acts",
+      "topic": "Information Technology Act",
+      "question": "Identity theft using another person's electronic signature, password or unique identification feature is addressed under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 66C"
+        },
+        {
+          "id": "B",
+          "text": "Section 66E"
+        },
+        {
+          "id": "C",
+          "text": "Section 67"
+        },
+        {
+          "id": "D",
+          "text": "Section 70"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 66C punishes fraudulent or dishonest use of another person's electronic signature, password or unique identification feature.",
+      "option_analysis": {
+        "A": "Correct. Section 66C punishes fraudulent or dishonest use of another person's electronic signature, password or unique identification feature.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "IT Act, Section 66C",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Information Technology Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR059",
+      "subject": "Criminal Minor Acts",
+      "topic": "Information Technology Act",
+      "question": "Cheating by personation using a computer resource is addressed under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 66D"
+        },
+        {
+          "id": "B",
+          "text": "Section 66C"
+        },
+        {
+          "id": "C",
+          "text": "Section 43"
+        },
+        {
+          "id": "D",
+          "text": "Section 72"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 66D deals with cheating by personation by means of a communication device or computer resource.",
+      "option_analysis": {
+        "A": "Correct. Section 66D deals with cheating by personation by means of a communication device or computer resource.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "IT Act, Section 66D",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Information Technology Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR060",
+      "subject": "Criminal Minor Acts",
+      "topic": "Information Technology Act",
+      "question": "The power to block public access to information through a computer resource is provided under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 69A"
+        },
+        {
+          "id": "B",
+          "text": "Section 66A"
+        },
+        {
+          "id": "C",
+          "text": "Section 43"
+        },
+        {
+          "id": "D",
+          "text": "Section 79"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 69A empowers the Central Government or an authorised officer to direct blocking of public access on specified grounds and subject to procedure.",
+      "option_analysis": {
+        "A": "Correct. Section 69A empowers the Central Government or an authorised officer to direct blocking of public access on specified grounds and subject to procedure.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "IT Act, Section 69A",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Information Technology Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR061",
+      "subject": "Criminal Minor Acts",
+      "topic": "Information Technology Act",
+      "question": "The intermediary safe-harbour provision is principally found in:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 79"
+        },
+        {
+          "id": "B",
+          "text": "Section 66"
+        },
+        {
+          "id": "C",
+          "text": "Section 43"
+        },
+        {
+          "id": "D",
+          "text": "Section 67"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 79 provides conditional exemption from liability for intermediaries, subject to statutory conditions and due diligence requirements.",
+      "option_analysis": {
+        "A": "Correct. Section 79 provides conditional exemption from liability for intermediaries, subject to statutory conditions and due diligence requirements.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "IT Act, Section 79",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Information Technology Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR062",
+      "subject": "Criminal Minor Acts",
+      "topic": "NDPS Act",
+      "question": "The Narcotic Drugs and Psychotropic Substances Act, 1985 regulates:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Operations relating to narcotic drugs and psychotropic substances and provides for control and punishment"
+        },
+        {
+          "id": "B",
+          "text": "Only alcohol licensing"
+        },
+        {
+          "id": "C",
+          "text": "Only pharmaceutical patents"
+        },
+        {
+          "id": "D",
+          "text": "Only customs valuation"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The NDPS Act prohibits, controls and regulates specified operations involving narcotic drugs and psychotropic substances, subject to statutory exceptions.",
+      "option_analysis": {
+        "A": "Correct. The NDPS Act prohibits, controls and regulates specified operations involving narcotic drugs and psychotropic substances, subject to statutory exceptions.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "NDPS Act, Sections 8 and 9",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "NDPS Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR063",
+      "subject": "Criminal Minor Acts",
+      "topic": "NDPS Act",
+      "question": "Section 8 of the NDPS Act generally prohibits:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Specified operations involving narcotic drugs and psychotropic substances except for medical or scientific purposes and as authorised by law"
+        },
+        {
+          "id": "B",
+          "text": "All medical treatment"
+        },
+        {
+          "id": "C",
+          "text": "All agricultural activity"
+        },
+        {
+          "id": "D",
+          "text": "All imports of ordinary food"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 8 prohibits specified activities except for medical or scientific purposes and in the manner and to the extent provided by the Act and Rules.",
+      "option_analysis": {
+        "A": "Correct. Section 8 prohibits specified activities except for medical or scientific purposes and in the manner and to the extent provided by the Act and Rules.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "NDPS Act, Section 8",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "NDPS Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR064",
+      "subject": "Criminal Minor Acts",
+      "topic": "NDPS Act",
+      "question": "The punishment for offences involving commercial quantity is generally governed by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 21, 22 or other relevant offence provision read with the quantity-based framework"
+        },
+        {
+          "id": "B",
+          "text": "Section 50 alone"
+        },
+        {
+          "id": "C",
+          "text": "Section 67 only"
+        },
+        {
+          "id": "D",
+          "text": "The Evidence Act alone"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Punishment depends on the specific substance and offence provision, with quantity categories defined through statutory notifications and the relevant section.",
+      "option_analysis": {
+        "A": "Correct. Punishment depends on the specific substance and offence provision, with quantity categories defined through statutory notifications and the relevant section.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "NDPS Act, Sections 21 and 22; notified quantities",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "NDPS Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR065",
+      "subject": "Criminal Minor Acts",
+      "topic": "NDPS Act",
+      "question": "The statutory search safeguards for a person are particularly addressed in:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 50"
+        },
+        {
+          "id": "B",
+          "text": "Section 8"
+        },
+        {
+          "id": "C",
+          "text": "Section 37"
+        },
+        {
+          "id": "D",
+          "text": "Section 67"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 50 prescribes safeguards for personal search, including the right to be taken to the nearest Gazetted Officer or Magistrate in the circumstances covered.",
+      "option_analysis": {
+        "A": "Correct. Section 50 prescribes safeguards for personal search, including the right to be taken to the nearest Gazetted Officer or Magistrate in the circumstances covered.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "NDPS Act, Section 50",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "NDPS Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR066",
+      "subject": "Criminal Minor Acts",
+      "topic": "NDPS Act",
+      "question": "The stringent conditions for bail in specified serious NDPS offences are provided under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 37"
+        },
+        {
+          "id": "B",
+          "text": "Section 50"
+        },
+        {
+          "id": "C",
+          "text": "Section 8"
+        },
+        {
+          "id": "D",
+          "text": "Section 67"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 37 imposes twin conditions for bail in specified offences, in addition to the ordinary requirements of criminal procedure.",
+      "option_analysis": {
+        "A": "Correct. Section 37 imposes twin conditions for bail in specified offences, in addition to the ordinary requirements of criminal procedure.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "NDPS Act, Section 37",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "NDPS Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR067",
+      "subject": "Criminal Minor Acts",
+      "topic": "NDPS Act",
+      "question": "A search of a building, conveyance or enclosed place under Section 42 is subject to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The statutory requirements concerning prior information, recording and communication, with the provisions applied as interpreted by courts"
+        },
+        {
+          "id": "B",
+          "text": "No procedural safeguards"
+        },
+        {
+          "id": "C",
+          "text": "A requirement of a civil decree"
+        },
+        {
+          "id": "D",
+          "text": "The tenant's written consent in every case"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 42 contains safeguards for entry, search, seizure and arrest based on information, including recording and communication requirements subject to statutory exceptions and case law.",
+      "option_analysis": {
+        "A": "Correct. Section 42 contains safeguards for entry, search, seizure and arrest based on information, including recording and communication requirements subject to statutory exceptions and case law.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "NDPS Act, Section 42",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "NDPS Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR068",
+      "subject": "Criminal Minor Acts",
+      "topic": "NDPS Act",
+      "question": "Section 57 of the NDPS Act requires an officer making an arrest or seizure to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Make a full report of the particulars to the immediate official superior within the prescribed period"
+        },
+        {
+          "id": "B",
+          "text": "Obtain a civil court decree"
+        },
+        {
+          "id": "C",
+          "text": "Publish the seizure in a newspaper"
+        },
+        {
+          "id": "D",
+          "text": "Send the report only to the accused"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 57 requires a full report of arrest or seizure particulars to the immediate official superior within forty-eight hours.",
+      "option_analysis": {
+        "A": "Correct. Section 57 requires a full report of arrest or seizure particulars to the immediate official superior within forty-eight hours.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "NDPS Act, Section 57",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "NDPS Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR069",
+      "subject": "Criminal Minor Acts",
+      "topic": "NDPS Act",
+      "question": "The presumption of culpable mental state under the NDPS Act is dealt with in:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 35"
+        },
+        {
+          "id": "B",
+          "text": "Section 37"
+        },
+        {
+          "id": "C",
+          "text": "Section 50"
+        },
+        {
+          "id": "D",
+          "text": "Section 57"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 35 provides a presumption of culpable mental state, subject to the accused's opportunity to prove absence of such mental state as specified.",
+      "option_analysis": {
+        "A": "Correct. Section 35 provides a presumption of culpable mental state, subject to the accused's opportunity to prove absence of such mental state as specified.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "NDPS Act, Section 35",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "NDPS Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR070",
+      "subject": "Criminal Minor Acts",
+      "topic": "Prevention of Corruption Act",
+      "question": "The Prevention of Corruption Act, 1988 primarily addresses:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Criminal misconduct and bribery involving public servants and related persons"
+        },
+        {
+          "id": "B",
+          "text": "Only private contractual defaults"
+        },
+        {
+          "id": "C",
+          "text": "Only election petitions"
+        },
+        {
+          "id": "D",
+          "text": "Only offences against children"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act criminalises specified forms of bribery and misconduct involving public servants and provides a framework for investigation and trial.",
+      "option_analysis": {
+        "A": "Correct. The Act criminalises specified forms of bribery and misconduct involving public servants and provides a framework for investigation and trial.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "PC Act, Sections 7, 7A, 8, 9 and 13",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Prevention of Corruption Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR071",
+      "subject": "Criminal Minor Acts",
+      "topic": "Prevention of Corruption Act",
+      "question": "The offence of a public servant being bribed is principally addressed in:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 7"
+        },
+        {
+          "id": "B",
+          "text": "Section 13 only"
+        },
+        {
+          "id": "C",
+          "text": "Section 17A"
+        },
+        {
+          "id": "D",
+          "text": "Section 20 only"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 7, as amended, addresses a public servant being bribed. The exact ingredients and statutory defences must be applied.",
+      "option_analysis": {
+        "A": "Correct. Section 7, as amended, addresses a public servant being bribed. The exact ingredients and statutory defences must be applied.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "PC Act, Section 7",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Prevention of Corruption Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR072",
+      "subject": "Criminal Minor Acts",
+      "topic": "Prevention of Corruption Act",
+      "question": "The offence of bribing a public servant by a person is addressed in:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 8"
+        },
+        {
+          "id": "B",
+          "text": "Section 7A"
+        },
+        {
+          "id": "C",
+          "text": "Section 17"
+        },
+        {
+          "id": "D",
+          "text": "Section 20"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 8 addresses the offence of bribing a public servant, subject to the statutory exception for compelled payment and reporting within the prescribed period.",
+      "option_analysis": {
+        "A": "Correct. Section 8 addresses the offence of bribing a public servant, subject to the statutory exception for compelled payment and reporting within the prescribed period.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "PC Act, Section 8",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Prevention of Corruption Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR073",
+      "subject": "Criminal Minor Acts",
+      "topic": "Prevention of Corruption Act",
+      "question": "The requirement of previous approval for inquiry or investigation into offences relatable to official recommendations or decisions is addressed under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 17A"
+        },
+        {
+          "id": "B",
+          "text": "Section 7"
+        },
+        {
+          "id": "C",
+          "text": "Section 20"
+        },
+        {
+          "id": "D",
+          "text": "Section 13"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 17A requires previous approval in specified cases involving recommendations made or decisions taken by a public servant in discharge of official functions, subject to exceptions.",
+      "option_analysis": {
+        "A": "Correct. Section 17A requires previous approval in specified cases involving recommendations made or decisions taken by a public servant in discharge of official functions, subject to exceptions.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "PC Act, Section 17A",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Prevention of Corruption Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR074",
+      "subject": "Criminal Minor Acts",
+      "topic": "Prevention of Corruption Act",
+      "question": "The presumption relating to acceptance of undue advantage is provided under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 20"
+        },
+        {
+          "id": "B",
+          "text": "Section 17A"
+        },
+        {
+          "id": "C",
+          "text": "Section 13"
+        },
+        {
+          "id": "D",
+          "text": "Section 19"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 20 provides a statutory presumption in trials for specified offences, subject to the statutory conditions and rebuttal.",
+      "option_analysis": {
+        "A": "Correct. Section 20 provides a statutory presumption in trials for specified offences, subject to the statutory conditions and rebuttal.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "PC Act, Section 20",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Prevention of Corruption Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR075",
+      "subject": "Criminal Minor Acts",
+      "topic": "Prevention of Corruption Act",
+      "question": "Previous sanction for prosecution of specified public servants is governed by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 19"
+        },
+        {
+          "id": "B",
+          "text": "Section 17A"
+        },
+        {
+          "id": "C",
+          "text": "Section 7A"
+        },
+        {
+          "id": "D",
+          "text": "Section 20"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 19 requires previous sanction for prosecution of specified public servants for offences under the Act, subject to the provision's scope and exceptions.",
+      "option_analysis": {
+        "A": "Correct. Section 19 requires previous sanction for prosecution of specified public servants for offences under the Act, subject to the provision's scope and exceptions.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "PC Act, Section 19",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Prevention of Corruption Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR076",
+      "subject": "Criminal Minor Acts",
+      "topic": "Prevention of Corruption Act",
+      "question": "The definition of criminal misconduct after the 2018 amendment is principally contained in:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 13"
+        },
+        {
+          "id": "B",
+          "text": "Section 7"
+        },
+        {
+          "id": "C",
+          "text": "Section 8"
+        },
+        {
+          "id": "D",
+          "text": "Section 17A"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 13 defines criminal misconduct in its amended form, including specified dishonest or fraudulent misappropriation and illicit enrichment.",
+      "option_analysis": {
+        "A": "Correct. Section 13 defines criminal misconduct in its amended form, including specified dishonest or fraudulent misappropriation and illicit enrichment.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "PC Act, Section 13",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Prevention of Corruption Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR077",
+      "subject": "Criminal Minor Acts",
+      "topic": "Immoral Traffic Prevention Act",
+      "question": "The Immoral Traffic (Prevention) Act, 1956 is directed at:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Preventing and combating commercial sexual exploitation and trafficking-related activities specified by the Act"
+        },
+        {
+          "id": "B",
+          "text": "Regulating all consensual adult relationships"
+        },
+        {
+          "id": "C",
+          "text": "Licensing all hotels"
+        },
+        {
+          "id": "D",
+          "text": "Regulating marriage registration"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act addresses commercial sexual exploitation and specified activities such as keeping or managing brothels and procuring persons for prostitution.",
+      "option_analysis": {
+        "A": "Correct. The Act addresses commercial sexual exploitation and specified activities such as keeping or managing brothels and procuring persons for prostitution.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "ITPA, Sections 3-7",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Immoral Traffic Prevention Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR078",
+      "subject": "Criminal Minor Acts",
+      "topic": "Immoral Traffic Prevention Act",
+      "question": "Keeping or managing a brothel is punishable under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 3"
+        },
+        {
+          "id": "B",
+          "text": "Section 4"
+        },
+        {
+          "id": "C",
+          "text": "Section 5"
+        },
+        {
+          "id": "D",
+          "text": "Section 7"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 3 criminalises keeping or managing, or acting or assisting in the keeping or management of, a brothel.",
+      "option_analysis": {
+        "A": "Correct. Section 3 criminalises keeping or managing, or acting or assisting in the keeping or management of, a brothel.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "ITPA, Section 3",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Immoral Traffic Prevention Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR079",
+      "subject": "Criminal Minor Acts",
+      "topic": "Immoral Traffic Prevention Act",
+      "question": "Living on the earnings of prostitution of another person is addressed under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 4"
+        },
+        {
+          "id": "B",
+          "text": "Section 3"
+        },
+        {
+          "id": "C",
+          "text": "Section 6"
+        },
+        {
+          "id": "D",
+          "text": "Section 8"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 4 punishes living on the earnings of prostitution of another person in the circumstances specified by the Act.",
+      "option_analysis": {
+        "A": "Correct. Section 4 punishes living on the earnings of prostitution of another person in the circumstances specified by the Act.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "ITPA, Section 4",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Immoral Traffic Prevention Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR080",
+      "subject": "Criminal Minor Acts",
+      "topic": "Immoral Traffic Prevention Act",
+      "question": "Procuring, inducing or taking a person for the sake of prostitution is addressed under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 5"
+        },
+        {
+          "id": "B",
+          "text": "Section 3"
+        },
+        {
+          "id": "C",
+          "text": "Section 7"
+        },
+        {
+          "id": "D",
+          "text": "Section 10"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 5 addresses procuring, inducing or taking a person for the sake of prostitution, subject to the statutory ingredients.",
+      "option_analysis": {
+        "A": "Correct. Section 5 addresses procuring, inducing or taking a person for the sake of prostitution, subject to the statutory ingredients.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "ITPA, Section 5",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Immoral Traffic Prevention Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR081",
+      "subject": "Criminal Minor Acts",
+      "topic": "Prohibition of Child Marriage Act",
+      "question": "Under the Prohibition of Child Marriage Act, 2006, a male is a child if he has not completed:",
+      "options": [
+        {
+          "id": "A",
+          "text": "21 years"
+        },
+        {
+          "id": "B",
+          "text": "18 years"
+        },
+        {
+          "id": "C",
+          "text": "16 years"
+        },
+        {
+          "id": "D",
+          "text": "25 years"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act defines a male child as a person who has not completed twenty-one years and a female child as a person who has not completed eighteen years.",
+      "option_analysis": {
+        "A": "Correct. The Act defines a male child as a person who has not completed twenty-one years and a female child as a person who has not completed eighteen years.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "PCMA, Section 2(a)",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Prohibition of Child Marriage Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR082",
+      "subject": "Criminal Minor Acts",
+      "topic": "Prohibition of Child Marriage Act",
+      "question": "Under the Prohibition of Child Marriage Act, 2006, a female is a child if she has not completed:",
+      "options": [
+        {
+          "id": "A",
+          "text": "18 years"
+        },
+        {
+          "id": "B",
+          "text": "21 years"
+        },
+        {
+          "id": "C",
+          "text": "16 years"
+        },
+        {
+          "id": "D",
+          "text": "20 years"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The statutory definition sets eighteen years as the age threshold for a female child.",
+      "option_analysis": {
+        "A": "Correct. The statutory definition sets eighteen years as the age threshold for a female child.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "PCMA, Section 2(a)",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Prohibition of Child Marriage Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR083",
+      "subject": "Criminal Minor Acts",
+      "topic": "Prohibition of Child Marriage Act",
+      "question": "A child marriage is generally:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Voidable at the option of the contracting party who was a child, subject to statutory exceptions"
+        },
+        {
+          "id": "B",
+          "text": "Void in every case throughout India"
+        },
+        {
+          "id": "C",
+          "text": "Valid and incapable of challenge"
+        },
+        {
+          "id": "D",
+          "text": "Automatically a divorce"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 3 makes child marriages voidable at the option of the contracting party who was a child, subject to the Act's provisions and exceptions.",
+      "option_analysis": {
+        "A": "Correct. Section 3 makes child marriages voidable at the option of the contracting party who was a child, subject to the Act's provisions and exceptions.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "PCMA, Section 3",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Prohibition of Child Marriage Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR084",
+      "subject": "Criminal Minor Acts",
+      "topic": "Prohibition of Child Marriage Act",
+      "question": "Certain child marriages are void under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 12 and Section 14 in specified circumstances"
+        },
+        {
+          "id": "B",
+          "text": "Section 3 in every case"
+        },
+        {
+          "id": "C",
+          "text": "Section 9 only"
+        },
+        {
+          "id": "D",
+          "text": "Section 16 only"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Sections 12 and 14 specify circumstances in which child marriages are void, including where the child is taken or enticed, compelled or sold or trafficked for marriage.",
+      "option_analysis": {
+        "A": "Correct. Sections 12 and 14 specify circumstances in which child marriages are void, including where the child is taken or enticed, compelled or sold or trafficked for marriage.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "PCMA, Sections 12 and 14",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Prohibition of Child Marriage Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR085",
+      "subject": "Criminal Minor Acts",
+      "topic": "Prohibition of Child Marriage Act",
+      "question": "The punishment for a male adult marrying a child is provided under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 9"
+        },
+        {
+          "id": "B",
+          "text": "Section 10"
+        },
+        {
+          "id": "C",
+          "text": "Section 11"
+        },
+        {
+          "id": "D",
+          "text": "Section 13"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 9 punishes a male adult above eighteen years who contracts a child marriage, subject to the section's terms.",
+      "option_analysis": {
+        "A": "Correct. Section 9 punishes a male adult above eighteen years who contracts a child marriage, subject to the section's terms.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "PCMA, Section 9",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Prohibition of Child Marriage Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR086",
+      "subject": "Criminal Minor Acts",
+      "topic": "Prohibition of Child Marriage Act",
+      "question": "The punishment for solemnising a child marriage is provided under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 10"
+        },
+        {
+          "id": "B",
+          "text": "Section 9"
+        },
+        {
+          "id": "C",
+          "text": "Section 11"
+        },
+        {
+          "id": "D",
+          "text": "Section 15"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 10 addresses punishment for solemnising a child marriage, subject to the statutory ingredients and exceptions.",
+      "option_analysis": {
+        "A": "Correct. Section 10 addresses punishment for solemnising a child marriage, subject to the statutory ingredients and exceptions.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "PCMA, Section 10",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Prohibition of Child Marriage Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR087",
+      "subject": "Criminal Minor Acts",
+      "topic": "Prohibition of Child Marriage Act",
+      "question": "Offences under the Prohibition of Child Marriage Act are:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cognizable and non-bailable"
+        },
+        {
+          "id": "B",
+          "text": "Non-cognizable and bailable"
+        },
+        {
+          "id": "C",
+          "text": "Compoundable as of right"
+        },
+        {
+          "id": "D",
+          "text": "Civil only"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 15 makes offences under the Act cognizable and non-bailable.",
+      "option_analysis": {
+        "A": "Correct. Section 15 makes offences under the Act cognizable and non-bailable.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "PCMA, Section 15",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Prohibition of Child Marriage Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR088",
+      "subject": "Criminal Minor Acts",
+      "topic": "Prohibition of Child Marriage Act",
+      "question": "A Child Marriage Prohibition Officer is appointed under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 16"
+        },
+        {
+          "id": "B",
+          "text": "Section 15"
+        },
+        {
+          "id": "C",
+          "text": "Section 9"
+        },
+        {
+          "id": "D",
+          "text": "Section 3"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 16 provides for appointment of Child Marriage Prohibition Officers and specifies their functions.",
+      "option_analysis": {
+        "A": "Correct. Section 16 provides for appointment of Child Marriage Prohibition Officers and specifies their functions.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "PCMA, Section 16",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Prohibition of Child Marriage Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR089",
+      "subject": "Criminal Minor Acts",
+      "topic": "Tamil Nadu Prohibition Act",
+      "question": "The Tamil Nadu Prohibition Act, 1937 principally regulates:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Prohibition and control of intoxicating liquor and related activities in Tamil Nadu"
+        },
+        {
+          "id": "B",
+          "text": "Motor vehicle registration"
+        },
+        {
+          "id": "C",
+          "text": "Landlord-tenant disputes"
+        },
+        {
+          "id": "D",
+          "text": "Child adoption"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act is a state enactment dealing with prohibition and control of intoxicating liquor and related offences, subject to amendments and rules.",
+      "option_analysis": {
+        "A": "Correct. The Act is a state enactment dealing with prohibition and control of intoxicating liquor and related offences, subject to amendments and rules.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "Tamil Nadu Prohibition Act, 1937",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Tamil Nadu Prohibition Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR090",
+      "subject": "Criminal Minor Acts",
+      "topic": "Tamil Nadu Prohibition Act",
+      "question": "A prosecution under a Tamil Nadu prohibition law should begin by identifying:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The exact offence provision, applicable amendment and relevant notification or licence conditions"
+        },
+        {
+          "id": "B",
+          "text": "Only the quantity of property owned by the accused"
+        },
+        {
+          "id": "C",
+          "text": "Only the accused's occupation"
+        },
+        {
+          "id": "D",
+          "text": "Only the police station's location"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "State prohibition provisions have been amended over time. The precise offence, ingredients, exceptions and applicable notification must be identified.",
+      "option_analysis": {
+        "A": "Correct. State prohibition provisions have been amended over time. The precise offence, ingredients, exceptions and applicable notification must be identified.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "Tamil Nadu Prohibition Act, 1937, as amended",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Tamil Nadu Prohibition Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR091",
+      "subject": "Criminal Minor Acts",
+      "topic": "Tamil Nadu Prohibition Act",
+      "question": "A court considering an offence under a state prohibition enactment must distinguish:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The statutory offence and its ingredients from administrative licensing violations"
+        },
+        {
+          "id": "B",
+          "text": "A civil lease from a mortgage only"
+        },
+        {
+          "id": "C",
+          "text": "A child from an adult only"
+        },
+        {
+          "id": "D",
+          "text": "A cheque from a promissory note only"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Criminal liability must be based on the ingredients of the offence provision. Licensing and administrative breaches may have distinct consequences.",
+      "option_analysis": {
+        "A": "Correct. Criminal liability must be based on the ingredients of the offence provision. Licensing and administrative breaches may have distinct consequences.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "Tamil Nadu Prohibition Act, 1937; applicable Rules",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Tamil Nadu Prohibition Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR092",
+      "subject": "Criminal Minor Acts",
+      "topic": "Tamil Nadu Prohibition Act",
+      "question": "A valid defence under a state prohibition enactment must be assessed by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reading the relevant exception, permit or licence provision and the evidence"
+        },
+        {
+          "id": "B",
+          "text": "Assuming every possession is lawful"
+        },
+        {
+          "id": "C",
+          "text": "Assuming every possession is criminal without exception"
+        },
+        {
+          "id": "D",
+          "text": "Applying the NDPS Act automatically"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act and Rules may contain permit, licence and exception provisions. Their applicability depends on the exact facts and statutory text.",
+      "option_analysis": {
+        "A": "Correct. The Act and Rules may contain permit, licence and exception provisions. Their applicability depends on the exact facts and statutory text.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "Tamil Nadu Prohibition Act, 1937; applicable Rules",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "Tamil Nadu Prohibition Act"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR093",
+      "subject": "Criminal Minor Acts",
+      "topic": "General special-statute principles",
+      "question": "Where a special criminal statute contains a specific procedure inconsistent with the general criminal procedure law, the court should:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Apply the special provision to the extent of inconsistency, subject to the statute and constitutional limits"
+        },
+        {
+          "id": "B",
+          "text": "Ignore the special statute"
+        },
+        {
+          "id": "C",
+          "text": "Always apply the general procedure without exception"
+        },
+        {
+          "id": "D",
+          "text": "Allow the police to choose any procedure"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Special statutes may modify general procedure. The court must read the special provision with the general law and applicable savings and constitutional principles.",
+      "option_analysis": {
+        "A": "Correct. Special statutes may modify general procedure. The court must read the special provision with the general law and applicable savings and constitutional principles.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "Relevant special statute; BNSS, 2023",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "General special-statute principles"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR094",
+      "subject": "Criminal Minor Acts",
+      "topic": "General special-statute principles",
+      "question": "For offences committed on or after 1 July 2024, the general criminal procedure statute is ordinarily:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bharatiya Nagarik Suraksha Sanhita, 2023, subject to its savings and transitional provisions"
+        },
+        {
+          "id": "B",
+          "text": "Code of Criminal Procedure, 1973 in every case"
+        },
+        {
+          "id": "C",
+          "text": "Indian Evidence Act, 1872"
+        },
+        {
+          "id": "D",
+          "text": "Transfer of Property Act, 1882"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The BNSS came into force on 1 July 2024. Applicability to pending matters must be assessed under its repeal and savings provisions.",
+      "option_analysis": {
+        "A": "Correct. The BNSS came into force on 1 July 2024. Applicability to pending matters must be assessed under its repeal and savings provisions.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "BNSS, 2023; commencement and Section 531",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "General special-statute principles"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR095",
+      "subject": "Criminal Minor Acts",
+      "topic": "General special-statute principles",
+      "question": "For offences committed on or after 1 July 2024, the general substantive criminal statute is ordinarily:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bharatiya Nyaya Sanhita, 2023, subject to its savings and transitional provisions"
+        },
+        {
+          "id": "B",
+          "text": "Indian Penal Code, 1860 in every case"
+        },
+        {
+          "id": "C",
+          "text": "Bharatiya Sakshya Adhiniyam, 2023"
+        },
+        {
+          "id": "D",
+          "text": "Code of Civil Procedure, 1908"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The BNS came into force on 1 July 2024. The IPC remains relevant to earlier offences under applicable savings and constitutional principles.",
+      "option_analysis": {
+        "A": "Correct. The BNS came into force on 1 July 2024. The IPC remains relevant to earlier offences under applicable savings and constitutional principles.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "BNS, 2023; commencement and Section 358",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "General special-statute principles"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR096",
+      "subject": "Criminal Minor Acts",
+      "topic": "General special-statute principles",
+      "question": "A special statute's reverse burden of proof should be applied:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only after the prosecution establishes the foundational facts required by the statute"
+        },
+        {
+          "id": "B",
+          "text": "Without any foundational evidence"
+        },
+        {
+          "id": "C",
+          "text": "As a substitute for jurisdiction"
+        },
+        {
+          "id": "D",
+          "text": "As an automatic presumption of guilt in every case"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Reverse-burden provisions must be applied according to their text and constitutional interpretation. Foundational facts and statutory conditions remain important.",
+      "option_analysis": {
+        "A": "Correct. Reverse-burden provisions must be applied according to their text and constitutional interpretation. Foundational facts and statutory conditions remain important.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "Relevant special statute; constitutional principles",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "General special-statute principles"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR097",
+      "subject": "Criminal Minor Acts",
+      "topic": "General special-statute principles",
+      "question": "A statutory presumption in a special criminal law is generally:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rebuttable or conclusive only to the extent the statute expressly provides"
+        },
+        {
+          "id": "B",
+          "text": "Always irrebuttable"
+        },
+        {
+          "id": "C",
+          "text": "Never relevant to criminal trials"
+        },
+        {
+          "id": "D",
+          "text": "A substitute for proving jurisdiction"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The scope and rebuttability of a presumption depend on the language of the special statute and judicial interpretation.",
+      "option_analysis": {
+        "A": "Correct. The scope and rebuttability of a presumption depend on the language of the special statute and judicial interpretation.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "Relevant special statute",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "General special-statute principles"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR098",
+      "subject": "Criminal Minor Acts",
+      "topic": "General special-statute principles",
+      "question": "When two statutes may apply to the same conduct, the court should:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Examine the ingredients, overlap, special provisions and any express overriding clause"
+        },
+        {
+          "id": "B",
+          "text": "Assume only one statute can ever apply"
+        },
+        {
+          "id": "C",
+          "text": "Convict under both without analysing ingredients"
+        },
+        {
+          "id": "D",
+          "text": "Ignore the facts"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Multiple statutes may apply if their ingredients are satisfied, but the court must analyse overlap, statutory bars, double jeopardy and special provisions.",
+      "option_analysis": {
+        "A": "Correct. Multiple statutes may apply if their ingredients are satisfied, but the court must analyse overlap, statutory bars, double jeopardy and special provisions.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "Constitution, Article 20(2); relevant special statutes",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "General special-statute principles"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR099",
+      "subject": "Criminal Minor Acts",
+      "topic": "General special-statute principles",
+      "question": "The protection against being prosecuted and punished twice for the same offence is constitutionally stated in:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Article 20(2)"
+        },
+        {
+          "id": "B",
+          "text": "Article 14"
+        },
+        {
+          "id": "C",
+          "text": "Article 19(1)(a)"
+        },
+        {
+          "id": "D",
+          "text": "Article 32"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Article 20(2) protects against prosecution and punishment for the same offence more than once, subject to its interpretation and scope.",
+      "option_analysis": {
+        "A": "Correct. Article 20(2) protects against prosecution and punishment for the same offence more than once, subject to its interpretation and scope.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "Constitution of India, Article 20(2)",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "General special-statute principles"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "MINOR100",
+      "subject": "Criminal Minor Acts",
+      "topic": "General special-statute principles",
+      "question": "A special court created by statute derives its jurisdiction from:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The statute creating it and applicable procedural provisions"
+        },
+        {
+          "id": "B",
+          "text": "The parties' private agreement"
+        },
+        {
+          "id": "C",
+          "text": "The police station's administrative preference"
+        },
+        {
+          "id": "D",
+          "text": "The accused's place of employment"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Special courts are statutory forums. Their subject-matter and territorial jurisdiction must be traced to the enabling statute and applicable rules.",
+      "option_analysis": {
+        "A": "Correct. Special courts are statutory forums. Their subject-matter and territorial jurisdiction must be traced to the enabling statute and applicable rules.",
+        "B": "Incorrect. This option does not state the applicable statutory rule.",
+        "C": "Incorrect. This option does not state the applicable statutory rule.",
+        "D": "Incorrect. This option does not state the applicable statutory rule."
+      },
+      "legal_reference": "Relevant special statute",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Criminal Minor Acts",
+        "General special-statute principles"
+      ],
+      "verification_status": "editorial_review_required"
+    }
+  ]
+}

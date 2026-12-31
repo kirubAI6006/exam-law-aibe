@@ -1,20 +1,22 @@
 import React, { useState, useEffect } from 'react';
 import type { 
-  Subject, 
   Exam, 
-  Question, 
   Attempt, 
   Answer, 
-  ExamResult 
+  ExamResult,
+  ExamTrack,
+  MockQuestionCount
 } from './types';
 import { OFFICIAL_SUBJECTS } from './data/subjects';
 import { OFFICIAL_EXAMS } from './data/exams';
 import { QUESTIONS_BANK } from './data/questions';
+import { TN_CJ_SUBJECTS, TN_CJ_EXAMS, TN_CJ_QUESTIONS } from './data/tnpsc-civil-judge-pyq';
 import { StorageService } from './services/storageService';
 import { ExamEngine } from './services/examEngine';
 
 import { Navbar } from './components/Navbar';
 import { HomeView } from './components/HomeView';
+import { CivilJudgeHomeView } from './components/CivilJudgeHomeView';
 import { PreviousPapersView } from './components/PreviousPapersView';
 import { SubjectsView } from './components/SubjectsView';
 import { MockTestView } from './components/MockTestView';
@@ -29,6 +31,7 @@ import { QuickReferenceMindMap } from './components/QuickReferenceMindMap';
 import { getQuickRef } from './data/quick-reference';
 
 export function App() {
+  const [examTrack, setExamTrack] = useState<ExamTrack>('aibe');
   const [currentTab, setCurrentTab] = useState<string>('home');
   const [strategySubTab, setStrategySubTab] = useState<string>('how-to-prepare');
   const [quickRefSubjectId, setQuickRefSubjectId] = useState<string | null>(null);
@@ -38,6 +41,10 @@ export function App() {
     result: ExamResult;
   } | null>(null);
 
+  const activeSubjects = examTrack === 'tn-civil-judge' ? TN_CJ_SUBJECTS : OFFICIAL_SUBJECTS;
+  const activeExams = examTrack === 'tn-civil-judge' ? TN_CJ_EXAMS : OFFICIAL_EXAMS;
+  const activeQuestions = examTrack === 'tn-civil-judge' ? TN_CJ_QUESTIONS : QUESTIONS_BANK;
+
   // Resume or restore saved session on mount
   useEffect(() => {
     const saved = StorageService.getActiveSession();
@@ -45,7 +52,7 @@ export function App() {
       setActiveSession(saved);
     }
 
-    // Support deep-linking via hash, e.g. #quick-ref/constitutional-law
+    // Support deep-linking via hash, e.g. #quick-ref/constitutional-law or #civil-judge
     const parseHash = () => {
       const hash = window.location.hash.replace(/^#/, '');
       if (hash.startsWith('quick-ref')) {
@@ -54,6 +61,12 @@ export function App() {
         if (parts[1]) {
           setQuickRefSubjectId(parts[1]);
         }
+      } else if (hash.startsWith('civil-judge')) {
+        setExamTrack('tn-civil-judge');
+        setCurrentTab('home');
+      } else if (hash === 'aibe') {
+        setExamTrack('aibe');
+        setCurrentTab('home');
       }
     };
 
@@ -61,6 +74,20 @@ export function App() {
     window.addEventListener('hashchange', parseHash);
     return () => window.removeEventListener('hashchange', parseHash);
   }, []);
+
+  const handleSelectTrack = (track: ExamTrack) => {
+    if (activeSession) {
+      if (!window.confirm("You have an active exam session. Leave this session? Progress will be saved.")) {
+        return;
+      }
+      StorageService.saveActiveSession(activeSession);
+      setActiveSession(null);
+    }
+    setCompletedResult(null);
+    setExamTrack(track);
+    setCurrentTab('home');
+    window.location.hash = track === 'tn-civil-judge' ? 'civil-judge' : 'aibe';
+  };
 
   const mistakesList = StorageService.getMistakeQuestionIds();
 
@@ -109,20 +136,28 @@ export function App() {
     }
   };
 
-  // Start Previous Paper
+  // Start Previous Paper or Practice Set
   const handleStartExam = (exam: Exam) => {
-    const questions = ExamEngine.getQuestionsByIds(exam.questionIds);
+    const isCJExam = exam.examTrack === 'tn-civil-judge';
+    let questions = ExamEngine.getQuestionsByIds(exam.questionIds);
+    if (isCJExam) {
+      questions = [...questions].sort(() => Math.random() - 0.5);
+    }
+    const qIds = questions.map(q => q.id);
     const newAttempt: Attempt = {
       id: `attempt-exam-${exam.id}-${Date.now()}`,
       type: "previous-paper",
-      title: `${exam.name} (${exam.set || 'Set A'})`,
-      questionIds: questions.map(q => q.id),
+      title: `${exam.name}${exam.set ? ` (${exam.set})` : ''}`,
+      questionIds: qIds,
       answers: {},
       markedForReview: [],
       startedAt: new Date().toISOString(),
       durationSeconds: exam.durationMinutes ? exam.durationMinutes * 60 : undefined,
       totalQuestions: questions.length,
-      examId: exam.id
+      examId: exam.id,
+      examTrack: isCJExam ? 'tn-civil-judge' : 'aibe',
+      negativeMarkPerWrong: isCJExam && exam.negativeMarking ? 0.25 : 0,
+      optionOrders: isCJExam ? ExamEngine.generateOptionOrders(qIds) : undefined
     };
 
     setActiveSession(newAttempt);
@@ -131,24 +166,47 @@ export function App() {
 
   // Start Subject Practice
   const handleStartSubjectPractice = (subjectId: string, limit?: number) => {
-    const sub = OFFICIAL_SUBJECTS.find(s => s.id === subjectId);
-    const questions = ExamEngine.getQuestionsBySubject(subjectId, limit);
+    const allSubjects = [...OFFICIAL_SUBJECTS, ...TN_CJ_SUBJECTS];
+    const sub = allSubjects.find(s => s.id === subjectId);
+    const trackForSubject: ExamTrack = subjectId.startsWith('tn-cj-') ? 'tn-civil-judge' : 'aibe';
+    const isCJ = trackForSubject === 'tn-civil-judge';
+    let questions = ExamEngine.getQuestionsBySubject(subjectId, undefined, trackForSubject);
+
+    if (isCJ) {
+      // Shuffle & deduplicate for TN Civil Judge subject practice
+      const shuffled = [...questions].sort(() => Math.random() - 0.5);
+      const seen = new Set<string>();
+      const unique = shuffled.filter(q => {
+        const norm = q.question.trim().toLowerCase().replace(/\s+/g, ' ');
+        if (seen.has(norm)) return false;
+        seen.add(norm);
+        return true;
+      });
+      questions = limit && limit > 0 ? unique.slice(0, limit) : unique;
+    } else if (limit && limit > 0) {
+      questions = questions.slice(0, limit);
+    }
 
     if (questions.length === 0) {
       alert("No questions are currently available for this subject.");
       return;
     }
 
+    const qIds = questions.map(q => q.id);
     const newAttempt: Attempt = {
       id: `attempt-subject-${subjectId}-${Date.now()}`,
       type: "subject",
       title: `${sub?.name || 'Subject'} Practice (${questions.length} Qs)`,
-      questionIds: questions.map(q => q.id),
+      questionIds: qIds,
       answers: {},
       markedForReview: [],
       startedAt: new Date().toISOString(),
+      durationSeconds: isCJ ? Math.max(10, Math.ceil(questions.length * 1.2)) * 60 : undefined,
       totalQuestions: questions.length,
-      subjectId
+      subjectId,
+      examTrack: trackForSubject,
+      negativeMarkPerWrong: isCJ ? 0.25 : 0,
+      optionOrders: isCJ ? ExamEngine.generateOptionOrders(qIds) : undefined
     };
 
     setActiveSession(newAttempt);
@@ -156,24 +214,43 @@ export function App() {
   };
 
   // Start Mock Test
-  const handleStartMock = (count: 25 | 50 | 100, selectedSubjectIds?: string[]) => {
-    const questions = ExamEngine.generateMock(OFFICIAL_SUBJECTS, count, selectedSubjectIds);
+  const handleStartMock = (count: MockQuestionCount, selectedSubjectIds?: string[], difficulty?: string) => {
+    const questions = ExamEngine.generateMock(activeSubjects, count, selectedSubjectIds, {
+      track: examTrack,
+      difficulty,
+      deduplicate: true
+    });
 
     if (questions.length === 0) {
       alert("No eligible questions found for the selected criteria.");
       return;
     }
 
+    const isCJ = examTrack === 'tn-civil-judge';
+    const trackLabel = isCJ ? 'TN Civil Judge' : 'AIBE';
+    const diffLabel = difficulty && difficulty !== 'all' ? ` · ${difficulty}` : '';
+    const qIds = questions.map(q => q.id);
+
+    const durationMinutes =
+      count === 10 ? 12 :
+      count === 20 ? 24 :
+      count === 25 ? 30 :
+      count === 50 ? 60 :
+      isCJ ? 120 : 180;
+
     const newAttempt: Attempt = {
-      id: `attempt-mock-${Date.now()}`,
+      id: `attempt-mock-${examTrack}-${Date.now()}`,
       type: "mock",
-      title: `Practice Mock Test (${questions.length} Qs)`,
-      questionIds: questions.map(q => q.id),
+      title: `${trackLabel} Mock Test${diffLabel} (${questions.length} Qs)`,
+      questionIds: qIds,
       answers: {},
       markedForReview: [],
       startedAt: new Date().toISOString(),
-      durationSeconds: count === 25 ? 30 * 60 : count === 50 ? 60 * 60 : 180 * 60,
-      totalQuestions: questions.length
+      durationSeconds: durationMinutes * 60,
+      totalQuestions: questions.length,
+      examTrack,
+      negativeMarkPerWrong: isCJ ? 0.25 : 0,
+      optionOrders: isCJ ? ExamEngine.generateOptionOrders(qIds) : undefined
     };
 
     setActiveSession(newAttempt);
@@ -209,8 +286,10 @@ export function App() {
   const handleSubmitSession = (answers: Record<string, Answer>, marked: string[]) => {
     if (!activeSession) return;
 
-    // Use calculateResult with Section 5 withdrawn logic
-    const result = ExamEngine.calculateResult(activeSession.questionIds, answers);
+    // Use calculateResult with Section 5 withdrawn logic + optional negative marking (0 for AIBE, 0.25 for TN CJ)
+    const passPct = activeSession.examTrack === 'tn-civil-judge' ? 40 : 45;
+    const negMark = activeSession.negativeMarkPerWrong || 0;
+    const result = ExamEngine.calculateResult(activeSession.questionIds, answers, passPct, negMark);
 
     const completed: Attempt = {
       ...activeSession,
@@ -254,6 +333,8 @@ export function App() {
         durationMinutes={durationMinutes}
         initialAnswers={activeSession.answers}
         initialMarked={activeSession.markedForReview}
+        optionOrders={activeSession.optionOrders}
+        negativeMarkPerWrong={activeSession.negativeMarkPerWrong}
         onSubmit={handleSubmitSession}
         onExit={() => {
           if (window.confirm("Exit exam session? Your current progress will be preserved locally.")) {
@@ -275,6 +356,8 @@ export function App() {
         <Navbar 
           currentTab=""
           onSelectTab={handleSelectTab}
+          examTrack={examTrack}
+          onSelectTrack={handleSelectTrack}
         />
         <main className="flex-1">
           <ResultView
@@ -324,16 +407,34 @@ export function App() {
       <Navbar
         currentTab={currentTab}
         onSelectTab={handleSelectTab}
+        examTrack={examTrack}
+        onSelectTrack={handleSelectTrack}
       />
 
       <main className="flex-1">
-        {currentTab === 'home' && (
+        {currentTab === 'home' && examTrack === 'aibe' && (
           <HomeView
             subjects={OFFICIAL_SUBJECTS}
             exams={OFFICIAL_EXAMS}
             questions={QUESTIONS_BANK}
             onNavigate={handleSelectTab}
+            onSelectTrack={handleSelectTrack}
             onStartExam={handleStartExam}
+            onPracticeMistakes={() => handlePracticeMistakes()}
+            mistakesCount={mistakesList.length}
+          />
+        )}
+
+        {currentTab === 'home' && examTrack === 'tn-civil-judge' && (
+          <CivilJudgeHomeView
+            subjects={TN_CJ_SUBJECTS}
+            exams={TN_CJ_EXAMS}
+            questions={TN_CJ_QUESTIONS}
+            onNavigate={handleSelectTab}
+            onSelectTrack={handleSelectTrack}
+            onStartExam={handleStartExam}
+            onStartSubjectPractice={handleStartSubjectPractice}
+            onStartMock={handleStartMock}
             onPracticeMistakes={() => handlePracticeMistakes()}
             mistakesCount={mistakesList.length}
           />
@@ -341,24 +442,27 @@ export function App() {
 
         {currentTab === 'papers' && (
           <PreviousPapersView
-            exams={OFFICIAL_EXAMS}
-            questions={QUESTIONS_BANK}
+            exams={activeExams}
+            questions={activeQuestions}
+            examTrack={examTrack}
             onStartExam={handleStartExam}
           />
         )}
 
         {currentTab === 'subjects' && (
           <SubjectsView
-            subjects={OFFICIAL_SUBJECTS}
-            questions={QUESTIONS_BANK}
+            subjects={activeSubjects}
+            questions={activeQuestions}
+            examTrack={examTrack}
             onStartSubjectPractice={handleStartSubjectPractice}
           />
         )}
 
         {currentTab === 'mock' && (
           <MockTestView
-            subjects={OFFICIAL_SUBJECTS}
-            questions={QUESTIONS_BANK}
+            subjects={activeSubjects}
+            questions={activeQuestions}
+            examTrack={examTrack}
             onStartMock={handleStartMock}
           />
         )}
@@ -375,8 +479,8 @@ export function App() {
 
         {currentTab === 'performance' && (
           <PerformanceView
-            subjects={OFFICIAL_SUBJECTS}
-            questions={QUESTIONS_BANK}
+            subjects={activeSubjects}
+            questions={activeQuestions}
             onPracticeMistakes={handlePracticeMistakes}
             onPracticeSubject={handleStartSubjectPractice}
           />
@@ -384,8 +488,8 @@ export function App() {
 
         {currentTab === 'search' && (
           <QuestionBankSearchView
-            questions={QUESTIONS_BANK}
-            subjects={OFFICIAL_SUBJECTS}
+            questions={activeQuestions}
+            subjects={activeSubjects}
           />
         )}
 
@@ -426,12 +530,12 @@ export function App() {
       <footer className="border-t border-[#E8E2DA] bg-white py-10 mt-16 text-xs text-[#718096]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-2">
-            <span className="font-serif font-bold text-sm text-[#1A365D]">AIBE Prep</span>
+            <span className="font-serif font-bold text-sm text-[#1A365D]">Law Exam Prep</span>
             <span className="text-[#A0AEC0]">|</span>
-            <span>All India Bar Examination Legal Study Platform</span>
+            <span>Indian Legal Examination Study Platform (AIBE & TN Civil Judge)</span>
           </div>
           <div className="text-[11px] text-[#A0AEC0] font-mono">
-            18 BCI Exams • 1,800 Questions • 19 Syllabus Subjects
+            AIBE: 18 Papers (1,800 Qs) • Civil Judge (TN): 14 Sets (1,240 Qs)
           </div>
         </div>
       </footer>

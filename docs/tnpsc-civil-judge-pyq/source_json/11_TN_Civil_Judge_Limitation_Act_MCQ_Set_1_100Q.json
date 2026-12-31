@@ -1,0 +1,4144 @@
+{
+  "metadata": {
+    "file_number": 11,
+    "title": "Tamil Nadu Civil Judge Examination: Limitation Act, 1963 MCQ Set 1",
+    "question_count": 100,
+    "language": "English",
+    "content_type": "original_practice_questions",
+    "previous_year_questions": false,
+    "legal_cutoff_note": "Original practice questions. Verify the current consolidated Limitation Act, Schedule, amendments and binding judgments before publication. Article selection depends on the precise relief and facts; editorial review is required before exam publication.",
+    "verification_status": "editorial_review_required",
+    "test_defaults": {
+      "pool_size": 100,
+      "default_question_count": 20,
+      "duration_minutes": 30,
+      "marks_per_question": 1,
+      "negative_marking": 0.1,
+      "shuffle_questions": true,
+      "shuffle_options": true,
+      "allow_review": true,
+      "show_explanations": "after_submission",
+      "supported_test_sizes": [
+        10,
+        20,
+        25,
+        50,
+        100
+      ]
+    },
+    "difficulty_distribution": {
+      "Easy": 25,
+      "Moderate": 46,
+      "Difficult": 29
+    },
+    "topic_distribution": {
+      "Basic concepts": 10,
+      "Computation of limitation": 19,
+      "Acknowledgment and part payment": 12,
+      "Exclusion and wrong forum": 18,
+      "Special limitation rules": 41
+    }
+  },
+  "questions": [
+    {
+      "id": "LIM001",
+      "subject": "Limitation Act, 1963",
+      "topic": "Basic concepts",
+      "question": "The Limitation Act, 1963 primarily prescribes:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Periods within which legal proceedings must be instituted"
+        },
+        {
+          "id": "B",
+          "text": "Substantive ownership rights in every property"
+        },
+        {
+          "id": "C",
+          "text": "Rules of criminal investigation"
+        },
+        {
+          "id": "D",
+          "text": "The constitution of civil courts"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act consolidates and amends the law relating to limitation of suits and other proceedings and related purposes.",
+      "option_analysis": {
+        "A": "Correct. The Act consolidates and amends the law relating to limitation of suits and other proceedings and related purposes.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Long title",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Basic concepts"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM002",
+      "subject": "Limitation Act, 1963",
+      "topic": "Basic concepts",
+      "question": "The Limitation Act, 1963 came into force on:",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 January 1964"
+        },
+        {
+          "id": "B",
+          "text": "1 January 1963"
+        },
+        {
+          "id": "C",
+          "text": "26 January 1950"
+        },
+        {
+          "id": "D",
+          "text": "1 July 2024"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act came into force on 1 January 1964.",
+      "option_analysis": {
+        "A": "Correct. The Act came into force on 1 January 1964.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 1(3)",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Basic concepts"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM003",
+      "subject": "Limitation Act, 1963",
+      "topic": "Basic concepts",
+      "question": "The Limitation Act generally applies to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Suits, appeals and applications, subject to statutory exclusions"
+        },
+        {
+          "id": "B",
+          "text": "Only criminal trials"
+        },
+        {
+          "id": "C",
+          "text": "Only suits involving immovable property"
+        },
+        {
+          "id": "D",
+          "text": "Only proceedings before tribunals"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act applies to suits, appeals and applications, subject to its provisions and exclusions.",
+      "option_analysis": {
+        "A": "Correct. The Act applies to suits, appeals and applications, subject to its provisions and exclusions.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Sections 2 and 3",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Basic concepts"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM004",
+      "subject": "Limitation Act, 1963",
+      "topic": "Basic concepts",
+      "question": "Section 3 of the Limitation Act requires a court to dismiss a proceeding instituted after limitation:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Even if limitation has not been set up as a defence"
+        },
+        {
+          "id": "B",
+          "text": "Only if the defendant pleads limitation"
+        },
+        {
+          "id": "C",
+          "text": "Only where the defendant proves prejudice"
+        },
+        {
+          "id": "D",
+          "text": "Only after a separate limitation suit"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 3 imposes a duty on the court to dismiss proceedings instituted beyond limitation, subject to Sections 4 to 24.",
+      "option_analysis": {
+        "A": "Correct. Section 3 imposes a duty on the court to dismiss proceedings instituted beyond limitation, subject to Sections 4 to 24.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 3",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Basic concepts"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM005",
+      "subject": "Limitation Act, 1963",
+      "topic": "Basic concepts",
+      "question": "The effect of dismissal under Section 3 is that limitation is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A matter the court must examine even if not pleaded"
+        },
+        {
+          "id": "B",
+          "text": "Always waived if not pleaded"
+        },
+        {
+          "id": "C",
+          "text": "Relevant only to execution"
+        },
+        {
+          "id": "D",
+          "text": "Relevant only to appeals"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The statutory bar must be applied by the court on its own where the proceeding is time-barred.",
+      "option_analysis": {
+        "A": "Correct. The statutory bar must be applied by the court on its own where the proceeding is time-barred.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 3",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Basic concepts"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM006",
+      "subject": "Limitation Act, 1963",
+      "topic": "Basic concepts",
+      "question": "The expression 'period of limitation' means:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The period prescribed for a suit, appeal or application by the Schedule"
+        },
+        {
+          "id": "B",
+          "text": "The time fixed by a private party"
+        },
+        {
+          "id": "C",
+          "text": "The period of court vacation only"
+        },
+        {
+          "id": "D",
+          "text": "The period between judgment and decree"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 2(j) defines period of limitation by reference to the period prescribed in the Schedule.",
+      "option_analysis": {
+        "A": "Correct. Section 2(j) defines period of limitation by reference to the period prescribed in the Schedule.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 2(j)",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Basic concepts"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM007",
+      "subject": "Limitation Act, 1963",
+      "topic": "Basic concepts",
+      "question": "The expression 'prescribed period' means:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The period of limitation computed in accordance with the Act"
+        },
+        {
+          "id": "B",
+          "text": "The period stated in a private notice"
+        },
+        {
+          "id": "C",
+          "text": "The period chosen by the plaintiff"
+        },
+        {
+          "id": "D",
+          "text": "The period fixed by the police"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 2(j) distinguishes the period of limitation from the prescribed period, which is computed under the Act.",
+      "option_analysis": {
+        "A": "Correct. Section 2(j) distinguishes the period of limitation from the prescribed period, which is computed under the Act.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 2(j)",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Basic concepts"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM008",
+      "subject": "Limitation Act, 1963",
+      "topic": "Basic concepts",
+      "question": "The Limitation Act generally bars:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The remedy by way of a proceeding, rather than automatically extinguishing every underlying right"
+        },
+        {
+          "id": "B",
+          "text": "Every underlying debt in all circumstances"
+        },
+        {
+          "id": "C",
+          "text": "Every title to immovable property after one year"
+        },
+        {
+          "id": "D",
+          "text": "All contractual obligations immediately"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Limitation ordinarily bars the remedy. Section 27 is a significant exception concerning extinguishment of the right to property.",
+      "option_analysis": {
+        "A": "Correct. Limitation ordinarily bars the remedy. Section 27 is a significant exception concerning extinguishment of the right to property.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Sections 3 and 27",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Basic concepts"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM009",
+      "subject": "Limitation Act, 1963",
+      "topic": "Basic concepts",
+      "question": "Section 27 is significant because it may:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Extinguish the right to property after expiry of the limitation period for instituting a suit for possession"
+        },
+        {
+          "id": "B",
+          "text": "Extend every limitation period"
+        },
+        {
+          "id": "C",
+          "text": "Abolish limitation for recovery of money"
+        },
+        {
+          "id": "D",
+          "text": "Apply only to criminal appeals"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 27 provides for extinguishment of the right to property upon expiry of the period limited for a suit for possession, subject to its terms.",
+      "option_analysis": {
+        "A": "Correct. Section 27 provides for extinguishment of the right to property upon expiry of the period limited for a suit for possession, subject to its terms.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 27",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Basic concepts"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM010",
+      "subject": "Limitation Act, 1963",
+      "topic": "Basic concepts",
+      "question": "The Limitation Act Schedule is primarily used to identify:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The prescribed limitation period and its starting point for the relevant proceeding"
+        },
+        {
+          "id": "B",
+          "text": "The court fee payable in every suit"
+        },
+        {
+          "id": "C",
+          "text": "The territorial jurisdiction of every court"
+        },
+        {
+          "id": "D",
+          "text": "The admissibility of oral evidence"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Schedule contains Articles prescribing periods and the time from which limitation begins to run.",
+      "option_analysis": {
+        "A": "Correct. The Schedule contains Articles prescribing periods and the time from which limitation begins to run.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Basic concepts"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM011",
+      "subject": "Limitation Act, 1963",
+      "topic": "Computation of limitation",
+      "question": "In computing the period of limitation for a suit, the day from which the period is to be reckoned is generally:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Excluded"
+        },
+        {
+          "id": "B",
+          "text": "Counted twice"
+        },
+        {
+          "id": "C",
+          "text": "Included in every case"
+        },
+        {
+          "id": "D",
+          "text": "Excluded only if it is a Sunday"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 12 provides for exclusion of the day from which the period is to be reckoned in computing limitation.",
+      "option_analysis": {
+        "A": "Correct. Section 12 provides for exclusion of the day from which the period is to be reckoned in computing limitation.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 12(1)",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Computation of limitation"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM012",
+      "subject": "Limitation Act, 1963",
+      "topic": "Computation of limitation",
+      "question": "In computing limitation for an appeal or an application for leave to appeal, the time requisite for obtaining a copy of the decree, sentence or order is generally:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Excluded"
+        },
+        {
+          "id": "B",
+          "text": "Included in all circumstances"
+        },
+        {
+          "id": "C",
+          "text": "Added twice"
+        },
+        {
+          "id": "D",
+          "text": "Excluded only by consent"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 12 provides for exclusion of the time requisite for obtaining the relevant copy, subject to its terms.",
+      "option_analysis": {
+        "A": "Correct. Section 12 provides for exclusion of the time requisite for obtaining the relevant copy, subject to its terms.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 12(2) and (3)",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Computation of limitation"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM013",
+      "subject": "Limitation Act, 1963",
+      "topic": "Computation of limitation",
+      "question": "The time requisite for obtaining a copy of a judgment is excluded under Section 12 when computing limitation for:",
+      "options": [
+        {
+          "id": "A",
+          "text": "An appeal or an application for leave to appeal, as applicable"
+        },
+        {
+          "id": "B",
+          "text": "Every original suit"
+        },
+        {
+          "id": "C",
+          "text": "Every written statement"
+        },
+        {
+          "id": "D",
+          "text": "Every execution petition"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 12(2) and (3) deal with exclusion of time for obtaining copies for appeals and specified applications, not every suit.",
+      "option_analysis": {
+        "A": "Correct. Section 12(2) and (3) deal with exclusion of time for obtaining copies for appeals and specified applications, not every suit.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 12",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Computation of limitation"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM014",
+      "subject": "Limitation Act, 1963",
+      "topic": "Computation of limitation",
+      "question": "Where the last day of the prescribed period falls on a day when the court is closed, the proceeding may be instituted:",
+      "options": [
+        {
+          "id": "A",
+          "text": "On the day the court reopens"
+        },
+        {
+          "id": "B",
+          "text": "Only on the preceding working day"
+        },
+        {
+          "id": "C",
+          "text": "Within one month after reopening"
+        },
+        {
+          "id": "D",
+          "text": "Only after obtaining the opposite party's consent"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 4 permits institution on the day the court reopens where the prescribed period expires when the court is closed.",
+      "option_analysis": {
+        "A": "Correct. Section 4 permits institution on the day the court reopens where the prescribed period expires when the court is closed.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 4",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Computation of limitation"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM015",
+      "subject": "Limitation Act, 1963",
+      "topic": "Computation of limitation",
+      "question": "Section 4 applies where the court is closed on:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The last day of the prescribed period"
+        },
+        {
+          "id": "B",
+          "text": "The first day of the cause of action only"
+        },
+        {
+          "id": "C",
+          "text": "Every day during the limitation period"
+        },
+        {
+          "id": "D",
+          "text": "The date of judgment only"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The relevant condition is closure on the last day of the prescribed period.",
+      "option_analysis": {
+        "A": "Correct. The relevant condition is closure on the last day of the prescribed period.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 4",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Computation of limitation"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM016",
+      "subject": "Limitation Act, 1963",
+      "topic": "Computation of limitation",
+      "question": "A court is treated as closed for Section 4 where it remains closed during:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The whole of the day in question"
+        },
+        {
+          "id": "B",
+          "text": "Any part of the previous week"
+        },
+        {
+          "id": "C",
+          "text": "The whole limitation period"
+        },
+        {
+          "id": "D",
+          "text": "The first day of the calendar month"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 4 focuses on whether the court is closed on the last day of the prescribed period.",
+      "option_analysis": {
+        "A": "Correct. Section 4 focuses on whether the court is closed on the last day of the prescribed period.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 4",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Computation of limitation"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM017",
+      "subject": "Limitation Act, 1963",
+      "topic": "Computation of limitation",
+      "question": "Section 5 permits condonation of delay in:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Appeals and applications, other than applications under Order XXI CPC, on sufficient cause"
+        },
+        {
+          "id": "B",
+          "text": "Every suit as of right"
+        },
+        {
+          "id": "C",
+          "text": "Every execution application"
+        },
+        {
+          "id": "D",
+          "text": "Every criminal prosecution without restriction"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 5 allows admission of certain appeals and applications after limitation on sufficient cause, but expressly excludes applications under Order XXI CPC.",
+      "option_analysis": {
+        "A": "Correct. Section 5 allows admission of certain appeals and applications after limitation on sufficient cause, but expressly excludes applications under Order XXI CPC.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 5",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Computation of limitation"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM018",
+      "subject": "Limitation Act, 1963",
+      "topic": "Computation of limitation",
+      "question": "Section 5 ordinarily does not apply to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A suit"
+        },
+        {
+          "id": "B",
+          "text": "An appeal"
+        },
+        {
+          "id": "C",
+          "text": "An application covered by the section"
+        },
+        {
+          "id": "D",
+          "text": "An application other than one under Order XXI CPC"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 5 refers to appeals and applications. It does not confer a general power to condone delay in instituting suits.",
+      "option_analysis": {
+        "A": "Correct. Section 5 refers to appeals and applications. It does not confer a general power to condone delay in instituting suits.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 5",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Computation of limitation"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM019",
+      "subject": "Limitation Act, 1963",
+      "topic": "Computation of limitation",
+      "question": "For condonation under Section 5, the applicant must establish:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sufficient cause for not preferring the appeal or making the application within time"
+        },
+        {
+          "id": "B",
+          "text": "That the opposite party suffered no loss in every case"
+        },
+        {
+          "id": "C",
+          "text": "That the delay was exactly thirty days"
+        },
+        {
+          "id": "D",
+          "text": "That limitation was not mentioned in the notice"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The statutory test is sufficient cause. The assessment depends on the facts and judicial principles.",
+      "option_analysis": {
+        "A": "Correct. The statutory test is sufficient cause. The assessment depends on the facts and judicial principles.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 5",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Computation of limitation"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM020",
+      "subject": "Limitation Act, 1963",
+      "topic": "Computation of limitation",
+      "question": "The expression 'sufficient cause' under Section 5 is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Not exhaustively defined and is assessed judicially on the facts"
+        },
+        {
+          "id": "B",
+          "text": "Defined as illness only"
+        },
+        {
+          "id": "C",
+          "text": "Defined as ignorance of law in every case"
+        },
+        {
+          "id": "D",
+          "text": "Automatically established by any affidavit"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act does not exhaustively define sufficient cause. Courts assess the explanation, bona fides and surrounding circumstances.",
+      "option_analysis": {
+        "A": "Correct. The Act does not exhaustively define sufficient cause. Courts assess the explanation, bona fides and surrounding circumstances.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 5",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Computation of limitation"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM021",
+      "subject": "Limitation Act, 1963",
+      "topic": "Computation of limitation",
+      "question": "Section 6 deals with:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Legal disability, including minority and specified mental incapacity"
+        },
+        {
+          "id": "B",
+          "text": "Acknowledgment of liability"
+        },
+        {
+          "id": "C",
+          "text": "Fraud and mistake"
+        },
+        {
+          "id": "D",
+          "text": "Exclusion of time in a wrong forum"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 6 provides for extension of limitation in cases of legal disability specified by the Act.",
+      "option_analysis": {
+        "A": "Correct. Section 6 provides for extension of limitation in cases of legal disability specified by the Act.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 6",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Computation of limitation"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM022",
+      "subject": "Limitation Act, 1963",
+      "topic": "Computation of limitation",
+      "question": "Where a person entitled to institute a suit is a minor when limitation begins, the person may institute the suit:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Within the period prescribed after the disability ceases, subject to statutory limits"
+        },
+        {
+          "id": "B",
+          "text": "Only through a guardian within one month"
+        },
+        {
+          "id": "C",
+          "text": "At any time without limitation"
+        },
+        {
+          "id": "D",
+          "text": "Only after obtaining government permission"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 6 permits institution after the disability ceases, subject to the provisions and limits in Sections 6 and 8.",
+      "option_analysis": {
+        "A": "Correct. Section 6 permits institution after the disability ceases, subject to the provisions and limits in Sections 6 and 8.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Sections 6 and 8",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Computation of limitation"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM023",
+      "subject": "Limitation Act, 1963",
+      "topic": "Computation of limitation",
+      "question": "Where one of several persons jointly entitled to institute a suit is under legal disability, Section 7 addresses:",
+      "options": [
+        {
+          "id": "A",
+          "text": "When discharge can be given by the others and the effect on limitation"
+        },
+        {
+          "id": "B",
+          "text": "The court fee payable"
+        },
+        {
+          "id": "C",
+          "text": "The territorial jurisdiction"
+        },
+        {
+          "id": "D",
+          "text": "The admissibility of a power of attorney"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 7 deals with situations where one of several persons jointly entitled to institute a suit is under disability and whether a valid discharge can be given without that person's concurrence.",
+      "option_analysis": {
+        "A": "Correct. Section 7 deals with situations where one of several persons jointly entitled to institute a suit is under disability and whether a valid discharge can be given without that person's concurrence.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 7",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Computation of limitation"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM024",
+      "subject": "Limitation Act, 1963",
+      "topic": "Computation of limitation",
+      "question": "Section 8 generally limits the extension under Sections 6 and 7 to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Three years from the cessation of disability or death, subject to its proviso"
+        },
+        {
+          "id": "B",
+          "text": "Ten years in every case"
+        },
+        {
+          "id": "C",
+          "text": "The entire original limitation period plus three years"
+        },
+        {
+          "id": "D",
+          "text": "No limit"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 8 restricts the extension available under Sections 6 and 7, generally to three years from cessation of disability or death, subject to the proviso.",
+      "option_analysis": {
+        "A": "Correct. Section 8 restricts the extension available under Sections 6 and 7, generally to three years from cessation of disability or death, subject to the proviso.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 8",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Computation of limitation"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM025",
+      "subject": "Limitation Act, 1963",
+      "topic": "Computation of limitation",
+      "question": "Where a person under disability dies after the disability ceases but before the extended period expires, the legal representative may:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Have the benefit provided by Section 8, subject to its terms"
+        },
+        {
+          "id": "B",
+          "text": "Sue without any limitation"
+        },
+        {
+          "id": "C",
+          "text": "Never sue"
+        },
+        {
+          "id": "D",
+          "text": "Sue only with the defendant's consent"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 8 contains rules limiting the extension and must be read with the provisions concerning death and legal representatives.",
+      "option_analysis": {
+        "A": "Correct. Section 8 contains rules limiting the extension and must be read with the provisions concerning death and legal representatives.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Sections 6 to 8",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Computation of limitation"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM026",
+      "subject": "Limitation Act, 1963",
+      "topic": "Computation of limitation",
+      "question": "Section 9 embodies the principle that once time has begun to run:",
+      "options": [
+        {
+          "id": "A",
+          "text": "No subsequent disability or inability to institute a suit generally stops it"
+        },
+        {
+          "id": "B",
+          "text": "Every later disability suspends it"
+        },
+        {
+          "id": "C",
+          "text": "A change of residence stops it"
+        },
+        {
+          "id": "D",
+          "text": "A change of advocate restarts it"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 9 provides that once time has begun to run, no subsequent disability or inability to institute a suit or make an application stops it, subject to the statutory exception.",
+      "option_analysis": {
+        "A": "Correct. Section 9 provides that once time has begun to run, no subsequent disability or inability to institute a suit or make an application stops it, subject to the statutory exception.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 9",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Computation of limitation"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM027",
+      "subject": "Limitation Act, 1963",
+      "topic": "Computation of limitation",
+      "question": "The statutory exception to Section 9 concerns:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Where letters of administration to a creditor's estate have been granted to the debtor"
+        },
+        {
+          "id": "B",
+          "text": "A plaintiff changing advocates"
+        },
+        {
+          "id": "C",
+          "text": "A defendant changing residence"
+        },
+        {
+          "id": "D",
+          "text": "A court changing its roster"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The proviso to Section 9 addresses the specified situation where letters of administration to a creditor's estate have been granted to the debtor.",
+      "option_analysis": {
+        "A": "Correct. The proviso to Section 9 addresses the specified situation where letters of administration to a creditor's estate have been granted to the debtor.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 9 proviso",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Computation of limitation"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM028",
+      "subject": "Limitation Act, 1963",
+      "topic": "Computation of limitation",
+      "question": "Section 10 concerns suits against trustees and provides that:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Certain suits against trustees and their legal representatives are not barred by any length of time, subject to the section"
+        },
+        {
+          "id": "B",
+          "text": "Every suit against a trustee is barred in one year"
+        },
+        {
+          "id": "C",
+          "text": "Only criminal proceedings against trustees are covered"
+        },
+        {
+          "id": "D",
+          "text": "Trustees are immune from suit"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 10 creates a special rule for suits against trustees and their legal representatives or assigns, subject to the statutory conditions and exceptions.",
+      "option_analysis": {
+        "A": "Correct. Section 10 creates a special rule for suits against trustees and their legal representatives or assigns, subject to the statutory conditions and exceptions.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 10",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Computation of limitation"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM029",
+      "subject": "Limitation Act, 1963",
+      "topic": "Computation of limitation",
+      "question": "Section 11 concerns suits on contracts entered into outside India and provides that:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Limitation Act applies, subject to the statutory qualification concerning foreign limitation law"
+        },
+        {
+          "id": "B",
+          "text": "Only foreign limitation law can apply"
+        },
+        {
+          "id": "C",
+          "text": "No limitation law applies"
+        },
+        {
+          "id": "D",
+          "text": "The suit must always be filed abroad"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 11 addresses contracts entered into outside India and the circumstances in which foreign limitation law may be relevant.",
+      "option_analysis": {
+        "A": "Correct. Section 11 addresses contracts entered into outside India and the circumstances in which foreign limitation law may be relevant.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 11",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Computation of limitation"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM030",
+      "subject": "Limitation Act, 1963",
+      "topic": "Acknowledgment and part payment",
+      "question": "An acknowledgment of liability under Section 18 must be made:",
+      "options": [
+        {
+          "id": "A",
+          "text": "In writing and signed by the party against whom the right is claimed or an authorised person"
+        },
+        {
+          "id": "B",
+          "text": "Orally before any witness"
+        },
+        {
+          "id": "C",
+          "text": "Only in a registered deed"
+        },
+        {
+          "id": "D",
+          "text": "Only by a court order"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 18 requires an acknowledgment in writing signed by the party against whom the right is claimed or an authorised agent.",
+      "option_analysis": {
+        "A": "Correct. Section 18 requires an acknowledgment in writing signed by the party against whom the right is claimed or an authorised agent.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 18",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Acknowledgment and part payment"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM031",
+      "subject": "Limitation Act, 1963",
+      "topic": "Acknowledgment and part payment",
+      "question": "An acknowledgment under Section 18 must be made:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Before expiry of the prescribed period"
+        },
+        {
+          "id": "B",
+          "text": "At any time after the debt is extinguished"
+        },
+        {
+          "id": "C",
+          "text": "Only after a decree"
+        },
+        {
+          "id": "D",
+          "text": "Only after filing a suit"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The acknowledgment must be made before expiration of the prescribed period to start a fresh period under Section 18.",
+      "option_analysis": {
+        "A": "Correct. The acknowledgment must be made before expiration of the prescribed period to start a fresh period under Section 18.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 18",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Acknowledgment and part payment"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM032",
+      "subject": "Limitation Act, 1963",
+      "topic": "Acknowledgment and part payment",
+      "question": "A fresh period of limitation under Section 18 is computed from:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The time when the acknowledgment was signed"
+        },
+        {
+          "id": "B",
+          "text": "The date the creditor reads it"
+        },
+        {
+          "id": "C",
+          "text": "The date the suit is filed"
+        },
+        {
+          "id": "D",
+          "text": "The date of the original contract only"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A fresh period is computed from the time when the acknowledgment was signed.",
+      "option_analysis": {
+        "A": "Correct. A fresh period is computed from the time when the acknowledgment was signed.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 18",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Acknowledgment and part payment"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM033",
+      "subject": "Limitation Act, 1963",
+      "topic": "Acknowledgment and part payment",
+      "question": "An acknowledgment under Section 18 may be sufficient even if it:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Does not expressly promise to pay, provided it recognises the subsisting jural relationship or liability"
+        },
+        {
+          "id": "B",
+          "text": "Contains an express denial of all liability"
+        },
+        {
+          "id": "C",
+          "text": "Is entirely oral"
+        },
+        {
+          "id": "D",
+          "text": "Is signed only by a stranger with no authority"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "An acknowledgment need not contain an express promise to pay, but it must acknowledge a subsisting liability or jural relationship in the legally relevant sense.",
+      "option_analysis": {
+        "A": "Correct. An acknowledgment need not contain an express promise to pay, but it must acknowledge a subsisting liability or jural relationship in the legally relevant sense.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 18; Explanation",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Acknowledgment and part payment"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM034",
+      "subject": "Limitation Act, 1963",
+      "topic": "Acknowledgment and part payment",
+      "question": "An acknowledgment under Section 18 is not invalid merely because it:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Omits the exact nature of the right or asserts that payment is not yet due, subject to the statutory explanation"
+        },
+        {
+          "id": "B",
+          "text": "Is unsigned"
+        },
+        {
+          "id": "C",
+          "text": "Is made after limitation has expired"
+        },
+        {
+          "id": "D",
+          "text": "Is made by an unrelated stranger"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The explanations to Section 18 clarify that an acknowledgment may be sufficient despite certain omissions or qualifications, if the statutory requirements are met.",
+      "option_analysis": {
+        "A": "Correct. The explanations to Section 18 clarify that an acknowledgment may be sufficient despite certain omissions or qualifications, if the statutory requirements are met.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 18, Explanations",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Acknowledgment and part payment"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM035",
+      "subject": "Limitation Act, 1963",
+      "topic": "Acknowledgment and part payment",
+      "question": "A written acknowledgment signed by an authorised agent may:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bind the principal for Section 18 purposes, if authority is established"
+        },
+        {
+          "id": "B",
+          "text": "Never be relied on"
+        },
+        {
+          "id": "C",
+          "text": "Restart limitation even if made after expiry"
+        },
+        {
+          "id": "D",
+          "text": "Be valid only if notarised"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 18 recognises an acknowledgment signed by an agent duly authorised in this behalf.",
+      "option_analysis": {
+        "A": "Correct. Section 18 recognises an acknowledgment signed by an agent duly authorised in this behalf.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 18",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Acknowledgment and part payment"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM036",
+      "subject": "Limitation Act, 1963",
+      "topic": "Acknowledgment and part payment",
+      "question": "Part payment of a debt before expiry of limitation may start a fresh period under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 19"
+        },
+        {
+          "id": "B",
+          "text": "Section 18 only"
+        },
+        {
+          "id": "C",
+          "text": "Section 27"
+        },
+        {
+          "id": "D",
+          "text": "Section 5"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 19 provides for a fresh period of limitation from the time of payment where its conditions are met.",
+      "option_analysis": {
+        "A": "Correct. Section 19 provides for a fresh period of limitation from the time of payment where its conditions are met.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 19",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Acknowledgment and part payment"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM037",
+      "subject": "Limitation Act, 1963",
+      "topic": "Acknowledgment and part payment",
+      "question": "For Section 19, the payment must generally be made by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The person liable to pay or an agent duly authorised in this behalf"
+        },
+        {
+          "id": "B",
+          "text": "Any stranger without authority"
+        },
+        {
+          "id": "C",
+          "text": "The court registry"
+        },
+        {
+          "id": "D",
+          "text": "The creditor's advocate only"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 19 requires payment by the person liable or an agent duly authorised in this behalf.",
+      "option_analysis": {
+        "A": "Correct. Section 19 requires payment by the person liable or an agent duly authorised in this behalf.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 19",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Acknowledgment and part payment"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM038",
+      "subject": "Limitation Act, 1963",
+      "topic": "Acknowledgment and part payment",
+      "question": "For part payment under Section 19, an acknowledgment of the payment should generally appear in:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The handwriting of, or a writing signed by, the person making the payment, subject to the statutory proviso"
+        },
+        {
+          "id": "B",
+          "text": "A newspaper advertisement"
+        },
+        {
+          "id": "C",
+          "text": "An unsigned oral statement only"
+        },
+        {
+          "id": "D",
+          "text": "A police diary"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The proviso to Section 19 requires the prescribed written acknowledgment of the payment in the payer's handwriting or signed by the payer, subject to its terms.",
+      "option_analysis": {
+        "A": "Correct. The proviso to Section 19 requires the prescribed written acknowledgment of the payment in the payer's handwriting or signed by the payer, subject to its terms.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 19 proviso",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Acknowledgment and part payment"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM039",
+      "subject": "Limitation Act, 1963",
+      "topic": "Acknowledgment and part payment",
+      "question": "A payment made after the prescribed limitation period has expired:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Does not ordinarily revive limitation under Section 19"
+        },
+        {
+          "id": "B",
+          "text": "Always revives limitation under Section 19"
+        },
+        {
+          "id": "C",
+          "text": "Automatically revives every time-barred claim"
+        },
+        {
+          "id": "D",
+          "text": "Converts the debt into a decree"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 19 requires payment before expiration of the prescribed period. A later payment does not satisfy that condition, though other legal provisions may be relevant.",
+      "option_analysis": {
+        "A": "Correct. Section 19 requires payment before expiration of the prescribed period. A later payment does not satisfy that condition, though other legal provisions may be relevant.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 19",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Acknowledgment and part payment"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM040",
+      "subject": "Limitation Act, 1963",
+      "topic": "Acknowledgment and part payment",
+      "question": "A fresh period under Section 18 is based on:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Acknowledgment of liability"
+        },
+        {
+          "id": "B",
+          "text": "A mere oral request for time"
+        },
+        {
+          "id": "C",
+          "text": "A unilateral entry in the creditor's books"
+        },
+        {
+          "id": "D",
+          "text": "A notice issued by the court"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 18 is concerned with a qualifying written and signed acknowledgment made before expiry.",
+      "option_analysis": {
+        "A": "Correct. Section 18 is concerned with a qualifying written and signed acknowledgment made before expiry.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 18",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Acknowledgment and part payment"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM041",
+      "subject": "Limitation Act, 1963",
+      "topic": "Acknowledgment and part payment",
+      "question": "A balance confirmation signed before limitation expires may:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Constitute an acknowledgment if it satisfies Section 18"
+        },
+        {
+          "id": "B",
+          "text": "Always be irrelevant"
+        },
+        {
+          "id": "C",
+          "text": "Automatically amount to a decree"
+        },
+        {
+          "id": "D",
+          "text": "Be effective even if unsigned"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A signed balance confirmation may acknowledge liability, but its language, date, authority and surrounding facts must satisfy Section 18.",
+      "option_analysis": {
+        "A": "Correct. A signed balance confirmation may acknowledge liability, but its language, date, authority and surrounding facts must satisfy Section 18.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 18",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Acknowledgment and part payment"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM042",
+      "subject": "Limitation Act, 1963",
+      "topic": "Exclusion and wrong forum",
+      "question": "Section 14 permits exclusion of time spent prosecuting:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A civil proceeding with due diligence and good faith in a court unable to entertain it for defect of jurisdiction or other cause of like nature"
+        },
+        {
+          "id": "B",
+          "text": "Any proceeding chosen for convenience"
+        },
+        {
+          "id": "C",
+          "text": "A criminal trial unrelated to the claim"
+        },
+        {
+          "id": "D",
+          "text": "A private negotiation"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 14 applies where the earlier proceeding was prosecuted with due diligence and in good faith in a court unable to entertain it due to defect of jurisdiction or other cause of like nature.",
+      "option_analysis": {
+        "A": "Correct. Section 14 applies where the earlier proceeding was prosecuted with due diligence and in good faith in a court unable to entertain it due to defect of jurisdiction or other cause of like nature.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 14",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Exclusion and wrong forum"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM043",
+      "subject": "Limitation Act, 1963",
+      "topic": "Exclusion and wrong forum",
+      "question": "For Section 14, the earlier and later proceedings must generally concern:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The same matter in issue and be prosecuted by the same plaintiff or applicant against the same defendant or respondent, subject to the section"
+        },
+        {
+          "id": "B",
+          "text": "Unrelated causes of action"
+        },
+        {
+          "id": "C",
+          "text": "Different parties in every case"
+        },
+        {
+          "id": "D",
+          "text": "Only criminal offences"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 14 requires identity of matter in issue and parties as set out in the section, subject to its detailed provisions.",
+      "option_analysis": {
+        "A": "Correct. Section 14 requires identity of matter in issue and parties as set out in the section, subject to its detailed provisions.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 14",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Exclusion and wrong forum"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM044",
+      "subject": "Limitation Act, 1963",
+      "topic": "Exclusion and wrong forum",
+      "question": "The expression 'good faith' for Section 14 requires:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Due care and attention, not merely an honest belief"
+        },
+        {
+          "id": "B",
+          "text": "Only subjective honesty"
+        },
+        {
+          "id": "C",
+          "text": "Absence of any legal advice"
+        },
+        {
+          "id": "D",
+          "text": "A written certificate from the first court"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 2(h) defines good faith as an act done with due care and attention; the standard is not mere honesty.",
+      "option_analysis": {
+        "A": "Correct. Section 2(h) defines good faith as an act done with due care and attention; the standard is not mere honesty.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Sections 2(h) and 14",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Exclusion and wrong forum"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM045",
+      "subject": "Limitation Act, 1963",
+      "topic": "Exclusion and wrong forum",
+      "question": "Section 14 is based on the principle that a litigant should not be penalised for:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diligently and in good faith pursuing the same matter in a forum unable to entertain it for jurisdictional or similar reasons"
+        },
+        {
+          "id": "B",
+          "text": "Deliberately delaying a suit"
+        },
+        {
+          "id": "C",
+          "text": "Choosing not to file a suit"
+        },
+        {
+          "id": "D",
+          "text": "Ignoring a court summons"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The provision protects qualifying bona fide prosecution in a forum that cannot entertain the matter for jurisdictional or similar causes.",
+      "option_analysis": {
+        "A": "Correct. The provision protects qualifying bona fide prosecution in a forum that cannot entertain the matter for jurisdictional or similar causes.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 14",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Exclusion and wrong forum"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM046",
+      "subject": "Limitation Act, 1963",
+      "topic": "Exclusion and wrong forum",
+      "question": "Time spent obtaining a certified copy of a decree or order is dealt with under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 12"
+        },
+        {
+          "id": "B",
+          "text": "Section 14"
+        },
+        {
+          "id": "C",
+          "text": "Section 18"
+        },
+        {
+          "id": "D",
+          "text": "Section 27"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 12 provides for exclusion of time requisite for obtaining specified copies for appeals and applications.",
+      "option_analysis": {
+        "A": "Correct. Section 12 provides for exclusion of time requisite for obtaining specified copies for appeals and applications.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 12",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Exclusion and wrong forum"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM047",
+      "subject": "Limitation Act, 1963",
+      "topic": "Exclusion and wrong forum",
+      "question": "Section 15 provides for exclusion of time in cases such as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Where institution or execution of a proceeding is stayed by injunction or order"
+        },
+        {
+          "id": "B",
+          "text": "Every period of private negotiation"
+        },
+        {
+          "id": "C",
+          "text": "Every period of illness of a lawyer"
+        },
+        {
+          "id": "D",
+          "text": "Every period of court congestion"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 15 specifies periods that may be excluded, including time during which institution or execution is stayed by injunction or order.",
+      "option_analysis": {
+        "A": "Correct. Section 15 specifies periods that may be excluded, including time during which institution or execution is stayed by injunction or order.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 15",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Exclusion and wrong forum"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM048",
+      "subject": "Limitation Act, 1963",
+      "topic": "Exclusion and wrong forum",
+      "question": "Where notice is required before institution of a suit, the period of notice may be excluded under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 15(2)"
+        },
+        {
+          "id": "B",
+          "text": "Section 18"
+        },
+        {
+          "id": "C",
+          "text": "Section 27"
+        },
+        {
+          "id": "D",
+          "text": "Section 5"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 15(2) provides for exclusion of the period of notice required by law before institution of a suit or proceeding.",
+      "option_analysis": {
+        "A": "Correct. Section 15(2) provides for exclusion of the period of notice required by law before institution of a suit or proceeding.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 15(2)",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Exclusion and wrong forum"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM049",
+      "subject": "Limitation Act, 1963",
+      "topic": "Exclusion and wrong forum",
+      "question": "Section 16 deals with:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Effect of death before the right to sue accrues or before limitation expires, subject to its terms"
+        },
+        {
+          "id": "B",
+          "text": "Acknowledgment of liability"
+        },
+        {
+          "id": "C",
+          "text": "Fraudulent concealment"
+        },
+        {
+          "id": "D",
+          "text": "Suits by trustees"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 16 addresses the effect of death in specified circumstances and the computation of limitation for legal representatives.",
+      "option_analysis": {
+        "A": "Correct. Section 16 addresses the effect of death in specified circumstances and the computation of limitation for legal representatives.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 16",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Exclusion and wrong forum"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM050",
+      "subject": "Limitation Act, 1963",
+      "topic": "Exclusion and wrong forum",
+      "question": "Section 17 postpones commencement of limitation in cases involving:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fraud, mistake or concealment of a necessary document, subject to the section"
+        },
+        {
+          "id": "B",
+          "text": "Every breach of contract"
+        },
+        {
+          "id": "C",
+          "text": "Every oral promise"
+        },
+        {
+          "id": "D",
+          "text": "Every court adjournment"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 17 deals with fraud, mistake and concealment of a document necessary to establish the right, subject to statutory conditions and exceptions.",
+      "option_analysis": {
+        "A": "Correct. Section 17 deals with fraud, mistake and concealment of a document necessary to establish the right, subject to statutory conditions and exceptions.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 17",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Exclusion and wrong forum"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM051",
+      "subject": "Limitation Act, 1963",
+      "topic": "Exclusion and wrong forum",
+      "question": "Under Section 17, limitation may begin when the plaintiff or applicant:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Discovers the fraud or mistake, or could with reasonable diligence have discovered it, as applicable"
+        },
+        {
+          "id": "B",
+          "text": "First consults an advocate in every case"
+        },
+        {
+          "id": "C",
+          "text": "Receives a court summons"
+        },
+        {
+          "id": "D",
+          "text": "Obtains a decree"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 17 links postponement to discovery or the point when discovery could with reasonable diligence have occurred, depending on the case.",
+      "option_analysis": {
+        "A": "Correct. Section 17 links postponement to discovery or the point when discovery could with reasonable diligence have occurred, depending on the case.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 17",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Exclusion and wrong forum"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM052",
+      "subject": "Limitation Act, 1963",
+      "topic": "Exclusion and wrong forum",
+      "question": "Section 17 does not automatically assist a party where:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The party could with reasonable diligence have discovered the fraud or mistake earlier"
+        },
+        {
+          "id": "B",
+          "text": "Fraud is pleaded with particulars"
+        },
+        {
+          "id": "C",
+          "text": "A document was concealed"
+        },
+        {
+          "id": "D",
+          "text": "The defendant admits the relevant fact"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The statutory test includes reasonable diligence. A party cannot rely on concealment if the relevant fact could have been discovered earlier with reasonable diligence.",
+      "option_analysis": {
+        "A": "Correct. The statutory test includes reasonable diligence. A party cannot rely on concealment if the relevant fact could have been discovered earlier with reasonable diligence.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 17",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Exclusion and wrong forum"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM053",
+      "subject": "Limitation Act, 1963",
+      "topic": "Exclusion and wrong forum",
+      "question": "Section 20 addresses:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Effect of acknowledgment or payment by another person, including certain joint contractors and representatives"
+        },
+        {
+          "id": "B",
+          "text": "The limitation for appeals only"
+        },
+        {
+          "id": "C",
+          "text": "The definition of a decree"
+        },
+        {
+          "id": "D",
+          "text": "Execution of injunctions"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 20 contains rules concerning acknowledgment or payment by or on behalf of persons other than the person primarily liable, and related situations.",
+      "option_analysis": {
+        "A": "Correct. Section 20 contains rules concerning acknowledgment or payment by or on behalf of persons other than the person primarily liable, and related situations.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 20",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Exclusion and wrong forum"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM054",
+      "subject": "Limitation Act, 1963",
+      "topic": "Exclusion and wrong forum",
+      "question": "Section 21 concerns:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Effect of substituting or adding a new plaintiff or defendant"
+        },
+        {
+          "id": "B",
+          "text": "Exclusion of court holidays"
+        },
+        {
+          "id": "C",
+          "text": "Acknowledgment of debt"
+        },
+        {
+          "id": "D",
+          "text": "Adverse possession"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 21 generally treats proceedings against or by a newly added party as instituted when that party is added, subject to the statutory exception for good-faith mistake.",
+      "option_analysis": {
+        "A": "Correct. Section 21 generally treats proceedings against or by a newly added party as instituted when that party is added, subject to the statutory exception for good-faith mistake.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 21",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Exclusion and wrong forum"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM055",
+      "subject": "Limitation Act, 1963",
+      "topic": "Exclusion and wrong forum",
+      "question": "Where a new defendant is added after limitation, Section 21 generally treats the suit against that defendant as instituted:",
+      "options": [
+        {
+          "id": "A",
+          "text": "On the date the defendant is added, subject to the statutory exception"
+        },
+        {
+          "id": "B",
+          "text": "On the original filing date in every case"
+        },
+        {
+          "id": "C",
+          "text": "On the date of cause of action"
+        },
+        {
+          "id": "D",
+          "text": "On the date of judgment"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 21 provides the general rule that the suit as regards a newly added defendant is deemed instituted when the defendant is made a party, subject to its proviso.",
+      "option_analysis": {
+        "A": "Correct. Section 21 provides the general rule that the suit as regards a newly added defendant is deemed instituted when the defendant is made a party, subject to its proviso.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 21",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Exclusion and wrong forum"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM056",
+      "subject": "Limitation Act, 1963",
+      "topic": "Exclusion and wrong forum",
+      "question": "Section 22 applies to a continuing breach of contract or continuing tort and provides that:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A fresh period of limitation begins to run at every moment during which the breach or tort continues"
+        },
+        {
+          "id": "B",
+          "text": "Limitation runs only once from the first day"
+        },
+        {
+          "id": "C",
+          "text": "No suit can ever be filed"
+        },
+        {
+          "id": "D",
+          "text": "The claim is automatically criminal"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 22 provides a fresh period of limitation at every moment during which the breach or tort continues.",
+      "option_analysis": {
+        "A": "Correct. Section 22 provides a fresh period of limitation at every moment during which the breach or tort continues.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 22",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Exclusion and wrong forum"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM057",
+      "subject": "Limitation Act, 1963",
+      "topic": "Exclusion and wrong forum",
+      "question": "A continuing wrong should be distinguished from:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The continuing effect of a completed wrongful act"
+        },
+        {
+          "id": "B",
+          "text": "A continuing breach"
+        },
+        {
+          "id": "C",
+          "text": "A continuing tort"
+        },
+        {
+          "id": "D",
+          "text": "A statutory recurring obligation"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A completed act with continuing consequences is not necessarily a continuing wrong. The legal nature of the obligation and breach must be examined.",
+      "option_analysis": {
+        "A": "Correct. A completed act with continuing consequences is not necessarily a continuing wrong. The legal nature of the obligation and breach must be examined.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 22; judicial interpretation",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Exclusion and wrong forum"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM058",
+      "subject": "Limitation Act, 1963",
+      "topic": "Exclusion and wrong forum",
+      "question": "Section 23 applies where an act is actionable without special damage and limitation begins when:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The injury resulting from the act occurs"
+        },
+        {
+          "id": "B",
+          "text": "The defendant is first consulted"
+        },
+        {
+          "id": "C",
+          "text": "The plaintiff changes residence"
+        },
+        {
+          "id": "D",
+          "text": "The court reopens"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 23 addresses acts actionable without special damage and provides that limitation runs from the time the injury results.",
+      "option_analysis": {
+        "A": "Correct. Section 23 addresses acts actionable without special damage and provides that limitation runs from the time the injury results.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 23",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Exclusion and wrong forum"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM059",
+      "subject": "Limitation Act, 1963",
+      "topic": "Exclusion and wrong forum",
+      "question": "Section 24 deals with computation of time in:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Legal proceedings where time is expressed to run from a specified date"
+        },
+        {
+          "id": "B",
+          "text": "All criminal sentences"
+        },
+        {
+          "id": "C",
+          "text": "Only execution of decrees"
+        },
+        {
+          "id": "D",
+          "text": "Only limitation for appeals"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 24 provides rules for computation of time in legal proceedings where time is expressed to run from a specified date.",
+      "option_analysis": {
+        "A": "Correct. Section 24 provides rules for computation of time in legal proceedings where time is expressed to run from a specified date.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 24",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Exclusion and wrong forum"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM060",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "Section 25 concerns acquisition of easements by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Prescription"
+        },
+        {
+          "id": "B",
+          "text": "Registration"
+        },
+        {
+          "id": "C",
+          "text": "Inheritance only"
+        },
+        {
+          "id": "D",
+          "text": "Government grant only"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 25 provides for acquisition of easements by prescription, subject to the statutory period and conditions.",
+      "option_analysis": {
+        "A": "Correct. Section 25 provides for acquisition of easements by prescription, subject to the statutory period and conditions.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 25",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM061",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "Under Section 25, the ordinary prescriptive period for a private right of way is generally:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Twenty years"
+        },
+        {
+          "id": "B",
+          "text": "Twelve years"
+        },
+        {
+          "id": "C",
+          "text": "Thirty years"
+        },
+        {
+          "id": "D",
+          "text": "Three years"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 25 generally prescribes twenty years for acquisition of an easement by prescription, subject to the section's requirements.",
+      "option_analysis": {
+        "A": "Correct. Section 25 generally prescribes twenty years for acquisition of an easement by prescription, subject to the section's requirements.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 25",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM062",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "For an easement claimed against Government property, Section 25 generally prescribes:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thirty years"
+        },
+        {
+          "id": "B",
+          "text": "Twenty years"
+        },
+        {
+          "id": "C",
+          "text": "Twelve years"
+        },
+        {
+          "id": "D",
+          "text": "Six years"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The section provides a thirty-year period where the property over which the right is claimed belongs to Government.",
+      "option_analysis": {
+        "A": "Correct. The section provides a thirty-year period where the property over which the right is claimed belongs to Government.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 25",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM063",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "Section 26 deals with:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Exclusion in favour of reversioner of servient tenement in specified cases"
+        },
+        {
+          "id": "B",
+          "text": "Acknowledgment by a debtor"
+        },
+        {
+          "id": "C",
+          "text": "Appeals from decrees"
+        },
+        {
+          "id": "D",
+          "text": "Fraudulent concealment"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 26 provides for exclusion of time in favour of a reversioner of a servient tenement in the circumstances stated.",
+      "option_analysis": {
+        "A": "Correct. Section 26 provides for exclusion of time in favour of a reversioner of a servient tenement in the circumstances stated.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 26",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM064",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "Section 27 applies to suits for:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Possession of property"
+        },
+        {
+          "id": "B",
+          "text": "Specific performance only"
+        },
+        {
+          "id": "C",
+          "text": "Defamation only"
+        },
+        {
+          "id": "D",
+          "text": "Divorce only"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 27 provides for extinguishment of the right to property upon expiry of the limitation period for a suit for possession.",
+      "option_analysis": {
+        "A": "Correct. Section 27 provides for extinguishment of the right to property upon expiry of the limitation period for a suit for possession.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 27",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM065",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "The principle of adverse possession is closely connected with:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 27 and the relevant Schedule articles for possession"
+        },
+        {
+          "id": "B",
+          "text": "Section 5 alone"
+        },
+        {
+          "id": "C",
+          "text": "Section 18 alone"
+        },
+        {
+          "id": "D",
+          "text": "Section 12 alone"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Adverse possession involves the statutory limitation framework for suits for possession and the extinguishment provision in Section 27, along with substantive legal requirements.",
+      "option_analysis": {
+        "A": "Correct. Adverse possession involves the statutory limitation framework for suits for possession and the extinguishment provision in Section 27, along with substantive legal requirements.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Section 27; Articles 64 and 65",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM066",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "Article 64 of the Schedule generally concerns a suit for possession of immovable property based on:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Previous possession and not title, where the plaintiff was dispossessed"
+        },
+        {
+          "id": "B",
+          "text": "Title alone in every case"
+        },
+        {
+          "id": "C",
+          "text": "A mortgage decree only"
+        },
+        {
+          "id": "D",
+          "text": "A claim for rent"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Article 64 provides a twelve-year period for a suit for possession based on previous possession and dispossession, with limitation running from dispossession.",
+      "option_analysis": {
+        "A": "Correct. Article 64 provides a twelve-year period for a suit for possession based on previous possession and dispossession, with limitation running from dispossession.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 64",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM067",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "Article 65 generally concerns a suit for possession of immovable property based on:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Title"
+        },
+        {
+          "id": "B",
+          "text": "Previous possession alone"
+        },
+        {
+          "id": "C",
+          "text": "A claim for damages only"
+        },
+        {
+          "id": "D",
+          "text": "A promissory note"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Article 65 provides a twelve-year period for a suit for possession based on title, with limitation running when the defendant's possession becomes adverse to the plaintiff.",
+      "option_analysis": {
+        "A": "Correct. Article 65 provides a twelve-year period for a suit for possession based on title, with limitation running when the defendant's possession becomes adverse to the plaintiff.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 65",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM068",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "Under Article 65, the burden of proving adverse possession is generally on:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The defendant who sets up adverse possession"
+        },
+        {
+          "id": "B",
+          "text": "The plaintiff in every case"
+        },
+        {
+          "id": "C",
+          "text": "The court registry"
+        },
+        {
+          "id": "D",
+          "text": "The local authority"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A defendant asserting adverse possession must establish the necessary elements and the period of hostile, open and continuous possession.",
+      "option_analysis": {
+        "A": "Correct. A defendant asserting adverse possession must establish the necessary elements and the period of hostile, open and continuous possession.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 65; judicial principles",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM069",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "The limitation period for a suit for specific performance of a contract is generally prescribed by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Article 54"
+        },
+        {
+          "id": "B",
+          "text": "Article 58"
+        },
+        {
+          "id": "C",
+          "text": "Article 65"
+        },
+        {
+          "id": "D",
+          "text": "Article 113"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Article 54 prescribes three years for a suit for specific performance, with the starting point depending on the date fixed for performance or notice of refusal.",
+      "option_analysis": {
+        "A": "Correct. Article 54 prescribes three years for a suit for specific performance, with the starting point depending on the date fixed for performance or notice of refusal.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 54",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM070",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "Under Article 54, where a date is fixed for performance, limitation begins:",
+      "options": [
+        {
+          "id": "A",
+          "text": "When the date fixed for performance arrives"
+        },
+        {
+          "id": "B",
+          "text": "When the plaintiff first consults a lawyer"
+        },
+        {
+          "id": "C",
+          "text": "When the defendant sells another property"
+        },
+        {
+          "id": "D",
+          "text": "When the court issues summons"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Where a date is fixed for performance, Article 54 runs from that date.",
+      "option_analysis": {
+        "A": "Correct. Where a date is fixed for performance, Article 54 runs from that date.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 54",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM071",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "Where no date is fixed for performance under Article 54, limitation begins when:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The plaintiff has notice that performance is refused"
+        },
+        {
+          "id": "B",
+          "text": "The agreement is first discussed"
+        },
+        {
+          "id": "C",
+          "text": "The plaintiff pays court fee"
+        },
+        {
+          "id": "D",
+          "text": "The defendant changes address"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Where no date is fixed, Article 54 runs from when the plaintiff has notice that performance is refused.",
+      "option_analysis": {
+        "A": "Correct. Where no date is fixed, Article 54 runs from when the plaintiff has notice that performance is refused.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 54",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM072",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "The limitation period for a suit for declaration under Article 58 is generally:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Three years"
+        },
+        {
+          "id": "B",
+          "text": "Twelve years"
+        },
+        {
+          "id": "C",
+          "text": "Thirty years"
+        },
+        {
+          "id": "D",
+          "text": "One year"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Article 58 prescribes three years for a suit to obtain any other declaration, from when the right to sue first accrues.",
+      "option_analysis": {
+        "A": "Correct. Article 58 prescribes three years for a suit to obtain any other declaration, from when the right to sue first accrues.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 58",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM073",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "Article 58 uses the expression:",
+      "options": [
+        {
+          "id": "A",
+          "text": "When the right to sue first accrues"
+        },
+        {
+          "id": "B",
+          "text": "When the plaintiff chooses to sue"
+        },
+        {
+          "id": "C",
+          "text": "When the defendant files a written statement"
+        },
+        {
+          "id": "D",
+          "text": "When the court records evidence"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The starting point under Article 58 is when the right to sue first accrues. Repeated or successive threats do not necessarily create fresh periods.",
+      "option_analysis": {
+        "A": "Correct. The starting point under Article 58 is when the right to sue first accrues. Repeated or successive threats do not necessarily create fresh periods.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 58",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM074",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "A suit for cancellation or setting aside an instrument or decree is generally governed by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Article 59"
+        },
+        {
+          "id": "B",
+          "text": "Article 54"
+        },
+        {
+          "id": "C",
+          "text": "Article 65"
+        },
+        {
+          "id": "D",
+          "text": "Article 113"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Article 59 prescribes three years for cancellation or setting aside an instrument or decree, from when the facts entitling the plaintiff to have it cancelled or set aside first become known.",
+      "option_analysis": {
+        "A": "Correct. Article 59 prescribes three years for cancellation or setting aside an instrument or decree, from when the facts entitling the plaintiff to have it cancelled or set aside first become known.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 59",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM075",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "A suit for compensation for breach of contract not otherwise provided for is generally governed by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Article 55"
+        },
+        {
+          "id": "B",
+          "text": "Article 58"
+        },
+        {
+          "id": "C",
+          "text": "Article 64"
+        },
+        {
+          "id": "D",
+          "text": "Article 137"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Article 55 prescribes three years for compensation for breach of contract, subject to the article's specific starting-point rules.",
+      "option_analysis": {
+        "A": "Correct. Article 55 prescribes three years for compensation for breach of contract, subject to the article's specific starting-point rules.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 55",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM076",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "A suit for compensation for a tort not otherwise provided for is generally governed by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Article 113 or the relevant specific article, depending on the claim"
+        },
+        {
+          "id": "B",
+          "text": "Article 54 in every case"
+        },
+        {
+          "id": "C",
+          "text": "Article 65 in every case"
+        },
+        {
+          "id": "D",
+          "text": "Section 27 only"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The applicable article depends on the nature of the tort and whether a specific Schedule article covers it. Article 113 is the residuary article for suits.",
+      "option_analysis": {
+        "A": "Correct. The applicable article depends on the nature of the tort and whether a specific Schedule article covers it. Article 113 is the residuary article for suits.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule; Article 113",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM077",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "The residuary article for suits is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Article 113"
+        },
+        {
+          "id": "B",
+          "text": "Article 137"
+        },
+        {
+          "id": "C",
+          "text": "Article 54"
+        },
+        {
+          "id": "D",
+          "text": "Article 65"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Article 113 prescribes three years for suits for which no period is provided elsewhere in the Schedule, from when the right to sue accrues.",
+      "option_analysis": {
+        "A": "Correct. Article 113 prescribes three years for suits for which no period is provided elsewhere in the Schedule, from when the right to sue accrues.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 113",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM078",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "The residuary article for applications is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Article 137"
+        },
+        {
+          "id": "B",
+          "text": "Article 113"
+        },
+        {
+          "id": "C",
+          "text": "Article 54"
+        },
+        {
+          "id": "D",
+          "text": "Article 65"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Article 137 prescribes three years for applications for which no period is provided elsewhere in the division, from when the right to apply accrues.",
+      "option_analysis": {
+        "A": "Correct. Article 137 prescribes three years for applications for which no period is provided elsewhere in the division, from when the right to apply accrues.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 137",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM079",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "An application for execution of a decree, other than a decree granting a mandatory injunction, is generally governed by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Article 136"
+        },
+        {
+          "id": "B",
+          "text": "Article 137"
+        },
+        {
+          "id": "C",
+          "text": "Article 54"
+        },
+        {
+          "id": "D",
+          "text": "Article 58"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Article 136 generally prescribes twelve years for execution of a decree or order of a civil court, subject to its terms and exceptions.",
+      "option_analysis": {
+        "A": "Correct. Article 136 generally prescribes twelve years for execution of a decree or order of a civil court, subject to its terms and exceptions.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 136",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM080",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "Under Article 136, limitation for execution of a decree generally begins when:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The decree or order becomes enforceable"
+        },
+        {
+          "id": "B",
+          "text": "The suit is first filed"
+        },
+        {
+          "id": "C",
+          "text": "The written statement is filed"
+        },
+        {
+          "id": "D",
+          "text": "The decree-holder changes advocate"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Article 136 runs from when the decree or order becomes enforceable, subject to its provisos and special rules.",
+      "option_analysis": {
+        "A": "Correct. Article 136 runs from when the decree or order becomes enforceable, subject to its provisos and special rules.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 136",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM081",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "An application to enforce a judgment, decree or order of a court established by reciprocal territory is dealt with under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Article 136 and relevant provisions, depending on the decree and enforcement route"
+        },
+        {
+          "id": "B",
+          "text": "Article 54 only"
+        },
+        {
+          "id": "C",
+          "text": "Article 58 only"
+        },
+        {
+          "id": "D",
+          "text": "Section 18 only"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Execution and enforcement must be analysed under the relevant Schedule article and statutory provisions governing the decree.",
+      "option_analysis": {
+        "A": "Correct. Execution and enforcement must be analysed under the relevant Schedule article and statutory provisions governing the decree.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 136; CPC",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM082",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "An application for which no period is provided elsewhere in the Schedule is generally governed by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Article 137"
+        },
+        {
+          "id": "B",
+          "text": "Article 136"
+        },
+        {
+          "id": "C",
+          "text": "Article 54"
+        },
+        {
+          "id": "D",
+          "text": "Article 65"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Article 137 is the residuary article for applications and prescribes three years from when the right to apply accrues.",
+      "option_analysis": {
+        "A": "Correct. Article 137 is the residuary article for applications and prescribes three years from when the right to apply accrues.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 137",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM083",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "Article 137 has been interpreted as applying to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Applications under the Civil Procedure Code where no specific period is prescribed, subject to legal context"
+        },
+        {
+          "id": "B",
+          "text": "Only applications under the Companies Act"
+        },
+        {
+          "id": "C",
+          "text": "Only criminal complaints"
+        },
+        {
+          "id": "D",
+          "text": "Only suits for possession"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Article 137 is the residuary provision for applications and has been applied to qualifying civil applications where no other period is prescribed.",
+      "option_analysis": {
+        "A": "Correct. Article 137 is the residuary provision for applications and has been applied to qualifying civil applications where no other period is prescribed.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 137; judicial interpretation",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM084",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "A suit for recovery of money lent under an agreement that is payable on demand is generally governed by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The relevant Schedule article, often Article 19 depending on the transaction"
+        },
+        {
+          "id": "B",
+          "text": "Article 65"
+        },
+        {
+          "id": "C",
+          "text": "Article 54"
+        },
+        {
+          "id": "D",
+          "text": "Section 27"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The applicable article depends on the character of the loan and terms. Article 19 concerns money lent under an agreement that it shall be payable on demand, with limitation from the loan.",
+      "option_analysis": {
+        "A": "Correct. The applicable article depends on the character of the loan and terms. Article 19 concerns money lent under an agreement that it shall be payable on demand, with limitation from the loan.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 19",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM085",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "A suit for recovery of money payable for money lent is generally subject to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The applicable Schedule article and its specified starting point"
+        },
+        {
+          "id": "B",
+          "text": "A universal twelve-year period"
+        },
+        {
+          "id": "C",
+          "text": "No limitation"
+        },
+        {
+          "id": "D",
+          "text": "The period fixed by the plaintiff"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Money claims are governed by specific Schedule articles, and the date from which limitation begins depends on the nature and terms of the transaction.",
+      "option_analysis": {
+        "A": "Correct. Money claims are governed by specific Schedule articles, and the date from which limitation begins depends on the nature and terms of the transaction.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Articles 19-22",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM086",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "A suit for recovery of a balance due on a mutual, open and current account where there have been reciprocal demands is generally governed by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Article 1"
+        },
+        {
+          "id": "B",
+          "text": "Article 54"
+        },
+        {
+          "id": "C",
+          "text": "Article 65"
+        },
+        {
+          "id": "D",
+          "text": "Article 137"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Article 1 concerns suits in respect of a mutual, open and current account where there have been reciprocal demands, and prescribes three years from the close of the year in which the last admitted or proved item is entered.",
+      "option_analysis": {
+        "A": "Correct. Article 1 concerns suits in respect of a mutual, open and current account where there have been reciprocal demands, and prescribes three years from the close of the year in which the last admitted or proved item is entered.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 1",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM087",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "A suit for arrears of rent is generally governed by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Article 52"
+        },
+        {
+          "id": "B",
+          "text": "Article 54"
+        },
+        {
+          "id": "C",
+          "text": "Article 65"
+        },
+        {
+          "id": "D",
+          "text": "Article 136"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Article 52 prescribes three years for arrears of rent, from when the arrears become due.",
+      "option_analysis": {
+        "A": "Correct. Article 52 prescribes three years for arrears of rent, from when the arrears become due.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 52",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM088",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "A suit by a landlord to recover possession from a tenant after determination of tenancy may involve:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The applicable specific article and the governing rent or tenancy statute"
+        },
+        {
+          "id": "B",
+          "text": "Article 137 in every case"
+        },
+        {
+          "id": "C",
+          "text": "No limitation"
+        },
+        {
+          "id": "D",
+          "text": "Only Article 19"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The correct limitation rule depends on the nature of the relief, the applicable tenancy statute and the relevant Schedule article. Do not assume one article applies to all eviction claims.",
+      "option_analysis": {
+        "A": "Correct. The correct limitation rule depends on the nature of the relief, the applicable tenancy statute and the relevant Schedule article. Do not assume one article applies to all eviction claims.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule; applicable tenancy law",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM089",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "A suit for compensation for wrongful seizure or detention of movable property is generally governed by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The relevant specific Schedule article, including Article 91 where applicable"
+        },
+        {
+          "id": "B",
+          "text": "Article 54 in every case"
+        },
+        {
+          "id": "C",
+          "text": "Article 65 in every case"
+        },
+        {
+          "id": "D",
+          "text": "Section 18"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Schedule contains specific articles for compensation arising from wrongful seizure or detention of movable property. The facts determine the correct article.",
+      "option_analysis": {
+        "A": "Correct. The Schedule contains specific articles for compensation arising from wrongful seizure or detention of movable property. The facts determine the correct article.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 91",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM090",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "The limitation period for a suit for compensation for malicious prosecution is generally:",
+      "options": [
+        {
+          "id": "A",
+          "text": "One year from the relevant starting point prescribed by the Schedule"
+        },
+        {
+          "id": "B",
+          "text": "Three years from the date of decree"
+        },
+        {
+          "id": "C",
+          "text": "Twelve years from arrest"
+        },
+        {
+          "id": "D",
+          "text": "Thirty years from acquittal"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Schedule prescribes a one-year period for compensation for malicious prosecution, running from the date of acquittal or other termination specified in the article.",
+      "option_analysis": {
+        "A": "Correct. The Schedule prescribes a one-year period for compensation for malicious prosecution, running from the date of acquittal or other termination specified in the article.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 74",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM091",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "The limitation period for a suit for compensation for false imprisonment is generally:",
+      "options": [
+        {
+          "id": "A",
+          "text": "One year"
+        },
+        {
+          "id": "B",
+          "text": "Three years"
+        },
+        {
+          "id": "C",
+          "text": "Twelve years"
+        },
+        {
+          "id": "D",
+          "text": "Thirty years"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Schedule prescribes one year for compensation for false imprisonment, with the starting point specified by the relevant article.",
+      "option_analysis": {
+        "A": "Correct. The Schedule prescribes one year for compensation for false imprisonment, with the starting point specified by the relevant article.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 73",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM092",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "The limitation period for a suit for compensation for libel is generally:",
+      "options": [
+        {
+          "id": "A",
+          "text": "One year"
+        },
+        {
+          "id": "B",
+          "text": "Three years"
+        },
+        {
+          "id": "C",
+          "text": "Twelve years"
+        },
+        {
+          "id": "D",
+          "text": "Thirty years"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Schedule prescribes one year for compensation for libel, from publication of the libel.",
+      "option_analysis": {
+        "A": "Correct. The Schedule prescribes one year for compensation for libel, from publication of the libel.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 75",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM093",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "The limitation period for a suit for compensation for slander is generally:",
+      "options": [
+        {
+          "id": "A",
+          "text": "One year"
+        },
+        {
+          "id": "B",
+          "text": "Three years"
+        },
+        {
+          "id": "C",
+          "text": "Twelve years"
+        },
+        {
+          "id": "D",
+          "text": "Thirty years"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Schedule prescribes one year for compensation for slander, subject to the article's starting-point provision.",
+      "option_analysis": {
+        "A": "Correct. The Schedule prescribes one year for compensation for slander, subject to the article's starting-point provision.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 76",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM094",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "The limitation period for a suit for compensation for trespass to immovable property is generally:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Three years under the applicable article, subject to the nature of the claim"
+        },
+        {
+          "id": "B",
+          "text": "One month in every case"
+        },
+        {
+          "id": "C",
+          "text": "Twelve years in every case"
+        },
+        {
+          "id": "D",
+          "text": "Thirty years"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The correct article and period depend on the precise relief and nature of the trespass claim. Specific Schedule provisions must be checked.",
+      "option_analysis": {
+        "A": "Correct. The correct article and period depend on the precise relief and nature of the trespass claim. Specific Schedule provisions must be checked.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule; relevant articles",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM095",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "The limitation period for a suit by a mortgagee to recover money secured by a mortgage or otherwise charged upon immovable property is generally:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The period prescribed by the relevant mortgage article, commonly twelve years"
+        },
+        {
+          "id": "B",
+          "text": "One year in every case"
+        },
+        {
+          "id": "C",
+          "text": "Three years in every case"
+        },
+        {
+          "id": "D",
+          "text": "Thirty years in every case"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Mortgage enforcement is governed by specific Schedule provisions. The applicable article depends on the relief and form of security.",
+      "option_analysis": {
+        "A": "Correct. Mortgage enforcement is governed by specific Schedule provisions. The applicable article depends on the relief and form of security.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Articles 62 and 63",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM096",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "A suit by a mortgagor to redeem or recover possession of mortgaged property is generally governed by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Article 61(a)"
+        },
+        {
+          "id": "B",
+          "text": "Article 54"
+        },
+        {
+          "id": "C",
+          "text": "Article 113"
+        },
+        {
+          "id": "D",
+          "text": "Article 137"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Article 61(a) prescribes thirty years for a mortgagor's suit to redeem or recover possession of immovable property mortgaged, from when the right to redeem or recover possession accrues.",
+      "option_analysis": {
+        "A": "Correct. Article 61(a) prescribes thirty years for a mortgagor's suit to redeem or recover possession of immovable property mortgaged, from when the right to redeem or recover possession accrues.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 61(a)",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM097",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "The limitation period for a suit by a mortgagee for foreclosure is generally:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thirty years under Article 63(a)"
+        },
+        {
+          "id": "B",
+          "text": "Three years under Article 54"
+        },
+        {
+          "id": "C",
+          "text": "One year under Article 75"
+        },
+        {
+          "id": "D",
+          "text": "Twelve years under Article 136"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Article 63(a) prescribes thirty years for a mortgagee's suit for foreclosure, subject to the article's starting point.",
+      "option_analysis": {
+        "A": "Correct. Article 63(a) prescribes thirty years for a mortgagee's suit for foreclosure, subject to the article's starting point.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 63(a)",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM098",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "The limitation period for a suit by a mortgagee for possession of immovable property is generally:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Twelve years under Article 63(b)"
+        },
+        {
+          "id": "B",
+          "text": "Three years under Article 113"
+        },
+        {
+          "id": "C",
+          "text": "One year under Article 74"
+        },
+        {
+          "id": "D",
+          "text": "Thirty years under Article 61"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Article 63(b) prescribes twelve years for a mortgagee's suit for possession of immovable property, from when the right to possession accrues.",
+      "option_analysis": {
+        "A": "Correct. Article 63(b) prescribes twelve years for a mortgagee's suit for possession of immovable property, from when the right to possession accrues.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 63(b)",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM099",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "A suit to set aside an alienation of property by a guardian of a ward is generally governed by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Article 60"
+        },
+        {
+          "id": "B",
+          "text": "Article 54"
+        },
+        {
+          "id": "C",
+          "text": "Article 136"
+        },
+        {
+          "id": "D",
+          "text": "Article 137"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Article 60 prescribes three years for a ward who has attained majority to set aside a transfer of property by the guardian, from when the ward attains majority.",
+      "option_analysis": {
+        "A": "Correct. Article 60 prescribes three years for a ward who has attained majority to set aside a transfer of property by the guardian, from when the ward attains majority.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 60",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "LIM100",
+      "subject": "Limitation Act, 1963",
+      "topic": "Special limitation rules",
+      "question": "A suit by a principal against an agent for movable property received by the agent and not accounted for is generally governed by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The specific agency-related Schedule article, including Article 3 where applicable"
+        },
+        {
+          "id": "B",
+          "text": "Article 65"
+        },
+        {
+          "id": "C",
+          "text": "Article 136"
+        },
+        {
+          "id": "D",
+          "text": "Section 27"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Schedule contains specific articles for claims between principal and agent. The exact article and starting point depend on the relief and facts.",
+      "option_analysis": {
+        "A": "Correct. The Schedule contains specific articles for claims between principal and agent. The exact article and starting point depend on the relief and facts.",
+        "B": "Incorrect. This option does not state the applicable limitation rule.",
+        "C": "Incorrect. This option does not state the applicable limitation rule.",
+        "D": "Incorrect. This option does not state the applicable limitation rule."
+      },
+      "legal_reference": "Schedule, Article 3",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Limitation Act, 1963",
+        "Special limitation rules"
+      ],
+      "verification_status": "editorial_review_required"
+    }
+  ]
+}

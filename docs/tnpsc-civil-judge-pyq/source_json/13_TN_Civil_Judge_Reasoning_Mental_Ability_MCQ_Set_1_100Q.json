@@ -1,0 +1,3964 @@
+{
+  "metadata": {
+    "file_number": 13,
+    "title": "TN Civil Judge Examination 2027 - Reasoning and Mental Ability MCQ Set 1",
+    "question_count": 100,
+    "language": "English",
+    "content_type": "original_practice_questions",
+    "previous_year_questions": false,
+    "verification_status": "editorial_review_required",
+    "difficulty_distribution": {
+      "Easy": 30,
+      "Moderate": 45,
+      "Difficult": 25
+    },
+    "topic_distribution": {
+      "Number series": 16,
+      "Letter series": 7,
+      "Analogy": 5,
+      "Classification": 5,
+      "Coding-decoding": 6,
+      "Direction sense": 7,
+      "Blood relations": 6,
+      "Ranking": 5,
+      "Mathematical operations": 2,
+      "Calendar": 4,
+      "Clock": 4,
+      "Syllogism": 5,
+      "Arithmetic reasoning": 7,
+      "Data interpretation": 6,
+      "Statement and conclusion": 3,
+      "Statement and assumption": 2,
+      "Logical order": 2,
+      "Seating arrangement": 4,
+      "Number analogy": 1,
+      "Logical deduction": 2,
+      "Mathematical reasoning": 1
+    },
+    "test_defaults": {
+      "question_pool": 100,
+      "default_mock_size": 20,
+      "duration_minutes": 30,
+      "marks_per_question": 1,
+      "negative_marking": -0.1,
+      "shuffle_questions": true,
+      "shuffle_options": true,
+      "allow_review": true,
+      "show_explanations_after_submission": true,
+      "available_test_sizes": [
+        10,
+        20,
+        25,
+        50,
+        100
+      ]
+    },
+    "notes": [
+      "Original practice questions, not verified verbatim previous-year questions.",
+      "Difficulty labels are editorial classifications.",
+      "Editorial review is required before production use."
+    ]
+  },
+  "questions": [
+    {
+      "id": "RM001",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Number series",
+      "question": "Find the next number: 2, 4, 6, 8, 10, __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "13"
+        },
+        {
+          "id": "D",
+          "text": "14"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The sequence increases by 2 each time.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. The sequence increases by 2 each time.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "number_series"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM002",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Number series",
+      "question": "Find the next number: 3, 6, 9, 12, __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "15"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Each term increases by 3.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. Each term increases by 3.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "number_series"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM003",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Number series",
+      "question": "Find the next number: 5, 10, 20, 40, __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "60"
+        },
+        {
+          "id": "B",
+          "text": "70"
+        },
+        {
+          "id": "C",
+          "text": "80"
+        },
+        {
+          "id": "D",
+          "text": "100"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Each term is multiplied by 2.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. Each term is multiplied by 2.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "number_series"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM004",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Number series",
+      "question": "Find the next number: 1, 4, 9, 16, __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "24"
+        },
+        {
+          "id": "C",
+          "text": "25"
+        },
+        {
+          "id": "D",
+          "text": "36"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "These are squares of 1, 2, 3, 4; the next is 5² = 25.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. These are squares of 1, 2, 3, 4; the next is 5² = 25.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "number_series"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM005",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Number series",
+      "question": "Find the next number: 20, 18, 16, 14, __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Each term decreases by 2.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. Each term decreases by 2.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "number_series"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM006",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Letter series",
+      "question": "Find the next letter: A, C, E, G, __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "H"
+        },
+        {
+          "id": "B",
+          "text": "I"
+        },
+        {
+          "id": "C",
+          "text": "J"
+        },
+        {
+          "id": "D",
+          "text": "K"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The series skips one letter each time. G is followed by I after skipping H.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. The series skips one letter each time. G is followed by I after skipping H.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "letter_series"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM007",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Letter series",
+      "question": "Find the next letter: Z, X, V, T, __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "R"
+        },
+        {
+          "id": "B",
+          "text": "S"
+        },
+        {
+          "id": "C",
+          "text": "Q"
+        },
+        {
+          "id": "D",
+          "text": "P"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The sequence moves backward by two alphabet positions: Z, X, V, T, R.",
+      "option_analysis": {
+        "A": "Correct. The sequence moves backward by two alphabet positions: Z, X, V, T, R.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "letter_series"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM008",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Analogy",
+      "question": "Book is to reading as fork is to __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "writing"
+        },
+        {
+          "id": "B",
+          "text": "eating"
+        },
+        {
+          "id": "C",
+          "text": "drawing"
+        },
+        {
+          "id": "D",
+          "text": "cutting"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A book is used for reading; a fork is used for eating.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. A book is used for reading; a fork is used for eating.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "analogy"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM009",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Analogy",
+      "question": "Bird is to nest as bee is to __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "web"
+        },
+        {
+          "id": "B",
+          "text": "hive"
+        },
+        {
+          "id": "C",
+          "text": "den"
+        },
+        {
+          "id": "D",
+          "text": "stable"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A nest is a bird's home; a hive is a bee's home.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. A nest is a bird's home; a hive is a bee's home.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "analogy"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM010",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Classification",
+      "question": "Choose the odd one out.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Triangle"
+        },
+        {
+          "id": "B",
+          "text": "Square"
+        },
+        {
+          "id": "C",
+          "text": "Circle"
+        },
+        {
+          "id": "D",
+          "text": "Rectangle"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Circle has no straight sides or vertices; the others are polygons.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. Circle has no straight sides or vertices; the others are polygons.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "classification"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM011",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Classification",
+      "question": "Choose the odd one out.",
+      "options": [
+        {
+          "id": "A",
+          "text": "January"
+        },
+        {
+          "id": "B",
+          "text": "March"
+        },
+        {
+          "id": "C",
+          "text": "Monday"
+        },
+        {
+          "id": "D",
+          "text": "July"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Monday is a day; the others are months.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. Monday is a day; the others are months.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "classification"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM012",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Coding-decoding",
+      "question": "If CAT is coded as DBU by shifting each letter one step forward, DOG is coded as __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "EPH"
+        },
+        {
+          "id": "B",
+          "text": "EOG"
+        },
+        {
+          "id": "C",
+          "text": "CNG"
+        },
+        {
+          "id": "D",
+          "text": "FPH"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "D→E, O→P and G→H, giving EPH.",
+      "option_analysis": {
+        "A": "Correct. D→E, O→P and G→H, giving EPH.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "coding-decoding"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM013",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Direction sense",
+      "question": "A person walks 5 km north and then 5 km south. Where is the person relative to the starting point?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 km north"
+        },
+        {
+          "id": "B",
+          "text": "5 km south"
+        },
+        {
+          "id": "C",
+          "text": "At the starting point"
+        },
+        {
+          "id": "D",
+          "text": "5 km east"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The opposite movements cancel each other.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. The opposite movements cancel each other.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "direction_sense"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM014",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Direction sense",
+      "question": "Facing east, a person turns left. Which direction is the person facing?",
+      "options": [
+        {
+          "id": "A",
+          "text": "North"
+        },
+        {
+          "id": "B",
+          "text": "South"
+        },
+        {
+          "id": "C",
+          "text": "West"
+        },
+        {
+          "id": "D",
+          "text": "East"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A left turn from east points north.",
+      "option_analysis": {
+        "A": "Correct. A left turn from east points north.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "direction_sense"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM015",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Blood relations",
+      "question": "A is the mother of B. B is the brother of C. How is A related to C?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sister"
+        },
+        {
+          "id": "B",
+          "text": "Mother"
+        },
+        {
+          "id": "C",
+          "text": "Aunt"
+        },
+        {
+          "id": "D",
+          "text": "Grandmother"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A is the mother of B, and B and C are siblings, so A is C's mother.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. A is the mother of B, and B and C are siblings, so A is C's mother.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "blood_relations"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM016",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Ranking",
+      "question": "In a row of 20 people, Ravi is 7th from the left. What is his position from the right?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12th"
+        },
+        {
+          "id": "B",
+          "text": "13th"
+        },
+        {
+          "id": "C",
+          "text": "14th"
+        },
+        {
+          "id": "D",
+          "text": "15th"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Position from right = 20 − 7 + 1 = 14.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. Position from right = 20 − 7 + 1 = 14.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "ranking"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM017",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Mathematical operations",
+      "question": "If + means × and × means +, what is 3 + 4 × 2?",
+      "options": [
+        {
+          "id": "A",
+          "text": "14"
+        },
+        {
+          "id": "B",
+          "text": "18"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "24"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Replace the symbols: 3 × 4 + 2 = 12 + 2 = 14.",
+      "option_analysis": {
+        "A": "Correct. Replace the symbols: 3 × 4 + 2 = 12 + 2 = 14.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "mathematical_operations"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM018",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Calendar",
+      "question": "How many days are there in a leap year?",
+      "options": [
+        {
+          "id": "A",
+          "text": "364"
+        },
+        {
+          "id": "B",
+          "text": "365"
+        },
+        {
+          "id": "C",
+          "text": "366"
+        },
+        {
+          "id": "D",
+          "text": "367"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A leap year has 366 days.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. A leap year has 366 days.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "calendar"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM019",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Clock",
+      "question": "How many minutes are there in 2 hours?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60"
+        },
+        {
+          "id": "B",
+          "text": "100"
+        },
+        {
+          "id": "C",
+          "text": "120"
+        },
+        {
+          "id": "D",
+          "text": "180"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Two hours contain 2 × 60 = 120 minutes.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. Two hours contain 2 × 60 = 120 minutes.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "clock"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM020",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Syllogism",
+      "question": "Statements: All roses are flowers. All flowers are plants. Conclusion: All roses are plants.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Conclusion follows"
+        },
+        {
+          "id": "B",
+          "text": "Conclusion does not follow"
+        },
+        {
+          "id": "C",
+          "text": "Only some roses are plants"
+        },
+        {
+          "id": "D",
+          "text": "Cannot be determined"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "If every rose is a flower and every flower is a plant, every rose is a plant.",
+      "option_analysis": {
+        "A": "Correct. If every rose is a flower and every flower is a plant, every rose is a plant.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "syllogism"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM021",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Number series",
+      "question": "Find the next number: 7, 14, 21, 28, __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "32"
+        },
+        {
+          "id": "B",
+          "text": "35"
+        },
+        {
+          "id": "C",
+          "text": "36"
+        },
+        {
+          "id": "D",
+          "text": "42"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Each term is a multiple of 7, increasing by 7.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. Each term is a multiple of 7, increasing by 7.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "number_series"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM022",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Letter series",
+      "question": "Find the next letter: B, D, F, H, __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "I"
+        },
+        {
+          "id": "B",
+          "text": "J"
+        },
+        {
+          "id": "C",
+          "text": "K"
+        },
+        {
+          "id": "D",
+          "text": "L"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Every second letter is selected: B, D, F, H, J.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. Every second letter is selected: B, D, F, H, J.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "letter_series"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM023",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Analogy",
+      "question": "Doctor is to hospital as teacher is to __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "court"
+        },
+        {
+          "id": "B",
+          "text": "school"
+        },
+        {
+          "id": "C",
+          "text": "bank"
+        },
+        {
+          "id": "D",
+          "text": "factory"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A doctor commonly works in a hospital; a teacher commonly works in a school.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. A doctor commonly works in a hospital; a teacher commonly works in a school.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "analogy"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM024",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Classification",
+      "question": "Which number is different?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "9"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "20"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "4, 9 and 16 are perfect squares; 20 is not.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Correct. 4, 9 and 16 are perfect squares; 20 is not."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "classification"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM025",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Coding-decoding",
+      "question": "If PEN is coded as QFO, how is MAP coded?",
+      "options": [
+        {
+          "id": "A",
+          "text": "NBQ"
+        },
+        {
+          "id": "B",
+          "text": "NBO"
+        },
+        {
+          "id": "C",
+          "text": "LBQ"
+        },
+        {
+          "id": "D",
+          "text": "MBQ"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Each letter moves one position forward: M→N, A→B, P→Q.",
+      "option_analysis": {
+        "A": "Correct. Each letter moves one position forward: M→N, A→B, P→Q.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "coding-decoding"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM026",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Direction sense",
+      "question": "A person faces south and turns right. Which direction is faced?",
+      "options": [
+        {
+          "id": "A",
+          "text": "East"
+        },
+        {
+          "id": "B",
+          "text": "West"
+        },
+        {
+          "id": "C",
+          "text": "North"
+        },
+        {
+          "id": "D",
+          "text": "South"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A right turn from south points west.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. A right turn from south points west.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "direction_sense"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM027",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Blood relations",
+      "question": "P is the father of Q. Q is the mother of R. How is P related to R?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Father"
+        },
+        {
+          "id": "B",
+          "text": "Maternal grandfather"
+        },
+        {
+          "id": "C",
+          "text": "Uncle"
+        },
+        {
+          "id": "D",
+          "text": "Brother"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "P is Q's father, and Q is R's mother; P is R's maternal grandfather.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. P is Q's father, and Q is R's mother; P is R's maternal grandfather.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "blood_relations"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM028",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Ranking",
+      "question": "Meena is 5th from the top in a class of 18. What is her rank from the bottom?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12th"
+        },
+        {
+          "id": "B",
+          "text": "13th"
+        },
+        {
+          "id": "C",
+          "text": "14th"
+        },
+        {
+          "id": "D",
+          "text": "15th"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "18 − 5 + 1 = 14.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. 18 − 5 + 1 = 14.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "ranking"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM029",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Arithmetic reasoning",
+      "question": "A dozen pencils cost ₹60. What is the cost of one pencil?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹4"
+        },
+        {
+          "id": "B",
+          "text": "₹5"
+        },
+        {
+          "id": "C",
+          "text": "₹6"
+        },
+        {
+          "id": "D",
+          "text": "₹10"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "₹60 ÷ 12 = ₹5.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. ₹60 ÷ 12 = ₹5.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "arithmetic_reasoning"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM030",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Data interpretation",
+      "question": "A shop sold 12 pens on Monday and 18 on Tuesday. How many pens were sold in total?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20"
+        },
+        {
+          "id": "B",
+          "text": "25"
+        },
+        {
+          "id": "C",
+          "text": "30"
+        },
+        {
+          "id": "D",
+          "text": "36"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "12 + 18 = 30.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. 12 + 18 = 30.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "data_interpretation"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM031",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Number series",
+      "question": "Find the next number: 2, 6, 12, 20, 30, __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "36"
+        },
+        {
+          "id": "B",
+          "text": "40"
+        },
+        {
+          "id": "C",
+          "text": "42"
+        },
+        {
+          "id": "D",
+          "text": "44"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The terms are n(n+1): 1×2, 2×3, 3×4, 4×5, 5×6; next is 6×7 = 42.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. The terms are n(n+1): 1×2, 2×3, 3×4, 4×5, 5×6; next is 6×7 = 42.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "number_series"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM032",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Number series",
+      "question": "Find the missing number: 4, 9, 19, 39, __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "59"
+        },
+        {
+          "id": "B",
+          "text": "69"
+        },
+        {
+          "id": "C",
+          "text": "79"
+        },
+        {
+          "id": "D",
+          "text": "89"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Each term is previous term × 2 + 1. Thus 39 × 2 + 1 = 79.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. Each term is previous term × 2 + 1. Thus 39 × 2 + 1 = 79.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "number_series"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM033",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Number series",
+      "question": "Find the next number: 81, 27, 9, 3, __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "0"
+        },
+        {
+          "id": "B",
+          "text": "1"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Each term is divided by 3.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. Each term is divided by 3.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "number_series"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM034",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Number series",
+      "question": "Find the next number: 1, 1, 2, 3, 5, 8, __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "11"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "13"
+        },
+        {
+          "id": "D",
+          "text": "15"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Each term is the sum of the previous two terms; 5 + 8 = 13.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. Each term is the sum of the previous two terms; 5 + 8 = 13.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "number_series"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM035",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Number series",
+      "question": "Find the missing number: 6, 11, 21, 41, __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "61"
+        },
+        {
+          "id": "B",
+          "text": "71"
+        },
+        {
+          "id": "C",
+          "text": "81"
+        },
+        {
+          "id": "D",
+          "text": "91"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Differences are 5, 10, 20, so the next difference is 40; 41 + 40 = 81.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. Differences are 5, 10, 20, so the next difference is 40; 41 + 40 = 81.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "number_series"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM036",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Letter series",
+      "question": "Find the next pair: AZ, BY, CX, DW, __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "EV"
+        },
+        {
+          "id": "B",
+          "text": "EU"
+        },
+        {
+          "id": "C",
+          "text": "FV"
+        },
+        {
+          "id": "D",
+          "text": "EW"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The first letter moves forward and the second moves backward; next is EV.",
+      "option_analysis": {
+        "A": "Correct. The first letter moves forward and the second moves backward; next is EV.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "letter_series"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM037",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Letter series",
+      "question": "Find the next letter: C, F, J, O, __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "S"
+        },
+        {
+          "id": "B",
+          "text": "T"
+        },
+        {
+          "id": "C",
+          "text": "U"
+        },
+        {
+          "id": "D",
+          "text": "V"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The forward jumps are +3, +4, +5; next is +6, giving U.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. The forward jumps are +3, +4, +5; next is +6, giving U.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "letter_series"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM038",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Coding-decoding",
+      "question": "If TABLE is coded as UBCMF, how is CHAIR coded?",
+      "options": [
+        {
+          "id": "A",
+          "text": "DIBJS"
+        },
+        {
+          "id": "B",
+          "text": "DIBIR"
+        },
+        {
+          "id": "C",
+          "text": "BGZHQ"
+        },
+        {
+          "id": "D",
+          "text": "DHBJS"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Each letter is shifted one step forward: C→D, H→I, A→B, I→J, R→S.",
+      "option_analysis": {
+        "A": "Correct. Each letter is shifted one step forward: C→D, H→I, A→B, I→J, R→S.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "coding-decoding"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM039",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Coding-decoding",
+      "question": "In a code, ROAD is written as URDG. How is MILK written using the same rule?",
+      "options": [
+        {
+          "id": "A",
+          "text": "PLON"
+        },
+        {
+          "id": "B",
+          "text": "NJML"
+        },
+        {
+          "id": "C",
+          "text": "PLNK"
+        },
+        {
+          "id": "D",
+          "text": "OLNM"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Each letter is shifted three positions forward: M→P, I→L, L→O, K→N.",
+      "option_analysis": {
+        "A": "Correct. Each letter is shifted three positions forward: M→P, I→L, L→O, K→N.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "coding-decoding"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM040",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Analogy",
+      "question": "3 is to 27 as 4 is to __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "16"
+        },
+        {
+          "id": "B",
+          "text": "32"
+        },
+        {
+          "id": "C",
+          "text": "64"
+        },
+        {
+          "id": "D",
+          "text": "81"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The relation is cube: 3³ = 27, so 4³ = 64.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. The relation is cube: 3³ = 27, so 4³ = 64.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "analogy"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM041",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Analogy",
+      "question": "6 is to 36 as 9 is to __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "18"
+        },
+        {
+          "id": "B",
+          "text": "45"
+        },
+        {
+          "id": "C",
+          "text": "72"
+        },
+        {
+          "id": "D",
+          "text": "81"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The second number is the square of the first.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Correct. The second number is the square of the first."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "analogy"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM042",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Classification",
+      "question": "Choose the odd pair.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2–4"
+        },
+        {
+          "id": "B",
+          "text": "3–9"
+        },
+        {
+          "id": "C",
+          "text": "4–16"
+        },
+        {
+          "id": "D",
+          "text": "5–20"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "In the first three pairs, the second number is the square of the first. 5² is 25, not 20.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Correct. In the first three pairs, the second number is the square of the first. 5² is 25, not 20."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "classification"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM043",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Direction sense",
+      "question": "A walks 8 m east, turns left and walks 6 m, then turns left and walks 8 m. How far and in which direction is A from the starting point?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 m north"
+        },
+        {
+          "id": "B",
+          "text": "6 m south"
+        },
+        {
+          "id": "C",
+          "text": "8 m west"
+        },
+        {
+          "id": "D",
+          "text": "14 m north"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The east and west movements cancel; A remains 6 m north of the start.",
+      "option_analysis": {
+        "A": "Correct. The east and west movements cancel; A remains 6 m north of the start.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "direction_sense"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM044",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Direction sense",
+      "question": "A person walks 10 m north, 6 m east, and 10 m south. What is the final position relative to the start?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 m east"
+        },
+        {
+          "id": "B",
+          "text": "6 m west"
+        },
+        {
+          "id": "C",
+          "text": "10 m north"
+        },
+        {
+          "id": "D",
+          "text": "16 m south"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The north and south movements cancel; the person is 6 m east.",
+      "option_analysis": {
+        "A": "Correct. The north and south movements cancel; the person is 6 m east.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "direction_sense"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM045",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Blood relations",
+      "question": "Introducing a woman, Arun says, 'She is the daughter of my father's only son.' How is the woman related to Arun?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sister"
+        },
+        {
+          "id": "B",
+          "text": "Daughter"
+        },
+        {
+          "id": "C",
+          "text": "Niece"
+        },
+        {
+          "id": "D",
+          "text": "Mother"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Arun's father's only son is Arun; that man's daughter is Arun's daughter.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. Arun's father's only son is Arun; that man's daughter is Arun's daughter.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "blood_relations"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM046",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Blood relations",
+      "question": "X is the brother of Y. Y is the daughter of Z. Z is the wife of W. How is W related to X?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Father"
+        },
+        {
+          "id": "B",
+          "text": "Brother"
+        },
+        {
+          "id": "C",
+          "text": "Uncle"
+        },
+        {
+          "id": "D",
+          "text": "Grandfather"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Z is Y's mother and W's wife; W is the father of Y and therefore X, assuming X and Y are siblings.",
+      "option_analysis": {
+        "A": "Correct. Z is Y's mother and W's wife; W is the father of Y and therefore X, assuming X and Y are siblings.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "blood_relations"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM047",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Ranking",
+      "question": "In a row, K is 12th from the left and 9th from the right. How many people are in the row?",
+      "options": [
+        {
+          "id": "A",
+          "text": "19"
+        },
+        {
+          "id": "B",
+          "text": "20"
+        },
+        {
+          "id": "C",
+          "text": "21"
+        },
+        {
+          "id": "D",
+          "text": "22"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Total = 12 + 9 − 1 = 20.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. Total = 12 + 9 − 1 = 20.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "ranking"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM048",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Ranking",
+      "question": "A student is 18th from the top and 25th from the bottom. How many students are there?",
+      "options": [
+        {
+          "id": "A",
+          "text": "41"
+        },
+        {
+          "id": "B",
+          "text": "42"
+        },
+        {
+          "id": "C",
+          "text": "43"
+        },
+        {
+          "id": "D",
+          "text": "44"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Total = 18 + 25 − 1 = 42.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. Total = 18 + 25 − 1 = 42.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "ranking"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM049",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Syllogism",
+      "question": "Statements: Some books are journals. All journals are printed. Conclusions: I. Some books are printed. II. All books are printed.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only I follows"
+        },
+        {
+          "id": "B",
+          "text": "Only II follows"
+        },
+        {
+          "id": "C",
+          "text": "Both follow"
+        },
+        {
+          "id": "D",
+          "text": "Neither follows"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The books that are journals must be printed, so I follows. Nothing establishes that all books are journals.",
+      "option_analysis": {
+        "A": "Correct. The books that are journals must be printed, so I follows. Nothing establishes that all books are journals.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "syllogism"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM050",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Syllogism",
+      "question": "Statements: No pen is a pencil. Some pencils are erasers. Conclusion: Some erasers are not pens.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Follows"
+        },
+        {
+          "id": "B",
+          "text": "Does not follow"
+        },
+        {
+          "id": "C",
+          "text": "Only if all erasers are pencils"
+        },
+        {
+          "id": "D",
+          "text": "Cannot be evaluated"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The pencils that are erasers are not pens, so at least some erasers are not pens.",
+      "option_analysis": {
+        "A": "Correct. The pencils that are erasers are not pens, so at least some erasers are not pens.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "syllogism"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM051",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Statement and conclusion",
+      "question": "Statement: All applicants must submit proof of age. Rani submitted proof of age. Conclusion: Rani is an applicant.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Conclusion follows"
+        },
+        {
+          "id": "B",
+          "text": "Conclusion does not follow"
+        },
+        {
+          "id": "C",
+          "text": "Rani is definitely eligible"
+        },
+        {
+          "id": "D",
+          "text": "Proof is unnecessary"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Submitting proof of age does not establish that Rani is an applicant; the rule does not say only applicants submit it.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. Submitting proof of age does not establish that Rani is an applicant; the rule does not say only applicants submit it.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "statement_and_conclusion"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM052",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Statement and assumption",
+      "question": "Statement: 'Use the footbridge to cross the highway safely.' Assumption: Crossing the highway at road level may be unsafe.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assumption is implicit"
+        },
+        {
+          "id": "B",
+          "text": "Assumption is not implicit"
+        },
+        {
+          "id": "C",
+          "text": "The statement is a legal prohibition"
+        },
+        {
+          "id": "D",
+          "text": "The footbridge is closed"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The safety advice assumes that crossing at road level can pose a danger.",
+      "option_analysis": {
+        "A": "Correct. The safety advice assumes that crossing at road level can pose a danger.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "statement_and_assumption"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM053",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Logical order",
+      "question": "Arrange in a logical order: 1. Seed 2. Fruit 3. Flower 4. Plant 5. Sapling.",
+      "options": [
+        {
+          "id": "A",
+          "text": "1,5,4,3,2"
+        },
+        {
+          "id": "B",
+          "text": "1,4,5,2,3"
+        },
+        {
+          "id": "C",
+          "text": "5,1,4,3,2"
+        },
+        {
+          "id": "D",
+          "text": "1,5,3,4,2"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A seed germinates, becomes a sapling/plant, flowers, and then bears fruit. The best sequence is seed, sapling, plant, flower, fruit.",
+      "option_analysis": {
+        "A": "Correct. A seed germinates, becomes a sapling/plant, flowers, and then bears fruit. The best sequence is seed, sapling, plant, flower, fruit.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "logical_order"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM054",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Calendar",
+      "question": "If 1 January of a non-leap year is Monday, what day is 1 February?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tuesday"
+        },
+        {
+          "id": "B",
+          "text": "Wednesday"
+        },
+        {
+          "id": "C",
+          "text": "Thursday"
+        },
+        {
+          "id": "D",
+          "text": "Friday"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "January has 31 days; 31 mod 7 = 3. Monday + 3 days is Thursday.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. January has 31 days; 31 mod 7 = 3. Monday + 3 days is Thursday.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "calendar"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM055",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Calendar",
+      "question": "If today is Wednesday, what day will it be after 100 days?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thursday"
+        },
+        {
+          "id": "B",
+          "text": "Friday"
+        },
+        {
+          "id": "C",
+          "text": "Saturday"
+        },
+        {
+          "id": "D",
+          "text": "Sunday"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "100 mod 7 = 2; two days after Wednesday is Friday.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. 100 mod 7 = 2; two days after Wednesday is Friday.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "calendar"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM056",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Clock",
+      "question": "What is the angle between the hands of a clock at 3:30?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60°"
+        },
+        {
+          "id": "B",
+          "text": "75°"
+        },
+        {
+          "id": "C",
+          "text": "90°"
+        },
+        {
+          "id": "D",
+          "text": "105°"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "At 3:30, the minute hand is at 180° and the hour hand at 105°; difference is 75°.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. At 3:30, the minute hand is at 180° and the hour hand at 105°; difference is 75°.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "clock"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM057",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Clock",
+      "question": "How many times do the hands of a clock coincide in 12 hours?",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "11"
+        },
+        {
+          "id": "C",
+          "text": "12"
+        },
+        {
+          "id": "D",
+          "text": "24"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The hands coincide 11 times in a 12-hour period.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. The hands coincide 11 times in a 12-hour period.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "clock"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM058",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Arithmetic reasoning",
+      "question": "A number is increased by 20% and becomes 180. What was the original number?",
+      "options": [
+        {
+          "id": "A",
+          "text": "140"
+        },
+        {
+          "id": "B",
+          "text": "145"
+        },
+        {
+          "id": "C",
+          "text": "150"
+        },
+        {
+          "id": "D",
+          "text": "160"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Original × 1.20 = 180, so original = 150.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. Original × 1.20 = 180, so original = 150.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "arithmetic_reasoning"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM059",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Arithmetic reasoning",
+      "question": "A shopkeeper gives a 10% discount on a marked price of ₹800. What is the selling price?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹700"
+        },
+        {
+          "id": "B",
+          "text": "₹710"
+        },
+        {
+          "id": "C",
+          "text": "₹720"
+        },
+        {
+          "id": "D",
+          "text": "₹740"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Discount = ₹80; selling price = ₹800 − ₹80 = ₹720.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. Discount = ₹80; selling price = ₹800 − ₹80 = ₹720.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "arithmetic_reasoning"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM060",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Arithmetic reasoning",
+      "question": "A train travels 150 km in 2.5 hours. What is its average speed?",
+      "options": [
+        {
+          "id": "A",
+          "text": "50 km/h"
+        },
+        {
+          "id": "B",
+          "text": "55 km/h"
+        },
+        {
+          "id": "C",
+          "text": "60 km/h"
+        },
+        {
+          "id": "D",
+          "text": "65 km/h"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Average speed = distance ÷ time = 150 ÷ 2.5 = 60 km/h.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. Average speed = distance ÷ time = 150 ÷ 2.5 = 60 km/h.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "arithmetic_reasoning"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM061",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Arithmetic reasoning",
+      "question": "The average of 12, 16, 20 and 24 is __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "16"
+        },
+        {
+          "id": "B",
+          "text": "18"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "22"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Sum is 72; 72 ÷ 4 = 18.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. Sum is 72; 72 ÷ 4 = 18.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "arithmetic_reasoning"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM062",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Data interpretation",
+      "question": "A class has 40 students. If 60% are girls, how many boys are there?",
+      "options": [
+        {
+          "id": "A",
+          "text": "12"
+        },
+        {
+          "id": "B",
+          "text": "14"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "24"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Girls = 60% of 40 = 24; boys = 40 − 24 = 16.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. Girls = 60% of 40 = 24; boys = 40 − 24 = 16.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "data_interpretation"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM063",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Data interpretation",
+      "question": "A company produced 120 units in January and 150 in February. What is the percentage increase?",
+      "options": [
+        {
+          "id": "A",
+          "text": "20%"
+        },
+        {
+          "id": "B",
+          "text": "25%"
+        },
+        {
+          "id": "C",
+          "text": "30%"
+        },
+        {
+          "id": "D",
+          "text": "35%"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Increase is 30; percentage increase = 30/120 × 100 = 25%.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. Increase is 30; percentage increase = 30/120 × 100 = 25%.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "data_interpretation"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM064",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Seating arrangement",
+      "question": "Five persons P, Q, R, S and T sit in a row. P is left of Q, R is right of Q, S is left of P, and T is right of R. Who sits in the middle?",
+      "options": [
+        {
+          "id": "A",
+          "text": "P"
+        },
+        {
+          "id": "B",
+          "text": "Q"
+        },
+        {
+          "id": "C",
+          "text": "R"
+        },
+        {
+          "id": "D",
+          "text": "S"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The order is S, P, Q, R, T; Q is in the middle.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. The order is S, P, Q, R, T; Q is in the middle.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "seating_arrangement"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM065",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Seating arrangement",
+      "question": "Four persons A, B, C and D sit around a square table facing the centre. A sits opposite C. B sits immediately clockwise from A. Who sits opposite B?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A"
+        },
+        {
+          "id": "B",
+          "text": "C"
+        },
+        {
+          "id": "C",
+          "text": "D"
+        },
+        {
+          "id": "D",
+          "text": "Cannot be determined"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "With A opposite C and B adjacent clockwise to A, D occupies the seat opposite B.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. With A opposite C and B adjacent clockwise to A, D occupies the seat opposite B.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "seating_arrangement"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM066",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Mathematical operations",
+      "question": "If − means ÷, ÷ means +, + means × and × means −, evaluate 18 − 3 ÷ 2.",
+      "options": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "10"
+        },
+        {
+          "id": "D",
+          "text": "12"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Replace symbols: 18 ÷ 3 + 2 = 6 + 2 = 8. Correct answer is B.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. Replace symbols: 18 ÷ 3 + 2 = 6 + 2 = 8. Correct answer is B.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "mathematical_operations"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM067",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Number analogy",
+      "question": "Choose the number related to 7 in the same way as 5 is related to 125.",
+      "options": [
+        {
+          "id": "A",
+          "text": "216"
+        },
+        {
+          "id": "B",
+          "text": "243"
+        },
+        {
+          "id": "C",
+          "text": "343"
+        },
+        {
+          "id": "D",
+          "text": "512"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "5³ = 125; therefore 7³ = 343.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. 5³ = 125; therefore 7³ = 343.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "number_analogy"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM068",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Classification",
+      "question": "Which one does not belong to the group?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mercury"
+        },
+        {
+          "id": "B",
+          "text": "Venus"
+        },
+        {
+          "id": "C",
+          "text": "Earth"
+        },
+        {
+          "id": "D",
+          "text": "Moon"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Mercury, Venus and Earth are planets; the Moon is a natural satellite.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Correct. Mercury, Venus and Earth are planets; the Moon is a natural satellite."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "classification"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM069",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Logical deduction",
+      "question": "All judges are law graduates. Some law graduates are teachers. Which conclusion is definitely true?",
+      "options": [
+        {
+          "id": "A",
+          "text": "All teachers are judges"
+        },
+        {
+          "id": "B",
+          "text": "Some judges are teachers"
+        },
+        {
+          "id": "C",
+          "text": "All judges are law graduates"
+        },
+        {
+          "id": "D",
+          "text": "No teacher is a judge"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The first statement directly establishes that all judges are law graduates; the other relationships are not certain.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. The first statement directly establishes that all judges are law graduates; the other relationships are not certain.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "logical_deduction"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM070",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Data interpretation",
+      "question": "A library has 240 books. 25% are law books. How many are not law books?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60"
+        },
+        {
+          "id": "B",
+          "text": "120"
+        },
+        {
+          "id": "C",
+          "text": "180"
+        },
+        {
+          "id": "D",
+          "text": "200"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Law books = 60; non-law books = 240 − 60 = 180.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. Law books = 60; non-law books = 240 − 60 = 180.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "data_interpretation"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM071",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Direction sense",
+      "question": "A person faces north, turns 135° clockwise, and then 90° anticlockwise. Which direction is faced?",
+      "options": [
+        {
+          "id": "A",
+          "text": "North-east"
+        },
+        {
+          "id": "B",
+          "text": "East"
+        },
+        {
+          "id": "C",
+          "text": "South-east"
+        },
+        {
+          "id": "D",
+          "text": "South"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "North + 135° clockwise is south-east; 90° anticlockwise from there is north-east.",
+      "option_analysis": {
+        "A": "Correct. North + 135° clockwise is south-east; 90° anticlockwise from there is north-east.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "direction_sense"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM072",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Blood relations",
+      "question": "A is the sister of B. B is the father of C. D is the mother of A. How is D related to C?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Paternal grandmother"
+        },
+        {
+          "id": "B",
+          "text": "Maternal grandmother"
+        },
+        {
+          "id": "C",
+          "text": "Aunt"
+        },
+        {
+          "id": "D",
+          "text": "Mother"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "D is the mother of B as well as A; since B is C's father, D is C's paternal grandmother.",
+      "option_analysis": {
+        "A": "Correct. D is the mother of B as well as A; since B is C's father, D is C's paternal grandmother.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "blood_relations"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM073",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Statement and conclusion",
+      "question": "Statement: Every registered vehicle must have a valid registration certificate. Vehicle X has no valid registration certificate. Conclusion: Vehicle X is not registered.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Definitely follows"
+        },
+        {
+          "id": "B",
+          "text": "Does not definitely follow"
+        },
+        {
+          "id": "C",
+          "text": "Vehicle X is stolen"
+        },
+        {
+          "id": "D",
+          "text": "Vehicle X is exempt"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The statement says registered vehicles must have a valid certificate. By contraposition, a vehicle without one cannot be treated as registered under that rule.",
+      "option_analysis": {
+        "A": "Correct. The statement says registered vehicles must have a valid certificate. By contraposition, a vehicle without one cannot be treated as registered under that rule.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "statement_and_conclusion"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM074",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Logical order",
+      "question": "Arrange from smallest to largest: 1. District 2. Village 3. State 4. Country 5. Taluk.",
+      "options": [
+        {
+          "id": "A",
+          "text": "2,5,1,3,4"
+        },
+        {
+          "id": "B",
+          "text": "5,2,1,3,4"
+        },
+        {
+          "id": "C",
+          "text": "2,1,5,3,4"
+        },
+        {
+          "id": "D",
+          "text": "2,5,3,1,4"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The general administrative scale is village, taluk, district, state, country.",
+      "option_analysis": {
+        "A": "Correct. The general administrative scale is village, taluk, district, state, country.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "logical_order"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM075",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Number series",
+      "question": "Find the next number: 2, 5, 11, 23, 47, __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "92"
+        },
+        {
+          "id": "B",
+          "text": "94"
+        },
+        {
+          "id": "C",
+          "text": "95"
+        },
+        {
+          "id": "D",
+          "text": "96"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Each term is previous term × 2 + 1; 47 × 2 + 1 = 95.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. Each term is previous term × 2 + 1; 47 × 2 + 1 = 95.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "number_series"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM076",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Number series",
+      "question": "Find the missing number: 3, 8, 18, 38, 78, __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "148"
+        },
+        {
+          "id": "B",
+          "text": "156"
+        },
+        {
+          "id": "C",
+          "text": "158"
+        },
+        {
+          "id": "D",
+          "text": "160"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Each term is previous term × 2 + 2; 78 × 2 + 2 = 158.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. Each term is previous term × 2 + 2; 78 × 2 + 2 = 158.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "number_series"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM077",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Number series",
+      "question": "Find the next number: 1, 2, 6, 24, 120, __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "600"
+        },
+        {
+          "id": "B",
+          "text": "620"
+        },
+        {
+          "id": "C",
+          "text": "720"
+        },
+        {
+          "id": "D",
+          "text": "840"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The terms are factorials: 1!, 2!, 3!, 4!, 5!; next is 6! = 720.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. The terms are factorials: 1!, 2!, 3!, 4!, 5!; next is 6! = 720.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "number_series"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM078",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Number series",
+      "question": "Find the next number: 4, 7, 13, 25, 49, __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "73"
+        },
+        {
+          "id": "B",
+          "text": "89"
+        },
+        {
+          "id": "C",
+          "text": "97"
+        },
+        {
+          "id": "D",
+          "text": "101"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Differences are 3, 6, 12, 24; next difference is 48, so 49 + 48 = 97.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. Differences are 3, 6, 12, 24; next difference is 48, so 49 + 48 = 97.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "number_series"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM079",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Number series",
+      "question": "Find the missing number: 2, 3, 5, 9, 17, 33, __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "49"
+        },
+        {
+          "id": "B",
+          "text": "57"
+        },
+        {
+          "id": "C",
+          "text": "63"
+        },
+        {
+          "id": "D",
+          "text": "65"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Differences are 1, 2, 4, 8, 16; next difference is 32, giving 65.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Correct. Differences are 1, 2, 4, 8, 16; next difference is 32, giving 65."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "number_series"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM080",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Letter series",
+      "question": "Find the next term: AB, DE, GH, JK, __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "LM"
+        },
+        {
+          "id": "B",
+          "text": "MN"
+        },
+        {
+          "id": "C",
+          "text": "NO"
+        },
+        {
+          "id": "D",
+          "text": "OP"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The first letters advance by three positions A, D, G, J, M; each pair contains consecutive letters. Next is MN.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. The first letters advance by three positions A, D, G, J, M; each pair contains consecutive letters. Next is MN.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "letter_series"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM081",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Letter series",
+      "question": "Find the next term: B, E, J, Q, __.",
+      "options": [
+        {
+          "id": "A",
+          "text": "X"
+        },
+        {
+          "id": "B",
+          "text": "Y"
+        },
+        {
+          "id": "C",
+          "text": "Z"
+        },
+        {
+          "id": "D",
+          "text": "A"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Alphabet positions are 2, 5, 10, 17, increasing by 3, 5, 7; next increase is 9, giving 26 = Z.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. Alphabet positions are 2, 5, 10, 17, increasing by 3, 5, 7; next increase is 9, giving 26 = Z.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "letter_series"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM082",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Coding-decoding",
+      "question": "If COURT is coded as FRXUW by shifting each letter three places forward, how is JUDGE coded?",
+      "options": [
+        {
+          "id": "A",
+          "text": "MXGJH"
+        },
+        {
+          "id": "B",
+          "text": "MXGJH"
+        },
+        {
+          "id": "C",
+          "text": "MXGJH"
+        },
+        {
+          "id": "D",
+          "text": "MXGJH"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "J→M, U→X, D→G, G→J, E→H, giving MXGJH.",
+      "option_analysis": {
+        "A": "Correct. J→M, U→X, D→G, G→J, E→H, giving MXGJH.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "coding-decoding"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM083",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Coding-decoding",
+      "question": "In a code, each word is reversed and then each letter is shifted one step forward. How is LAW coded?",
+      "options": [
+        {
+          "id": "A",
+          "text": "XBM"
+        },
+        {
+          "id": "B",
+          "text": "XBN"
+        },
+        {
+          "id": "C",
+          "text": "ZBM"
+        },
+        {
+          "id": "D",
+          "text": "MAL"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Reverse LAW to WAL; shift each letter forward: W→X, A→B, L→M, giving XBM.",
+      "option_analysis": {
+        "A": "Correct. Reverse LAW to WAL; shift each letter forward: W→X, A→B, L→M, giving XBM.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "coding-decoding"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM084",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Syllogism",
+      "question": "Statements: All A are B. No B is C. Some D are A. Conclusions: I. Some D are not C. II. No A is C.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only I follows"
+        },
+        {
+          "id": "B",
+          "text": "Only II follows"
+        },
+        {
+          "id": "C",
+          "text": "Both I and II follow"
+        },
+        {
+          "id": "D",
+          "text": "Neither follows"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Some D are A, and all A are B; no B is C. Therefore those D are not C, and no A is C.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. Some D are A, and all A are B; no B is C. Therefore those D are not C, and no A is C.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "syllogism"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM085",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Syllogism",
+      "question": "Statements: Some lawyers are writers. All writers are readers. No reader is careless. Conclusions: I. Some lawyers are readers. II. Some lawyers are not careless.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only I follows"
+        },
+        {
+          "id": "B",
+          "text": "Only II follows"
+        },
+        {
+          "id": "C",
+          "text": "Both I and II follow"
+        },
+        {
+          "id": "D",
+          "text": "Neither follows"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The lawyers who are writers are readers and therefore not careless. Both conclusions follow.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. The lawyers who are writers are readers and therefore not careless. Both conclusions follow.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "syllogism"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM086",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Statement and assumption",
+      "question": "Statement: A city authority proposes a congestion charge for vehicles entering the central business district. Assumptions: I. Traffic congestion is a concern in that district. II. A charge may influence some drivers' travel choices.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only I is implicit"
+        },
+        {
+          "id": "B",
+          "text": "Only II is implicit"
+        },
+        {
+          "id": "C",
+          "text": "Both I and II are implicit"
+        },
+        {
+          "id": "D",
+          "text": "Neither is implicit"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The proposal presupposes a congestion problem and that a charge could affect travel behaviour.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. The proposal presupposes a congestion problem and that a charge could affect travel behaviour.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "statement_and_assumption"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM087",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Statement and conclusion",
+      "question": "Statement: The audit found that every invoice in the sample lacked the required purchase-order reference. Conclusions: I. Every invoice in the organisation lacks a purchase-order reference. II. Every sampled invoice lacks the reference.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only I follows"
+        },
+        {
+          "id": "B",
+          "text": "Only II follows"
+        },
+        {
+          "id": "C",
+          "text": "Both follow"
+        },
+        {
+          "id": "D",
+          "text": "Neither follows"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The finding is limited to the sample. It supports II, not a conclusion about every invoice in the organisation.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. The finding is limited to the sample. It supports II, not a conclusion about every invoice in the organisation.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "statement_and_conclusion"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM088",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Seating arrangement",
+      "question": "Six persons A, B, C, D, E and F sit in a row facing north. A is second to the left of D. B is immediately right of A. C is at one end and is to the left of A. E is immediately left of F. D is not at an end. Who is at the right end?",
+      "options": [
+        {
+          "id": "A",
+          "text": "B"
+        },
+        {
+          "id": "B",
+          "text": "D"
+        },
+        {
+          "id": "C",
+          "text": "E"
+        },
+        {
+          "id": "D",
+          "text": "F"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "C must be at the left end. The A-B-D sequence occupies positions 2, 3 and 4; E-F occupy 5 and 6. Thus F is at the right end.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Correct. C must be at the left end. The A-B-D sequence occupies positions 2, 3 and 4; E-F occupy 5 and 6. Thus F is at the right end."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "seating_arrangement"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM089",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Seating arrangement",
+      "question": "Five persons P, Q, R, S and T sit in a circle facing the centre. P is opposite the seat between Q and R? The arrangement has five seats, so an exact opposite seat does not exist. Which conclusion is valid?",
+      "options": [
+        {
+          "id": "A",
+          "text": "P is opposite Q"
+        },
+        {
+          "id": "B",
+          "text": "P is opposite R"
+        },
+        {
+          "id": "C",
+          "text": "The condition is geometrically invalid for five equally spaced seats"
+        },
+        {
+          "id": "D",
+          "text": "P must sit between Q and R"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "With five equally spaced seats, no seat is exactly opposite another. The stated condition cannot define a valid exact-opposite relation.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. With five equally spaced seats, no seat is exactly opposite another. The stated condition cannot define a valid exact-opposite relation.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "seating_arrangement"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM090",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Direction sense",
+      "question": "A starts at O, walks 12 m north, 5 m east, 12 m south, and 9 m west. How far and in which direction is A from O?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 m east"
+        },
+        {
+          "id": "B",
+          "text": "4 m west"
+        },
+        {
+          "id": "C",
+          "text": "5 m west"
+        },
+        {
+          "id": "D",
+          "text": "9 m west"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "North and south cancel. East-west displacement is 5 m east then 9 m west, leaving 4 m west.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. North and south cancel. East-west displacement is 5 m east then 9 m west, leaving 4 m west.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "direction_sense"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM091",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Blood relations",
+      "question": "Pointing to a man, Nila says, 'His mother's only daughter is my mother.' How is the man related to Nila?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Brother"
+        },
+        {
+          "id": "B",
+          "text": "Maternal uncle"
+        },
+        {
+          "id": "C",
+          "text": "Father"
+        },
+        {
+          "id": "D",
+          "text": "Cousin"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The man's mother's only daughter is Nila's mother. That daughter is the man's sister, so the man is Nila's maternal uncle.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. The man's mother's only daughter is Nila's mother. That daughter is the man's sister, so the man is Nila's maternal uncle.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "blood_relations"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM092",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Ranking",
+      "question": "In a queue, A is 14th from the front and B is 17th from the back. If 6 people stand between A and B and A is ahead of B, how many people are in the queue?",
+      "options": [
+        {
+          "id": "A",
+          "text": "35"
+        },
+        {
+          "id": "B",
+          "text": "36"
+        },
+        {
+          "id": "C",
+          "text": "37"
+        },
+        {
+          "id": "D",
+          "text": "38"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "B's position from the front is 14 + 6 + 1 = 21. Total = 21 + 17 − 1 = 37.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. B's position from the front is 14 + 6 + 1 = 21. Total = 21 + 17 − 1 = 37.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "ranking"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM093",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Calendar",
+      "question": "If 1 March 2024 was Friday, what day was 1 March 2025?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Friday"
+        },
+        {
+          "id": "B",
+          "text": "Saturday"
+        },
+        {
+          "id": "C",
+          "text": "Sunday"
+        },
+        {
+          "id": "D",
+          "text": "Monday"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "2024 was a leap year, so the date advances by two weekdays: Friday to Sunday.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Correct. 2024 was a leap year, so the date advances by two weekdays: Friday to Sunday.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "calendar"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM094",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Clock",
+      "question": "At what time between 4 and 5 o'clock will the hands of a clock coincide?",
+      "options": [
+        {
+          "id": "A",
+          "text": "21 9/11 minutes past 4"
+        },
+        {
+          "id": "B",
+          "text": "22 minutes past 4"
+        },
+        {
+          "id": "C",
+          "text": "23 7/11 minutes past 4"
+        },
+        {
+          "id": "D",
+          "text": "24 minutes past 4"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "At 4:m, hour hand is 120 + 0.5m degrees and minute hand is 6m. Equating gives 120 = 5.5m, so m = 21 9/11.",
+      "option_analysis": {
+        "A": "Correct. At 4:m, hour hand is 120 + 0.5m degrees and minute hand is 6m. Equating gives 120 = 5.5m, so m = 21 9/11.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "clock"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM095",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Arithmetic reasoning",
+      "question": "A can complete a task in 12 days and B in 18 days. Working together at constant rates, how many days will they take?",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 days"
+        },
+        {
+          "id": "B",
+          "text": "7 1/5 days"
+        },
+        {
+          "id": "C",
+          "text": "7 1/2 days"
+        },
+        {
+          "id": "D",
+          "text": "8 days"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Combined daily work = 1/12 + 1/18 = 5/36; time = 36/5 = 7.2 days.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. Combined daily work = 1/12 + 1/18 = 5/36; time = 36/5 = 7.2 days.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "arithmetic_reasoning"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM096",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Arithmetic reasoning",
+      "question": "A sum amounts to ₹1,260 in 2 years at 10% simple interest per annum. What is the principal?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹1,000"
+        },
+        {
+          "id": "B",
+          "text": "₹1,050"
+        },
+        {
+          "id": "C",
+          "text": "₹1,100"
+        },
+        {
+          "id": "D",
+          "text": "₹1,150"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Simple interest for 2 years is 20%; amount = 1.2P, so P = ₹1,260 ÷ 1.2 = ₹1,050.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. Simple interest for 2 years is 20%; amount = 1.2P, so P = ₹1,260 ÷ 1.2 = ₹1,050.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "arithmetic_reasoning"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM097",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Data interpretation",
+      "question": "A firm's annual sales were ₹40 lakh, ₹50 lakh, ₹45 lakh and ₹65 lakh over four years. What is the average annual sales?",
+      "options": [
+        {
+          "id": "A",
+          "text": "₹48 lakh"
+        },
+        {
+          "id": "B",
+          "text": "₹50 lakh"
+        },
+        {
+          "id": "C",
+          "text": "₹52.5 lakh"
+        },
+        {
+          "id": "D",
+          "text": "₹55 lakh"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Total sales = 40 + 50 + 45 + 65 = ₹200 lakh; average = ₹50 lakh.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. Total sales = 40 + 50 + 45 + 65 = ₹200 lakh; average = ₹50 lakh.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "data_interpretation"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM098",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Logical deduction",
+      "question": "Five files K, L, M, N and O are arranged in a stack. K is above L. M is below N but above O. L is above M. Which file must be at the top?",
+      "options": [
+        {
+          "id": "A",
+          "text": "K"
+        },
+        {
+          "id": "B",
+          "text": "N"
+        },
+        {
+          "id": "C",
+          "text": "L"
+        },
+        {
+          "id": "D",
+          "text": "Cannot be determined"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The relations establish K above L above M above O and N above M, but do not determine whether K or N is higher.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Correct. The relations establish K above L above M above O and N above M, but do not determine whether K or N is higher."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "logical_deduction"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM099",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Data interpretation",
+      "question": "In a group of 80 candidates, 45 know English, 38 know Tamil and 20 know both. How many know neither language?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15"
+        },
+        {
+          "id": "B",
+          "text": "17"
+        },
+        {
+          "id": "C",
+          "text": "20"
+        },
+        {
+          "id": "D",
+          "text": "23"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "At least one = 45 + 38 − 20 = 63; neither = 80 − 63 = 17.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Correct. At least one = 45 + 38 − 20 = 63; neither = 80 − 63 = 17.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Incorrect. This does not satisfy the stated pattern or condition."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "data_interpretation"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "RM100",
+      "subject": "Reasoning and Mental Ability",
+      "topic": "Mathematical reasoning",
+      "question": "A number is divided by 4 and then 7 is added. The result is 19. What is the number?",
+      "options": [
+        {
+          "id": "A",
+          "text": "36"
+        },
+        {
+          "id": "B",
+          "text": "40"
+        },
+        {
+          "id": "C",
+          "text": "44"
+        },
+        {
+          "id": "D",
+          "text": "48"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Let the number be x. x/4 + 7 = 19, so x/4 = 12 and x = 48.",
+      "option_analysis": {
+        "A": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "B": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "C": "Incorrect. This does not satisfy the stated pattern or condition.",
+        "D": "Correct. Let the number be x. x/4 + 7 = 19, so x/4 = 12 and x = 48."
+      },
+      "legal_reference": "Reasoning and Mental Ability",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "mathematical_reasoning"
+      ],
+      "verification_status": "editorial_review_required"
+    }
+  ]
+}

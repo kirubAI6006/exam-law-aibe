@@ -58,6 +58,8 @@ export const ResultView: React.FC<ResultViewProps> = ({
 
   const scorableQuestions = questions.filter(q => q.status !== 'withdrawn' && q.scorable !== false);
   const withdrawnQuestions = questions.filter(q => q.status === 'withdrawn' || q.scorable === false);
+  const hasNegativeMarking = Boolean(result.negativeMarkPerWrong && result.negativeMarkPerWrong > 0);
+  const breakdown = ExamEngine.getPerformanceBreakdown(questions, answers);
 
   const formatAnswerDisplay = (ans: Answer): string => {
     if (!ans) return '-';
@@ -107,7 +109,7 @@ export const ResultView: React.FC<ResultViewProps> = ({
                 ? 'bg-[#E6F4EA] text-[#188038] border-[#34A853]/30'
                 : 'bg-[#FCE8E6] text-[#D93025] border-[#EA4335]/30'
                 }`}>
-                {result.passed ? 'QUALIFIED (≥45%)' : 'BELOW 45%'}
+                {result.passed ? `QUALIFIED (≥${hasNegativeMarking ? '40' : '45'}%)` : `BELOW ${hasNegativeMarking ? '40' : '45'}%`}
               </span>
             )}
           </div>
@@ -127,7 +129,9 @@ export const ResultView: React.FC<ResultViewProps> = ({
             <span className="text-2xl sm:text-3xl font-serif font-bold text-[#D93025] mt-1 block">
               {result.wrong}
             </span>
-            <span className="text-[11px] text-[#5F6368] mt-1 block font-mono">Needs revision</span>
+            <span className="text-[11px] text-[#5F6368] mt-1 block font-mono">
+              {hasNegativeMarking ? `−${result.negativeMarks || 0} neg. marks` : 'Needs revision'}
+            </span>
           </div>
 
           <div className="p-4 rounded-xl bg-white border border-[#DADCE0] border-l-4 border-l-[#FBBC05] shadow-2xs">
@@ -138,14 +142,85 @@ export const ResultView: React.FC<ResultViewProps> = ({
             <span className="text-[11px] text-[#5F6368] mt-1 block font-mono">0 penalty</span>
           </div>
 
-          <div className="p-4 rounded-xl bg-[#FAF8F5] border border-[#E8E2DA]">
-            <span className="text-[11px] font-mono text-[#C05621] block uppercase font-bold">Withdrawn</span>
-            <span className="text-2xl sm:text-3xl font-serif font-bold text-[#C05621] mt-1 block">
-              {result.withdrawnCount !== undefined ? result.withdrawnCount : withdrawnQuestions.length}
-            </span>
-            <span className="text-[11px] text-[#718096] mt-1 block font-mono">By BCI (Not scored)</span>
-          </div>
+          {hasNegativeMarking ? (
+            <div className="p-4 rounded-xl bg-[#FAF8F5] border border-[#E8E2DA]">
+              <span className="text-[11px] font-mono text-[#C05621] block uppercase font-bold">Negative Marks</span>
+              <span className="text-2xl sm:text-3xl font-serif font-bold text-[#C05621] mt-1 block">
+                −{result.negativeMarks || 0}
+              </span>
+              <span className="text-[11px] text-[#718096] mt-1 block font-mono">
+                −{result.negativeMarkPerWrong} / wrong · Raw {result.rawScore ?? result.correct}
+              </span>
+            </div>
+          ) : (
+            <div className="p-4 rounded-xl bg-[#FAF8F5] border border-[#E8E2DA]">
+              <span className="text-[11px] font-mono text-[#C05621] block uppercase font-bold">Withdrawn</span>
+              <span className="text-2xl sm:text-3xl font-serif font-bold text-[#C05621] mt-1 block">
+                {result.withdrawnCount !== undefined ? result.withdrawnCount : withdrawnQuestions.length}
+              </span>
+              <span className="text-[11px] text-[#718096] mt-1 block font-mono">By BCI (Not scored)</span>
+            </div>
+          )}
         </div>
+
+        {/* Subject-Wise & Topic-Wise Performance Breakdown */}
+        {(breakdown.bySubject.length > 0 || breakdown.byTopic.length > 0) && (
+          <div className="mt-6 pt-6 border-t border-[#F0ECE6] grid grid-cols-1 lg:grid-cols-2 gap-6">
+            {breakdown.bySubject.length > 0 && (
+              <div className="space-y-2.5">
+                <h3 className="text-xs font-mono font-bold uppercase tracking-wider text-[#1A365D]">
+                  Subject-Wise Performance ({breakdown.bySubject.length})
+                </h3>
+                <div className="space-y-2 max-h-56 overflow-y-auto pr-1">
+                  {breakdown.bySubject.map(item => (
+                    <div key={item.name} className="p-2.5 rounded-lg bg-[#FAF8F5] border border-[#E8E2DA] text-xs">
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="font-medium text-[#1A365D] truncate">{item.name}</span>
+                        <span className="font-mono text-[11px] text-[#4A5568] shrink-0">
+                          {item.correct}/{item.total} · {item.accuracy.toFixed(0)}%
+                        </span>
+                      </div>
+                      <div className="w-full h-1.5 bg-[#E8E2DA] rounded-full mt-1.5 overflow-hidden">
+                        <div
+                          className={`h-full rounded-full ${item.accuracy >= 70 ? 'bg-[#22543D]' : item.accuracy >= 45 ? 'bg-[#D69E2E]' : 'bg-[#C53030]'}`}
+                          style={{ width: `${Math.min(100, item.accuracy)}%` }}
+                        />
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {breakdown.byTopic.length > 0 && (
+              <div className="space-y-2.5">
+                <h3 className="text-xs font-mono font-bold uppercase tracking-wider text-[#1A365D]">
+                  Topic-Wise Performance ({breakdown.byTopic.length})
+                </h3>
+                <div className="space-y-2 max-h-56 overflow-y-auto pr-1">
+                  {breakdown.byTopic.map(item => (
+                    <div key={`${item.subject}-${item.topic}`} className="p-2.5 rounded-lg bg-[#FAF8F5] border border-[#E8E2DA] text-xs">
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="font-medium text-[#2D3748] truncate">
+                          {item.topic} <span className="text-[10px] text-[#718096]">({item.subject})</span>
+                        </span>
+                        <span className="font-mono text-[11px] text-[#4A5568] shrink-0">
+                          {item.correct}/{item.total} · {item.accuracy.toFixed(0)}%
+                        </span>
+                      </div>
+                      <div className="w-full h-1.5 bg-[#E8E2DA] rounded-full mt-1.5 overflow-hidden">
+                        <div
+                          className={`h-full rounded-full ${item.accuracy >= 70 ? 'bg-[#22543D]' : item.accuracy >= 45 ? 'bg-[#D69E2E]' : 'bg-[#C53030]'}`}
+                          style={{ width: `${Math.min(100, item.accuracy)}%` }}
+                        />
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
+        )}
 
         {/* Section 5 Withdrawn Explanation Callout if applicable */}
         {(result.withdrawnCount || withdrawnQuestions.length > 0) && (
@@ -335,9 +410,9 @@ export const ResultView: React.FC<ResultViewProps> = ({
                     })}
                   </div>
 
-                  {/* Legal Basis / Rationale */}
-                  {(q.explanation || q.legalProvision || q.caseLaw) && (
-                    <div className="p-3.5 rounded-lg bg-[#FAF8F5] border border-[#E8E2DA] space-y-1.5 text-xs font-serif">
+                  {/* Legal Basis / Rationale / Option Analysis / Source Traceability */}
+                  {(q.explanation || q.optionAnalysis || q.legalProvision || q.caseLaw || q.sourceFile) && (
+                    <div className="p-3.5 rounded-lg bg-[#FAF8F5] border border-[#E8E2DA] space-y-2 text-xs font-serif">
                       {q.legalProvision && (
                         <div className="flex items-baseline gap-2">
                           <span className="font-mono text-[11px] text-[#718096] uppercase shrink-0 font-bold">Statute:</span>
@@ -354,6 +429,46 @@ export const ResultView: React.FC<ResultViewProps> = ({
                         <div className="pt-1.5 border-t border-[#E8E2DA]">
                           <span className="font-mono text-[11px] text-[#718096] uppercase block mb-0.5 font-bold">Rationale:</span>
                           <p className="text-[#4A5568] leading-relaxed">{q.explanation}</p>
+                        </div>
+                      )}
+                      {q.optionAnalysis && (
+                        <div className="pt-1.5 border-t border-[#E8E2DA]">
+                          <span className="font-mono text-[11px] text-[#718096] uppercase block mb-0.5 font-bold">Option Analysis:</span>
+                          {typeof q.optionAnalysis === 'string' ? (
+                            <p className="text-[#4A5568] leading-relaxed">{q.optionAnalysis}</p>
+                          ) : (
+                            <ul className="space-y-1 text-[#4A5568]">
+                              {Object.entries(q.optionAnalysis).map(([optKey, text]) => (
+                                <li key={optKey}>
+                                  <strong className="font-mono text-[#1A365D]">{optKey}:</strong> {text}
+                                </li>
+                              ))}
+                            </ul>
+                          )}
+                        </div>
+                      )}
+                      {(q.sourceFile || q.difficulty || (q.examTrack === 'tn-civil-judge' && !q.verified)) && (
+                        <div className="pt-1.5 border-t border-[#E8E2DA] flex flex-wrap items-center gap-2 text-[10px] font-mono text-[#718096]">
+                          {q.difficulty && (
+                            <span className="px-1.5 py-0.5 rounded bg-white border border-[#E8E2DA] text-[#1A365D]">
+                              {q.difficulty}
+                            </span>
+                          )}
+                          {q.topicId && (
+                            <span className="px-1.5 py-0.5 rounded bg-white border border-[#E8E2DA]">
+                              Topic: {q.topicId}
+                            </span>
+                          )}
+                          {q.examTrack === 'tn-civil-judge' && !q.verified && (
+                            <span className="px-1.5 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200">
+                              Unverified Practice ({q.verificationStatus || 'editorial_review_required'})
+                            </span>
+                          )}
+                          {q.sourceFile && (
+                            <span className="truncate max-w-full">
+                              Source: {q.sourceFile} ({q.sourceQuestionId || q.id})
+                            </span>
+                          )}
                         </div>
                       )}
                     </div>

@@ -1,0 +1,4251 @@
+{
+  "metadata": {
+    "file_number": 9,
+    "title": "Tamil Nadu Civil Judge Examination: Tamil Nadu Tenancy and Rent Laws MCQ Set 1",
+    "question_count": 100,
+    "language": "English",
+    "content_type": "original_practice_questions",
+    "previous_year_questions": false,
+    "primary_statute": "Tamil Nadu Regulation of Rights and Responsibilities of Landlords and Tenants Act, 2017",
+    "related_rules": "Tamil Nadu Tenancy Rules, 2019",
+    "legal_cutoff_note": "Editorial review required. Verify the current consolidated Act, commencement and savings notifications, Tamil Nadu Tenancy Rules, 2019, amendments and relevant judgments before exam publication. Some questions include general lease and evidence principles and are identified by their references.",
+    "verification_status": "editorial_review_required",
+    "test_defaults": {
+      "pool_size": 100,
+      "default_question_count": 20,
+      "duration_minutes": 30,
+      "marks_per_question": 1,
+      "negative_marking": 0.1,
+      "shuffle_questions": true,
+      "shuffle_options": true,
+      "allow_review": true,
+      "show_explanations": "after_submission",
+      "supported_test_sizes": [
+        10,
+        20,
+        25,
+        50,
+        100
+      ]
+    },
+    "difficulty_distribution": {
+      "Easy": 32,
+      "Moderate": 46,
+      "Difficult": 22
+    },
+    "topic_distribution": {
+      "Scope and definitions": 10,
+      "Tenancy agreement": 9,
+      "Rent and revision": 11,
+      "Security deposit": 6,
+      "Repairs and responsibilities": 9,
+      "Subletting and use": 5,
+      "Termination and eviction": 14,
+      "Rent Authority and adjudication": 11,
+      "Legacy rent-control principles": 8,
+      "Practical application and evidence": 17
+    }
+  },
+  "questions": [
+    {
+      "id": "TNRENT001",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Scope and definitions",
+      "question": "The Tamil Nadu Regulation of Rights and Responsibilities of Landlords and Tenants Act, 2017 primarily regulates:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The relationship and rights and responsibilities of landlords and tenants"
+        },
+        {
+          "id": "B",
+          "text": "Transfer of ownership by sale"
+        },
+        {
+          "id": "C",
+          "text": "Criminal prosecution for trespass"
+        },
+        {
+          "id": "D",
+          "text": "Registration of companies"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act establishes a statutory framework for landlord-tenant relationships, tenancy agreements, rent and dispute resolution.",
+      "option_analysis": {
+        "A": "Correct. The Act establishes a statutory framework for landlord-tenant relationships, tenancy agreements, rent and dispute resolution.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Preamble and Section 1",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Scope and definitions"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT002",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Scope and definitions",
+      "question": "The 2017 Tamil Nadu tenancy legislation is principally designed to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Provide a framework for written tenancy agreements and specialised adjudication"
+        },
+        {
+          "id": "B",
+          "text": "Abolish all private rental agreements"
+        },
+        {
+          "id": "C",
+          "text": "Transfer rented properties to tenants"
+        },
+        {
+          "id": "D",
+          "text": "Replace the Transfer of Property Act for every property transaction"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act regulates tenancies through written agreements, registration with the Rent Authority and designated dispute-resolution mechanisms.",
+      "option_analysis": {
+        "A": "Correct. The Act regulates tenancies through written agreements, registration with the Rent Authority and designated dispute-resolution mechanisms.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Preamble; Sections 4 and 30",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Scope and definitions"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT003",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Scope and definitions",
+      "question": "Under the Act, a tenancy agreement is required to be:",
+      "options": [
+        {
+          "id": "A",
+          "text": "In writing and informed to the Rent Authority in the prescribed manner"
+        },
+        {
+          "id": "B",
+          "text": "Oral in every case"
+        },
+        {
+          "id": "C",
+          "text": "Registered only with the Sub-Registrar under the Registration Act"
+        },
+        {
+          "id": "D",
+          "text": "Approved by the District Collector before execution"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act requires tenancy agreements to be in writing and to be informed to the Rent Authority in the prescribed manner.",
+      "option_analysis": {
+        "A": "Correct. The Act requires tenancy agreements to be in writing and to be informed to the Rent Authority in the prescribed manner.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 4",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Scope and definitions"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT004",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Scope and definitions",
+      "question": "Which institution is established under the Act to perform statutory tenancy functions?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rent Authority"
+        },
+        {
+          "id": "B",
+          "text": "Company Law Tribunal"
+        },
+        {
+          "id": "C",
+          "text": "Motor Accidents Claims Tribunal"
+        },
+        {
+          "id": "D",
+          "text": "Consumer Commission"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act provides for Rent Authorities, Rent Courts and Rent Tribunals for tenancy matters.",
+      "option_analysis": {
+        "A": "Correct. The Act provides for Rent Authorities, Rent Courts and Rent Tribunals for tenancy matters.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Sections 30 onwards",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Scope and definitions"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT005",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Scope and definitions",
+      "question": "The Act's provisions on tenancy agreements generally apply to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Premises let out for residential or commercial purposes, subject to statutory exclusions"
+        },
+        {
+          "id": "B",
+          "text": "Only agricultural land"
+        },
+        {
+          "id": "C",
+          "text": "Only government offices"
+        },
+        {
+          "id": "D",
+          "text": "Only properties sold by auction"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act covers premises let for residential and commercial purposes, subject to exclusions and special provisions in the statute.",
+      "option_analysis": {
+        "A": "Correct. The Act covers premises let for residential and commercial purposes, subject to exclusions and special provisions in the statute.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Sections 2 and 3",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Scope and definitions"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT006",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Scope and definitions",
+      "question": "Which property category is generally excluded from the Act, subject to statutory conditions?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Premises owned or promoted by specified government or statutory bodies and covered by the exclusion"
+        },
+        {
+          "id": "B",
+          "text": "Every privately owned house"
+        },
+        {
+          "id": "C",
+          "text": "Every shop in a municipality"
+        },
+        {
+          "id": "D",
+          "text": "Every premises let for more than one year"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 3 sets out exclusions, including specified premises owned or promoted by government and statutory entities, subject to the precise statutory wording.",
+      "option_analysis": {
+        "A": "Correct. Section 3 sets out exclusions, including specified premises owned or promoted by government and statutory entities, subject to the precise statutory wording.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 3",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Scope and definitions"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT007",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Scope and definitions",
+      "question": "A tenancy created after commencement of the 2017 Act should ordinarily be evidenced by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A written tenancy agreement"
+        },
+        {
+          "id": "B",
+          "text": "A verbal assurance alone"
+        },
+        {
+          "id": "C",
+          "text": "A property tax receipt alone"
+        },
+        {
+          "id": "D",
+          "text": "A neighbour's affidavit"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 4 requires a written agreement for tenancy and prescribes the process for informing the Rent Authority.",
+      "option_analysis": {
+        "A": "Correct. Section 4 requires a written agreement for tenancy and prescribes the process for informing the Rent Authority.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 4",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Scope and definitions"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT008",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Scope and definitions",
+      "question": "The Act recognises the role of the Rent Authority mainly in:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Receiving tenancy agreement information and performing statutory tenancy functions"
+        },
+        {
+          "id": "B",
+          "text": "Granting probate"
+        },
+        {
+          "id": "C",
+          "text": "Adjudicating murder trials"
+        },
+        {
+          "id": "D",
+          "text": "Registering marriages"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Rent Authority receives information about tenancy agreements and exercises functions assigned by the Act and Rules.",
+      "option_analysis": {
+        "A": "Correct. The Rent Authority receives information about tenancy agreements and exercises functions assigned by the Act and Rules.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Sections 4 and 30 onwards",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Scope and definitions"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT009",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Scope and definitions",
+      "question": "The statutory expression 'landlord' broadly refers to a person who:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Is receiving or is entitled to receive rent for premises, whether on their own account or on behalf of another"
+        },
+        {
+          "id": "B",
+          "text": "Occupies any premises without paying rent"
+        },
+        {
+          "id": "C",
+          "text": "Only holds a registered sale deed"
+        },
+        {
+          "id": "D",
+          "text": "Is always the local authority"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The statutory definition is based on entitlement to receive rent, including a person receiving it on behalf of another, subject to the Act's text.",
+      "option_analysis": {
+        "A": "Correct. The statutory definition is based on entitlement to receive rent, including a person receiving it on behalf of another, subject to the Act's text.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 2",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Scope and definitions"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT010",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Scope and definitions",
+      "question": "A tenant under the Act is broadly a person by whom or on whose account:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rent is payable for premises and who occupies or is entitled to occupy them under a tenancy"
+        },
+        {
+          "id": "B",
+          "text": "Property tax is paid"
+        },
+        {
+          "id": "C",
+          "text": "A sale consideration is paid"
+        },
+        {
+          "id": "D",
+          "text": "A mortgage is created"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The statutory definition links tenancy to occupation or entitlement to occupy premises under a tenancy and liability to pay rent.",
+      "option_analysis": {
+        "A": "Correct. The statutory definition links tenancy to occupation or entitlement to occupy premises under a tenancy and liability to pay rent.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 2",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Scope and definitions"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT011",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Tenancy agreement",
+      "question": "The tenancy agreement should specify:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The rent, period of tenancy and other prescribed particulars"
+        },
+        {
+          "id": "B",
+          "text": "Only the tenant's name"
+        },
+        {
+          "id": "C",
+          "text": "Only the landlord's bank details"
+        },
+        {
+          "id": "D",
+          "text": "Only the property's market value"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act and Rules require prescribed particulars in the tenancy agreement, including rent, period and other agreed terms.",
+      "option_analysis": {
+        "A": "Correct. The Act and Rules require prescribed particulars in the tenancy agreement, including rent, period and other agreed terms.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 4; Tamil Nadu Tenancy Rules, 2019",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Tenancy agreement"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT012",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Tenancy agreement",
+      "question": "The landlord and tenant are required to jointly inform the Rent Authority about the tenancy agreement within:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The period prescribed by Section 4, ordinarily 90 days from execution"
+        },
+        {
+          "id": "B",
+          "text": "24 hours in every case"
+        },
+        {
+          "id": "C",
+          "text": "One year in every case"
+        },
+        {
+          "id": "D",
+          "text": "Only after a dispute arises"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 4 requires the parties to inform the Rent Authority of the tenancy agreement within the statutory period, ordinarily 90 days from execution.",
+      "option_analysis": {
+        "A": "Correct. Section 4 requires the parties to inform the Rent Authority of the tenancy agreement within the statutory period, ordinarily 90 days from execution.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 4",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Tenancy agreement"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT013",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Tenancy agreement",
+      "question": "Where the landlord and tenant fail jointly to inform the Rent Authority, the Act provides for:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A statutory mechanism enabling either party to submit the information in the prescribed manner"
+        },
+        {
+          "id": "B",
+          "text": "Automatic transfer of ownership to the tenant"
+        },
+        {
+          "id": "C",
+          "text": "Automatic cancellation of the tenancy"
+        },
+        {
+          "id": "D",
+          "text": "Criminal conviction without trial"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act provides a route for either party to inform the Rent Authority where the other does not cooperate, subject to the prescribed process.",
+      "option_analysis": {
+        "A": "Correct. The Act provides a route for either party to inform the Rent Authority where the other does not cooperate, subject to the prescribed process.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 4; Rules",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Tenancy agreement"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT014",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Tenancy agreement",
+      "question": "A tenancy agreement under the Act may be:",
+      "options": [
+        {
+          "id": "A",
+          "text": "For a fixed period or on periodic terms as agreed, subject to the Act"
+        },
+        {
+          "id": "B",
+          "text": "Only for exactly eleven months"
+        },
+        {
+          "id": "C",
+          "text": "Only for a lifetime"
+        },
+        {
+          "id": "D",
+          "text": "Only for agricultural seasons"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act does not impose a universal eleven-month term. The parties may agree on the tenancy period, subject to the Act.",
+      "option_analysis": {
+        "A": "Correct. The Act does not impose a universal eleven-month term. The parties may agree on the tenancy period, subject to the Act.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 4",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Tenancy agreement"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT015",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Tenancy agreement",
+      "question": "The Rent Authority's record of a tenancy agreement is primarily:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A statutory record under the tenancy legislation"
+        },
+        {
+          "id": "B",
+          "text": "A conveyance transferring title"
+        },
+        {
+          "id": "C",
+          "text": "A decree of eviction"
+        },
+        {
+          "id": "D",
+          "text": "A mortgage registration"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Informing the Rent Authority creates the statutory tenancy record; it does not transfer ownership or itself constitute an eviction decree.",
+      "option_analysis": {
+        "A": "Correct. Informing the Rent Authority creates the statutory tenancy record; it does not transfer ownership or itself constitute an eviction decree.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 4",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Tenancy agreement"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT016",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Tenancy agreement",
+      "question": "A written tenancy agreement is important because it:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Records the parties' agreed terms and supports statutory administration and dispute resolution"
+        },
+        {
+          "id": "B",
+          "text": "Automatically proves ownership in the landlord"
+        },
+        {
+          "id": "C",
+          "text": "Removes the need to prove every disputed fact"
+        },
+        {
+          "id": "D",
+          "text": "Prevents all rent increases"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A written agreement documents the terms and is central to the Act's registration and adjudication framework.",
+      "option_analysis": {
+        "A": "Correct. A written agreement documents the terms and is central to the Act's registration and adjudication framework.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 4",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Tenancy agreement"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT017",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Tenancy agreement",
+      "question": "If a tenancy agreement is not informed to the Rent Authority as required, a party should understand that:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Statutory consequences may follow and the agreement's terms may be harder to establish through the prescribed mechanism"
+        },
+        {
+          "id": "B",
+          "text": "The tenant automatically becomes owner"
+        },
+        {
+          "id": "C",
+          "text": "The landlord automatically loses title"
+        },
+        {
+          "id": "D",
+          "text": "The premises become government property"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Failure to comply with Section 4 can attract statutory consequences. It does not transfer ownership or automatically extinguish title.",
+      "option_analysis": {
+        "A": "Correct. Failure to comply with Section 4 can attract statutory consequences. It does not transfer ownership or automatically extinguish title.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 4",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Tenancy agreement"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT018",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Tenancy agreement",
+      "question": "The tenancy agreement should ordinarily be signed by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The landlord and tenant or their duly authorised representatives"
+        },
+        {
+          "id": "B",
+          "text": "Only a neighbour"
+        },
+        {
+          "id": "C",
+          "text": "Only the Rent Authority"
+        },
+        {
+          "id": "D",
+          "text": "Only the property broker"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The agreement is the contract between landlord and tenant and must be executed by the parties or duly authorised representatives.",
+      "option_analysis": {
+        "A": "Correct. The agreement is the contract between landlord and tenant and must be executed by the parties or duly authorised representatives.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 4",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Tenancy agreement"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT019",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Tenancy agreement",
+      "question": "A change in agreed rent or other material tenancy terms should ordinarily be:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Recorded in writing and dealt with under the Act and Rules"
+        },
+        {
+          "id": "B",
+          "text": "Kept entirely oral in every case"
+        },
+        {
+          "id": "C",
+          "text": "Treated as a transfer of ownership"
+        },
+        {
+          "id": "D",
+          "text": "Ignored by the Rent Authority"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Written documentation of changes reduces disputes and is consistent with the statutory framework for tenancy agreements and their information to the Rent Authority.",
+      "option_analysis": {
+        "A": "Correct. Written documentation of changes reduces disputes and is consistent with the statutory framework for tenancy agreements and their information to the Rent Authority.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 4; Rules",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Tenancy agreement"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT020",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Rent and revision",
+      "question": "The rent payable is primarily determined by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The tenancy agreement, subject to the Act"
+        },
+        {
+          "id": "B",
+          "text": "The tenant's unilateral decision"
+        },
+        {
+          "id": "C",
+          "text": "The police station"
+        },
+        {
+          "id": "D",
+          "text": "The property's stamp duty value in every case"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The agreed rent is recorded in the tenancy agreement, subject to statutory restrictions and provisions on revision.",
+      "option_analysis": {
+        "A": "Correct. The agreed rent is recorded in the tenancy agreement, subject to statutory restrictions and provisions on revision.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Sections 4 and 9",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Rent and revision"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT021",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Rent and revision",
+      "question": "A landlord may revise rent:",
+      "options": [
+        {
+          "id": "A",
+          "text": "In accordance with the tenancy agreement and the statutory requirements for notice and revision"
+        },
+        {
+          "id": "B",
+          "text": "Whenever the landlord wishes, without notice"
+        },
+        {
+          "id": "C",
+          "text": "Only after a civil court decree in every case"
+        },
+        {
+          "id": "D",
+          "text": "Only once in ten years"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Rent revision is governed by the tenancy agreement and the Act's provisions, including prescribed notice requirements where applicable.",
+      "option_analysis": {
+        "A": "Correct. Rent revision is governed by the tenancy agreement and the Act's provisions, including prescribed notice requirements where applicable.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 9",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Rent and revision"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT022",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Rent and revision",
+      "question": "Where the tenancy agreement does not provide for a rent revision period, a proposed revision must be handled:",
+      "options": [
+        {
+          "id": "A",
+          "text": "In accordance with the Act's statutory notice requirements"
+        },
+        {
+          "id": "B",
+          "text": "By immediate forcible collection"
+        },
+        {
+          "id": "C",
+          "text": "By changing the locks"
+        },
+        {
+          "id": "D",
+          "text": "By disconnecting essential services"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act regulates rent revision and requires the prescribed notice and compliance with the statutory process.",
+      "option_analysis": {
+        "A": "Correct. The Act regulates rent revision and requires the prescribed notice and compliance with the statutory process.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 9",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Rent and revision"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT023",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Rent and revision",
+      "question": "A tenant who disputes a proposed rent revision should:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Use the statutory dispute-resolution process rather than resorting to self-help"
+        },
+        {
+          "id": "B",
+          "text": "Stop paying all rent permanently"
+        },
+        {
+          "id": "C",
+          "text": "Evict the landlord"
+        },
+        {
+          "id": "D",
+          "text": "Destroy the tenancy agreement"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Disputes over rent and revision should be brought before the competent statutory forum. Self-help measures can create separate legal liability.",
+      "option_analysis": {
+        "A": "Correct. Disputes over rent and revision should be brought before the competent statutory forum. Self-help measures can create separate legal liability.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Sections 9 and 30 onwards",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Rent and revision"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT024",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Rent and revision",
+      "question": "A landlord's demand for rent should be assessed against:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The written agreement and applicable statutory provisions"
+        },
+        {
+          "id": "B",
+          "text": "The landlord's oral estimate alone"
+        },
+        {
+          "id": "C",
+          "text": "The tenant's income tax return only"
+        },
+        {
+          "id": "D",
+          "text": "The market value of unrelated property"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The tenancy agreement and the Act provide the starting point for determining rent and permissible revision.",
+      "option_analysis": {
+        "A": "Correct. The tenancy agreement and the Act provide the starting point for determining rent and permissible revision.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Sections 4 and 9",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Rent and revision"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT025",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Rent and revision",
+      "question": "A tenant's obligation to pay rent is generally:",
+      "options": [
+        {
+          "id": "A",
+          "text": "As agreed in the tenancy agreement and in accordance with the Act"
+        },
+        {
+          "id": "B",
+          "text": "Optional whenever the tenant is dissatisfied"
+        },
+        {
+          "id": "C",
+          "text": "Suspended automatically by a repair request"
+        },
+        {
+          "id": "D",
+          "text": "Transferred to the local authority"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The tenant must pay rent in accordance with the agreement and statutory obligations, subject to lawful adjustments and remedies.",
+      "option_analysis": {
+        "A": "Correct. The tenant must pay rent in accordance with the agreement and statutory obligations, subject to lawful adjustments and remedies.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Sections 4 and 11",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Rent and revision"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT026",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Rent and revision",
+      "question": "Where a landlord refuses to accept rent properly tendered by the tenant, the tenant should:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Use the statutory procedure for depositing rent and preserve proof of tender"
+        },
+        {
+          "id": "B",
+          "text": "Stop paying without keeping records"
+        },
+        {
+          "id": "C",
+          "text": "Pay an unrelated third party"
+        },
+        {
+          "id": "D",
+          "text": "Vacate immediately in every case"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act provides a mechanism for a tenant to deposit rent in specified circumstances where the landlord refuses to accept it or statutory conditions are met.",
+      "option_analysis": {
+        "A": "Correct. The Act provides a mechanism for a tenant to deposit rent in specified circumstances where the landlord refuses to accept it or statutory conditions are met.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 14",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Rent and revision"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT027",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Rent and revision",
+      "question": "A tenant should preserve evidence of rent payment because it:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Helps establish compliance and answer allegations of arrears"
+        },
+        {
+          "id": "B",
+          "text": "Transfers ownership"
+        },
+        {
+          "id": "C",
+          "text": "Replaces the tenancy agreement"
+        },
+        {
+          "id": "D",
+          "text": "Prevents any future litigation"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Receipts, bank records and deposit records are important evidence of payment and compliance.",
+      "option_analysis": {
+        "A": "Correct. Receipts, bank records and deposit records are important evidence of payment and compliance.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Sections 11 and 14; Evidence principles",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Rent and revision"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT028",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Rent and revision",
+      "question": "A landlord cannot lawfully use rent revision as a device to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Evade the Act's protections and agreed statutory process"
+        },
+        {
+          "id": "B",
+          "text": "Reflect a revision permitted by the agreement"
+        },
+        {
+          "id": "C",
+          "text": "Apply a valid contractual term"
+        },
+        {
+          "id": "D",
+          "text": "Record a mutually agreed change"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Rent revision must comply with the agreement and statute; it cannot be used to defeat statutory protections.",
+      "option_analysis": {
+        "A": "Correct. Rent revision must comply with the agreement and statute; it cannot be used to defeat statutory protections.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 9",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Rent and revision"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT029",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Rent and revision",
+      "question": "The amount of rent and any agreed increase should be clearly stated because:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Unclear terms can create disputes about arrears and the lawful rent payable"
+        },
+        {
+          "id": "B",
+          "text": "The amount determines ownership automatically"
+        },
+        {
+          "id": "C",
+          "text": "The amount replaces property registration"
+        },
+        {
+          "id": "D",
+          "text": "The amount decides criminal jurisdiction"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Clear rent and revision terms reduce disputes and support proof before the Rent Court.",
+      "option_analysis": {
+        "A": "Correct. Clear rent and revision terms reduce disputes and support proof before the Rent Court.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 4; Rules",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Rent and revision"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT030",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Rent and revision",
+      "question": "A tenant who has paid rent by bank transfer should ordinarily retain:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bank statement or transaction confirmation"
+        },
+        {
+          "id": "B",
+          "text": "Only a verbal statement"
+        },
+        {
+          "id": "C",
+          "text": "A blank cheque"
+        },
+        {
+          "id": "D",
+          "text": "The landlord's identity card alone"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Bank records provide documentary evidence of payment and can be produced in tenancy proceedings.",
+      "option_analysis": {
+        "A": "Correct. Bank records provide documentary evidence of payment and can be produced in tenancy proceedings.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Evidence principles; Sections 11 and 14",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Rent and revision"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT031",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Security deposit",
+      "question": "The security deposit for a residential tenancy is generally subject to a statutory ceiling of:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Three months' rent"
+        },
+        {
+          "id": "B",
+          "text": "One month's rent in every case"
+        },
+        {
+          "id": "C",
+          "text": "Twelve months' rent"
+        },
+        {
+          "id": "D",
+          "text": "No ceiling"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act caps the security deposit at three months' rent for residential premises. The precise statutory provisions should be checked for the tenancy category.",
+      "option_analysis": {
+        "A": "Correct. The Act caps the security deposit at three months' rent for residential premises. The precise statutory provisions should be checked for the tenancy category.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 11",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Security deposit"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT032",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Security deposit",
+      "question": "The security deposit for a non-residential tenancy is generally:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Subject to the statutory provisions and agreement, with the Act's specified ceiling"
+        },
+        {
+          "id": "B",
+          "text": "Always unlimited"
+        },
+        {
+          "id": "C",
+          "text": "Always exactly one month's rent"
+        },
+        {
+          "id": "D",
+          "text": "Automatically forfeited on termination"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act prescribes security-deposit rules and ceilings. The applicable category and current statutory text must be checked before applying a figure.",
+      "option_analysis": {
+        "A": "Correct. The Act prescribes security-deposit rules and ceilings. The applicable category and current statutory text must be checked before applying a figure.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 11",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Security deposit"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT033",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Security deposit",
+      "question": "On termination of tenancy, the landlord should return the security deposit:",
+      "options": [
+        {
+          "id": "A",
+          "text": "After lawful deductions, in accordance with the Act and tenancy agreement"
+        },
+        {
+          "id": "B",
+          "text": "Only after the tenant obtains a civil decree in every case"
+        },
+        {
+          "id": "C",
+          "text": "Never"
+        },
+        {
+          "id": "D",
+          "text": "Only to the broker"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The landlord must refund the deposit after adjusting lawful dues or damage as permitted by the Act and agreement.",
+      "option_analysis": {
+        "A": "Correct. The landlord must refund the deposit after adjusting lawful dues or damage as permitted by the Act and agreement.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 11",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Security deposit"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT034",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Security deposit",
+      "question": "A landlord may deduct from a security deposit:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lawful outstanding rent or damage beyond normal wear and tear, as permitted by law and agreement"
+        },
+        {
+          "id": "B",
+          "text": "Any amount without explanation"
+        },
+        {
+          "id": "C",
+          "text": "The landlord's unrelated personal expenses"
+        },
+        {
+          "id": "D",
+          "text": "A penalty invented after termination"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Deductions must have a lawful basis and should be supported by records. The deposit is not an unrestricted fund for the landlord.",
+      "option_analysis": {
+        "A": "Correct. Deductions must have a lawful basis and should be supported by records. The deposit is not an unrestricted fund for the landlord.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 11; tenancy agreement",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Security deposit"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT035",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Security deposit",
+      "question": "A security deposit is best understood as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Security for obligations under the tenancy, not advance ownership consideration"
+        },
+        {
+          "id": "B",
+          "text": "A purchase price for the premises"
+        },
+        {
+          "id": "C",
+          "text": "A government tax"
+        },
+        {
+          "id": "D",
+          "text": "A permanent fee payable to the broker"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The deposit secures tenancy obligations and is dealt with under the Act and agreement. It does not create ownership rights.",
+      "option_analysis": {
+        "A": "Correct. The deposit secures tenancy obligations and is dealt with under the Act and agreement. It does not create ownership rights.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 11",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Security deposit"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT036",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Security deposit",
+      "question": "A tenant should obtain written proof of payment of the security deposit because:",
+      "options": [
+        {
+          "id": "A",
+          "text": "It supports a later claim for refund and helps establish the amount paid"
+        },
+        {
+          "id": "B",
+          "text": "It converts the tenancy into a sale"
+        },
+        {
+          "id": "C",
+          "text": "It eliminates the need for an agreement"
+        },
+        {
+          "id": "D",
+          "text": "It prevents the landlord from seeking rent"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A receipt or bank record helps prove the amount deposited and supports a refund claim.",
+      "option_analysis": {
+        "A": "Correct. A receipt or bank record helps prove the amount deposited and supports a refund claim.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 11; Evidence principles",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Security deposit"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT037",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Repairs and responsibilities",
+      "question": "The landlord is generally responsible for:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Structural repairs and responsibilities allocated to the landlord by the Act and agreement"
+        },
+        {
+          "id": "B",
+          "text": "Every item of damage caused by the tenant"
+        },
+        {
+          "id": "C",
+          "text": "The tenant's personal furniture"
+        },
+        {
+          "id": "D",
+          "text": "The tenant's electricity consumption in all cases"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act allocates repair responsibilities between landlord and tenant, including landlord responsibilities for specified structural and major repairs.",
+      "option_analysis": {
+        "A": "Correct. The Act allocates repair responsibilities between landlord and tenant, including landlord responsibilities for specified structural and major repairs.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 11 and Schedule",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Repairs and responsibilities"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT038",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Repairs and responsibilities",
+      "question": "The tenant is generally responsible for:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Minor repairs and obligations allocated to the tenant under the Act and agreement"
+        },
+        {
+          "id": "B",
+          "text": "All structural defects existing before occupation"
+        },
+        {
+          "id": "C",
+          "text": "Reconstruction of the entire building in every case"
+        },
+        {
+          "id": "D",
+          "text": "Paying the landlord's income tax"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act and Schedule allocate specified minor repairs and day-to-day responsibilities to tenants, subject to the agreement and statutory terms.",
+      "option_analysis": {
+        "A": "Correct. The Act and Schedule allocate specified minor repairs and day-to-day responsibilities to tenants, subject to the agreement and statutory terms.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 11 and Schedule",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Repairs and responsibilities"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT039",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Repairs and responsibilities",
+      "question": "Where the landlord neglects a repair that the landlord is required to undertake, the tenant should:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Give the required notice and follow the statutory process before arranging and adjusting costs"
+        },
+        {
+          "id": "B",
+          "text": "Immediately demolish the premises"
+        },
+        {
+          "id": "C",
+          "text": "Stop paying rent without notice in every case"
+        },
+        {
+          "id": "D",
+          "text": "Change ownership records"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act provides a process for repair notices and, in specified circumstances, tenant-arranged repairs and adjustment subject to statutory limits.",
+      "option_analysis": {
+        "A": "Correct. The Act provides a process for repair notices and, in specified circumstances, tenant-arranged repairs and adjustment subject to statutory limits.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 11 and Schedule",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Repairs and responsibilities"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT040",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Repairs and responsibilities",
+      "question": "A tenant is ordinarily required to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Use the premises in a tenant-like manner and avoid damage beyond normal wear and tear"
+        },
+        {
+          "id": "B",
+          "text": "Make structural alterations without consent"
+        },
+        {
+          "id": "C",
+          "text": "Sublet to anyone without regard to the agreement"
+        },
+        {
+          "id": "D",
+          "text": "Use the premises for any unlawful purpose"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The tenant must comply with statutory and contractual responsibilities, including care of the premises and avoiding unauthorised use or damage.",
+      "option_analysis": {
+        "A": "Correct. The tenant must comply with statutory and contractual responsibilities, including care of the premises and avoiding unauthorised use or damage.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 11 and Schedule",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Repairs and responsibilities"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT041",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Repairs and responsibilities",
+      "question": "A landlord's obligation to maintain structural safety:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cannot be avoided merely by an informal oral demand that the tenant bear every cost"
+        },
+        {
+          "id": "B",
+          "text": "Always belongs to the tenant"
+        },
+        {
+          "id": "C",
+          "text": "Ends automatically when rent is paid"
+        },
+        {
+          "id": "D",
+          "text": "Is transferred to the electricity board"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The statutory allocation of repair responsibilities must be respected. An informal demand cannot override mandatory obligations.",
+      "option_analysis": {
+        "A": "Correct. The statutory allocation of repair responsibilities must be respected. An informal demand cannot override mandatory obligations.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 11 and Schedule",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Repairs and responsibilities"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT042",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Repairs and responsibilities",
+      "question": "Normal wear and tear should generally be distinguished from:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Damage caused by misuse, negligence or breach of the tenant's obligations"
+        },
+        {
+          "id": "B",
+          "text": "Ordinary fading from reasonable use"
+        },
+        {
+          "id": "C",
+          "text": "Age-related deterioration"
+        },
+        {
+          "id": "D",
+          "text": "Minor deterioration from ordinary occupation"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Normal wear and tear is not the same as damage caused by misuse or negligence. The distinction can affect deposit deductions and repair liability.",
+      "option_analysis": {
+        "A": "Correct. Normal wear and tear is not the same as damage caused by misuse or negligence. The distinction can affect deposit deductions and repair liability.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 11; tenancy agreement",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Repairs and responsibilities"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT043",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Repairs and responsibilities",
+      "question": "A tenant should report urgent structural or safety defects to the landlord:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Promptly and in a documented manner"
+        },
+        {
+          "id": "B",
+          "text": "Only after the tenancy ends"
+        },
+        {
+          "id": "C",
+          "text": "Only through social media"
+        },
+        {
+          "id": "D",
+          "text": "Never, because repairs are always the landlord's responsibility"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Prompt written notice creates a record and allows the responsible party to address the defect under the statutory and contractual framework.",
+      "option_analysis": {
+        "A": "Correct. Prompt written notice creates a record and allows the responsible party to address the defect under the statutory and contractual framework.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 11 and Schedule",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Repairs and responsibilities"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT044",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Repairs and responsibilities",
+      "question": "A landlord's entry into tenanted premises should be:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Consistent with the Act, agreement and reasonable notice requirements, except permitted urgent situations"
+        },
+        {
+          "id": "B",
+          "text": "At any time without regard to privacy"
+        },
+        {
+          "id": "C",
+          "text": "Only after a police warrant in every case"
+        },
+        {
+          "id": "D",
+          "text": "Prohibited even for emergencies"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act recognises landlord access for inspection or repairs subject to notice and statutory conditions, including exceptions for emergencies.",
+      "option_analysis": {
+        "A": "Correct. The Act recognises landlord access for inspection or repairs subject to notice and statutory conditions, including exceptions for emergencies.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 11",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Repairs and responsibilities"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT045",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Repairs and responsibilities",
+      "question": "A tenant's unauthorised structural alteration may:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Breach the tenancy obligations and support remedies under the Act"
+        },
+        {
+          "id": "B",
+          "text": "Automatically transfer ownership to the tenant"
+        },
+        {
+          "id": "C",
+          "text": "Be treated as a valid rent payment"
+        },
+        {
+          "id": "D",
+          "text": "Bind the landlord to sell the premises"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Unauthorised alterations may breach the tenant's obligations and can be relevant to termination or other statutory relief.",
+      "option_analysis": {
+        "A": "Correct. Unauthorised alterations may breach the tenant's obligations and can be relevant to termination or other statutory relief.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 11 and Schedule",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Repairs and responsibilities"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT046",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Subletting and use",
+      "question": "A tenant may sublet or transfer tenancy rights:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only in accordance with the Act and the tenancy agreement, including required consent"
+        },
+        {
+          "id": "B",
+          "text": "Freely in every case"
+        },
+        {
+          "id": "C",
+          "text": "Only by registering a sale deed"
+        },
+        {
+          "id": "D",
+          "text": "Without informing the landlord under all circumstances"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Subletting and assignment are governed by the Act and agreement. A tenant cannot assume an unrestricted right to transfer possession.",
+      "option_analysis": {
+        "A": "Correct. Subletting and assignment are governed by the Act and agreement. A tenant cannot assume an unrestricted right to transfer possession.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 11",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Subletting and use"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT047",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Subletting and use",
+      "question": "Use of premises for a purpose materially different from the agreed purpose may:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Constitute breach and attract statutory consequences"
+        },
+        {
+          "id": "B",
+          "text": "Automatically extend the tenancy"
+        },
+        {
+          "id": "C",
+          "text": "Convert rent into a mortgage"
+        },
+        {
+          "id": "D",
+          "text": "Be irrelevant in every case"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The tenant must use the premises consistently with the agreement and applicable law. Material unauthorised change of use may constitute breach.",
+      "option_analysis": {
+        "A": "Correct. The tenant must use the premises consistently with the agreement and applicable law. Material unauthorised change of use may constitute breach.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 11 and tenancy agreement",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Subletting and use"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT048",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Subletting and use",
+      "question": "A tenant's occupation of premises for an unlawful purpose:",
+      "options": [
+        {
+          "id": "A",
+          "text": "May constitute a ground for statutory action and other legal consequences"
+        },
+        {
+          "id": "B",
+          "text": "Is protected by the tenancy agreement"
+        },
+        {
+          "id": "C",
+          "text": "Automatically makes the landlord criminally liable"
+        },
+        {
+          "id": "D",
+          "text": "Cannot be considered by the Rent Court"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A tenancy agreement does not authorise unlawful use. Statutory and other legal consequences may follow.",
+      "option_analysis": {
+        "A": "Correct. A tenancy agreement does not authorise unlawful use. Statutory and other legal consequences may follow.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 11; other applicable laws",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Subletting and use"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT049",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Subletting and use",
+      "question": "Where the tenant is a company, the tenancy agreement should identify:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The company as tenant and the authorised signatory, with relevant particulars"
+        },
+        {
+          "id": "B",
+          "text": "Only the employee who visits the premises"
+        },
+        {
+          "id": "C",
+          "text": "Only the broker"
+        },
+        {
+          "id": "D",
+          "text": "No tenant because a company cannot rent"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A company can be a tenant. The agreement should identify the legal entity and its authorised representative.",
+      "option_analysis": {
+        "A": "Correct. A company can be a tenant. The agreement should identify the legal entity and its authorised representative.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 2 and Section 4",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Subletting and use"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT050",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Subletting and use",
+      "question": "A tenant's abandonment of premises should be assessed with reference to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The agreement, evidence of surrender or abandonment and statutory procedure"
+        },
+        {
+          "id": "B",
+          "text": "The landlord's assumption alone"
+        },
+        {
+          "id": "C",
+          "text": "The property's market value"
+        },
+        {
+          "id": "D",
+          "text": "The tenant's social media activity alone"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Abandonment and surrender require assessment of the facts and applicable legal provisions. A landlord should not rely on assumption alone.",
+      "option_analysis": {
+        "A": "Correct. Abandonment and surrender require assessment of the facts and applicable legal provisions. A landlord should not rely on assumption alone.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Tenancy agreement; Act",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Subletting and use"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT051",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Termination and eviction",
+      "question": "A landlord seeking eviction under the Act should ordinarily:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Apply to the Rent Court on a statutory ground and follow the prescribed procedure"
+        },
+        {
+          "id": "B",
+          "text": "Use force to remove the tenant"
+        },
+        {
+          "id": "C",
+          "text": "Disconnect water and electricity to compel vacation"
+        },
+        {
+          "id": "D",
+          "text": "Change the locks without process"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Eviction must be sought through the statutory forum and on grounds recognised by law. Self-help eviction is not a lawful substitute.",
+      "option_analysis": {
+        "A": "Correct. Eviction must be sought through the statutory forum and on grounds recognised by law. Self-help eviction is not a lawful substitute.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Sections 21 and 30 onwards",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Termination and eviction"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT052",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Termination and eviction",
+      "question": "Which is a recognised ground that may support eviction under the Act, subject to proof and statutory conditions?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Non-payment of rent as specified by the Act"
+        },
+        {
+          "id": "B",
+          "text": "The tenant's lawful complaint about repairs"
+        },
+        {
+          "id": "C",
+          "text": "The tenant asking for a receipt"
+        },
+        {
+          "id": "D",
+          "text": "The tenant paying rent on time"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act recognises specified grounds for repossession, including qualifying non-payment of rent, subject to statutory conditions and opportunity to cure where provided.",
+      "option_analysis": {
+        "A": "Correct. The Act recognises specified grounds for repossession, including qualifying non-payment of rent, subject to statutory conditions and opportunity to cure where provided.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 21",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Termination and eviction"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT053",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Termination and eviction",
+      "question": "A landlord's requirement of premises for own occupation may be considered:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Under the statutory ground and conditions prescribed by the Act"
+        },
+        {
+          "id": "B",
+          "text": "An automatic ground without evidence"
+        },
+        {
+          "id": "C",
+          "text": "A ground only if the tenant agrees"
+        },
+        {
+          "id": "D",
+          "text": "Irrelevant in every case"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act provides grounds for repossession including specified bona fide requirements, subject to statutory proof and conditions.",
+      "option_analysis": {
+        "A": "Correct. The Act provides grounds for repossession including specified bona fide requirements, subject to statutory proof and conditions.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 21",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Termination and eviction"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT054",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Termination and eviction",
+      "question": "A tenant's failure to pay rent after the statutory demand or notice may:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Support an eviction claim if the statutory requirements are satisfied"
+        },
+        {
+          "id": "B",
+          "text": "Automatically transfer the premises to the landlord's lender"
+        },
+        {
+          "id": "C",
+          "text": "Prevent any proceedings"
+        },
+        {
+          "id": "D",
+          "text": "Create a criminal offence in every case"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Non-payment may be a statutory ground for eviction, but the landlord must establish the statutory ingredients and comply with procedure.",
+      "option_analysis": {
+        "A": "Correct. Non-payment may be a statutory ground for eviction, but the landlord must establish the statutory ingredients and comply with procedure.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 21",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Termination and eviction"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT055",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Termination and eviction",
+      "question": "A landlord cannot ordinarily evict a tenant merely by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Changing the lock and removing belongings without lawful process"
+        },
+        {
+          "id": "B",
+          "text": "Obtaining an order from the competent Rent Court"
+        },
+        {
+          "id": "C",
+          "text": "Following the statutory procedure"
+        },
+        {
+          "id": "D",
+          "text": "Establishing a statutory ground before the Rent Court"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Eviction must follow due process. Forcible dispossession and self-help measures can create independent civil or criminal consequences.",
+      "option_analysis": {
+        "A": "Correct. Eviction must follow due process. Forcible dispossession and self-help measures can create independent civil or criminal consequences.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Sections 21 and 30 onwards; general law",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Termination and eviction"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT056",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Termination and eviction",
+      "question": "Where a tenancy period expires, the landlord's remedy should be pursued:",
+      "options": [
+        {
+          "id": "A",
+          "text": "In accordance with the Act and applicable statutory procedure"
+        },
+        {
+          "id": "B",
+          "text": "By physical force"
+        },
+        {
+          "id": "C",
+          "text": "By seizing the tenant's unrelated assets"
+        },
+        {
+          "id": "D",
+          "text": "By filing a criminal complaint for every overstay"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Expiry of the contractual term does not authorise forcible eviction. The statutory process and applicable grounds must be followed.",
+      "option_analysis": {
+        "A": "Correct. Expiry of the contractual term does not authorise forcible eviction. The statutory process and applicable grounds must be followed.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Sections 4 and 21",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Termination and eviction"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT057",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Termination and eviction",
+      "question": "A tenant who receives an eviction application should:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Appear before the competent Rent Court and file a response with supporting evidence"
+        },
+        {
+          "id": "B",
+          "text": "Ignore the summons"
+        },
+        {
+          "id": "C",
+          "text": "Transfer the property to a third party"
+        },
+        {
+          "id": "D",
+          "text": "Destroy rent receipts"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The tenant should respond within the prescribed procedure and produce the agreement, payment records and other relevant evidence.",
+      "option_analysis": {
+        "A": "Correct. The tenant should respond within the prescribed procedure and produce the agreement, payment records and other relevant evidence.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Sections 30 onwards",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Termination and eviction"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT058",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Termination and eviction",
+      "question": "A landlord's claim for repossession on a statutory ground must be:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Proved in accordance with the Act and procedural rules"
+        },
+        {
+          "id": "B",
+          "text": "Accepted solely on the landlord's assertion"
+        },
+        {
+          "id": "C",
+          "text": "Decided by the police station"
+        },
+        {
+          "id": "D",
+          "text": "Decided by the property broker"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Rent Court determines statutory disputes on pleadings and evidence. A bare assertion does not replace proof.",
+      "option_analysis": {
+        "A": "Correct. The Rent Court determines statutory disputes on pleadings and evidence. A bare assertion does not replace proof.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Sections 21 and 30 onwards",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Termination and eviction"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT059",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Termination and eviction",
+      "question": "A tenant's right to remain in possession after expiry of the agreed term:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Depends on the Act, the agreement and the legal consequences of holding over"
+        },
+        {
+          "id": "B",
+          "text": "Always continues for life"
+        },
+        {
+          "id": "C",
+          "text": "Automatically becomes ownership"
+        },
+        {
+          "id": "D",
+          "text": "Is decided by the electricity board"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The legal effect of expiry and continued possession must be analysed under the Act, agreement and applicable property law.",
+      "option_analysis": {
+        "A": "Correct. The legal effect of expiry and continued possession must be analysed under the Act, agreement and applicable property law.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Sections 4 and 21; Transfer of Property Act where applicable",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Termination and eviction"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT060",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Termination and eviction",
+      "question": "A landlord seeking repossession for repairs or reconstruction must:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Satisfy the relevant statutory ground and conditions"
+        },
+        {
+          "id": "B",
+          "text": "Simply announce that work is planned"
+        },
+        {
+          "id": "C",
+          "text": "Rely only on a contractor's oral statement"
+        },
+        {
+          "id": "D",
+          "text": "Evict without filing before the Rent Court"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Repossession grounds involving repairs, reconstruction or redevelopment are subject to the specific statutory requirements and proof.",
+      "option_analysis": {
+        "A": "Correct. Repossession grounds involving repairs, reconstruction or redevelopment are subject to the specific statutory requirements and proof.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 21",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Termination and eviction"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT061",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Termination and eviction",
+      "question": "A tenant's death during tenancy should be dealt with:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Under the Act's definition and provisions concerning successors or family members, as applicable"
+        },
+        {
+          "id": "B",
+          "text": "By automatic forfeiture in every case"
+        },
+        {
+          "id": "C",
+          "text": "By transferring ownership to the landlord"
+        },
+        {
+          "id": "D",
+          "text": "By treating the premises as abandoned without inquiry"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act contains provisions concerning successors in the event of a tenant's death. The precise statutory definition and facts must be applied.",
+      "option_analysis": {
+        "A": "Correct. The Act contains provisions concerning successors in the event of a tenant's death. The precise statutory definition and facts must be applied.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 2; relevant tenancy provisions",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Termination and eviction"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT062",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Termination and eviction",
+      "question": "A landlord's death during tenancy:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Does not by itself extinguish the tenancy; rights may devolve according to law"
+        },
+        {
+          "id": "B",
+          "text": "Automatically terminates the tenancy"
+        },
+        {
+          "id": "C",
+          "text": "Makes rent payable to the police"
+        },
+        {
+          "id": "D",
+          "text": "Transfers the premises to the tenant"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A landlord's death does not itself end the tenancy. The rights and obligations may devolve on legal representatives or successors under applicable law.",
+      "option_analysis": {
+        "A": "Correct. A landlord's death does not itself end the tenancy. The rights and obligations may devolve on legal representatives or successors under applicable law.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "General property and succession law; Act",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Termination and eviction"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT063",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Termination and eviction",
+      "question": "A tenant who voluntarily surrenders possession should obtain:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Written acknowledgement of surrender and settlement of rent and deposit"
+        },
+        {
+          "id": "B",
+          "text": "Only a verbal assurance"
+        },
+        {
+          "id": "C",
+          "text": "A new sale deed"
+        },
+        {
+          "id": "D",
+          "text": "A criminal court order"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Written evidence of surrender, handover and settlement helps avoid later disputes about possession, arrears and the security deposit.",
+      "option_analysis": {
+        "A": "Correct. Written evidence of surrender, handover and settlement helps avoid later disputes about possession, arrears and the security deposit.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Tenancy agreement; Evidence principles",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Termination and eviction"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT064",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Termination and eviction",
+      "question": "A landlord's claim that the tenant has sublet without consent should be supported by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Evidence of subletting or transfer and the relevant agreement terms"
+        },
+        {
+          "id": "B",
+          "text": "A bare suspicion"
+        },
+        {
+          "id": "C",
+          "text": "The tenant's age"
+        },
+        {
+          "id": "D",
+          "text": "A property tax receipt alone"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The party asserting unauthorised subletting should produce evidence sufficient to establish the statutory ground and relevant contractual restriction.",
+      "option_analysis": {
+        "A": "Correct. The party asserting unauthorised subletting should produce evidence sufficient to establish the statutory ground and relevant contractual restriction.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 21; Evidence principles",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Termination and eviction"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT065",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Rent Authority and adjudication",
+      "question": "The Act provides for adjudication of landlord-tenant disputes by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rent Court, with appeals to the Rent Tribunal as provided by the Act"
+        },
+        {
+          "id": "B",
+          "text": "Only the police"
+        },
+        {
+          "id": "C",
+          "text": "Only the Sub-Registrar"
+        },
+        {
+          "id": "D",
+          "text": "Only the Consumer Commission"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act establishes a specialised adjudicatory structure comprising Rent Courts and Rent Tribunals.",
+      "option_analysis": {
+        "A": "Correct. The Act establishes a specialised adjudicatory structure comprising Rent Courts and Rent Tribunals.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Sections 30 onwards",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Rent Authority and adjudication"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT066",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Rent Authority and adjudication",
+      "question": "The Rent Tribunal primarily exercises:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Appellate jurisdiction over orders of the Rent Court as provided by the Act"
+        },
+        {
+          "id": "B",
+          "text": "Original criminal jurisdiction over all offences"
+        },
+        {
+          "id": "C",
+          "text": "Company winding-up jurisdiction"
+        },
+        {
+          "id": "D",
+          "text": "Registration of title deeds"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Rent Tribunal hears appeals against Rent Court orders under the statutory framework.",
+      "option_analysis": {
+        "A": "Correct. The Rent Tribunal hears appeals against Rent Court orders under the statutory framework.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Sections 30 onwards",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Rent Authority and adjudication"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT067",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Rent Authority and adjudication",
+      "question": "A party challenging a Rent Court order should:",
+      "options": [
+        {
+          "id": "A",
+          "text": "File an appeal before the Rent Tribunal within the prescribed period and in the prescribed manner"
+        },
+        {
+          "id": "B",
+          "text": "File an appeal before any police station"
+        },
+        {
+          "id": "C",
+          "text": "Approach the Sub-Registrar"
+        },
+        {
+          "id": "D",
+          "text": "Ignore the order until execution"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act provides an appellate route to the Rent Tribunal subject to statutory limitation and procedure.",
+      "option_analysis": {
+        "A": "Correct. The Act provides an appellate route to the Rent Tribunal subject to statutory limitation and procedure.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Relevant appeal provisions of the Act",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Rent Authority and adjudication"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT068",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Rent Authority and adjudication",
+      "question": "The Rent Court's jurisdiction is principally concerned with:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Matters assigned to it under the tenancy legislation"
+        },
+        {
+          "id": "B",
+          "text": "All criminal offences in Tamil Nadu"
+        },
+        {
+          "id": "C",
+          "text": "All matrimonial disputes"
+        },
+        {
+          "id": "D",
+          "text": "All company insolvency matters"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Rent Court is a specialised forum for disputes and applications allocated by the Act.",
+      "option_analysis": {
+        "A": "Correct. The Rent Court is a specialised forum for disputes and applications allocated by the Act.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Sections 30 onwards",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Rent Authority and adjudication"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT069",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Rent Authority and adjudication",
+      "question": "A party before the Rent Court should rely on:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The tenancy agreement, rent records, notices and other relevant evidence"
+        },
+        {
+          "id": "B",
+          "text": "Unverified allegations alone"
+        },
+        {
+          "id": "C",
+          "text": "A social media post alone"
+        },
+        {
+          "id": "D",
+          "text": "A property brochure alone"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The statutory forum determines disputes on relevant pleadings and evidence. Documentary records are often central to tenancy disputes.",
+      "option_analysis": {
+        "A": "Correct. The statutory forum determines disputes on relevant pleadings and evidence. Documentary records are often central to tenancy disputes.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Act; Rules; Evidence principles",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Rent Authority and adjudication"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT070",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Rent Authority and adjudication",
+      "question": "The Act's specialised forum is intended to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Provide a dedicated and time-bound mechanism for tenancy disputes"
+        },
+        {
+          "id": "B",
+          "text": "Replace the High Court's constitutional jurisdiction"
+        },
+        {
+          "id": "C",
+          "text": "Decide criminal trials under the Bharatiya Nyaya Sanhita"
+        },
+        {
+          "id": "D",
+          "text": "Register every conveyance in Tamil Nadu"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act establishes dedicated tenancy adjudication and prescribes procedural timelines to facilitate resolution.",
+      "option_analysis": {
+        "A": "Correct. The Act establishes dedicated tenancy adjudication and prescribes procedural timelines to facilitate resolution.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Sections 30 onwards",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Rent Authority and adjudication"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT071",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Rent Authority and adjudication",
+      "question": "A Rent Authority's administrative record should not be confused with:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A final judicial eviction order of the Rent Court"
+        },
+        {
+          "id": "B",
+          "text": "A tenancy information record"
+        },
+        {
+          "id": "C",
+          "text": "An entry concerning the tenancy agreement"
+        },
+        {
+          "id": "D",
+          "text": "A statutory filing"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Rent Authority's administrative functions are distinct from adjudication and an eviction order made by the Rent Court.",
+      "option_analysis": {
+        "A": "Correct. The Rent Authority's administrative functions are distinct from adjudication and an eviction order made by the Rent Court.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Sections 4 and 30 onwards",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Rent Authority and adjudication"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT072",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Rent Authority and adjudication",
+      "question": "Where a party fails to comply with a Rent Court order, enforcement is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Governed by the Act and applicable execution procedure"
+        },
+        {
+          "id": "B",
+          "text": "Left entirely to private force"
+        },
+        {
+          "id": "C",
+          "text": "Automatically waived"
+        },
+        {
+          "id": "D",
+          "text": "Transferred to the local police without process"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Orders must be enforced through the statutory mechanism and applicable procedure, not private self-help.",
+      "option_analysis": {
+        "A": "Correct. Orders must be enforced through the statutory mechanism and applicable procedure, not private self-help.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Act; relevant enforcement provisions",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Rent Authority and adjudication"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT073",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Rent Authority and adjudication",
+      "question": "A party should check the applicable limitation period for an appeal because:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Delay may affect maintainability, subject to any statutory power to condone it"
+        },
+        {
+          "id": "B",
+          "text": "All appeals are always unlimited in time"
+        },
+        {
+          "id": "C",
+          "text": "The Rent Tribunal has no limitation rules"
+        },
+        {
+          "id": "D",
+          "text": "Limitation applies only to criminal cases"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Appeals are subject to statutory time limits and any express power to condone delay. The exact provision must be checked.",
+      "option_analysis": {
+        "A": "Correct. Appeals are subject to statutory time limits and any express power to condone delay. The exact provision must be checked.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Relevant appeal provisions of the Act",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Rent Authority and adjudication"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT074",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Rent Authority and adjudication",
+      "question": "A Rent Court proceeding should be distinguished from an ordinary civil suit because:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Rent Court is a specialised statutory forum with jurisdiction and procedure defined by the Act"
+        },
+        {
+          "id": "B",
+          "text": "It is always a criminal trial"
+        },
+        {
+          "id": "C",
+          "text": "It can decide every property dispute"
+        },
+        {
+          "id": "D",
+          "text": "It is an arbitration tribunal by default"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Rent Court's jurisdiction and procedure arise from the tenancy statute. It is not a general civil court for all property disputes.",
+      "option_analysis": {
+        "A": "Correct. The Rent Court's jurisdiction and procedure arise from the tenancy statute. It is not a general civil court for all property disputes.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Sections 30 onwards",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Rent Authority and adjudication"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT075",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Rent Authority and adjudication",
+      "question": "A dispute about title to ownership, unrelated to a tenancy issue, should not automatically be treated as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Within the Rent Court's tenancy jurisdiction"
+        },
+        {
+          "id": "B",
+          "text": "A matter potentially requiring an appropriate civil proceeding"
+        },
+        {
+          "id": "C",
+          "text": "A dispute requiring analysis of the relief claimed"
+        },
+        {
+          "id": "D",
+          "text": "A question of property law"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Rent Court has statutory tenancy jurisdiction, not unlimited jurisdiction over every title dispute. The precise issue and relief matter.",
+      "option_analysis": {
+        "A": "Correct. The Rent Court has statutory tenancy jurisdiction, not unlimited jurisdiction over every title dispute. The precise issue and relief matter.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Sections 30 onwards; general civil jurisdiction",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Rent Authority and adjudication"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT076",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Legacy rent-control principles",
+      "question": "Before applying an older Tamil Nadu Buildings (Lease and Rent Control) framework to a current tenancy, a lawyer should first:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Check the repeal, savings and transitional provisions of the 2017 Act and the relevant commencement position"
+        },
+        {
+          "id": "B",
+          "text": "Assume the old law governs every new tenancy"
+        },
+        {
+          "id": "C",
+          "text": "Ignore the date of institution"
+        },
+        {
+          "id": "D",
+          "text": "Apply both statutes cumulatively without analysis"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The 2017 Act contains repeal and savings provisions. The applicable regime depends on commencement, transition and the proceeding's facts.",
+      "option_analysis": {
+        "A": "Correct. The 2017 Act contains repeal and savings provisions. The applicable regime depends on commencement, transition and the proceeding's facts.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 46; commencement and savings provisions",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Legacy rent-control principles"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT077",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Legacy rent-control principles",
+      "question": "The Tamil Nadu Regulation of Rights and Responsibilities of Landlords and Tenants Act, 2017 was brought into force on:",
+      "options": [
+        {
+          "id": "A",
+          "text": "22 February 2019"
+        },
+        {
+          "id": "B",
+          "text": "1 January 2017"
+        },
+        {
+          "id": "C",
+          "text": "15 August 2020"
+        },
+        {
+          "id": "D",
+          "text": "1 July 2024"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act was brought into force in Tamil Nadu on 22 February 2019. The commencement notification should be checked for litigation and transitional questions.",
+      "option_analysis": {
+        "A": "Correct. The Act was brought into force in Tamil Nadu on 22 February 2019. The commencement notification should be checked for litigation and transitional questions.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Commencement notification; Section 1",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Legacy rent-control principles"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT078",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Legacy rent-control principles",
+      "question": "The Tamil Nadu Tenancy Rules were notified in:",
+      "options": [
+        {
+          "id": "A",
+          "text": "2019"
+        },
+        {
+          "id": "B",
+          "text": "2017"
+        },
+        {
+          "id": "C",
+          "text": "2022"
+        },
+        {
+          "id": "D",
+          "text": "2001"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Tamil Nadu Tenancy Rules, 2019 prescribe forms and procedural details under the 2017 Act.",
+      "option_analysis": {
+        "A": "Correct. The Tamil Nadu Tenancy Rules, 2019 prescribe forms and procedural details under the 2017 Act.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Tamil Nadu Tenancy Rules, 2019",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Legacy rent-control principles"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT079",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Legacy rent-control principles",
+      "question": "A proceeding instituted under the repealed rent-control law before the new Act's commencement should be examined under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The express savings and transitional provisions"
+        },
+        {
+          "id": "B",
+          "text": "The new Act automatically in every respect"
+        },
+        {
+          "id": "C",
+          "text": "The law chosen by the tenant after filing"
+        },
+        {
+          "id": "D",
+          "text": "No law"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Savings provisions determine the treatment of pending proceedings. The transition must be analysed rather than assumed.",
+      "option_analysis": {
+        "A": "Correct. Savings provisions determine the treatment of pending proceedings. The transition must be analysed rather than assumed.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 46",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Legacy rent-control principles"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT080",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Legacy rent-control principles",
+      "question": "The repeal of the earlier Tamil Nadu Buildings (Lease and Rent Control) Act does not necessarily mean:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Every pending proceeding is automatically nullified"
+        },
+        {
+          "id": "B",
+          "text": "The new Act governs matters within its scope"
+        },
+        {
+          "id": "C",
+          "text": "Savings provisions may preserve specified matters"
+        },
+        {
+          "id": "D",
+          "text": "The commencement date is relevant"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Repeal is subject to savings and transitional provisions. Pending proceedings may be preserved or dealt with as the statute directs.",
+      "option_analysis": {
+        "A": "Correct. Repeal is subject to savings and transitional provisions. Pending proceedings may be preserved or dealt with as the statute directs.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 46",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Legacy rent-control principles"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT081",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Legacy rent-control principles",
+      "question": "A lawyer assessing a tenancy dispute from 2018 should pay particular attention to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The date of the tenancy and whether the new Act had commenced when the relevant event occurred"
+        },
+        {
+          "id": "B",
+          "text": "Only the current market rent"
+        },
+        {
+          "id": "C",
+          "text": "Only the tenant's occupation today"
+        },
+        {
+          "id": "D",
+          "text": "Only the date of the lawyer's opinion"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The new Act commenced in 2019, so dates and savings provisions are material when identifying the governing regime.",
+      "option_analysis": {
+        "A": "Correct. The new Act commenced in 2019, so dates and savings provisions are material when identifying the governing regime.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 1; Section 46; commencement notification",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Legacy rent-control principles"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT082",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Legacy rent-control principles",
+      "question": "The 2017 Act's statutory framework should be read together with:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Tamil Nadu Tenancy Rules, 2019 and relevant notifications"
+        },
+        {
+          "id": "B",
+          "text": "Only the Indian Penal Code"
+        },
+        {
+          "id": "C",
+          "text": "Only the Companies Act"
+        },
+        {
+          "id": "D",
+          "text": "Only municipal tax rules"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Rules prescribe forms and procedural details and must be read with the parent Act and relevant notifications.",
+      "option_analysis": {
+        "A": "Correct. The Rules prescribe forms and procedural details and must be read with the parent Act and relevant notifications.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Tamil Nadu Tenancy Rules, 2019",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Legacy rent-control principles"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT083",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Legacy rent-control principles",
+      "question": "The Rent Authority, Rent Court and Rent Tribunal under the 2017 Act should not be confused with:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The authorities and forums constituted under the repealed rent-control framework"
+        },
+        {
+          "id": "B",
+          "text": "The statutory tenancy agreement"
+        },
+        {
+          "id": "C",
+          "text": "The landlord and tenant"
+        },
+        {
+          "id": "D",
+          "text": "The premises"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The 2017 Act establishes its own institutional framework. Earlier forums and current forums must be distinguished, subject to savings provisions.",
+      "option_analysis": {
+        "A": "Correct. The 2017 Act establishes its own institutional framework. Earlier forums and current forums must be distinguished, subject to savings provisions.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Sections 30 onwards; Section 46",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Legacy rent-control principles"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT084",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Practical application and evidence",
+      "question": "In a dispute over alleged rent arrears, the most useful initial documents are:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tenancy agreement, rent receipts, bank statements and demand notices"
+        },
+        {
+          "id": "B",
+          "text": "Only photographs of the building exterior"
+        },
+        {
+          "id": "C",
+          "text": "Only the landlord's identity card"
+        },
+        {
+          "id": "D",
+          "text": "Only the tenant's employment letter"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The agreement and payment records directly address the agreed rent, due dates and payments. Notices help establish procedural compliance.",
+      "option_analysis": {
+        "A": "Correct. The agreement and payment records directly address the agreed rent, due dates and payments. Notices help establish procedural compliance.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Sections 4, 11 and 14; Evidence principles",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Practical application and evidence"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT085",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Practical application and evidence",
+      "question": "A landlord alleges damage beyond normal wear and tear. The strongest supporting evidence may include:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inspection records, dated photographs, repair estimates and handover documents"
+        },
+        {
+          "id": "B",
+          "text": "A neighbour's unsupported opinion alone"
+        },
+        {
+          "id": "C",
+          "text": "A property advertisement"
+        },
+        {
+          "id": "D",
+          "text": "A rent receipt unrelated to the damage"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Contemporaneous records help establish the property's condition and whether damage exceeds ordinary wear and tear.",
+      "option_analysis": {
+        "A": "Correct. Contemporaneous records help establish the property's condition and whether damage exceeds ordinary wear and tear.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 11 and Schedule; Evidence principles",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Practical application and evidence"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT086",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Practical application and evidence",
+      "question": "A tenant alleges that the landlord refused rent. The tenant should ideally produce:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Written tender or communication, bank proof and records of statutory deposit if made"
+        },
+        {
+          "id": "B",
+          "text": "Only an oral statement made months later"
+        },
+        {
+          "id": "C",
+          "text": "The landlord's unrelated tax return"
+        },
+        {
+          "id": "D",
+          "text": "A photograph of the tenant"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Evidence of tender, refusal and any statutory deposit is central to a dispute about rent refusal.",
+      "option_analysis": {
+        "A": "Correct. Evidence of tender, refusal and any statutory deposit is central to a dispute about rent refusal.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 14; Evidence principles",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Practical application and evidence"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT087",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Practical application and evidence",
+      "question": "A tenancy agreement signed by an agent should be checked for:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The agent's authority to act for the landlord or tenant"
+        },
+        {
+          "id": "B",
+          "text": "The agent's school certificate"
+        },
+        {
+          "id": "C",
+          "text": "The agent's personal rent payments"
+        },
+        {
+          "id": "D",
+          "text": "The agent's unrelated property ownership"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "An agent can act only within actual or legally recognised authority. Authority to execute the tenancy agreement should be established.",
+      "option_analysis": {
+        "A": "Correct. An agent can act only within actual or legally recognised authority. Authority to execute the tenancy agreement should be established.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 4; general agency law",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Practical application and evidence"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT088",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Practical application and evidence",
+      "question": "Where the tenancy agreement contains an ambiguous repair clause, the court should:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Read the clause with the whole agreement, the Act and applicable Rules"
+        },
+        {
+          "id": "B",
+          "text": "Ignore the statute"
+        },
+        {
+          "id": "C",
+          "text": "Assume all repairs belong to the tenant"
+        },
+        {
+          "id": "D",
+          "text": "Assume all repairs belong to the landlord without analysis"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Contractual terms must be interpreted consistently with mandatory statutory provisions and the agreement as a whole.",
+      "option_analysis": {
+        "A": "Correct. Contractual terms must be interpreted consistently with mandatory statutory provisions and the agreement as a whole.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 11 and Schedule; contract interpretation",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Practical application and evidence"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT089",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Practical application and evidence",
+      "question": "A broker's receipt for brokerage payment ordinarily proves:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Payment of brokerage, not by itself the full terms of the tenancy"
+        },
+        {
+          "id": "B",
+          "text": "Ownership of the premises"
+        },
+        {
+          "id": "C",
+          "text": "The tenant's payment of every month's rent"
+        },
+        {
+          "id": "D",
+          "text": "A Rent Court eviction order"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A brokerage receipt proves the payment it records. It does not replace the tenancy agreement or prove unrelated rent payments.",
+      "option_analysis": {
+        "A": "Correct. A brokerage receipt proves the payment it records. It does not replace the tenancy agreement or prove unrelated rent payments.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Evidence principles; Section 4",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Practical application and evidence"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT090",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Practical application and evidence",
+      "question": "If the tenancy agreement and bank records conflict about rent paid, the court should:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Evaluate authenticity, dates, purpose and the full evidence rather than accepting one record mechanically"
+        },
+        {
+          "id": "B",
+          "text": "Always prefer the landlord's version"
+        },
+        {
+          "id": "C",
+          "text": "Always prefer the tenant's version"
+        },
+        {
+          "id": "D",
+          "text": "Ignore both records"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The fact-finder must evaluate the evidence as a whole, including transaction descriptions, receipts and surrounding circumstances.",
+      "option_analysis": {
+        "A": "Correct. The fact-finder must evaluate the evidence as a whole, including transaction descriptions, receipts and surrounding circumstances.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Evidence principles",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Practical application and evidence"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT091",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Practical application and evidence",
+      "question": "A landlord issues an eviction notice but does not establish a statutory ground. The notice alone:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Does not automatically establish entitlement to an eviction order"
+        },
+        {
+          "id": "B",
+          "text": "Automatically proves the case"
+        },
+        {
+          "id": "C",
+          "text": "Transfers possession to the landlord"
+        },
+        {
+          "id": "D",
+          "text": "Binds the Rent Court conclusively"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A notice may be procedurally relevant, but the landlord must establish a statutory ground and comply with the Act.",
+      "option_analysis": {
+        "A": "Correct. A notice may be procedurally relevant, but the landlord must establish a statutory ground and comply with the Act.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 21",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Practical application and evidence"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT092",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Practical application and evidence",
+      "question": "The best first step when advising a tenant served with a Rent Court notice is to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Check the forum, limitation, pleadings, tenancy agreement, payment history and response deadline"
+        },
+        {
+          "id": "B",
+          "text": "Advise immediate surrender in every case"
+        },
+        {
+          "id": "C",
+          "text": "Ignore the notice until execution"
+        },
+        {
+          "id": "D",
+          "text": "Destroy the original agreement"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A sound response begins with jurisdiction, limitation and documentary review, followed by a timely pleading and evidence plan.",
+      "option_analysis": {
+        "A": "Correct. A sound response begins with jurisdiction, limitation and documentary review, followed by a timely pleading and evidence plan.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Act; Rules; procedural principles",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Practical application and evidence"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT093",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Practical application and evidence",
+      "question": "The best first step when advising a landlord seeking repossession is to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Identify the precise statutory ground, gather proof and comply with notice and forum requirements"
+        },
+        {
+          "id": "B",
+          "text": "Change the locks immediately"
+        },
+        {
+          "id": "C",
+          "text": "Threaten the tenant's employer"
+        },
+        {
+          "id": "D",
+          "text": "Stop providing essential services"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The landlord must identify and prove a statutory ground and follow the prescribed procedure. Self-help is legally risky.",
+      "option_analysis": {
+        "A": "Correct. The landlord must identify and prove a statutory ground and follow the prescribed procedure. Self-help is legally risky.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 21; Sections 30 onwards",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Practical application and evidence"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT094",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Practical application and evidence",
+      "question": "A tenant's payment of rent after receiving a notice should be documented because:",
+      "options": [
+        {
+          "id": "A",
+          "text": "It may affect the arrears calculation and the statutory ground relied upon"
+        },
+        {
+          "id": "B",
+          "text": "It automatically defeats every eviction ground"
+        },
+        {
+          "id": "C",
+          "text": "It transfers ownership"
+        },
+        {
+          "id": "D",
+          "text": "It makes the notice void in every case"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Payment can affect the arrears issue, but does not necessarily defeat other grounds. Accurate records are essential.",
+      "option_analysis": {
+        "A": "Correct. Payment can affect the arrears issue, but does not necessarily defeat other grounds. Accurate records are essential.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Sections 11, 14 and 21",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Practical application and evidence"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT095",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Practical application and evidence",
+      "question": "A tenancy dispute involving both arrears and alleged property damage should be analysed:",
+      "options": [
+        {
+          "id": "A",
+          "text": "As separate issues with distinct evidence and statutory consequences"
+        },
+        {
+          "id": "B",
+          "text": "As one issue where proof of damage proves arrears"
+        },
+        {
+          "id": "C",
+          "text": "As automatically criminal"
+        },
+        {
+          "id": "D",
+          "text": "Without reference to the agreement"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Arrears and property damage involve different factual questions and may support different remedies. Each must be proved separately.",
+      "option_analysis": {
+        "A": "Correct. Arrears and property damage involve different factual questions and may support different remedies. Each must be proved separately.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Sections 11, 14 and 21",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Practical application and evidence"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT096",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Practical application and evidence",
+      "question": "A lawyer should verify the current prescribed forms and filing method before submitting a tenancy application because:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Rules and administrative directions may prescribe the required format and process"
+        },
+        {
+          "id": "B",
+          "text": "Forms never change"
+        },
+        {
+          "id": "C",
+          "text": "Any handwritten paper is necessarily sufficient"
+        },
+        {
+          "id": "D",
+          "text": "The broker chooses the court form"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Rules and relevant administrative directions govern prescribed forms and filing details. Current requirements should be checked before filing.",
+      "option_analysis": {
+        "A": "Correct. The Rules and relevant administrative directions govern prescribed forms and filing details. Current requirements should be checked before filing.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Tamil Nadu Tenancy Rules, 2019",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Practical application and evidence"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT097",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Practical application and evidence",
+      "question": "A landlord and tenant agree to settle a pending tenancy dispute. They should:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Record the settlement clearly and place it before the competent forum where required"
+        },
+        {
+          "id": "B",
+          "text": "Rely only on an oral promise and ignore the case"
+        },
+        {
+          "id": "C",
+          "text": "Destroy the court record"
+        },
+        {
+          "id": "D",
+          "text": "Assume the case ends without informing the forum"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A documented settlement and appropriate steps before the forum reduce uncertainty about compliance and disposal.",
+      "option_analysis": {
+        "A": "Correct. A documented settlement and appropriate steps before the forum reduce uncertainty about compliance and disposal.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Act; procedural principles",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Practical application and evidence"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT098",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Practical application and evidence",
+      "question": "The most important distinction between a tenancy and a licence is generally:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The legal nature of the right granted, including whether an interest or exclusive possession is created, assessed from substance and intention"
+        },
+        {
+          "id": "B",
+          "text": "The title printed on the document alone"
+        },
+        {
+          "id": "C",
+          "text": "Whether the payment is called a fee or rent"
+        },
+        {
+          "id": "D",
+          "text": "Whether the document is typed"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The substance of the arrangement, intention and rights granted matter. Labels alone do not conclusively determine whether an arrangement is a lease or licence.",
+      "option_analysis": {
+        "A": "Correct. The substance of the arrangement, intention and rights granted matter. Labels alone do not conclusively determine whether an arrangement is a lease or licence.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Transfer of Property Act, Section 105; Easements Act; case law",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Practical application and evidence"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT099",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Practical application and evidence",
+      "question": "A lease under the Transfer of Property Act is generally a transfer of:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A right to enjoy immovable property for a certain time or in perpetuity, for consideration"
+        },
+        {
+          "id": "B",
+          "text": "Ownership absolutely in every case"
+        },
+        {
+          "id": "C",
+          "text": "A right to vote in a local election"
+        },
+        {
+          "id": "D",
+          "text": "A debt claim only"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 105 of the Transfer of Property Act defines a lease as a transfer of a right to enjoy immovable property for a certain time or in perpetuity for consideration.",
+      "option_analysis": {
+        "A": "Correct. Section 105 of the Transfer of Property Act defines a lease as a transfer of a right to enjoy immovable property for a certain time or in perpetuity for consideration.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Transfer of Property Act, Section 105",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Practical application and evidence"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "TNRENT100",
+      "subject": "Tamil Nadu Tenancy and Rent Laws",
+      "topic": "Practical application and evidence",
+      "question": "A tenancy agreement under the 2017 Act should not be treated as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A document that automatically conveys ownership to the tenant"
+        },
+        {
+          "id": "B",
+          "text": "Evidence of agreed tenancy terms"
+        },
+        {
+          "id": "C",
+          "text": "A record relevant to rent disputes"
+        },
+        {
+          "id": "D",
+          "text": "A document governed by the Act"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A tenancy grants occupation or a right to occupy under agreed terms; it does not by itself transfer ownership.",
+      "option_analysis": {
+        "A": "Correct. A tenancy grants occupation or a right to occupy under agreed terms; it does not by itself transfer ownership.",
+        "B": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "C": "Incorrect. This option does not accurately state the applicable legal rule.",
+        "D": "Incorrect. This option does not accurately state the applicable legal rule."
+      },
+      "legal_reference": "Section 2; Section 4; Transfer of Property Act",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Tamil Nadu Tenancy",
+        "Rent Law",
+        "Practical application and evidence"
+      ],
+      "verification_status": "editorial_review_required"
+    }
+  ]
+}

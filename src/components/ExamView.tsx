@@ -19,6 +19,8 @@ interface ExamViewProps {
   durationMinutes?: number;
   initialAnswers?: Record<string, Answer>;
   initialMarked?: string[];
+  optionOrders?: Record<string, OptionKey[]>;
+  negativeMarkPerWrong?: number;
   onSubmit: (answers: Record<string, Answer>, marked: string[]) => void;
   onExit: () => void;
 }
@@ -29,6 +31,8 @@ export const ExamView: React.FC<ExamViewProps> = ({
   durationMinutes,
   initialAnswers = {},
   initialMarked = [],
+  optionOrders,
+  negativeMarkPerWrong = 0,
   onSubmit,
   onExit
 }) => {
@@ -189,7 +193,17 @@ export const ExamView: React.FC<ExamViewProps> = ({
                 )}
               </div>
 
-              <div className="flex items-center gap-2">
+              <div className="flex flex-wrap items-center gap-2">
+                {currentQuestion.difficulty && (
+                  <span className="font-mono text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-[#FAF8F5] text-[#4A5568] border border-[#E8E2DA]">
+                    {currentQuestion.difficulty}
+                  </span>
+                )}
+                {currentQuestion.examTrack === 'tn-civil-judge' && !currentQuestion.verified && (
+                  <span className="font-mono text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200">
+                    Unverified Practice
+                  </span>
+                )}
                 {isWithdrawn ? (
                   <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-[#FEF2F2] text-[#991B1B] border border-[#FECACA] font-mono text-[10px] font-bold uppercase">
                     <ShieldAlert className="w-3 h-3 text-[#991B1B]" />
@@ -197,7 +211,7 @@ export const ExamView: React.FC<ExamViewProps> = ({
                   </span>
                 ) : (
                   <span className="font-mono text-[11px] text-[#22543D] bg-[#F0FDF4] px-2 py-0.5 rounded border border-[#BBF7D0]">
-                    1 Mark
+                    +1{negativeMarkPerWrong > 0 ? ` / -${negativeMarkPerWrong}` : ' Mark'}
                   </span>
                 )}
                 <button
@@ -247,10 +261,11 @@ export const ExamView: React.FC<ExamViewProps> = ({
 
             {/* Options */}
             <div className="space-y-3 pt-2">
-              {(['A', 'B', 'C', 'D'] as OptionKey[]).map(key => {
+              {((optionOrders && optionOrders[currentQuestion.id]) || (['A', 'B', 'C', 'D'] as OptionKey[])).map((key, displayIdx) => {
                 const text = currentQuestion.options[key];
                 if (!text) return null;
                 const isSelected = isOptionSelected(key);
+                const displayLabel = (['A', 'B', 'C', 'D'] as OptionKey[])[displayIdx] || key;
 
                 return (
                   <div
@@ -271,7 +286,7 @@ export const ExamView: React.FC<ExamViewProps> = ({
                           : 'bg-[#FAF8F5] text-[#1A365D] border border-[#E8E2DA]'
                       }`}
                     >
-                      {key}
+                      {displayLabel}
                     </span>
                     <span className="text-sm sm:text-base text-[#2D3748] pt-0.5 leading-relaxed font-sans">
                       {text}

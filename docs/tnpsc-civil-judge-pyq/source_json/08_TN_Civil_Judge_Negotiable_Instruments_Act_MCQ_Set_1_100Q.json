@@ -1,0 +1,4149 @@
+{
+  "metadata": {
+    "file_number": 8,
+    "title": "Tamil Nadu Civil Judge Examination: Negotiable Instruments Act, 1881 MCQ Set 1",
+    "question_count": 100,
+    "language": "English",
+    "content_type": "original_practice_questions",
+    "previous_year_questions": false,
+    "legal_cutoff_note": "Practice set based on the Negotiable Instruments Act, 1881, as amended. Verify current statutory text, rules, RBI directions and binding case law before final publication.",
+    "verification_status": "editorial_review_required",
+    "test_defaults": {
+      "pool_size": 100,
+      "default_question_count": 20,
+      "duration_minutes": 30,
+      "marks_per_question": 1,
+      "negative_marking": 0.1,
+      "shuffle_questions": true,
+      "shuffle_options": true,
+      "allow_review": true,
+      "show_explanations": "after_submission",
+      "supported_test_sizes": [
+        10,
+        20,
+        25,
+        50,
+        100
+      ]
+    },
+    "difficulty_distribution": {
+      "Easy": 30,
+      "Moderate": 43,
+      "Difficult": 27
+    },
+    "topic_distribution": {
+      "Definitions and instruments": 8,
+      "Negotiation and endorsement": 11,
+      "Presentment and payment": 8,
+      "Crossing and material alteration": 10,
+      "Holder and presumptions": 11,
+      "Dishonour and notice": 9,
+      "Section 138": 19,
+      "Section 139": 8,
+      "Company liability": 9,
+      "Procedure and special provisions": 7
+    }
+  },
+  "questions": [
+    {
+      "id": "NI001",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Definitions and instruments",
+      "question": "A promissory note under the Negotiable Instruments Act is an instrument in writing containing:",
+      "options": [
+        {
+          "id": "A",
+          "text": "An unconditional undertaking, signed by the maker, to pay a certain sum of money"
+        },
+        {
+          "id": "B",
+          "text": "An unconditional order directing another person to pay"
+        },
+        {
+          "id": "C",
+          "text": "A mere acknowledgement of an existing debt"
+        },
+        {
+          "id": "D",
+          "text": "A conditional promise to deliver goods"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A promissory note contains an unconditional undertaking by the maker to pay a certain sum of money to a certain person, to the order of that person, or to the bearer, subject to the statutory wording.",
+      "option_analysis": {
+        "A": "Correct. A promissory note contains an unconditional undertaking by the maker to pay a certain sum of money to a certain person, to the order of that person, or to the bearer, subject to the statutory wording.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 4",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Definitions and instruments"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI002",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Definitions and instruments",
+      "question": "A bill of exchange is primarily:",
+      "options": [
+        {
+          "id": "A",
+          "text": "An unconditional undertaking by the maker to pay"
+        },
+        {
+          "id": "B",
+          "text": "An unconditional order directing a certain person to pay a certain sum"
+        },
+        {
+          "id": "C",
+          "text": "A receipt for money already paid"
+        },
+        {
+          "id": "D",
+          "text": "A document transferring ownership of immovable property"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A bill of exchange is an instrument in writing containing an unconditional order, signed by the maker, directing a certain person to pay a certain sum of money.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. A bill of exchange is an instrument in writing containing an unconditional order, signed by the maker, directing a certain person to pay a certain sum of money.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 5",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Definitions and instruments"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI003",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Definitions and instruments",
+      "question": "A cheque is a bill of exchange:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Payable only after acceptance by the drawee"
+        },
+        {
+          "id": "B",
+          "text": "Drawn on a specified banker and not expressed to be payable otherwise than on demand"
+        },
+        {
+          "id": "C",
+          "text": "Payable only to the bearer"
+        },
+        {
+          "id": "D",
+          "text": "That must always be crossed"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A cheque is a bill of exchange drawn on a specified banker and is not expressed to be payable otherwise than on demand. It includes the statutory treatment of electronic and truncated cheques.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. A cheque is a bill of exchange drawn on a specified banker and is not expressed to be payable otherwise than on demand. It includes the statutory treatment of electronic and truncated cheques.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 6",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Definitions and instruments"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI004",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Definitions and instruments",
+      "question": "Which statement about a promissory note is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It contains an order to a banker"
+        },
+        {
+          "id": "B",
+          "text": "It requires acceptance by a drawee"
+        },
+        {
+          "id": "C",
+          "text": "It contains a promise by the maker to pay"
+        },
+        {
+          "id": "D",
+          "text": "It can be payable only to bearer"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The maker promises to pay in a promissory note. A bill of exchange contains an order to another person.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Correct. The maker promises to pay in a promissory note. A bill of exchange contains an order to another person.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 4",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Definitions and instruments"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI005",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Definitions and instruments",
+      "question": "The person who makes a promissory note is called the:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Drawer"
+        },
+        {
+          "id": "B",
+          "text": "Maker"
+        },
+        {
+          "id": "C",
+          "text": "Drawee"
+        },
+        {
+          "id": "D",
+          "text": "Acceptor"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The person who makes and signs a promissory note is the maker.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. The person who makes and signs a promissory note is the maker.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 4",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Definitions and instruments"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI006",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Definitions and instruments",
+      "question": "In a bill of exchange, the person directed to pay is the:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Payee"
+        },
+        {
+          "id": "B",
+          "text": "Endorsee"
+        },
+        {
+          "id": "C",
+          "text": "Drawee"
+        },
+        {
+          "id": "D",
+          "text": "Holder"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The drawee is the person directed by the drawer to pay. Upon acceptance, the drawee becomes the acceptor.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Correct. The drawee is the person directed by the drawer to pay. Upon acceptance, the drawee becomes the acceptor.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 7",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Definitions and instruments"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI007",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Definitions and instruments",
+      "question": "The person named in an instrument to whom or to whose order the money is directed to be paid is the:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Payee"
+        },
+        {
+          "id": "B",
+          "text": "Drawer"
+        },
+        {
+          "id": "C",
+          "text": "Maker"
+        },
+        {
+          "id": "D",
+          "text": "Acceptor"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The payee is the person named in the instrument to whom or to whose order payment is directed.",
+      "option_analysis": {
+        "A": "Correct. The payee is the person named in the instrument to whom or to whose order payment is directed.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 7",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Definitions and instruments"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI008",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Definitions and instruments",
+      "question": "A negotiable instrument payable to bearer is generally negotiated by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Registration"
+        },
+        {
+          "id": "B",
+          "text": "Delivery"
+        },
+        {
+          "id": "C",
+          "text": "Acceptance only"
+        },
+        {
+          "id": "D",
+          "text": "A court order"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A bearer instrument is negotiated by delivery. An order instrument is negotiated by endorsement and delivery.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. A bearer instrument is negotiated by delivery. An order instrument is negotiated by endorsement and delivery.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 47",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Definitions and instruments"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI009",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Negotiation and endorsement",
+      "question": "Negotiation of an instrument payable to order is ordinarily effected by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Delivery alone"
+        },
+        {
+          "id": "B",
+          "text": "Endorsement and delivery"
+        },
+        {
+          "id": "C",
+          "text": "Registration with the Sub-Registrar"
+        },
+        {
+          "id": "D",
+          "text": "Notarisation"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "An instrument payable to order is negotiated by the holder through endorsement and delivery.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. An instrument payable to order is negotiated by the holder through endorsement and delivery.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 48",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Negotiation and endorsement"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI010",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Negotiation and endorsement",
+      "question": "An endorsement in blank is one in which the endorser:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Specifies the endorsee by name"
+        },
+        {
+          "id": "B",
+          "text": "Signs the instrument without adding a direction to pay a specified person"
+        },
+        {
+          "id": "C",
+          "text": "Cancels the instrument"
+        },
+        {
+          "id": "D",
+          "text": "Writes that payment is conditional"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "An endorsement in blank consists of the endorser's signature alone and may convert an order instrument into one payable to bearer, subject to the Act.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. An endorsement in blank consists of the endorser's signature alone and may convert an order instrument into one payable to bearer, subject to the Act.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 16",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Negotiation and endorsement"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI011",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Negotiation and endorsement",
+      "question": "An endorsement in full:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Names the person to whom or to whose order the instrument is payable"
+        },
+        {
+          "id": "B",
+          "text": "Contains only the endorser's signature"
+        },
+        {
+          "id": "C",
+          "text": "Is invalid unless registered"
+        },
+        {
+          "id": "D",
+          "text": "Is the same as a crossing"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "An endorsement in full specifies the person to whom or to whose order the instrument is payable.",
+      "option_analysis": {
+        "A": "Correct. An endorsement in full specifies the person to whom or to whose order the instrument is payable.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 16",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Negotiation and endorsement"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI012",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Negotiation and endorsement",
+      "question": "A restrictive endorsement is one that:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Absolutely transfers all rights without condition"
+        },
+        {
+          "id": "B",
+          "text": "Restricts or excludes further negotiation, or constitutes the endorsee an agent to endorse or receive payment"
+        },
+        {
+          "id": "C",
+          "text": "Makes the instrument payable to bearer in every case"
+        },
+        {
+          "id": "D",
+          "text": "Cancels the drawer's liability"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The Act recognises endorsements that restrict or exclude further negotiation or make the endorsee an agent to deal with the instrument.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. The Act recognises endorsements that restrict or exclude further negotiation or make the endorsee an agent to deal with the instrument.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 50",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Negotiation and endorsement"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI013",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Negotiation and endorsement",
+      "question": "An endorsement which purports to transfer only a part of the amount payable is generally:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Valid as negotiation of the whole instrument"
+        },
+        {
+          "id": "B",
+          "text": "Valid if witnessed"
+        },
+        {
+          "id": "C",
+          "text": "Not valid for the purpose of negotiating the instrument, subject to the statutory exception for part payment"
+        },
+        {
+          "id": "D",
+          "text": "Automatically treated as a blank endorsement"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A negotiation endorsement must ordinarily be of the whole instrument. The Act recognises an endorsement for the balance after part payment has been made and noted.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Correct. A negotiation endorsement must ordinarily be of the whole instrument. The Act recognises an endorsement for the balance after part payment has been made and noted.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 56",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Negotiation and endorsement"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI014",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Negotiation and endorsement",
+      "question": "An instrument may be negotiated after maturity, but the transferee:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Always obtains the rights of a holder in due course"
+        },
+        {
+          "id": "B",
+          "text": "Cannot sue on it"
+        },
+        {
+          "id": "C",
+          "text": "Takes it subject to defects of title affecting it at the time of transfer"
+        },
+        {
+          "id": "D",
+          "text": "Automatically discharges prior parties"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Negotiation after maturity is possible, but the transferee does not obtain the special protection of a holder in due course against defects already affecting the instrument.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Correct. Negotiation after maturity is possible, but the transferee does not obtain the special protection of a holder in due course against defects already affecting the instrument.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 59",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Negotiation and endorsement"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI015",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Negotiation and endorsement",
+      "question": "A person deriving title to a negotiable instrument from a holder in due course generally obtains:",
+      "options": [
+        {
+          "id": "A",
+          "text": "No better title in any circumstances"
+        },
+        {
+          "id": "B",
+          "text": "The rights of that holder in due course, subject to statutory exceptions"
+        },
+        {
+          "id": "C",
+          "text": "Only a right to claim interest"
+        },
+        {
+          "id": "D",
+          "text": "Title only after court permission"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The Act protects a person deriving title from a holder in due course, subject to the statutory qualifications.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. The Act protects a person deriving title from a holder in due course, subject to the statutory qualifications.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 53",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Negotiation and endorsement"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI016",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Negotiation and endorsement",
+      "question": "An endorsement made after the instrument has been dishonoured by non-payment:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Has no legal effect in any circumstance"
+        },
+        {
+          "id": "B",
+          "text": "Operates as an endorsement after maturity and does not confer holder-in-due-course status"
+        },
+        {
+          "id": "C",
+          "text": "Automatically renews the instrument"
+        },
+        {
+          "id": "D",
+          "text": "Discharges all prior parties"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "An endorsement after dishonour operates subject to the rules applicable after maturity; the endorsee does not acquire holder-in-due-course status merely through that transfer.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. An endorsement after dishonour operates subject to the rules applicable after maturity; the endorsee does not acquire holder-in-due-course status merely through that transfer.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Sections 59 and 60",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Negotiation and endorsement"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI017",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Negotiation and endorsement",
+      "question": "Delivery of a negotiable instrument is essential to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Negotiation"
+        },
+        {
+          "id": "B",
+          "text": "Stamping only"
+        },
+        {
+          "id": "C",
+          "text": "Creation of every underlying contract"
+        },
+        {
+          "id": "D",
+          "text": "Registration of a company"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Negotiation requires delivery, whether alone for bearer instruments or along with endorsement for order instruments.",
+      "option_analysis": {
+        "A": "Correct. Negotiation requires delivery, whether alone for bearer instruments or along with endorsement for order instruments.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Sections 46 to 48",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Negotiation and endorsement"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI018",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Negotiation and endorsement",
+      "question": "An endorsement may be made by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The holder or a duly authorised person"
+        },
+        {
+          "id": "B",
+          "text": "Only a notary public"
+        },
+        {
+          "id": "C",
+          "text": "Only the drawee bank"
+        },
+        {
+          "id": "D",
+          "text": "Any stranger who possesses a photocopy"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "An endorsement is made by the holder or a person authorised to endorse on the holder's behalf.",
+      "option_analysis": {
+        "A": "Correct. An endorsement is made by the holder or a person authorised to endorse on the holder's behalf.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Sections 15 and 50",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Negotiation and endorsement"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI019",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Negotiation and endorsement",
+      "question": "A forged endorsement on an order instrument generally:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Passes valid title to every transferee"
+        },
+        {
+          "id": "B",
+          "text": "Does not confer title through the forged endorsement"
+        },
+        {
+          "id": "C",
+          "text": "Is cured by delivery alone"
+        },
+        {
+          "id": "D",
+          "text": "Is valid if the amount is small"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A forged endorsement is ordinarily a nullity and does not transfer title through the forged signature, subject to specific statutory rules and exceptions.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. A forged endorsement is ordinarily a nullity and does not transfer title through the forged signature, subject to specific statutory rules and exceptions.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Sections 27, 85 and general principles",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Negotiation and endorsement"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI020",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Presentment and payment",
+      "question": "Presentment for acceptance is generally relevant to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Every cheque"
+        },
+        {
+          "id": "B",
+          "text": "Certain bills of exchange where acceptance is necessary or required"
+        },
+        {
+          "id": "C",
+          "text": "Every promissory note"
+        },
+        {
+          "id": "D",
+          "text": "A crossed cheque only"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Presentment for acceptance applies to bills in circumstances recognised by the Act. A cheque does not require acceptance in the same manner.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. Presentment for acceptance applies to bills in circumstances recognised by the Act. A cheque does not require acceptance in the same manner.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Sections 61 to 63",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Presentment and payment"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI021",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Presentment and payment",
+      "question": "A cheque must ordinarily be presented for payment within:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Six months from its date in all cases"
+        },
+        {
+          "id": "B",
+          "text": "Its validity period, presently three months under RBI directions"
+        },
+        {
+          "id": "C",
+          "text": "One year from its date"
+        },
+        {
+          "id": "D",
+          "text": "Thirty days in all cases"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The Act refers to a reasonable time, while RBI directions require banks not to pay cheques presented beyond three months from their date. The three-month period is based on RBI directions, not a text inserted into Section 138.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. The Act refers to a reasonable time, while RBI directions require banks not to pay cheques presented beyond three months from their date. The three-month period is based on RBI directions, not a text inserted into Section 138.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Sections 72 and 138; RBI directions",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Presentment and payment"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI022",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Presentment and payment",
+      "question": "Presentment of a cheque for payment should ordinarily be made to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The drawer personally"
+        },
+        {
+          "id": "B",
+          "text": "The banker on whom it is drawn"
+        },
+        {
+          "id": "C",
+          "text": "The payee's employer"
+        },
+        {
+          "id": "D",
+          "text": "The Registrar of Companies"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A cheque is presented to the banker on whom it is drawn, subject to the statutory rules on presentment.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. A cheque is presented to the banker on whom it is drawn, subject to the statutory rules on presentment.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 72",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Presentment and payment"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI023",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Presentment and payment",
+      "question": "Where a bill is payable after sight, presentment for acceptance is made to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The drawer's advocate"
+        },
+        {
+          "id": "B",
+          "text": "The drawee"
+        },
+        {
+          "id": "C",
+          "text": "The payee's bank only"
+        },
+        {
+          "id": "D",
+          "text": "The endorser's employer"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A bill payable after sight must be presented for acceptance to the drawee within the period prescribed by the Act.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. A bill payable after sight must be presented for acceptance to the drawee within the period prescribed by the Act.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 61",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Presentment and payment"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI024",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Presentment and payment",
+      "question": "A bill is dishonoured by non-acceptance when:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The drawee does not accept it after due presentment, or acceptance is excused and it is not accepted"
+        },
+        {
+          "id": "B",
+          "text": "The payee refuses to endorse it"
+        },
+        {
+          "id": "C",
+          "text": "The drawer changes address"
+        },
+        {
+          "id": "D",
+          "text": "The instrument is crossed"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Dishonour by non-acceptance occurs where the drawee makes default in accepting after due presentment, or in other statutory situations.",
+      "option_analysis": {
+        "A": "Correct. Dishonour by non-acceptance occurs where the drawee makes default in accepting after due presentment, or in other statutory situations.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 91",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Presentment and payment"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI025",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Presentment and payment",
+      "question": "A bill or note is dishonoured by non-payment when:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The maker or acceptor defaults in payment upon being duly required to pay"
+        },
+        {
+          "id": "B",
+          "text": "The instrument is endorsed in blank"
+        },
+        {
+          "id": "C",
+          "text": "The payee changes a bank account"
+        },
+        {
+          "id": "D",
+          "text": "The instrument is written in blue ink"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Dishonour by non-payment arises when the maker of a note, acceptor of a bill, or drawee of a cheque makes default in payment upon due presentment.",
+      "option_analysis": {
+        "A": "Correct. Dishonour by non-payment arises when the maker of a note, acceptor of a bill, or drawee of a cheque makes default in payment upon due presentment.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 92",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Presentment and payment"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI026",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Presentment and payment",
+      "question": "Presentment for payment is generally unnecessary where:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The instrument is payable on demand"
+        },
+        {
+          "id": "B",
+          "text": "The maker or acceptor intentionally prevents presentment, or another statutory exception applies"
+        },
+        {
+          "id": "C",
+          "text": "The instrument is crossed"
+        },
+        {
+          "id": "D",
+          "text": "The amount exceeds ₹1 lakh"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The Act specifies circumstances in which presentment is unnecessary, including conduct preventing presentment and other listed exceptions.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. The Act specifies circumstances in which presentment is unnecessary, including conduct preventing presentment and other listed exceptions.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Sections 64 and 76",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Presentment and payment"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI027",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Presentment and payment",
+      "question": "If a cheque is not presented within a reasonable time and the drawer suffers actual damage because of the delay:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The drawer may be discharged to the extent of such damage"
+        },
+        {
+          "id": "B",
+          "text": "The cheque becomes a promissory note"
+        },
+        {
+          "id": "C",
+          "text": "The payee automatically becomes criminally liable"
+        },
+        {
+          "id": "D",
+          "text": "The bank must pay twice"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The drawer is discharged as against the holder to the extent of actual damage caused by unreasonable delay in presentment.",
+      "option_analysis": {
+        "A": "Correct. The drawer is discharged as against the holder to the extent of actual damage caused by unreasonable delay in presentment.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 84",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Presentment and payment"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI028",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Crossing and material alteration",
+      "question": "A general crossing of a cheque consists of:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Two parallel transverse lines, with or without words such as 'and company'"
+        },
+        {
+          "id": "B",
+          "text": "A single signature on the reverse"
+        },
+        {
+          "id": "C",
+          "text": "The words 'account closed' only"
+        },
+        {
+          "id": "D",
+          "text": "A court seal"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A cheque is crossed generally when it bears two parallel transverse lines, with or without the specified words.",
+      "option_analysis": {
+        "A": "Correct. A cheque is crossed generally when it bears two parallel transverse lines, with or without the specified words.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 123",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Crossing and material alteration"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI029",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Crossing and material alteration",
+      "question": "A special crossing requires:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The name of a banker, with or without the words 'not negotiable'"
+        },
+        {
+          "id": "B",
+          "text": "Only two diagonal lines"
+        },
+        {
+          "id": "C",
+          "text": "The payee's thumb impression"
+        },
+        {
+          "id": "D",
+          "text": "A magistrate's endorsement"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A cheque is crossed specially by writing the name of a banker across its face, with or without the words 'not negotiable'.",
+      "option_analysis": {
+        "A": "Correct. A cheque is crossed specially by writing the name of a banker across its face, with or without the words 'not negotiable'.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 124",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Crossing and material alteration"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI030",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Crossing and material alteration",
+      "question": "The words 'not negotiable' on a crossed cheque mean that:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The cheque cannot be transferred at all"
+        },
+        {
+          "id": "B",
+          "text": "The transferee cannot obtain or give a better title than the transferor had"
+        },
+        {
+          "id": "C",
+          "text": "The cheque becomes payable only in cash"
+        },
+        {
+          "id": "D",
+          "text": "The bank is discharged from every duty"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The words do not prohibit transfer. They restrict the transferee's title to the title of the transferor.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. The words do not prohibit transfer. They restrict the transferee's title to the title of the transferor.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 130",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Crossing and material alteration"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI031",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Crossing and material alteration",
+      "question": "A cheque crossed generally may be paid by the drawee banker only to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Any person presenting it over the counter"
+        },
+        {
+          "id": "B",
+          "text": "A banker"
+        },
+        {
+          "id": "C",
+          "text": "The drawer personally"
+        },
+        {
+          "id": "D",
+          "text": "A government office"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A generally crossed cheque must be paid only to a banker, subject to statutory provisions.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. A generally crossed cheque must be paid only to a banker, subject to statutory provisions.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 126",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Crossing and material alteration"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI032",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Crossing and material alteration",
+      "question": "A cheque crossed specially to a banker may be paid by the drawee banker only to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Any bearer"
+        },
+        {
+          "id": "B",
+          "text": "The banker to whom it is crossed or that banker's agent for collection"
+        },
+        {
+          "id": "C",
+          "text": "The drawer's family member"
+        },
+        {
+          "id": "D",
+          "text": "Any company director"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Special crossing directs payment through the named banker or its agent for collection.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. Special crossing directs payment through the named banker or its agent for collection.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 126",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Crossing and material alteration"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI033",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Crossing and material alteration",
+      "question": "A material alteration made without the consent of the parties liable on an instrument generally:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Renders the instrument void against parties who did not consent, subject to statutory exceptions"
+        },
+        {
+          "id": "B",
+          "text": "Has no effect"
+        },
+        {
+          "id": "C",
+          "text": "Automatically increases the amount payable"
+        },
+        {
+          "id": "D",
+          "text": "Converts it into a government security"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A material alteration without the consent of the parties liable generally avoids the instrument against them, subject to statutory exceptions.",
+      "option_analysis": {
+        "A": "Correct. A material alteration without the consent of the parties liable generally avoids the instrument against them, subject to statutory exceptions.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 87",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Crossing and material alteration"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI034",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Crossing and material alteration",
+      "question": "Which is most likely to constitute a material alteration?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Changing the date or amount in a way that changes legal effect"
+        },
+        {
+          "id": "B",
+          "text": "Correcting an obvious spelling error without changing meaning"
+        },
+        {
+          "id": "C",
+          "text": "Adding a filing reference on a separate office copy"
+        },
+        {
+          "id": "D",
+          "text": "Making a photocopy"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "An alteration is material when it changes the legal effect or operation of the instrument, such as changing the date, amount, or time of payment.",
+      "option_analysis": {
+        "A": "Correct. An alteration is material when it changes the legal effect or operation of the instrument, such as changing the date, amount, or time of payment.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 87",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Crossing and material alteration"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI035",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Crossing and material alteration",
+      "question": "A banker who pays a crossed cheque in accordance with the statutory crossing provisions:",
+      "options": [
+        {
+          "id": "A",
+          "text": "May receive statutory protection"
+        },
+        {
+          "id": "B",
+          "text": "Is always liable even when acting in good faith"
+        },
+        {
+          "id": "C",
+          "text": "Becomes the drawer"
+        },
+        {
+          "id": "D",
+          "text": "Must obtain a civil court decree first"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act provides protection to bankers making payment in due course in accordance with crossing provisions.",
+      "option_analysis": {
+        "A": "Correct. The Act provides protection to bankers making payment in due course in accordance with crossing provisions.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Sections 128 and 129",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Crossing and material alteration"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI036",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Crossing and material alteration",
+      "question": "A banker collecting a crossed cheque for a customer in good faith and without negligence may receive protection under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 131"
+        },
+        {
+          "id": "B",
+          "text": "Section 138"
+        },
+        {
+          "id": "C",
+          "text": "Section 141"
+        },
+        {
+          "id": "D",
+          "text": "Section 147"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 131 protects a banker who, in good faith and without negligence, receives payment for a customer of a crossed cheque.",
+      "option_analysis": {
+        "A": "Correct. Section 131 protects a banker who, in good faith and without negligence, receives payment for a customer of a crossed cheque.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 131",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Crossing and material alteration"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI037",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Crossing and material alteration",
+      "question": "A cheque bearing the words 'account payee' is generally treated in banking practice as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A direction to collect the cheque only for the account of the named payee"
+        },
+        {
+          "id": "B",
+          "text": "A bearer cheque"
+        },
+        {
+          "id": "C",
+          "text": "A cheque payable in foreign currency"
+        },
+        {
+          "id": "D",
+          "text": "A cheque that cannot be dishonoured"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Account-payee crossing is recognised in banking practice and regulatory directions. It is not separately defined as a statutory crossing category in Sections 123 and 124.",
+      "option_analysis": {
+        "A": "Correct. Account-payee crossing is recognised in banking practice and regulatory directions. It is not separately defined as a statutory crossing category in Sections 123 and 124.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Sections 123 to 131; banking directions",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Crossing and material alteration"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI038",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Holder and presumptions",
+      "question": "A holder of a negotiable instrument is a person entitled in their own name to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Possess it and receive or recover the amount due"
+        },
+        {
+          "id": "B",
+          "text": "Only inspect it"
+        },
+        {
+          "id": "C",
+          "text": "Only witness its execution"
+        },
+        {
+          "id": "D",
+          "text": "Cancel it without authority"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The definition of holder requires entitlement in the person's own name to possession and receipt or recovery of the amount due.",
+      "option_analysis": {
+        "A": "Correct. The definition of holder requires entitlement in the person's own name to possession and receipt or recovery of the amount due.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 8",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Holder and presumptions"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI039",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Holder and presumptions",
+      "question": "A holder in due course must acquire the instrument:",
+      "options": [
+        {
+          "id": "A",
+          "text": "For consideration, before it becomes payable, and without sufficient cause to believe a defect in title"
+        },
+        {
+          "id": "B",
+          "text": "After maturity without consideration"
+        },
+        {
+          "id": "C",
+          "text": "Only by inheritance"
+        },
+        {
+          "id": "D",
+          "text": "Only after filing a suit"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The definition requires consideration, acquisition before the amount becomes payable, and absence of sufficient cause to believe a defect in the transferor's title.",
+      "option_analysis": {
+        "A": "Correct. The definition requires consideration, acquisition before the amount becomes payable, and absence of sufficient cause to believe a defect in the transferor's title.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 9",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Holder and presumptions"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI040",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Holder and presumptions",
+      "question": "The presumption of consideration under the Act is found in:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 118(a)"
+        },
+        {
+          "id": "B",
+          "text": "Section 138"
+        },
+        {
+          "id": "C",
+          "text": "Section 141"
+        },
+        {
+          "id": "D",
+          "text": "Section 147"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Unless the contrary is proved, the Act presumes that every negotiable instrument was made or drawn for consideration.",
+      "option_analysis": {
+        "A": "Correct. Unless the contrary is proved, the Act presumes that every negotiable instrument was made or drawn for consideration.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 118(a)",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Holder and presumptions"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI041",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Holder and presumptions",
+      "question": "The presumption that the holder of a cheque received it for discharge of debt or liability is under:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 139"
+        },
+        {
+          "id": "B",
+          "text": "Section 91"
+        },
+        {
+          "id": "C",
+          "text": "Section 123"
+        },
+        {
+          "id": "D",
+          "text": "Section 147"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 139 presumes, unless the contrary is proved, that the holder received the cheque for discharge, in whole or in part, of a debt or other liability.",
+      "option_analysis": {
+        "A": "Correct. Section 139 presumes, unless the contrary is proved, that the holder received the cheque for discharge, in whole or in part, of a debt or other liability.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 139",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Holder and presumptions"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI042",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Holder and presumptions",
+      "question": "The presumption as to date of a negotiable instrument is provided by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 118(b)"
+        },
+        {
+          "id": "B",
+          "text": "Section 138"
+        },
+        {
+          "id": "C",
+          "text": "Section 142"
+        },
+        {
+          "id": "D",
+          "text": "Section 147"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 118(b) presumes that every negotiable instrument bearing a date was made or drawn on that date, until the contrary is proved.",
+      "option_analysis": {
+        "A": "Correct. Section 118(b) presumes that every negotiable instrument bearing a date was made or drawn on that date, until the contrary is proved.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 118(b)",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Holder and presumptions"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI043",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Holder and presumptions",
+      "question": "The presumption as to time of acceptance of a bill and time of transfer is dealt with in:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 118(c) and (d)"
+        },
+        {
+          "id": "B",
+          "text": "Section 131 only"
+        },
+        {
+          "id": "C",
+          "text": "Section 143A only"
+        },
+        {
+          "id": "D",
+          "text": "Section 148 only"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 118 contains presumptions concerning time of acceptance, transfer, order of endorsements and other matters.",
+      "option_analysis": {
+        "A": "Correct. Section 118 contains presumptions concerning time of acceptance, transfer, order of endorsements and other matters.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 118(c)-(e)",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Holder and presumptions"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI044",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Holder and presumptions",
+      "question": "The presumption of dishonour of a protest is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A mandatory presumption in every cheque case"
+        },
+        {
+          "id": "B",
+          "text": "Not a general substitute for proving statutory ingredients of Section 138"
+        },
+        {
+          "id": "C",
+          "text": "A presumption under Section 139"
+        },
+        {
+          "id": "D",
+          "text": "A presumption that every cheque is forged"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Presumptions under the Act must be applied according to their text. They do not remove the complainant's need to establish the foundational facts for a Section 138 prosecution.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. Presumptions under the Act must be applied according to their text. They do not remove the complainant's need to establish the foundational facts for a Section 138 prosecution.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Sections 118 and 139",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Holder and presumptions"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI045",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Holder and presumptions",
+      "question": "A holder in due course obtains protection against certain defects in title because:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Act promotes confidence in negotiable instruments acquired for value in good faith"
+        },
+        {
+          "id": "B",
+          "text": "Every instrument is guaranteed by the State"
+        },
+        {
+          "id": "C",
+          "text": "The drawee is always liable"
+        },
+        {
+          "id": "D",
+          "text": "Consideration is never relevant"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The statutory definition and protections for a holder in due course support the reliability and circulation of negotiable instruments.",
+      "option_analysis": {
+        "A": "Correct. The statutory definition and protections for a holder in due course support the reliability and circulation of negotiable instruments.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Sections 9, 36 and 53",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Holder and presumptions"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI046",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Holder and presumptions",
+      "question": "The presumption that the holder is a holder in due course is subject to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The circumstances and statutory conditions stated in Section 118(g)"
+        },
+        {
+          "id": "B",
+          "text": "No exceptions"
+        },
+        {
+          "id": "C",
+          "text": "A requirement that the holder be a bank"
+        },
+        {
+          "id": "D",
+          "text": "A requirement that the instrument be crossed"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 118(g) contains a rebuttable presumption as to holder-in-due-course status, subject to its stated qualification where the instrument was obtained by offence, fraud or unlawful consideration.",
+      "option_analysis": {
+        "A": "Correct. Section 118(g) contains a rebuttable presumption as to holder-in-due-course status, subject to its stated qualification where the instrument was obtained by offence, fraud or unlawful consideration.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 118(g)",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Holder and presumptions"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI047",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Holder and presumptions",
+      "question": "The maker, drawer, acceptor or endorser is generally liable to a holder in due course according to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The Act's provisions governing liability of parties"
+        },
+        {
+          "id": "B",
+          "text": "Only the law of tort"
+        },
+        {
+          "id": "C",
+          "text": "Only the law of registration"
+        },
+        {
+          "id": "D",
+          "text": "No statutory rule"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act sets out the liability of parties to negotiable instruments, including liability to a holder in due course.",
+      "option_analysis": {
+        "A": "Correct. The Act sets out the liability of parties to negotiable instruments, including liability to a holder in due course.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Sections 30, 32 and 35",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Holder and presumptions"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI048",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Holder and presumptions",
+      "question": "A person who finds a bearer cheque and takes it without consideration:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Automatically becomes a holder in due course"
+        },
+        {
+          "id": "B",
+          "text": "Does not satisfy the consideration requirement for holder-in-due-course status"
+        },
+        {
+          "id": "C",
+          "text": "Obtains title superior to the true owner"
+        },
+        {
+          "id": "D",
+          "text": "Can always prosecute under Section 138"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Holder-in-due-course status requires acquisition for consideration. Mere possession of a found instrument does not satisfy that requirement.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. Holder-in-due-course status requires acquisition for consideration. Mere possession of a found instrument does not satisfy that requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Sections 8 and 9",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Holder and presumptions"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI049",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Dishonour and notice",
+      "question": "Notice of dishonour is generally required to be given to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Every party to the instrument whom the holder seeks to charge, subject to statutory exceptions"
+        },
+        {
+          "id": "B",
+          "text": "Only the payee"
+        },
+        {
+          "id": "C",
+          "text": "Only the collecting bank"
+        },
+        {
+          "id": "D",
+          "text": "Only the Registrar"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Notice of dishonour is governed by the Act and must be given to parties whom the holder seeks to make liable, subject to exceptions.",
+      "option_analysis": {
+        "A": "Correct. Notice of dishonour is governed by the Act and must be given to parties whom the holder seeks to make liable, subject to exceptions.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Sections 93 to 98",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Dishonour and notice"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI050",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Dishonour and notice",
+      "question": "Notice of dishonour may be dispensed with in circumstances such as:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Where the party entitled to notice waives it"
+        },
+        {
+          "id": "B",
+          "text": "Whenever the cheque is crossed"
+        },
+        {
+          "id": "C",
+          "text": "Whenever the amount is below ₹5,000"
+        },
+        {
+          "id": "D",
+          "text": "Whenever the drawer is a company"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act lists circumstances where notice is unnecessary, including waiver and other specified situations.",
+      "option_analysis": {
+        "A": "Correct. The Act lists circumstances where notice is unnecessary, including waiver and other specified situations.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Sections 98 and 99",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Dishonour and notice"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI051",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Dishonour and notice",
+      "question": "A notary's noting of dishonour is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A formal record of dishonour made by a notary in accordance with the Act"
+        },
+        {
+          "id": "B",
+          "text": "A substitute for every element of Section 138"
+        },
+        {
+          "id": "C",
+          "text": "A criminal conviction"
+        },
+        {
+          "id": "D",
+          "text": "A form of cheque crossing"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Noting is a formal notarial record of the fact and date of dishonour, made in accordance with the Act.",
+      "option_analysis": {
+        "A": "Correct. Noting is a formal notarial record of the fact and date of dishonour, made in accordance with the Act.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Sections 99 and 100",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Dishonour and notice"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI052",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Dishonour and notice",
+      "question": "A protest is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A formal certificate of dishonour issued by a notary after noting, where required"
+        },
+        {
+          "id": "B",
+          "text": "A private email by the payee"
+        },
+        {
+          "id": "C",
+          "text": "A bank account statement"
+        },
+        {
+          "id": "D",
+          "text": "An endorsement in blank"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A protest is a formal certificate of dishonour by a notary, containing the particulars prescribed by the Act.",
+      "option_analysis": {
+        "A": "Correct. A protest is a formal certificate of dishonour by a notary, containing the particulars prescribed by the Act.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Sections 100 and 101",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Dishonour and notice"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI053",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Dishonour and notice",
+      "question": "The drawer's liability on a dishonoured cheque is addressed in:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 30"
+        },
+        {
+          "id": "B",
+          "text": "Section 123"
+        },
+        {
+          "id": "C",
+          "text": "Section 131"
+        },
+        {
+          "id": "D",
+          "text": "Section 147"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 30 deals with the liability of the drawer of a bill of exchange or cheque to compensate the holder in case of dishonour, subject to the Act.",
+      "option_analysis": {
+        "A": "Correct. Section 30 deals with the liability of the drawer of a bill of exchange or cheque to compensate the holder in case of dishonour, subject to the Act.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 30",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Dishonour and notice"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI054",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Dishonour and notice",
+      "question": "The acceptor of a bill is liable to pay according to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The tenor of the acceptance"
+        },
+        {
+          "id": "B",
+          "text": "The drawer's private oral instructions only"
+        },
+        {
+          "id": "C",
+          "text": "The payee's later preference"
+        },
+        {
+          "id": "D",
+          "text": "The collecting bank's policy"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The acceptor is bound to pay according to the tenor of the acceptance, subject to the Act.",
+      "option_analysis": {
+        "A": "Correct. The acceptor is bound to pay according to the tenor of the acceptance, subject to the Act.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 32",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Dishonour and notice"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI055",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Dishonour and notice",
+      "question": "A prior party who has paid an instrument is generally entitled to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Recover the amount from prior parties liable to that party"
+        },
+        {
+          "id": "B",
+          "text": "Recover only from the payee"
+        },
+        {
+          "id": "C",
+          "text": "No remedy under the Act"
+        },
+        {
+          "id": "D",
+          "text": "Automatic criminal damages"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act recognises rights of a prior party who pays an instrument to recover from parties liable to that party.",
+      "option_analysis": {
+        "A": "Correct. The Act recognises rights of a prior party who pays an instrument to recover from parties liable to that party.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 37",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Dishonour and notice"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI056",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Dishonour and notice",
+      "question": "A notice of dishonour may be oral or written, provided:",
+      "options": [
+        {
+          "id": "A",
+          "text": "It gives reasonable notice of dishonour and complies with the Act"
+        },
+        {
+          "id": "B",
+          "text": "It is always notarised"
+        },
+        {
+          "id": "C",
+          "text": "It is published in a newspaper"
+        },
+        {
+          "id": "D",
+          "text": "It is sent only by registered post"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Act permits notice in a form that gives reasonable notice of dishonour; it need not invariably be notarised or sent by one exclusive mode.",
+      "option_analysis": {
+        "A": "Correct. The Act permits notice in a form that gives reasonable notice of dishonour; it need not invariably be notarised or sent by one exclusive mode.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Sections 94 and 95",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Dishonour and notice"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI057",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Dishonour and notice",
+      "question": "When a bill is dishonoured by non-acceptance, notice to the drawer and endorsers is generally:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Relevant to preserve recourse against them, subject to statutory exceptions"
+        },
+        {
+          "id": "B",
+          "text": "Never necessary"
+        },
+        {
+          "id": "C",
+          "text": "Required only after a criminal conviction"
+        },
+        {
+          "id": "D",
+          "text": "Replaced by cheque crossing"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Notice of dishonour preserves recourse against parties secondarily liable, subject to statutory exceptions.",
+      "option_analysis": {
+        "A": "Correct. Notice of dishonour preserves recourse against parties secondarily liable, subject to statutory exceptions.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Sections 93 to 98",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Dishonour and notice"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI058",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Section 138",
+      "question": "Section 138 applies where a cheque is drawn by a person on an account maintained by that person for payment of:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A legally enforceable debt or other liability, in whole or in part"
+        },
+        {
+          "id": "B",
+          "text": "A purely moral obligation only"
+        },
+        {
+          "id": "C",
+          "text": "A gift with no liability"
+        },
+        {
+          "id": "D",
+          "text": "A future unaccepted proposal"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The cheque must be for discharge, in whole or in part, of a legally enforceable debt or other liability.",
+      "option_analysis": {
+        "A": "Correct. The cheque must be for discharge, in whole or in part, of a legally enforceable debt or other liability.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 138, Explanation",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Section 138"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI059",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Section 138",
+      "question": "For Section 138, the cheque must be presented within:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Six months or its validity, whichever is earlier"
+        },
+        {
+          "id": "B",
+          "text": "Three years in every case"
+        },
+        {
+          "id": "C",
+          "text": "Thirty days from issue"
+        },
+        {
+          "id": "D",
+          "text": "One year from the date of notice"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The statutory text requires presentation within six months or within the period of validity, whichever is earlier. RBI directions reduce the operational validity of cheques to three months.",
+      "option_analysis": {
+        "A": "Correct. The statutory text requires presentation within six months or within the period of validity, whichever is earlier. RBI directions reduce the operational validity of cheques to three months.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 138(a); RBI directions",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Section 138"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI060",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Section 138",
+      "question": "After receiving information from the bank regarding dishonour, the payee or holder in due course must make a written demand within:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thirty days"
+        },
+        {
+          "id": "B",
+          "text": "Fifteen days"
+        },
+        {
+          "id": "C",
+          "text": "Forty-five days"
+        },
+        {
+          "id": "D",
+          "text": "Six months"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The written demand notice must be issued within thirty days of receiving information from the bank regarding return of the cheque unpaid.",
+      "option_analysis": {
+        "A": "Correct. The written demand notice must be issued within thirty days of receiving information from the bank regarding return of the cheque unpaid.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 138(b)",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Section 138"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI061",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Section 138",
+      "question": "The drawer is given how long after receipt of the demand notice to make payment?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fifteen days"
+        },
+        {
+          "id": "B",
+          "text": "Seven days"
+        },
+        {
+          "id": "C",
+          "text": "Thirty days"
+        },
+        {
+          "id": "D",
+          "text": "Sixty days"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The drawer must make payment within fifteen days of receipt of the notice. Cause of action arises if payment is not made within that period.",
+      "option_analysis": {
+        "A": "Correct. The drawer must make payment within fifteen days of receipt of the notice. Cause of action arises if payment is not made within that period.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 138(c)",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Section 138"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI062",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Section 138",
+      "question": "The cause of action to file a complaint under Section 138 arises:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Immediately on cheque dishonour"
+        },
+        {
+          "id": "B",
+          "text": "After expiry of fifteen days from receipt of statutory notice without payment"
+        },
+        {
+          "id": "C",
+          "text": "On the date the cheque is signed"
+        },
+        {
+          "id": "D",
+          "text": "Only after a civil suit is decreed"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The cause of action arises when the drawer fails to pay within fifteen days of receipt of the statutory demand notice.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. The cause of action arises when the drawer fails to pay within fifteen days of receipt of the statutory demand notice.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 138(c)",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Section 138"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI063",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Section 138",
+      "question": "A complaint under Section 138 must ordinarily be filed within:",
+      "options": [
+        {
+          "id": "A",
+          "text": "One month from the date the cause of action arises"
+        },
+        {
+          "id": "B",
+          "text": "One year from cheque date"
+        },
+        {
+          "id": "C",
+          "text": "Three years from notice"
+        },
+        {
+          "id": "D",
+          "text": "Fifteen days from dishonour"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 142(1)(b) prescribes one month from the date on which the cause of action arises, with power to condone delay for sufficient cause.",
+      "option_analysis": {
+        "A": "Correct. Section 142(1)(b) prescribes one month from the date on which the cause of action arises, with power to condone delay for sufficient cause.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 142(1)(b)",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Section 138"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI064",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Section 138",
+      "question": "The offence under Section 138 is punishable with:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Imprisonment up to two years, or fine up to twice the cheque amount, or both"
+        },
+        {
+          "id": "B",
+          "text": "Imprisonment up to six months only"
+        },
+        {
+          "id": "C",
+          "text": "Fine of ₹500 only"
+        },
+        {
+          "id": "D",
+          "text": "Mandatory life imprisonment"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The punishment may extend to imprisonment for two years, or fine up to twice the amount of the cheque, or both.",
+      "option_analysis": {
+        "A": "Correct. The punishment may extend to imprisonment for two years, or fine up to twice the amount of the cheque, or both.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 138",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Section 138"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI065",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Section 138",
+      "question": "Which of the following is NOT an express ingredient of Section 138?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cheque drawn on an account maintained by the drawer"
+        },
+        {
+          "id": "B",
+          "text": "Cheque issued for a legally enforceable debt or liability"
+        },
+        {
+          "id": "C",
+          "text": "Failure to pay within fifteen days of receipt of notice"
+        },
+        {
+          "id": "D",
+          "text": "Proof that the drawer intended to cheat at the time of issuing the cheque"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 138 is a statutory offence with specified ingredients. A separate intention to cheat at the time of issuance is not an express ingredient.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Correct. Section 138 is a statutory offence with specified ingredients. A separate intention to cheat at the time of issuance is not an express ingredient."
+      },
+      "legal_reference": "Section 138",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Section 138"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI066",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Section 138",
+      "question": "A cheque issued as a security cheque:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Can never attract Section 138"
+        },
+        {
+          "id": "B",
+          "text": "May attract Section 138 if the liability has crystallised and the cheque represents a legally enforceable debt when presented"
+        },
+        {
+          "id": "C",
+          "text": "Automatically attracts Section 138 on issue"
+        },
+        {
+          "id": "D",
+          "text": "Is excluded from the Act"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The label 'security' is not decisive. The key question is whether a legally enforceable debt or liability existed when the cheque became payable and was presented.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. The label 'security' is not decisive. The key question is whether a legally enforceable debt or liability existed when the cheque became payable and was presented.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 138; judicial interpretation",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Section 138"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI067",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Section 138",
+      "question": "A cheque issued for a time-barred debt ordinarily:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Represents a legally enforceable debt in every case"
+        },
+        {
+          "id": "B",
+          "text": "Does not satisfy the legally enforceable debt requirement unless liability is otherwise revived or acknowledged in law"
+        },
+        {
+          "id": "C",
+          "text": "Automatically becomes a bill of exchange"
+        },
+        {
+          "id": "D",
+          "text": "Is valid only if crossed"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A time-barred debt ordinarily cannot support Section 138 unless there is a legally effective acknowledgment or promise that revives enforceability under applicable law.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. A time-barred debt ordinarily cannot support Section 138 unless there is a legally effective acknowledgment or promise that revives enforceability under applicable law.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 138, Explanation; Limitation Act; Contract Act",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Section 138"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI068",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Section 138",
+      "question": "If the drawer pays the cheque amount within fifteen days of receiving the statutory notice:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The cause of action for the Section 138 offence does not arise"
+        },
+        {
+          "id": "B",
+          "text": "Conviction is mandatory"
+        },
+        {
+          "id": "C",
+          "text": "The payee must still file a complaint"
+        },
+        {
+          "id": "D",
+          "text": "The bank must prosecute the drawer"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Timely payment within the statutory fifteen-day period prevents the cause of action under Section 138(c) from arising.",
+      "option_analysis": {
+        "A": "Correct. Timely payment within the statutory fifteen-day period prevents the cause of action under Section 138(c) from arising.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 138(c)",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Section 138"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI069",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Section 138",
+      "question": "The cheque amount may be paid by the drawer:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Only in cash at the court"
+        },
+        {
+          "id": "B",
+          "text": "Within the statutory notice period to avoid the Section 138 cause of action"
+        },
+        {
+          "id": "C",
+          "text": "Only after conviction"
+        },
+        {
+          "id": "D",
+          "text": "Only through the Reserve Bank of India"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The drawer may make payment within fifteen days of receipt of the demand notice. The Act does not require payment only at court.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. The drawer may make payment within fifteen days of receipt of the demand notice. The Act does not require payment only at court.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 138(c)",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Section 138"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI070",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Section 138",
+      "question": "The term 'debt or other liability' in the Explanation to Section 138 means:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A legally enforceable debt or other liability"
+        },
+        {
+          "id": "B",
+          "text": "Any social obligation"
+        },
+        {
+          "id": "C",
+          "text": "A purely speculative claim"
+        },
+        {
+          "id": "D",
+          "text": "Any unaccepted offer"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The Explanation expressly limits the debt or liability to one that is legally enforceable.",
+      "option_analysis": {
+        "A": "Correct. The Explanation expressly limits the debt or liability to one that is legally enforceable.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 138, Explanation",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Section 138"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI071",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Section 138",
+      "question": "A cheque returned unpaid with the bank endorsement 'account closed' may:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fall within Section 138, subject to proof of the other ingredients"
+        },
+        {
+          "id": "B",
+          "text": "Never fall within Section 138"
+        },
+        {
+          "id": "C",
+          "text": "Be treated as a valid payment"
+        },
+        {
+          "id": "D",
+          "text": "Automatically discharge the drawer"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Dishonour for account closure can attract Section 138, provided the statutory requirements are met.",
+      "option_analysis": {
+        "A": "Correct. Dishonour for account closure can attract Section 138, provided the statutory requirements are met.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 138; judicial interpretation",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Section 138"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI072",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Section 138",
+      "question": "A complaint under Section 138 can be made by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The payee or holder in due course of the cheque"
+        },
+        {
+          "id": "B",
+          "text": "Any member of the public"
+        },
+        {
+          "id": "C",
+          "text": "Only the drawee bank"
+        },
+        {
+          "id": "D",
+          "text": "Only the drawer's employer"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 142 specifies that cognizance is taken on a written complaint made by the payee or holder in due course.",
+      "option_analysis": {
+        "A": "Correct. Section 142 specifies that cognizance is taken on a written complaint made by the payee or holder in due course.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 142(1)(a)",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Section 138"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI073",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Section 138",
+      "question": "Where a cheque is delivered for collection through an account, territorial jurisdiction is generally determined by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The branch where the payee or holder maintains the account through which the cheque is delivered for collection"
+        },
+        {
+          "id": "B",
+          "text": "The drawer's place of birth"
+        },
+        {
+          "id": "C",
+          "text": "The place where the cheque paper was printed"
+        },
+        {
+          "id": "D",
+          "text": "The location of the payee's advocate"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 142(2) provides the jurisdiction rule. For collection through an account, the relevant branch is the branch where the payee or holder maintains the account.",
+      "option_analysis": {
+        "A": "Correct. Section 142(2) provides the jurisdiction rule. For collection through an account, the relevant branch is the branch where the payee or holder maintains the account.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 142(2)",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Section 138"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI074",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Section 138",
+      "question": "Where a cheque is presented for payment otherwise than through an account, territorial jurisdiction is generally linked to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The branch of the drawee bank where the drawer maintains the account"
+        },
+        {
+          "id": "B",
+          "text": "The payee's home address in every case"
+        },
+        {
+          "id": "C",
+          "text": "The place of execution of the underlying contract only"
+        },
+        {
+          "id": "D",
+          "text": "The place where notice was drafted"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 142(2)(b) provides the jurisdiction rule where the cheque is presented otherwise than through an account.",
+      "option_analysis": {
+        "A": "Correct. Section 142(2)(b) provides the jurisdiction rule where the cheque is presented otherwise than through an account.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 142(2)(b)",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Section 138"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI075",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Section 138",
+      "question": "The statutory notice under Section 138 must demand:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Payment of the cheque amount"
+        },
+        {
+          "id": "B",
+          "text": "An apology only"
+        },
+        {
+          "id": "C",
+          "text": "Payment of any unrelated penalty only"
+        },
+        {
+          "id": "D",
+          "text": "Transfer of immovable property"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The notice must make a demand for payment of the cheque amount. A demand for unrelated amounts does not replace the statutory demand.",
+      "option_analysis": {
+        "A": "Correct. The notice must make a demand for payment of the cheque amount. A demand for unrelated amounts does not replace the statutory demand.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 138(b)",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Section 138"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI076",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Section 138",
+      "question": "If the notice is issued within thirty days but the complaint is filed before expiry of the fifteen-day payment period:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The complaint is premature"
+        },
+        {
+          "id": "B",
+          "text": "The complaint is always valid"
+        },
+        {
+          "id": "C",
+          "text": "The offence is complete on notice dispatch"
+        },
+        {
+          "id": "D",
+          "text": "The court must convict"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The cause of action arises only after the drawer fails to pay within fifteen days of receipt. A complaint filed before that point is premature.",
+      "option_analysis": {
+        "A": "Correct. The cause of action arises only after the drawer fails to pay within fifteen days of receipt. A complaint filed before that point is premature.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Sections 138(c) and 142",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Section 138"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI077",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Section 139",
+      "question": "The presumption under Section 139 is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mandatory and rebuttable"
+        },
+        {
+          "id": "B",
+          "text": "Conclusive and irrebuttable"
+        },
+        {
+          "id": "C",
+          "text": "Optional at the complainant's election"
+        },
+        {
+          "id": "D",
+          "text": "Applicable only to crossed cheques"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The court shall presume the cheque was received for discharge of debt or liability, but the presumption is rebuttable.",
+      "option_analysis": {
+        "A": "Correct. The court shall presume the cheque was received for discharge of debt or liability, but the presumption is rebuttable.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 139",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Section 139"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI078",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Section 139",
+      "question": "The standard of proof for the accused to rebut the presumption under Sections 118 and 139 is generally:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Beyond reasonable doubt"
+        },
+        {
+          "id": "B",
+          "text": "Preponderance of probabilities"
+        },
+        {
+          "id": "C",
+          "text": "Proof beyond all doubt"
+        },
+        {
+          "id": "D",
+          "text": "No evidence is permitted"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The accused may rebut the presumption on a preponderance of probabilities, including through circumstances and material elicited in cross-examination.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. The accused may rebut the presumption on a preponderance of probabilities, including through circumstances and material elicited in cross-examination.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Sections 118 and 139; judicial interpretation",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Section 139"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI079",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Section 139",
+      "question": "To rebut the statutory presumption, the accused:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Must necessarily enter the witness box"
+        },
+        {
+          "id": "B",
+          "text": "May rely on the complainant's evidence and surrounding circumstances without necessarily testifying"
+        },
+        {
+          "id": "C",
+          "text": "Must produce a handwriting expert in every case"
+        },
+        {
+          "id": "D",
+          "text": "Must first pay the cheque amount"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The accused is not required in every case to testify personally. The presumption may be rebutted through the evidence on record and probabilities.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. The accused is not required in every case to testify personally. The presumption may be rebutted through the evidence on record and probabilities.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Sections 118 and 139; judicial interpretation",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Section 139"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI080",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Section 139",
+      "question": "Once the accused raises a probable defence rebutting the presumption:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The burden shifts back to the complainant to prove the case beyond reasonable doubt"
+        },
+        {
+          "id": "B",
+          "text": "The accused is automatically convicted"
+        },
+        {
+          "id": "C",
+          "text": "The complaint is automatically dismissed without assessment"
+        },
+        {
+          "id": "D",
+          "text": "The cheque becomes void"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "After rebuttal, the complainant must establish the legally enforceable debt and the offence ingredients on the applicable criminal standard.",
+      "option_analysis": {
+        "A": "Correct. After rebuttal, the complainant must establish the legally enforceable debt and the offence ingredients on the applicable criminal standard.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Sections 118 and 139; judicial interpretation",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Section 139"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI081",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Section 139",
+      "question": "A mere denial by the accused, without a probable defence or supporting circumstances:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Always rebuts the presumption"
+        },
+        {
+          "id": "B",
+          "text": "Does not by itself necessarily rebut the statutory presumption"
+        },
+        {
+          "id": "C",
+          "text": "Automatically proves repayment"
+        },
+        {
+          "id": "D",
+          "text": "Discharges the bank"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A bare denial is not necessarily enough. The court assesses whether the defence is probable on the evidence and circumstances.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. A bare denial is not necessarily enough. The court assesses whether the defence is probable on the evidence and circumstances.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 139; judicial interpretation",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Section 139"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI082",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Section 139",
+      "question": "The presumption under Section 139 includes a presumption that:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A legally enforceable debt or liability existed, subject to rebuttal"
+        },
+        {
+          "id": "B",
+          "text": "The accused intended to commit fraud"
+        },
+        {
+          "id": "C",
+          "text": "The cheque was never signed"
+        },
+        {
+          "id": "D",
+          "text": "The bank statement is conclusive"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The presumption extends to the existence of a legally enforceable debt or liability, subject to rebuttal by the accused.",
+      "option_analysis": {
+        "A": "Correct. The presumption extends to the existence of a legally enforceable debt or liability, subject to rebuttal by the accused.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 139; judicial interpretation",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Section 139"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI083",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Section 139",
+      "question": "A signed blank cheque voluntarily handed over may:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Never attract Sections 118 and 139"
+        },
+        {
+          "id": "B",
+          "text": "Attract the statutory presumptions, subject to the accused's right to rebut them"
+        },
+        {
+          "id": "C",
+          "text": "Be treated as forged in every case"
+        },
+        {
+          "id": "D",
+          "text": "Be invalid without a witness"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Voluntary delivery of a signed blank cheque does not by itself prevent statutory presumptions from operating; the accused may still rebut them.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. Voluntary delivery of a signed blank cheque does not by itself prevent statutory presumptions from operating; the accused may still rebut them.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Sections 20, 118 and 139; judicial interpretation",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Section 139"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI084",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Section 139",
+      "question": "Which approach is correct when assessing a defence that no debt existed?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ignore the transaction documents because the cheque is signed"
+        },
+        {
+          "id": "B",
+          "text": "Assess the defence, evidence and probabilities against the statutory presumption"
+        },
+        {
+          "id": "C",
+          "text": "Treat the presumption as irrebuttable"
+        },
+        {
+          "id": "D",
+          "text": "Require the accused to prove innocence beyond reasonable doubt"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The court must apply the rebuttable presumption while evaluating the defence on the standard of preponderance of probabilities.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. The court must apply the rebuttable presumption while evaluating the defence on the standard of preponderance of probabilities.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Sections 118 and 139",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Section 139"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI085",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Company liability",
+      "question": "Under Section 141, where an offence under Section 138 is committed by a company, liability may extend to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The company and persons who were in charge of and responsible for the conduct of its business, subject to statutory conditions"
+        },
+        {
+          "id": "B",
+          "text": "Every employee automatically"
+        },
+        {
+          "id": "C",
+          "text": "Every shareholder automatically"
+        },
+        {
+          "id": "D",
+          "text": "Only the company's auditor"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 141 creates vicarious liability for the company and persons meeting the statutory test, subject to the defences and requirements in the section.",
+      "option_analysis": {
+        "A": "Correct. Section 141 creates vicarious liability for the company and persons meeting the statutory test, subject to the defences and requirements in the section.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 141(1)",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Company liability"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI086",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Company liability",
+      "question": "A director is not automatically liable under Section 141 merely because:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The person held the designation of director"
+        },
+        {
+          "id": "B",
+          "text": "The person was in charge of and responsible for the conduct of business"
+        },
+        {
+          "id": "C",
+          "text": "The person was the managing director"
+        },
+        {
+          "id": "D",
+          "text": "The person signed the cheque"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Designation alone does not make every director liable. The complaint must satisfy the statutory requirements, subject to special treatment of managing directors and signatories.",
+      "option_analysis": {
+        "A": "Correct. Designation alone does not make every director liable. The complaint must satisfy the statutory requirements, subject to special treatment of managing directors and signatories.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 141",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Company liability"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI087",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Company liability",
+      "question": "A managing director or joint managing director may be proceeded against under Section 141 because:",
+      "options": [
+        {
+          "id": "A",
+          "text": "The statutory role ordinarily carries responsibility for the conduct of the company's business"
+        },
+        {
+          "id": "B",
+          "text": "Every director is automatically guilty"
+        },
+        {
+          "id": "C",
+          "text": "The person is always the payee"
+        },
+        {
+          "id": "D",
+          "text": "The person is deemed to have drawn every cheque personally"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A managing director's role may satisfy the responsibility requirement, but the complaint and evidence must still be assessed under Section 141.",
+      "option_analysis": {
+        "A": "Correct. A managing director's role may satisfy the responsibility requirement, but the complaint and evidence must still be assessed under Section 141.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 141; judicial interpretation",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Company liability"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI088",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Company liability",
+      "question": "A person may avoid liability under Section 141(1) by proving that the offence was committed:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Without that person's knowledge, or that the person exercised all due diligence to prevent it"
+        },
+        {
+          "id": "B",
+          "text": "At a branch outside India only"
+        },
+        {
+          "id": "C",
+          "text": "For an amount below ₹10,000"
+        },
+        {
+          "id": "D",
+          "text": "By a bank employee"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 141(1) provides a defence where the accused proves lack of knowledge or due diligence to prevent the offence.",
+      "option_analysis": {
+        "A": "Correct. Section 141(1) provides a defence where the accused proves lack of knowledge or due diligence to prevent the offence.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 141(1), proviso",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Company liability"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI089",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Company liability",
+      "question": "Under Section 141(2), a director, manager, secretary or other officer may be liable where the offence was committed with that person's:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Consent or connivance, or is attributable to that person's neglect"
+        },
+        {
+          "id": "B",
+          "text": "Mere family relationship with a shareholder"
+        },
+        {
+          "id": "C",
+          "text": "Residence in the same district"
+        },
+        {
+          "id": "D",
+          "text": "Ownership of unrelated property"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 141(2) addresses offences committed with the consent or connivance of, or attributable to neglect by, specified officers.",
+      "option_analysis": {
+        "A": "Correct. Section 141(2) addresses offences committed with the consent or connivance of, or attributable to neglect by, specified officers.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 141(2)",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Company liability"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI090",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Company liability",
+      "question": "Where a company is prosecuted under Section 138, the company:",
+      "options": [
+        {
+          "id": "A",
+          "text": "May be prosecuted as an accused"
+        },
+        {
+          "id": "B",
+          "text": "Cannot be prosecuted because it is not a natural person"
+        },
+        {
+          "id": "C",
+          "text": "Can be prosecuted only in a civil suit"
+        },
+        {
+          "id": "D",
+          "text": "Is automatically exempt if it is private limited"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A company is a legal person and may be prosecuted for the offence, with vicarious liability of qualifying officers considered separately.",
+      "option_analysis": {
+        "A": "Correct. A company is a legal person and may be prosecuted for the offence, with vicarious liability of qualifying officers considered separately.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Sections 138 and 141",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Company liability"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI091",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Company liability",
+      "question": "A complaint against a director under Section 141 should ordinarily contain:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Necessary averments showing how the person was in charge of and responsible for the conduct of the company's business, where that test applies"
+        },
+        {
+          "id": "B",
+          "text": "Only the person's name and age"
+        },
+        {
+          "id": "C",
+          "text": "A statement that all directors are liable without more"
+        },
+        {
+          "id": "D",
+          "text": "A copy of the director's property tax receipt"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The complaint must make the necessary statutory averments for vicarious liability, subject to recognised categories such as managing directors and cheque signatories.",
+      "option_analysis": {
+        "A": "Correct. The complaint must make the necessary statutory averments for vicarious liability, subject to recognised categories such as managing directors and cheque signatories.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 141; judicial interpretation",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Company liability"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI092",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Company liability",
+      "question": "A person who was not a director when the cheque offence was committed:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Can be liable solely because they later joined the company"
+        },
+        {
+          "id": "B",
+          "text": "Is not liable merely by later appointment, absent the statutory basis at the relevant time"
+        },
+        {
+          "id": "C",
+          "text": "Is always liable as successor"
+        },
+        {
+          "id": "D",
+          "text": "Must pay the cheque amount personally"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 141 liability concerns the person's role and responsibility when the offence was committed. Later appointment alone does not create liability.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. Section 141 liability concerns the person's role and responsibility when the offence was committed. Later appointment alone does not create liability.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 141",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Company liability"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI093",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Company liability",
+      "question": "Where a cheque is signed by an authorised signatory on behalf of a company, the signatory:",
+      "options": [
+        {
+          "id": "A",
+          "text": "May be proceeded against under Section 141, subject to the statutory requirements"
+        },
+        {
+          "id": "B",
+          "text": "Is automatically exempt from prosecution"
+        },
+        {
+          "id": "C",
+          "text": "Is liable only under the Companies Act"
+        },
+        {
+          "id": "D",
+          "text": "Cannot be named in the complaint"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "A person who signs the cheque on behalf of the company may be prosecuted, subject to the applicable statutory requirements and case law.",
+      "option_analysis": {
+        "A": "Correct. A person who signs the cheque on behalf of the company may be prosecuted, subject to the applicable statutory requirements and case law.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 141; judicial interpretation",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Company liability"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI094",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Procedure and special provisions",
+      "question": "Cognizance of an offence under Section 138 is governed by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Section 142"
+        },
+        {
+          "id": "B",
+          "text": "Section 87"
+        },
+        {
+          "id": "C",
+          "text": "Section 123"
+        },
+        {
+          "id": "D",
+          "text": "Section 131"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 142 governs cognizance, the complainant, limitation and territorial jurisdiction for Section 138 offences.",
+      "option_analysis": {
+        "A": "Correct. Section 142 governs cognizance, the complainant, limitation and territorial jurisdiction for Section 138 offences.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 142",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Procedure and special provisions"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI095",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Procedure and special provisions",
+      "question": "A complaint under Section 138 must be tried by a court not inferior to:",
+      "options": [
+        {
+          "id": "A",
+          "text": "A Metropolitan Magistrate or Judicial Magistrate of the First Class"
+        },
+        {
+          "id": "B",
+          "text": "A Civil Judge Junior Division"
+        },
+        {
+          "id": "C",
+          "text": "A Sessions Judge only"
+        },
+        {
+          "id": "D",
+          "text": "A District Collector"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 142(1)(c) specifies the minimum level of court competent to try the offence.",
+      "option_analysis": {
+        "A": "Correct. Section 142(1)(c) specifies the minimum level of court competent to try the offence.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 142(1)(c)",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Procedure and special provisions"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI096",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Procedure and special provisions",
+      "question": "Section 143 provides for:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Summary trial of offences under Chapter XVII, subject to the statutory framework"
+        },
+        {
+          "id": "B",
+          "text": "Trial only by a jury"
+        },
+        {
+          "id": "C",
+          "text": "Mandatory trial by a High Court"
+        },
+        {
+          "id": "D",
+          "text": "A civil execution process"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 143 empowers the specified Magistrates to try offences summarily, subject to the provisions and limits stated in the section.",
+      "option_analysis": {
+        "A": "Correct. Section 143 empowers the specified Magistrates to try offences summarily, subject to the provisions and limits stated in the section.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 143",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Procedure and special provisions"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI097",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Procedure and special provisions",
+      "question": "Under Section 143A, interim compensation may be ordered:",
+      "options": [
+        {
+          "id": "A",
+          "text": "In a summary trial or summons case where the accused pleads not guilty, or in other cases upon framing of charge, subject to the section"
+        },
+        {
+          "id": "B",
+          "text": "Automatically before the complaint is filed"
+        },
+        {
+          "id": "C",
+          "text": "Only after final conviction"
+        },
+        {
+          "id": "D",
+          "text": "Only against a bank"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 143A allows the trial court to order interim compensation in the specified procedural situations, subject to a maximum of 20% of the cheque amount.",
+      "option_analysis": {
+        "A": "Correct. Section 143A allows the trial court to order interim compensation in the specified procedural situations, subject to a maximum of 20% of the cheque amount.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 143A",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Procedure and special provisions"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI098",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Procedure and special provisions",
+      "question": "The maximum interim compensation under Section 143A is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "10% of the cheque amount"
+        },
+        {
+          "id": "B",
+          "text": "20% of the cheque amount"
+        },
+        {
+          "id": "C",
+          "text": "50% of the cheque amount"
+        },
+        {
+          "id": "D",
+          "text": "The full cheque amount in every case"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The interim compensation ordered under Section 143A shall not exceed 20% of the cheque amount.",
+      "option_analysis": {
+        "A": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "B": "Correct. The interim compensation ordered under Section 143A shall not exceed 20% of the cheque amount.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 143A(2)",
+      "difficulty": "Easy",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Procedure and special provisions"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI099",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Procedure and special provisions",
+      "question": "If the accused is acquitted, interim compensation paid under Section 143A is:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Recoverable by the complainant with interest at the bank rate as provided in the section"
+        },
+        {
+          "id": "B",
+          "text": "Automatically forfeited to the State"
+        },
+        {
+          "id": "C",
+          "text": "Converted into a fine"
+        },
+        {
+          "id": "D",
+          "text": "Never repayable"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 143A provides for repayment of interim compensation with interest at the bank rate, within the statutory period, where the accused is acquitted.",
+      "option_analysis": {
+        "A": "Correct. Section 143A provides for repayment of interim compensation with interest at the bank rate, within the statutory period, where the accused is acquitted.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 143A(4)",
+      "difficulty": "Difficult",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Procedure and special provisions"
+      ],
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "NI100",
+      "subject": "Negotiable Instruments Act, 1881",
+      "topic": "Procedure and special provisions",
+      "question": "Section 145 permits evidence of the complainant to be given by:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Affidavit, subject to the court's power to summon and examine the deponent"
+        },
+        {
+          "id": "B",
+          "text": "Oral evidence only, without exception"
+        },
+        {
+          "id": "C",
+          "text": "A police report only"
+        },
+        {
+          "id": "D",
+          "text": "An unsigned private note"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 145 allows the complainant's evidence to be given on affidavit and permits the court to summon and examine the deponent on application or otherwise.",
+      "option_analysis": {
+        "A": "Correct. Section 145 allows the complainant's evidence to be given on affidavit and permits the court to summon and examine the deponent on application or otherwise.",
+        "B": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "C": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement.",
+        "D": "Incorrect. This option does not correctly state the applicable statutory rule or legal requirement."
+      },
+      "legal_reference": "Section 145",
+      "difficulty": "Moderate",
+      "previous_year_reference": null,
+      "tags": [
+        "TN Civil Judge",
+        "Negotiable Instruments Act",
+        "Procedure and special provisions"
+      ],
+      "verification_status": "editorial_review_required"
+    }
+  ]
+}

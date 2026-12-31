@@ -1,0 +1,3237 @@
+{
+  "metadata": {
+    "file_number": 5,
+    "subject": "Indian Contract Act, 1872",
+    "title": "Tamil Nadu Civil Judge Examination 2027 - Contract Act MCQ Set 1",
+    "question_count": 100,
+    "content_type": "original_practice_questions",
+    "not_previous_year_verbatim": true,
+    "law_version": "Indian Contract Act, 1872, as amended and applicable in India",
+    "editorial_note": "Original practice questions, not verbatim previous-year questions. Verify statutory text, amendments and current case law before production use.",
+    "difficulty_distribution": {
+      "Easy": 39,
+      "Moderate": 41,
+      "Difficult": 20
+    },
+    "test_configuration": {
+      "question_pool_size": 100,
+      "default_test_size": 20,
+      "available_test_sizes": [
+        10,
+        20,
+        25,
+        50,
+        100
+      ],
+      "default_duration_minutes": 30,
+      "marks_per_question": 1,
+      "negative_marking": 0.1,
+      "shuffle_questions": true,
+      "shuffle_options": true,
+      "allow_review": true,
+      "show_explanations_after_submission": true
+    }
+  },
+  "questions": [
+    {
+      "id": "CON-001",
+      "question": "Which section defines a contract?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 2(e)"
+        },
+        {
+          "key": "B",
+          "text": "Section 2(h)"
+        },
+        {
+          "key": "C",
+          "text": "Section 2(a)"
+        },
+        {
+          "key": "D",
+          "text": "Section 2(b)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A contract is an agreement enforceable by law.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 2(h)",
+      "difficulty": "Easy",
+      "tags": [
+        "definitions"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-002",
+      "question": "A proposal is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 2(d)"
+        },
+        {
+          "key": "B",
+          "text": "Section 2(i)"
+        },
+        {
+          "key": "C",
+          "text": "Section 2(a)"
+        },
+        {
+          "key": "D",
+          "text": "Section 2(b)"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A proposal is signified by willingness to do or abstain from doing something to obtain assent.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 2(a)",
+      "difficulty": "Easy",
+      "tags": [
+        "proposal"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-003",
+      "question": "An accepted proposal becomes a promise under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 2(c)"
+        },
+        {
+          "key": "B",
+          "text": "Section 2(e)"
+        },
+        {
+          "key": "C",
+          "text": "Section 2(g)"
+        },
+        {
+          "key": "D",
+          "text": "Section 2(b)"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 2(b) states that a proposal when accepted becomes a promise.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 2(b)",
+      "difficulty": "Easy",
+      "tags": [
+        "acceptance"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-004",
+      "question": "Consideration is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 2(d)"
+        },
+        {
+          "key": "B",
+          "text": "Section 2(c)"
+        },
+        {
+          "key": "C",
+          "text": "Section 2(e)"
+        },
+        {
+          "key": "D",
+          "text": "Section 2(f)"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 2(d) defines consideration.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 2(d)",
+      "difficulty": "Easy",
+      "tags": [
+        "consideration"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-005",
+      "question": "An agreement is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 2(j)"
+        },
+        {
+          "key": "B",
+          "text": "Section 2(e)"
+        },
+        {
+          "key": "C",
+          "text": "Section 2(d)"
+        },
+        {
+          "key": "D",
+          "text": "Section 2(g)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "An agreement is every promise and every set of promises forming consideration for each other.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 2(e)",
+      "difficulty": "Easy",
+      "tags": [
+        "agreement"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-006",
+      "question": "Reciprocal promises are defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 2(g)"
+        },
+        {
+          "key": "B",
+          "text": "Section 2(i)"
+        },
+        {
+          "key": "C",
+          "text": "Section 2(f)"
+        },
+        {
+          "key": "D",
+          "text": "Section 2(e)"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Reciprocal promises form the consideration or part of the consideration for each other.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 2(f)",
+      "difficulty": "Easy",
+      "tags": [
+        "reciprocal promises"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-007",
+      "question": "A void agreement is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 2(h)"
+        },
+        {
+          "key": "B",
+          "text": "Section 2(i)"
+        },
+        {
+          "key": "C",
+          "text": "Section 2(j)"
+        },
+        {
+          "key": "D",
+          "text": "Section 2(g)"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A void agreement is not enforceable by law.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 2(g)",
+      "difficulty": "Easy",
+      "tags": [
+        "void agreement"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-008",
+      "question": "A voidable contract is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 2(i)"
+        },
+        {
+          "key": "B",
+          "text": "Section 2(g)"
+        },
+        {
+          "key": "C",
+          "text": "Section 2(h)"
+        },
+        {
+          "key": "D",
+          "text": "Section 2(j)"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "It is enforceable at the option of one or more parties, but not the others.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 2(i)",
+      "difficulty": "Easy",
+      "tags": [
+        "voidable contract"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-009",
+      "question": "A void contract is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 2(i)"
+        },
+        {
+          "key": "B",
+          "text": "Section 2(j)"
+        },
+        {
+          "key": "C",
+          "text": "Section 2(g)"
+        },
+        {
+          "key": "D",
+          "text": "Section 2(h)"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A void contract ceases to be enforceable by law.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 2(j)",
+      "difficulty": "Easy",
+      "tags": [
+        "void contract"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-010",
+      "question": "The essential requirements of a valid contract are primarily stated in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 11"
+        },
+        {
+          "key": "B",
+          "text": "Section 25"
+        },
+        {
+          "key": "C",
+          "text": "Section 10"
+        },
+        {
+          "key": "D",
+          "text": "Section 8"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 10 identifies free consent, competent parties, lawful consideration and object, and absence of express voidness.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 10",
+      "difficulty": "Easy",
+      "tags": [
+        "essentials"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-011",
+      "question": "Who is competent to contract?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Every minor"
+        },
+        {
+          "key": "B",
+          "text": "Only a property owner"
+        },
+        {
+          "key": "C",
+          "text": "Only a salaried person"
+        },
+        {
+          "key": "D",
+          "text": "A person of majority age, sound mind and not disqualified by law"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 11 sets out the capacity requirements.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 11",
+      "difficulty": "Easy",
+      "tags": [
+        "capacity"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-012",
+      "question": "Soundness of mind for contracting is tested under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 12"
+        },
+        {
+          "key": "B",
+          "text": "Section 10"
+        },
+        {
+          "key": "C",
+          "text": "Section 11"
+        },
+        {
+          "key": "D",
+          "text": "Section 14"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The person must understand the contract and form a rational judgment about its effect on their interests.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 12",
+      "difficulty": "Moderate",
+      "tags": [
+        "sound mind"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-013",
+      "question": "A minor's agreement is generally:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Valid if consideration exists"
+        },
+        {
+          "key": "B",
+          "text": "Void ab initio"
+        },
+        {
+          "key": "C",
+          "text": "Valid if written"
+        },
+        {
+          "key": "D",
+          "text": "Voidable only"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The principle in Mohori Bibee v Dharmodas Ghose treats a minor's agreement as void from inception.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 11; Mohori Bibee",
+      "difficulty": "Moderate",
+      "tags": [
+        "minor"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-014",
+      "question": "A minor may receive a benefit under a contract:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only after majority"
+        },
+        {
+          "key": "B",
+          "text": "Only with court permission"
+        },
+        {
+          "key": "C",
+          "text": "Yes, incapacity does not prevent a benefit being conferred"
+        },
+        {
+          "key": "D",
+          "text": "No, never"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The rule against enforcing a minor's contractual liability does not prevent conferring a benefit.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 11; case law",
+      "difficulty": "Moderate",
+      "tags": [
+        "minor"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-015",
+      "question": "Necessaries supplied to a person incapable of contracting are recoverable from:",
+      "options": [
+        {
+          "key": "A",
+          "text": "The person personally as an ordinary debtor"
+        },
+        {
+          "key": "B",
+          "text": "The supplier's property"
+        },
+        {
+          "key": "C",
+          "text": "The State in every case"
+        },
+        {
+          "key": "D",
+          "text": "That person's property"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 68 permits reimbursement from the property of the incapable person for necessaries suited to their condition in life.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 68",
+      "difficulty": "Moderate",
+      "tags": [
+        "necessaries"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-016",
+      "question": "Consideration may move from:",
+      "options": [
+        {
+          "key": "A",
+          "text": "The promisee or any other person"
+        },
+        {
+          "key": "B",
+          "text": "The promisee only"
+        },
+        {
+          "key": "C",
+          "text": "The promisor only"
+        },
+        {
+          "key": "D",
+          "text": "A court only"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 2(d) permits consideration to move from the promisee or any other person.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 2(d)",
+      "difficulty": "Moderate",
+      "tags": [
+        "consideration"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-017",
+      "question": "Consideration must be given at the desire of:",
+      "options": [
+        {
+          "key": "A",
+          "text": "The court"
+        },
+        {
+          "key": "B",
+          "text": "The promisor"
+        },
+        {
+          "key": "C",
+          "text": "The promisee alone"
+        },
+        {
+          "key": "D",
+          "text": "A stranger"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 2(d) requires the act, abstinence or promise to be at the desire of the promisor.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 2(d)",
+      "difficulty": "Moderate",
+      "tags": [
+        "consideration"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-018",
+      "question": "An agreement without consideration is generally:",
+      "options": [
+        {
+          "key": "A",
+          "text": "A criminal offence"
+        },
+        {
+          "key": "B",
+          "text": "Valid if oral"
+        },
+        {
+          "key": "C",
+          "text": "Void, subject to statutory exceptions"
+        },
+        {
+          "key": "D",
+          "text": "Always valid"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 25 states the general rule and its exceptions.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 25",
+      "difficulty": "Easy",
+      "tags": [
+        "consideration"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-019",
+      "question": "A promise based on natural love and affection is excepted under Section 25 when it is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Oral between strangers"
+        },
+        {
+          "key": "B",
+          "text": "Made by a minor"
+        },
+        {
+          "key": "C",
+          "text": "Supported only by a wager"
+        },
+        {
+          "key": "D",
+          "text": "Written, registered and between near relatives"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 25(1) contains this limited exception.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 25(1)",
+      "difficulty": "Moderate",
+      "tags": [
+        "exceptions"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-020",
+      "question": "Free consent is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 14"
+        },
+        {
+          "key": "B",
+          "text": "Section 13"
+        },
+        {
+          "key": "C",
+          "text": "Section 15"
+        },
+        {
+          "key": "D",
+          "text": "Section 16"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Consent is free when not caused by coercion, undue influence, fraud, misrepresentation or mistake.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 14",
+      "difficulty": "Easy",
+      "tags": [
+        "free consent"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-021",
+      "question": "Coercion is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 17"
+        },
+        {
+          "key": "B",
+          "text": "Section 15"
+        },
+        {
+          "key": "C",
+          "text": "Section 14"
+        },
+        {
+          "key": "D",
+          "text": "Section 16"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 15 covers specified forbidden acts and unlawful detention or threatened detention of property with the required intent.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 15",
+      "difficulty": "Moderate",
+      "tags": [
+        "coercion"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-022",
+      "question": "Undue influence is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 17"
+        },
+        {
+          "key": "B",
+          "text": "Section 18"
+        },
+        {
+          "key": "C",
+          "text": "Section 16"
+        },
+        {
+          "key": "D",
+          "text": "Section 15"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "It involves domination of another's will and use of that position to obtain an unfair advantage.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 16",
+      "difficulty": "Moderate",
+      "tags": [
+        "undue influence"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-023",
+      "question": "Fraud is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 16"
+        },
+        {
+          "key": "B",
+          "text": "Section 18"
+        },
+        {
+          "key": "C",
+          "text": "Section 19"
+        },
+        {
+          "key": "D",
+          "text": "Section 17"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 17 lists acts and concealment that amount to fraud.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 17",
+      "difficulty": "Easy",
+      "tags": [
+        "fraud"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-024",
+      "question": "Misrepresentation is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 18"
+        },
+        {
+          "key": "B",
+          "text": "Section 17"
+        },
+        {
+          "key": "C",
+          "text": "Section 19"
+        },
+        {
+          "key": "D",
+          "text": "Section 20"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 18 defines misrepresentation.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 18",
+      "difficulty": "Easy",
+      "tags": [
+        "misrepresentation"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-025",
+      "question": "A contract induced by coercion is generally:",
+      "options": [
+        {
+          "key": "A",
+          "text": "A criminal conviction"
+        },
+        {
+          "key": "B",
+          "text": "Voidable at the option of the affected party"
+        },
+        {
+          "key": "C",
+          "text": "Void in every case"
+        },
+        {
+          "key": "D",
+          "text": "Always valid"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 19 makes consent caused by coercion a ground for voidability.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 19",
+      "difficulty": "Moderate",
+      "tags": [
+        "voidability"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-026",
+      "question": "A contract induced by undue influence is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 20"
+        },
+        {
+          "key": "B",
+          "text": "Section 21"
+        },
+        {
+          "key": "C",
+          "text": "Section 19A"
+        },
+        {
+          "key": "D",
+          "text": "Section 19"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 19A permits the affected party to avoid the contract and empowers the court to set it aside on just terms.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 19A",
+      "difficulty": "Moderate",
+      "tags": [
+        "undue influence"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-027",
+      "question": "A bilateral mistake about an essential fact makes the agreement:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Voidable only"
+        },
+        {
+          "key": "B",
+          "text": "Valid"
+        },
+        {
+          "key": "C",
+          "text": "A guarantee"
+        },
+        {
+          "key": "D",
+          "text": "Void"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 20 makes an agreement void where both parties are mistaken about an essential fact.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 20",
+      "difficulty": "Moderate",
+      "tags": [
+        "mistake"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-028",
+      "question": "A mistake of Indian law generally:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Does not make a contract voidable merely on that ground"
+        },
+        {
+          "key": "B",
+          "text": "Makes it void"
+        },
+        {
+          "key": "C",
+          "text": "Always amounts to fraud"
+        },
+        {
+          "key": "D",
+          "text": "Is treated as foreign law"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 21 distinguishes mistake of Indian law from mistake of foreign law.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 21",
+      "difficulty": "Moderate",
+      "tags": [
+        "mistake"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-029",
+      "question": "A unilateral mistake of fact generally:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Creates a guarantee"
+        },
+        {
+          "key": "B",
+          "text": "Does not make a contract voidable merely on that ground"
+        },
+        {
+          "key": "C",
+          "text": "Automatically voids it"
+        },
+        {
+          "key": "D",
+          "text": "Makes it criminal"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 22 states the general rule, subject to other applicable doctrines.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 22",
+      "difficulty": "Difficult",
+      "tags": [
+        "mistake"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-030",
+      "question": "An unlawful object or consideration is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 25"
+        },
+        {
+          "key": "B",
+          "text": "Section 26"
+        },
+        {
+          "key": "C",
+          "text": "Section 23"
+        },
+        {
+          "key": "D",
+          "text": "Section 24"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 23 identifies circumstances in which consideration or object is unlawful.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 23",
+      "difficulty": "Easy",
+      "tags": [
+        "lawful object"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-031",
+      "question": "An agreement partly supported by unlawful consideration is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 23"
+        },
+        {
+          "key": "B",
+          "text": "Section 25"
+        },
+        {
+          "key": "C",
+          "text": "Section 26"
+        },
+        {
+          "key": "D",
+          "text": "Section 24"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 24 addresses agreements where part of a single consideration or object is unlawful.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 24",
+      "difficulty": "Difficult",
+      "tags": [
+        "unlawful consideration"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-032",
+      "question": "An agreement in restraint of marriage of a person other than a minor is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Void"
+        },
+        {
+          "key": "B",
+          "text": "Valid if reasonable"
+        },
+        {
+          "key": "C",
+          "text": "Voidable only"
+        },
+        {
+          "key": "D",
+          "text": "Valid if registered"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 26 declares such restraints void.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 26",
+      "difficulty": "Easy",
+      "tags": [
+        "marriage restraint"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-033",
+      "question": "An agreement in restraint of trade is generally:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Valid if oral"
+        },
+        {
+          "key": "B",
+          "text": "Void to that extent, subject to statutory exceptions"
+        },
+        {
+          "key": "C",
+          "text": "Always valid if reasonable"
+        },
+        {
+          "key": "D",
+          "text": "A criminal offence"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 27 contains the general rule and a limited exception concerning sale of goodwill.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 27",
+      "difficulty": "Moderate",
+      "tags": [
+        "trade restraint"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-034",
+      "question": "An agreement absolutely restricting legal proceedings is generally:",
+      "options": [
+        {
+          "key": "A",
+          "text": "A wager"
+        },
+        {
+          "key": "B",
+          "text": "A guarantee"
+        },
+        {
+          "key": "C",
+          "text": "Void to that extent, subject to exceptions"
+        },
+        {
+          "key": "D",
+          "text": "Always valid"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 28 addresses restraints on legal proceedings and specified exceptions.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 28",
+      "difficulty": "Moderate",
+      "tags": [
+        "legal proceedings"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-035",
+      "question": "An agreement uncertain in meaning and incapable of being made certain is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Valid"
+        },
+        {
+          "key": "B",
+          "text": "Voidable only"
+        },
+        {
+          "key": "C",
+          "text": "A contingent contract"
+        },
+        {
+          "key": "D",
+          "text": "Void"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 29 makes uncertain agreements void.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 29",
+      "difficulty": "Easy",
+      "tags": [
+        "uncertainty"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-036",
+      "question": "A wagering agreement is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Void under Section 30"
+        },
+        {
+          "key": "B",
+          "text": "Always enforceable"
+        },
+        {
+          "key": "C",
+          "text": "A contract of indemnity"
+        },
+        {
+          "key": "D",
+          "text": "A contract of guarantee"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 30 declares wagering agreements void, subject to its limited statutory wording.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 30",
+      "difficulty": "Easy",
+      "tags": [
+        "wager"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-037",
+      "question": "A contingent contract is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 33"
+        },
+        {
+          "key": "B",
+          "text": "Section 31"
+        },
+        {
+          "key": "C",
+          "text": "Section 30"
+        },
+        {
+          "key": "D",
+          "text": "Section 32"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "It depends on the happening or non-happening of an uncertain future event collateral to the contract.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 31",
+      "difficulty": "Moderate",
+      "tags": [
+        "contingent contract"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-038",
+      "question": "A contract contingent on an event happening is enforceable when:",
+      "options": [
+        {
+          "key": "A",
+          "text": "The event becomes impossible"
+        },
+        {
+          "key": "B",
+          "text": "A party changes their mind"
+        },
+        {
+          "key": "C",
+          "text": "The event happens"
+        },
+        {
+          "key": "D",
+          "text": "Before the event happens"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 32 governs enforcement of contingent contracts dependent on an event happening.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 32",
+      "difficulty": "Moderate",
+      "tags": [
+        "contingent contract"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-039",
+      "question": "A contract contingent on an impossible event is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Valid"
+        },
+        {
+          "key": "B",
+          "text": "Voidable only"
+        },
+        {
+          "key": "C",
+          "text": "Enforceable after notice"
+        },
+        {
+          "key": "D",
+          "text": "Void"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 36 makes such contingent agreements void.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 36",
+      "difficulty": "Moderate",
+      "tags": [
+        "contingent contract"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-040",
+      "question": "An agreement to do an act impossible in itself is:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Void"
+        },
+        {
+          "key": "B",
+          "text": "Valid if consideration is paid"
+        },
+        {
+          "key": "C",
+          "text": "Voidable only"
+        },
+        {
+          "key": "D",
+          "text": "Enforceable after registration"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The first paragraph of Section 56 makes it void.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 56",
+      "difficulty": "Easy",
+      "tags": [
+        "impossibility"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-041",
+      "question": "Supervening impossibility or unlawfulness is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 73"
+        },
+        {
+          "key": "B",
+          "text": "Section 56"
+        },
+        {
+          "key": "C",
+          "text": "Section 55"
+        },
+        {
+          "key": "D",
+          "text": "Section 62"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A contract becomes void when performance becomes impossible or unlawful after formation, subject to the law on frustration.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 56",
+      "difficulty": "Moderate",
+      "tags": [
+        "frustration"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-042",
+      "question": "Mere increase in expense generally:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Makes it void ab initio"
+        },
+        {
+          "key": "B",
+          "text": "Converts it into a wager"
+        },
+        {
+          "key": "C",
+          "text": "Does not by itself frustrate a contract"
+        },
+        {
+          "key": "D",
+          "text": "Automatically frustrates it"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Commercial hardship alone is generally insufficient to establish impossibility under Section 56.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 56; case law",
+      "difficulty": "Difficult",
+      "tags": [
+        "frustration"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-043",
+      "question": "Compensation for breach of contract is principally governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 72"
+        },
+        {
+          "key": "B",
+          "text": "Section 74"
+        },
+        {
+          "key": "C",
+          "text": "Section 75"
+        },
+        {
+          "key": "D",
+          "text": "Section 73"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 73 covers loss naturally arising from breach or contemplated by the parties.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 73",
+      "difficulty": "Easy",
+      "tags": [
+        "damages"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-044",
+      "question": "A stipulated sum or penalty for breach is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 74"
+        },
+        {
+          "key": "B",
+          "text": "Section 73"
+        },
+        {
+          "key": "C",
+          "text": "Section 75"
+        },
+        {
+          "key": "D",
+          "text": "Section 72"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 74 permits reasonable compensation not exceeding the stipulated amount.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 74",
+      "difficulty": "Moderate",
+      "tags": [
+        "penalty"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-045",
+      "question": "A person who rightfully rescinds a contract may claim compensation under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 72"
+        },
+        {
+          "key": "B",
+          "text": "Section 75"
+        },
+        {
+          "key": "C",
+          "text": "Section 73"
+        },
+        {
+          "key": "D",
+          "text": "Section 74"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 75 provides compensation for damage sustained through non-fulfilment after rightful rescission.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 75",
+      "difficulty": "Moderate",
+      "tags": [
+        "rescission"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-046",
+      "question": "A person paid money by mistake must generally repay it under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 71"
+        },
+        {
+          "key": "B",
+          "text": "Section 73"
+        },
+        {
+          "key": "C",
+          "text": "Section 72"
+        },
+        {
+          "key": "D",
+          "text": "Section 70"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 72 requires repayment of money or return of goods delivered by mistake or coercion.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 72",
+      "difficulty": "Easy",
+      "tags": [
+        "restitution"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-047",
+      "question": "A non-gratuitous lawful act whose benefit is enjoyed by another is covered by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 68"
+        },
+        {
+          "key": "B",
+          "text": "Section 69"
+        },
+        {
+          "key": "C",
+          "text": "Section 71"
+        },
+        {
+          "key": "D",
+          "text": "Section 70"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 70 requires compensation where the act is lawful, not intended to be gratuitous, and its benefit is enjoyed.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 70",
+      "difficulty": "Moderate",
+      "tags": [
+        "quasi-contract"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-048",
+      "question": "A person interested in paying money another is legally bound to pay may recover it under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 69"
+        },
+        {
+          "key": "B",
+          "text": "Section 68"
+        },
+        {
+          "key": "C",
+          "text": "Section 70"
+        },
+        {
+          "key": "D",
+          "text": "Section 72"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 69 permits reimbursement where the payer is interested in making the payment.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 69",
+      "difficulty": "Difficult",
+      "tags": [
+        "reimbursement"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-049",
+      "question": "A contract of indemnity is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 128"
+        },
+        {
+          "key": "B",
+          "text": "Section 124"
+        },
+        {
+          "key": "C",
+          "text": "Section 125"
+        },
+        {
+          "key": "D",
+          "text": "Section 126"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 124 defines indemnity as a promise to save another from loss caused by specified conduct.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 124",
+      "difficulty": "Easy",
+      "tags": [
+        "indemnity"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-050",
+      "question": "Rights of an indemnity-holder when sued are stated in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 126"
+        },
+        {
+          "key": "B",
+          "text": "Section 128"
+        },
+        {
+          "key": "C",
+          "text": "Section 125"
+        },
+        {
+          "key": "D",
+          "text": "Section 124"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 125 covers recoverable damages, costs and sums paid under a qualifying compromise.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 125",
+      "difficulty": "Moderate",
+      "tags": [
+        "indemnity"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-051",
+      "question": "A contract of guarantee is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 124"
+        },
+        {
+          "key": "B",
+          "text": "Section 125"
+        },
+        {
+          "key": "C",
+          "text": "Section 128"
+        },
+        {
+          "key": "D",
+          "text": "Section 126"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A guarantee secures performance or discharge of a third person's liability in case of default.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 126",
+      "difficulty": "Easy",
+      "tags": [
+        "guarantee"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-052",
+      "question": "The parties to a contract of guarantee are:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Surety, principal debtor and creditor"
+        },
+        {
+          "key": "B",
+          "text": "Bailor, bailee and finder"
+        },
+        {
+          "key": "C",
+          "text": "Agent, principal and sub-agent"
+        },
+        {
+          "key": "D",
+          "text": "Seller, buyer and carrier"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 126 identifies the three parties.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 126",
+      "difficulty": "Easy",
+      "tags": [
+        "guarantee"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-053",
+      "question": "Surety liability is generally co-extensive with that of the principal debtor under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 130"
+        },
+        {
+          "key": "B",
+          "text": "Section 128"
+        },
+        {
+          "key": "C",
+          "text": "Section 126"
+        },
+        {
+          "key": "D",
+          "text": "Section 129"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 128 applies unless the contract provides otherwise.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 128",
+      "difficulty": "Moderate",
+      "tags": [
+        "surety"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-054",
+      "question": "A continuing guarantee is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 130"
+        },
+        {
+          "key": "B",
+          "text": "Section 131"
+        },
+        {
+          "key": "C",
+          "text": "Section 129"
+        },
+        {
+          "key": "D",
+          "text": "Section 128"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A continuing guarantee extends to a series of transactions.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 129",
+      "difficulty": "Easy",
+      "tags": [
+        "continuing guarantee"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-055",
+      "question": "A continuing guarantee may be revoked for future transactions by notice under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 129"
+        },
+        {
+          "key": "B",
+          "text": "Section 131"
+        },
+        {
+          "key": "C",
+          "text": "Section 133"
+        },
+        {
+          "key": "D",
+          "text": "Section 130"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 130 permits revocation by notice to the creditor.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 130",
+      "difficulty": "Moderate",
+      "tags": [
+        "revocation"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-056",
+      "question": "Death of a surety revokes a continuing guarantee for future transactions under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 131"
+        },
+        {
+          "key": "B",
+          "text": "Section 130"
+        },
+        {
+          "key": "C",
+          "text": "Section 132"
+        },
+        {
+          "key": "D",
+          "text": "Section 133"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 131 applies in the absence of a contract to the contrary.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 131",
+      "difficulty": "Moderate",
+      "tags": [
+        "surety death"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-057",
+      "question": "A variance without the surety's consent may discharge the surety under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 135"
+        },
+        {
+          "key": "B",
+          "text": "Section 133"
+        },
+        {
+          "key": "C",
+          "text": "Section 132"
+        },
+        {
+          "key": "D",
+          "text": "Section 134"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 133 concerns variance in the terms of the contract between creditor and principal debtor.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 133",
+      "difficulty": "Difficult",
+      "tags": [
+        "surety discharge"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-058",
+      "question": "Release of the principal debtor by the creditor may discharge the surety under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 135"
+        },
+        {
+          "key": "B",
+          "text": "Section 137"
+        },
+        {
+          "key": "C",
+          "text": "Section 134"
+        },
+        {
+          "key": "D",
+          "text": "Section 133"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 134 addresses discharge by release or discharge of the principal debtor.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 134",
+      "difficulty": "Difficult",
+      "tags": [
+        "surety discharge"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-059",
+      "question": "A binding agreement to give time to the principal debtor without surety assent is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 134"
+        },
+        {
+          "key": "B",
+          "text": "Section 136"
+        },
+        {
+          "key": "C",
+          "text": "Section 137"
+        },
+        {
+          "key": "D",
+          "text": "Section 135"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 135 provides for discharge of surety in specified circumstances.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 135",
+      "difficulty": "Difficult",
+      "tags": [
+        "surety discharge"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-060",
+      "question": "Mere forbearance to sue the principal debtor does not discharge the surety under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 137"
+        },
+        {
+          "key": "B",
+          "text": "Section 135"
+        },
+        {
+          "key": "C",
+          "text": "Section 136"
+        },
+        {
+          "key": "D",
+          "text": "Section 138"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 137 distinguishes mere delay from a binding agreement to give time.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 137",
+      "difficulty": "Moderate",
+      "tags": [
+        "forbearance"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-061",
+      "question": "A surety's right of subrogation arises under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 145"
+        },
+        {
+          "key": "B",
+          "text": "Section 140"
+        },
+        {
+          "key": "C",
+          "text": "Section 139"
+        },
+        {
+          "key": "D",
+          "text": "Section 141"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "After paying or performing the guaranteed obligation, the surety receives the creditor's rights against the principal debtor.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 140",
+      "difficulty": "Moderate",
+      "tags": [
+        "subrogation"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-062",
+      "question": "The surety's benefit of creditor securities is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 142"
+        },
+        {
+          "key": "B",
+          "text": "Section 143"
+        },
+        {
+          "key": "C",
+          "text": "Section 141"
+        },
+        {
+          "key": "D",
+          "text": "Section 140"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "The surety is entitled to the benefit of securities held by the creditor at the time of suretyship.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 141",
+      "difficulty": "Difficult",
+      "tags": [
+        "surety securities"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-063",
+      "question": "A guarantee obtained by material misrepresentation is invalid under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 141"
+        },
+        {
+          "key": "B",
+          "text": "Section 143"
+        },
+        {
+          "key": "C",
+          "text": "Section 144"
+        },
+        {
+          "key": "D",
+          "text": "Section 142"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 142 concerns material misrepresentation by the creditor or with the creditor's knowledge and assent.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 142",
+      "difficulty": "Difficult",
+      "tags": [
+        "guarantee"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-064",
+      "question": "A guarantee obtained by concealment of material circumstances is invalid under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 143"
+        },
+        {
+          "key": "B",
+          "text": "Section 142"
+        },
+        {
+          "key": "C",
+          "text": "Section 144"
+        },
+        {
+          "key": "D",
+          "text": "Section 145"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 143 concerns the creditor's silence as to material circumstances.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 143",
+      "difficulty": "Difficult",
+      "tags": [
+        "guarantee"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-065",
+      "question": "Co-sureties bound in equal sums contribute equally under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 148"
+        },
+        {
+          "key": "B",
+          "text": "Section 146"
+        },
+        {
+          "key": "C",
+          "text": "Section 145"
+        },
+        {
+          "key": "D",
+          "text": "Section 147"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 146 sets the default equal contribution rule.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 146",
+      "difficulty": "Moderate",
+      "tags": [
+        "co-surety"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-066",
+      "question": "Co-sureties bound in different sums are governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 148"
+        },
+        {
+          "key": "B",
+          "text": "Section 149"
+        },
+        {
+          "key": "C",
+          "text": "Section 147"
+        },
+        {
+          "key": "D",
+          "text": "Section 146"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 147 limits contribution by the respective obligations.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 147",
+      "difficulty": "Difficult",
+      "tags": [
+        "co-surety"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-067",
+      "question": "Bailment is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 147"
+        },
+        {
+          "key": "B",
+          "text": "Section 149"
+        },
+        {
+          "key": "C",
+          "text": "Section 151"
+        },
+        {
+          "key": "D",
+          "text": "Section 148"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Bailment involves delivery of goods for a purpose with an obligation to return or deal with them as directed.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 148",
+      "difficulty": "Easy",
+      "tags": [
+        "bailment"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-068",
+      "question": "The person delivering goods in bailment is the:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bailor"
+        },
+        {
+          "key": "B",
+          "text": "Bailee"
+        },
+        {
+          "key": "C",
+          "text": "Surety"
+        },
+        {
+          "key": "D",
+          "text": "Pawnee"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 148 identifies the bailor as the person delivering goods.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 148",
+      "difficulty": "Easy",
+      "tags": [
+        "bailment"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-069",
+      "question": "The bailee's standard of care is prescribed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 153"
+        },
+        {
+          "key": "B",
+          "text": "Section 151"
+        },
+        {
+          "key": "C",
+          "text": "Section 150"
+        },
+        {
+          "key": "D",
+          "text": "Section 152"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The bailee must take the care an ordinarily prudent person would take of similar goods.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 151",
+      "difficulty": "Easy",
+      "tags": [
+        "bailee duty"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-070",
+      "question": "A bailee who takes the care required by Section 151 is generally protected under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 153"
+        },
+        {
+          "key": "B",
+          "text": "Section 154"
+        },
+        {
+          "key": "C",
+          "text": "Section 152"
+        },
+        {
+          "key": "D",
+          "text": "Section 150"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Absent a special contract, the bailee is not liable for loss if the required care was taken.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 152",
+      "difficulty": "Moderate",
+      "tags": [
+        "bailee liability"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-071",
+      "question": "Unauthorised use of bailed goods is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 153"
+        },
+        {
+          "key": "B",
+          "text": "Section 155"
+        },
+        {
+          "key": "C",
+          "text": "Section 156"
+        },
+        {
+          "key": "D",
+          "text": "Section 154"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "The bailee is liable for damage arising from or during unauthorised use.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 154",
+      "difficulty": "Moderate",
+      "tags": [
+        "bailment"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-072",
+      "question": "The bailee's duty to return goods when the purpose is accomplished is under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 160"
+        },
+        {
+          "key": "B",
+          "text": "Section 159"
+        },
+        {
+          "key": "C",
+          "text": "Section 161"
+        },
+        {
+          "key": "D",
+          "text": "Section 163"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 160 requires return when the stipulated time expires or the purpose is accomplished.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 160",
+      "difficulty": "Easy",
+      "tags": [
+        "return of goods"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-073",
+      "question": "Failure to return goods at the proper time is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 163"
+        },
+        {
+          "key": "B",
+          "text": "Section 161"
+        },
+        {
+          "key": "C",
+          "text": "Section 160"
+        },
+        {
+          "key": "D",
+          "text": "Section 162"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The bailee becomes responsible for loss, destruction or deterioration from the time of default, subject to the section.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 161",
+      "difficulty": "Difficult",
+      "tags": [
+        "delay in return"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-074",
+      "question": "A finder of goods has the responsibility of a bailee under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 72"
+        },
+        {
+          "key": "B",
+          "text": "Section 73"
+        },
+        {
+          "key": "C",
+          "text": "Section 71"
+        },
+        {
+          "key": "D",
+          "text": "Section 70"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A finder who takes goods into custody is subject to the responsibility of a bailee.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 71",
+      "difficulty": "Moderate",
+      "tags": [
+        "finder of goods"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-075",
+      "question": "A bailee's particular lien is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 169"
+        },
+        {
+          "key": "B",
+          "text": "Section 171"
+        },
+        {
+          "key": "C",
+          "text": "Section 172"
+        },
+        {
+          "key": "D",
+          "text": "Section 170"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "A bailee who renders labour or skill in accordance with the purpose of bailment may retain the goods for due remuneration.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 170",
+      "difficulty": "Difficult",
+      "tags": [
+        "lien"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-076",
+      "question": "Specified classes including bankers have a general lien under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 171"
+        },
+        {
+          "key": "B",
+          "text": "Section 170"
+        },
+        {
+          "key": "C",
+          "text": "Section 172"
+        },
+        {
+          "key": "D",
+          "text": "Section 173"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 171 identifies bankers, factors, wharfingers, High Court attorneys and policy-brokers, absent contrary contract.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 171",
+      "difficulty": "Difficult",
+      "tags": [
+        "general lien"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-077",
+      "question": "A pledge is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 173"
+        },
+        {
+          "key": "B",
+          "text": "Section 172"
+        },
+        {
+          "key": "C",
+          "text": "Section 170"
+        },
+        {
+          "key": "D",
+          "text": "Section 171"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A pledge is bailment of goods as security for a debt or performance of a promise.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 172",
+      "difficulty": "Easy",
+      "tags": [
+        "pledge"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-078",
+      "question": "The bailor in a pledge is called the:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Surety"
+        },
+        {
+          "key": "B",
+          "text": "Indemnifier"
+        },
+        {
+          "key": "C",
+          "text": "Pawnor"
+        },
+        {
+          "key": "D",
+          "text": "Pawnee"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 172 calls the bailor the pawnor and the bailee the pawnee.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 172",
+      "difficulty": "Easy",
+      "tags": [
+        "pledge"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-079",
+      "question": "A pawnee's right to sue and sell pledged goods after reasonable notice is under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 173"
+        },
+        {
+          "key": "B",
+          "text": "Section 174"
+        },
+        {
+          "key": "C",
+          "text": "Section 177"
+        },
+        {
+          "key": "D",
+          "text": "Section 176"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 176 gives remedies on default, including sale after reasonable notice.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 176",
+      "difficulty": "Moderate",
+      "tags": [
+        "pledge"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-080",
+      "question": "The pawnor's right to redeem before actual sale is under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 177"
+        },
+        {
+          "key": "B",
+          "text": "Section 175"
+        },
+        {
+          "key": "C",
+          "text": "Section 176"
+        },
+        {
+          "key": "D",
+          "text": "Section 178"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 177 preserves redemption before actual sale on payment of the debt and expenses.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 177",
+      "difficulty": "Difficult",
+      "tags": [
+        "redemption"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-081",
+      "question": "Agency is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 184"
+        },
+        {
+          "key": "B",
+          "text": "Section 182"
+        },
+        {
+          "key": "C",
+          "text": "Section 181"
+        },
+        {
+          "key": "D",
+          "text": "Section 183"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 182 defines agent and principal.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 182",
+      "difficulty": "Easy",
+      "tags": [
+        "agency"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-082",
+      "question": "A person competent to employ an agent must be of majority age and sound mind under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 184"
+        },
+        {
+          "key": "B",
+          "text": "Section 185"
+        },
+        {
+          "key": "C",
+          "text": "Section 183"
+        },
+        {
+          "key": "D",
+          "text": "Section 182"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 183 sets out who may employ an agent.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 183",
+      "difficulty": "Moderate",
+      "tags": [
+        "agency capacity"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-083",
+      "question": "Any person may become an agent, but responsibility to the principal is limited for a person lacking capacity under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 183"
+        },
+        {
+          "key": "B",
+          "text": "Section 185"
+        },
+        {
+          "key": "C",
+          "text": "Section 186"
+        },
+        {
+          "key": "D",
+          "text": "Section 184"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 184 distinguishes the ability to act as agent from responsibility to the principal.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 184",
+      "difficulty": "Difficult",
+      "tags": [
+        "agency capacity"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-084",
+      "question": "No consideration is necessary to create an agency under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 185"
+        },
+        {
+          "key": "B",
+          "text": "Section 183"
+        },
+        {
+          "key": "C",
+          "text": "Section 184"
+        },
+        {
+          "key": "D",
+          "text": "Section 186"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 185 expressly removes the consideration requirement for creating agency.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 185",
+      "difficulty": "Easy",
+      "tags": [
+        "agency"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-085",
+      "question": "Authority of an agent may be express or implied under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 188"
+        },
+        {
+          "key": "B",
+          "text": "Section 186"
+        },
+        {
+          "key": "C",
+          "text": "Section 185"
+        },
+        {
+          "key": "D",
+          "text": "Section 187"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "Section 186 recognises both forms of authority.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 186",
+      "difficulty": "Easy",
+      "tags": [
+        "authority"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-086",
+      "question": "Express and implied authority are explained in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 188"
+        },
+        {
+          "key": "B",
+          "text": "Section 189"
+        },
+        {
+          "key": "C",
+          "text": "Section 187"
+        },
+        {
+          "key": "D",
+          "text": "Section 186"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 187 explains authority given by words and authority inferred from circumstances and conduct.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 187",
+      "difficulty": "Moderate",
+      "tags": [
+        "authority"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-087",
+      "question": "The extent of an agent's authority is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 187"
+        },
+        {
+          "key": "B",
+          "text": "Section 189"
+        },
+        {
+          "key": "C",
+          "text": "Section 190"
+        },
+        {
+          "key": "D",
+          "text": "Section 188"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 188 includes necessary lawful acts and usual acts in the business.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 188",
+      "difficulty": "Moderate",
+      "tags": [
+        "authority"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-088",
+      "question": "An agent's emergency authority is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 189"
+        },
+        {
+          "key": "B",
+          "text": "Section 188"
+        },
+        {
+          "key": "C",
+          "text": "Section 190"
+        },
+        {
+          "key": "D",
+          "text": "Section 191"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "An agent may take reasonable steps in an emergency to protect the principal from loss.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 189",
+      "difficulty": "Moderate",
+      "tags": [
+        "emergency"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-089",
+      "question": "The general rule against delegation by an agent is in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 192"
+        },
+        {
+          "key": "B",
+          "text": "Section 190"
+        },
+        {
+          "key": "C",
+          "text": "Section 189"
+        },
+        {
+          "key": "D",
+          "text": "Section 191"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "An agent cannot ordinarily delegate acts undertaken personally, subject to recognised exceptions.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 190",
+      "difficulty": "Moderate",
+      "tags": [
+        "delegation"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-090",
+      "question": "A sub-agent is defined in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 192"
+        },
+        {
+          "key": "B",
+          "text": "Section 193"
+        },
+        {
+          "key": "C",
+          "text": "Section 191"
+        },
+        {
+          "key": "D",
+          "text": "Section 190"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "A sub-agent is employed by and acts under the control of the original agent.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 191",
+      "difficulty": "Easy",
+      "tags": [
+        "sub-agent"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-091",
+      "question": "Ratification of unauthorised acts is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 195"
+        },
+        {
+          "key": "B",
+          "text": "Section 197"
+        },
+        {
+          "key": "C",
+          "text": "Section 198"
+        },
+        {
+          "key": "D",
+          "text": "Section 196"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 196 permits the principal to ratify or disown acts done on their behalf without authority.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 196",
+      "difficulty": "Moderate",
+      "tags": [
+        "ratification"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-092",
+      "question": "Ratification may be express or implied under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 197"
+        },
+        {
+          "key": "B",
+          "text": "Section 196"
+        },
+        {
+          "key": "C",
+          "text": "Section 198"
+        },
+        {
+          "key": "D",
+          "text": "Section 199"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Section 197 recognises both express and implied ratification.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 197",
+      "difficulty": "Easy",
+      "tags": [
+        "ratification"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-093",
+      "question": "Knowledge of material facts for valid ratification is required by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 200"
+        },
+        {
+          "key": "B",
+          "text": "Section 198"
+        },
+        {
+          "key": "C",
+          "text": "Section 197"
+        },
+        {
+          "key": "D",
+          "text": "Section 199"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "A person cannot validly ratify with materially defective knowledge of the facts.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 198",
+      "difficulty": "Difficult",
+      "tags": [
+        "ratification"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-094",
+      "question": "Ratification of a transaction must generally cover the whole transaction under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 200"
+        },
+        {
+          "key": "B",
+          "text": "Section 201"
+        },
+        {
+          "key": "C",
+          "text": "Section 199"
+        },
+        {
+          "key": "D",
+          "text": "Section 198"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Section 199 prevents selective ratification of only part of a transaction.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 199",
+      "difficulty": "Difficult",
+      "tags": [
+        "ratification"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-095",
+      "question": "Agency termination is listed in:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 200"
+        },
+        {
+          "key": "B",
+          "text": "Section 202"
+        },
+        {
+          "key": "C",
+          "text": "Section 203"
+        },
+        {
+          "key": "D",
+          "text": "Section 201"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Section 201 lists revocation, renunciation, completion, death, unsoundness of mind and other modes.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 201",
+      "difficulty": "Easy",
+      "tags": [
+        "termination"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-096",
+      "question": "An agency coupled with interest is protected under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 202"
+        },
+        {
+          "key": "B",
+          "text": "Section 201"
+        },
+        {
+          "key": "C",
+          "text": "Section 203"
+        },
+        {
+          "key": "D",
+          "text": "Section 204"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "Such agency cannot be terminated to the prejudice of the agent's interest, absent express contract.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 202",
+      "difficulty": "Difficult",
+      "tags": [
+        "agency coupled with interest"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-097",
+      "question": "The principal's power to revoke authority is under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 205"
+        },
+        {
+          "key": "B",
+          "text": "Section 203"
+        },
+        {
+          "key": "C",
+          "text": "Section 202"
+        },
+        {
+          "key": "D",
+          "text": "Section 204"
+        }
+      ],
+      "correct_answer": "B",
+      "explanation": "The principal may revoke before authority has been exercised to bind the principal, subject to statutory limits.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 203",
+      "difficulty": "Moderate",
+      "tags": [
+        "revocation"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-098",
+      "question": "Reasonable notice of revocation or renunciation is required under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 207"
+        },
+        {
+          "key": "B",
+          "text": "Section 208"
+        },
+        {
+          "key": "C",
+          "text": "Section 206"
+        },
+        {
+          "key": "D",
+          "text": "Section 205"
+        }
+      ],
+      "correct_answer": "C",
+      "explanation": "Failure to give reasonable notice may require compensation for resulting damage.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 206",
+      "difficulty": "Moderate",
+      "tags": [
+        "notice"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-099",
+      "question": "Termination of authority as regards third persons is governed by:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 207"
+        },
+        {
+          "key": "B",
+          "text": "Section 209"
+        },
+        {
+          "key": "C",
+          "text": "Section 210"
+        },
+        {
+          "key": "D",
+          "text": "Section 208"
+        }
+      ],
+      "correct_answer": "D",
+      "explanation": "Termination does not affect the agent and third persons until it becomes known to them, subject to the section.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 208",
+      "difficulty": "Difficult",
+      "tags": [
+        "third parties"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    },
+    {
+      "id": "CON-100",
+      "question": "An agent's duty to follow the principal's directions is under:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Section 211"
+        },
+        {
+          "key": "B",
+          "text": "Section 210"
+        },
+        {
+          "key": "C",
+          "text": "Section 212"
+        },
+        {
+          "key": "D",
+          "text": "Section 213"
+        }
+      ],
+      "correct_answer": "A",
+      "explanation": "The agent must follow directions or relevant business custom where directions are absent.",
+      "option_analysis": "The correct option states the applicable statutory rule. The other options do not satisfy that rule or refer to different provisions.",
+      "legal_reference": "Section 211",
+      "difficulty": "Easy",
+      "tags": [
+        "agent duties"
+      ],
+      "previous_year_reference": null,
+      "verification_status": "editorial_review_required"
+    }
+  ]
+}
