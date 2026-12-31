@@ -3,7 +3,6 @@ import type { Subject, Exam, Question, ExamTrack, MockQuestionCount } from '../t
 import { TN_CJ_METADATA } from '../data/tnpsc-civil-judge-pyq';
 import {
   Gavel,
-  Scale,
   ArrowRight,
   Sparkles,
   FileText,
@@ -59,48 +58,24 @@ export const CivilJudgeHomeView: React.FC<CivilJudgeHomeViewProps> = ({
   }, [questions]);
 
   return (
-    <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-10 font-sans">
-      {/* Exam Switcher Banner */}
-      <div className="bg-white rounded-2xl border border-[#E8E2DA] p-3 sm:p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-[0_1px_4px_rgba(26,54,93,0.03)]">
-        <div className="flex items-center gap-2 text-xs font-mono text-[#5F6368]">
-          <span className="font-bold uppercase tracking-wider text-[#1A365D]">Law Exam Track:</span>
-          <span>Switch between AIBE & TN Civil Judge</span>
-        </div>
-        <div className="flex items-center gap-2 w-full sm:w-auto">
-          <button
-            onClick={() => onSelectTrack('aibe')}
-            className="flex-1 sm:flex-initial px-3.5 py-2 rounded-xl bg-[#FAF8F5] hover:bg-[#FCE8EF] text-[#2D3748] hover:text-[#C70234] border border-[#E8E2DA] text-xs font-mono font-bold transition-colors flex items-center justify-center gap-1.5"
-          >
-            <Scale className="w-3.5 h-3.5" />
-            <span>AIBE (1,800 Qs)</span>
-          </button>
-          <button
-            onClick={() => onSelectTrack('tn-civil-judge')}
-            className="flex-1 sm:flex-initial px-3.5 py-2 rounded-xl bg-[#1A365D] text-white border border-[#1A365D] text-xs font-mono font-bold shadow-xs flex items-center justify-center gap-1.5"
-          >
-            <Gavel className="w-3.5 h-3.5 text-[#D69E2E]" />
-            <span>Civil Judge (TN) • Active</span>
-          </button>
-        </div>
-      </div>
-
+    <div className="max-w-6xl mx-auto px-3.5 sm:px-6 lg:px-8 py-5 sm:py-10 space-y-6 sm:space-y-10 font-sans">
       {/* Master Hero Section */}
-      <div className="bg-white rounded-2xl border border-[#E8E2DA] p-6 sm:p-10 shadow-[0_2px_12px_rgba(26,54,93,0.04)] space-y-6">
-        <div className="max-w-4xl space-y-4">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1A365D]/5 border border-[#1A365D]/15 text-[#1A365D] text-xs font-mono font-medium">
-            <Gavel className="w-3.5 h-3.5 text-[#C05621]" />
-            <span>Tamil Nadu Judicial Service • TNPSC Civil Judge Preliminary</span>
+      <div className="bg-white rounded-2xl border border-[#E8E2DA] p-5 sm:p-10 shadow-[0_2px_12px_rgba(26,54,93,0.04)] space-y-5 sm:space-y-6">
+        <div className="max-w-4xl space-y-3.5 sm:space-y-4">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1A365D]/5 border border-[#1A365D]/15 text-[#1A365D] text-[11px] sm:text-xs font-mono font-medium">
+            <Gavel className="w-3.5 h-3.5 text-[#C05621] shrink-0" />
+            <span>Tamil Nadu Judicial Service · TNPSC Prelims</span>
           </div>
 
-          <h1 className="text-3xl sm:text-5xl font-serif font-bold tracking-tight text-[#1A365D] leading-[1.15]">
-            Civil Judge (TN) Preparation
-            <span className="block text-lg sm:text-2xl font-serif font-normal text-[#C05621] mt-2">
+          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-serif font-bold tracking-tight text-[#1A365D] leading-[1.15]">
+            Civil Judge (TN)
+            <span className="block text-base sm:text-2xl font-serif font-normal text-[#C05621] mt-1.5">
               Subject-Wise Question Bank & Preliminary Mock Engine
             </span>
           </h1>
 
-          <p className="text-sm sm:text-base text-[#4A5568] font-serif leading-relaxed max-w-3xl">
-            Practice 1,240 curated MCQs organized across 13 TNPSC Civil Judge Preliminary subjects — covering CPC, CrPC/BNSS, Evidence/BSA, Constitution, Contract, TPA, Specific Relief, NI Act, Tamil Nadu Rent Law, Criminal Minor Acts, Limitation, GK, and Reasoning.
+          <p className="text-xs sm:text-base text-[#4A5568] font-serif leading-relaxed max-w-3xl">
+            Practice 1,240 curated MCQs across 13 TNPSC Civil Judge Preliminary subjects — CPC, CrPC/BNSS, Evidence/BSA, Constitution, Contract, TPA, Specific Relief, NI Act, TN Rent Law, Minor Acts, Limitation, GK & Reasoning.
           </p>
 
           {/* Dual Quick Hub: Subject-Wise Practice + PYQ/Practice Sets */}
@@ -185,35 +160,35 @@ export const CivilJudgeHomeView: React.FC<CivilJudgeHomeViewProps> = ({
           </div>
 
           {/* Primary Action Buttons */}
-          <div className="flex flex-wrap items-center gap-3 pt-2">
+          <div className="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2.5 pt-1">
             <button
               onClick={() => onNavigate('mock')}
-              className="px-5 py-2.5 rounded-xl bg-[#1A365D] hover:bg-[#2B6CB0] text-white font-medium text-xs shadow-xs transition-colors flex items-center gap-2"
+              className="px-4 py-2.5 rounded-xl bg-[#1A365D] hover:bg-[#2B6CB0] text-white font-medium text-xs shadow-xs transition-colors flex items-center justify-center gap-1.5"
             >
-              <Sparkles className="w-3.5 h-3.5 text-[#D69E2E]" />
-              <span>Custom Mock Builder</span>
+              <Sparkles className="w-3.5 h-3.5 text-[#D69E2E] shrink-0" />
+              <span>Mock Builder</span>
             </button>
             <button
               onClick={() => onNavigate('papers')}
-              className="px-5 py-2.5 rounded-xl bg-white hover:bg-[#FAF8F5] text-[#1A365D] font-medium text-xs border border-[#E8E2DA] transition-colors flex items-center gap-1.5"
+              className="px-4 py-2.5 rounded-xl bg-white hover:bg-[#FAF8F5] text-[#1A365D] font-medium text-xs border border-[#E8E2DA] transition-colors flex items-center justify-center gap-1.5"
             >
-              <BookOpen className="w-3.5 h-3.5 text-[#C05621]" />
-              <span>All 14 Question Sets</span>
+              <BookOpen className="w-3.5 h-3.5 text-[#C05621] shrink-0" />
+              <span>14 Question Sets</span>
             </button>
             <button
               onClick={() => onNavigate('search')}
-              className="px-5 py-2.5 rounded-xl bg-white hover:bg-[#FAF8F5] text-[#1A365D] font-medium text-xs border border-[#E8E2DA] transition-colors flex items-center gap-1.5"
+              className="px-4 py-2.5 rounded-xl bg-white hover:bg-[#FAF8F5] text-[#1A365D] font-medium text-xs border border-[#E8E2DA] transition-colors flex items-center justify-center gap-1.5"
             >
-              <Search className="w-3.5 h-3.5 text-[#2B6CB0]" />
-              <span>Search 1,240 Questions</span>
+              <Search className="w-3.5 h-3.5 text-[#2B6CB0] shrink-0" />
+              <span>Search Bank</span>
             </button>
             {mistakesCount > 0 && (
               <button
                 onClick={onPracticeMistakes}
-                className="px-5 py-2.5 rounded-xl bg-[#C05621] hover:bg-[#9C4221] text-white font-medium text-xs transition-colors flex items-center gap-1.5"
+                className="px-4 py-2.5 rounded-xl bg-[#C05621] hover:bg-[#9C4221] text-white font-medium text-xs transition-colors flex items-center justify-center gap-1.5"
               >
-                <RotateCcw className="w-3.5 h-3.5" />
-                <span>Revise Mistakes ({mistakesCount})</span>
+                <RotateCcw className="w-3.5 h-3.5 shrink-0" />
+                <span>Mistakes ({mistakesCount})</span>
               </button>
             )}
           </div>

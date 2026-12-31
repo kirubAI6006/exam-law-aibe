@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import type { ExamTrack } from '../types';
 import {
   Scale,
@@ -15,7 +15,8 @@ import {
   Sparkles,
   Menu,
   X,
-  Gavel
+  Gavel,
+  Home
 } from 'lucide-react';
 
 interface NavbarProps {
@@ -29,20 +30,40 @@ interface NavbarProps {
 export const Navbar: React.FC<NavbarProps> = ({
   currentTab,
   onSelectTab,
-  examTrack = 'aibe',
+  examTrack = 'tn-civil-judge',
   onSelectTrack,
   activeExamTitle
 }) => {
-  const [practiceDropdownOpen, setPracticeDropdownOpen] = useState(false);
-  const [strategyDropdownOpen, setStrategyDropdownOpen] = useState(false);
+  const [openMenu, setOpenMenu] = useState<'practice' | 'study' | null>(null);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const navRef = useRef<HTMLDivElement>(null);
 
   const isCJ = examTrack === 'tn-civil-judge';
 
+  // Close dropdowns on outside click or Escape
+  useEffect(() => {
+    const handleClickOutside = (e: MouseEvent) => {
+      if (navRef.current && !navRef.current.contains(e.target as Node)) {
+        setOpenMenu(null);
+      }
+    };
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setOpenMenu(null);
+        setMobileMenuOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', handleClickOutside);
+    document.addEventListener('keydown', handleKeyDown);
+    return () => {
+      document.removeEventListener('mousedown', handleClickOutside);
+      document.removeEventListener('keydown', handleKeyDown);
+    };
+  }, []);
+
   const handleTabClick = (tab: string) => {
     onSelectTab(tab);
-    setPracticeDropdownOpen(false);
-    setStrategyDropdownOpen(false);
+    setOpenMenu(null);
     setMobileMenuOpen(false);
   };
 
@@ -50,382 +71,384 @@ export const Navbar: React.FC<NavbarProps> = ({
     if (onSelectTrack) {
       onSelectTrack(track);
     }
-    setPracticeDropdownOpen(false);
-    setStrategyDropdownOpen(false);
+    setOpenMenu(null);
     setMobileMenuOpen(false);
   };
 
   const isPracticeActive = ['papers', 'subjects', 'mock', 'mistakes'].includes(currentTab);
-  const isStrategyActive = currentTab.startsWith('strategy');
+  const isStudyActive = currentTab === 'quick-ref' || currentTab.startsWith('strategy') || currentTab === 'about';
 
   return (
-    <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-[#DADCE0] shadow-[0_1px_3px_rgba(60,64,67,0.06)]">
-      {/* Top Accent Strip */}
-      <div className={`h-1 w-full ${isCJ ? 'bg-gradient-to-r from-[#1A365D] via-[#22543D] to-[#D69E2E]' : 'bg-gradient-to-r from-[#C70234] via-[#EA4335] to-[#FBBC05]'}`} />
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16 gap-3">
-          {/* Logo / Brand + Exam Track Switcher */}
-          <div className="flex items-center gap-3 min-w-0">
-            <div
+    <>
+      <header
+        ref={navRef}
+        className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-[#E8E2DA] print:hidden"
+      >
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+          <div className="flex items-center justify-between h-14 lg:h-16 gap-2 sm:gap-4">
+            {/* Left: Clean Brand Mark */}
+            <button
+              type="button"
               onClick={() => handleTabClick('home')}
-              className="flex items-center gap-2.5 cursor-pointer group shrink-0"
+              className="flex items-center gap-2.5 text-left group shrink-0 focus:outline-hidden"
             >
-              <div className={`w-9 h-9 rounded-xl flex items-center justify-center text-white shadow-sm transition-all ${isCJ ? 'bg-[#1A365D] group-hover:bg-[#22543D]' : 'bg-[#C70234] group-hover:bg-[#B6263A]'}`}>
-                {isCJ ? <Gavel className="w-4.5 h-4.5 text-[#D69E2E]" /> : <Scale className="w-4.5 h-4.5 text-white" />}
+              <div
+                className={`w-8 h-8 sm:w-9 sm:h-9 rounded-xl flex items-center justify-center shadow-xs transition-colors ${
+                  isCJ ? 'bg-[#1A365D]' : 'bg-[#C70234]'
+                }`}
+              >
+                {isCJ ? (
+                  <Gavel className="w-4 h-4 text-[#D69E2E]" />
+                ) : (
+                  <Scale className="w-4 h-4 text-white" />
+                )}
               </div>
-              <div className="leading-tight">
-                <div className="flex items-center gap-1.5">
-                  <span className="font-serif text-lg sm:text-xl font-bold tracking-tight text-[#202124]">
-                    LAW EXAM <span className={isCJ ? 'text-[#1A365D]' : 'text-[#C70234]'}>PREP</span>
-                  </span>
-                </div>
-                <p className="text-[10px] text-[#5F6368] hidden md:block font-sans">
-                  {isCJ ? 'TN Civil Judge (TNPSC) Preliminary' : 'All India Bar Examination (AIBE)'}
-                </p>
+              <div className="leading-none">
+                <span className="font-serif text-base sm:text-lg font-bold tracking-tight text-[#1A365D] block">
+                  Law Exam <span className={isCJ ? 'text-[#C05621]' : 'text-[#C70234]'}>Prep</span>
+                </span>
+                <span className="text-[10px] text-[#718096] hidden sm:block mt-0.5 font-sans">
+                  {isCJ ? 'TN Civil Judge · TNPSC' : 'AIBE · Bar Council of India'}
+                </span>
               </div>
-            </div>
+            </button>
 
-            {/* Track Switcher Pill (Desktop/Tablet) */}
+            {/* Center: Clean Segmented Exam Switcher */}
             {!activeExamTitle && onSelectTrack && (
-              <div className="hidden sm:flex items-center bg-[#FAF8F5] p-1 rounded-xl border border-[#E8E2DA] shrink-0">
+              <div
+                role="tablist"
+                aria-label="Exam track selector"
+                className="flex items-center bg-[#F4F1EC] p-0.5 sm:p-1 rounded-xl border border-[#E8E2DA] shrink-0"
+              >
                 <button
+                  type="button"
+                  role="tab"
+                  aria-selected={isCJ}
+                  onClick={() => handleTrackSwitch('tn-civil-judge')}
+                  className={`px-2.5 sm:px-3.5 py-1.5 rounded-lg text-[11px] sm:text-xs font-semibold transition-all whitespace-nowrap ${
+                    isCJ
+                      ? 'bg-[#1A365D] text-white shadow-xs'
+                      : 'text-[#4A5568] hover:text-[#1A365D]'
+                  }`}
+                >
+                  <span className="sm:hidden">Civil Judge</span>
+                  <span className="hidden sm:inline">Civil Judge (TN)</span>
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={!isCJ}
                   onClick={() => handleTrackSwitch('aibe')}
-                  className={`px-2.5 py-1 rounded-lg text-[11px] font-mono font-bold transition-all ${
+                  className={`px-2.5 sm:px-3.5 py-1.5 rounded-lg text-[11px] sm:text-xs font-semibold transition-all whitespace-nowrap ${
                     !isCJ
                       ? 'bg-[#C70234] text-white shadow-xs'
-                      : 'text-[#5F6368] hover:text-[#202124]'
+                      : 'text-[#4A5568] hover:text-[#1A365D]'
                   }`}
                 >
                   AIBE
                 </button>
-                <button
-                  onClick={() => handleTrackSwitch('tn-civil-judge')}
-                  className={`px-2.5 py-1 rounded-lg text-[11px] font-mono font-bold transition-all flex items-center gap-1 ${
-                    isCJ
-                      ? 'bg-[#1A365D] text-white shadow-xs'
-                      : 'text-[#5F6368] hover:text-[#202124]'
-                  }`}
-                >
-                  <span>Civil Judge (TN)</span>
-                  <span className={`text-[9px] px-1 rounded ${isCJ ? 'bg-[#D69E2E] text-[#1A365D]' : 'bg-emerald-100 text-emerald-800'}`}>
-                    NEW
-                  </span>
-                </button>
               </div>
             )}
-          </div>
 
-          {activeExamTitle ? (
-            <div className="flex items-center gap-2 px-3 py-1 bg-[#FEF7E0] text-[#B06000] border border-[#FBBC05]/40 rounded-full text-xs font-semibold">
-              <span className="w-2 h-2 rounded-full bg-[#FBBC05] animate-pulse" />
-              <span>Exam in progress: {activeExamTitle}</span>
-            </div>
-          ) : (
-            /* Desktop Navigation */
-            <nav className="hidden lg:flex items-center gap-1">
-              <button
-                onClick={() => handleTabClick('home')}
-                className={`px-3.5 py-2 rounded-lg text-xs font-semibold transition-all ${currentTab === 'home'
-                    ? 'bg-[#E8F0FE] text-[#1A73E8] font-bold shadow-xs'
-                    : 'text-[#5F6368] hover:text-[#202124] hover:bg-[#F1F3F4]'
-                  }`}
-              >
-                Home
-              </button>
-
-              {/* Practice Dropdown */}
-              <div className="relative">
-                <button
-                  onClick={() => {
-                    setPracticeDropdownOpen(!practiceDropdownOpen);
-                    setStrategyDropdownOpen(false);
-                  }}
-                  className={`px-3.5 py-2 rounded-lg text-xs font-semibold flex items-center gap-1.5 transition-all ${isPracticeActive
-                      ? 'bg-[#E8F0FE] text-[#1A73E8] font-bold shadow-xs'
-                      : 'text-[#5F6368] hover:text-[#202124] hover:bg-[#F1F3F4]'
-                    }`}
-                >
-                  <BookOpen className="w-3.5 h-3.5" />
-                  <span>Practice</span>
-                  <ChevronDown className={`w-3.5 h-3.5 transition-transform ${practiceDropdownOpen ? 'rotate-180' : ''}`} />
-                </button>
-
-                {practiceDropdownOpen && (
-                  <div className="absolute left-0 mt-2 w-56 rounded-xl bg-white border border-[#DADCE0] shadow-xl py-2 z-50">
-                    <button
-                      onClick={() => handleTabClick('papers')}
-                      className="w-full text-left px-4 py-2.5 text-xs text-[#202124] hover:bg-[#F1F3F4] flex items-center gap-2 font-medium"
-                    >
-                      <FileText className="w-4 h-4 text-[#1A73E8]" />
-                      <div>
-                        <span className="block font-semibold">{isCJ ? 'PYQ & Practice Sets' : 'Full Exams'}</span>
-                        <span className="text-[10px] text-[#5F6368]">
-                          {isCJ ? '14 Subject Sets (1,240 Qs)' : '18 Previous Papers (AIBE IV - XXI)'}
-                        </span>
-                      </div>
-                    </button>
-                    <button
-                      onClick={() => handleTabClick('subjects')}
-                      className="w-full text-left px-4 py-2.5 text-xs text-[#2D3748] hover:bg-[#F1F3F7] flex items-center gap-2 font-medium"
-                    >
-                      <Layers className="w-4 h-4 text-[#2B6CB0]" />
-                      <div>
-                        <span className="block font-semibold">Subject Practice</span>
-                        <span className="text-[10px] text-[#718096]">
-                          {isCJ ? '13 Civil Judge Subjects' : '19 Official Syllabus Subjects'}
-                        </span>
-                      </div>
-                    </button>
-                    <button
-                      onClick={() => handleTabClick('mock')}
-                      className="w-full text-left px-4 py-2.5 text-xs text-[#2D3748] hover:bg-[#F1F3F7] flex items-center gap-2 font-medium"
-                    >
-                      <Sparkles className="w-4 h-4 text-[#C05621]" />
-                      <div>
-                        <span className="block font-semibold">Mock Test</span>
-                        <span className="text-[10px] text-[#718096]">25, 50, 100 Qs Simulation</span>
-                      </div>
-                    </button>
-                    <div className="border-t border-[#E2E8F0] my-1" />
-                    <button
-                      onClick={() => handleTabClick('mistakes')}
-                      className="w-full text-left px-4 py-2.5 text-xs text-[#C05621] hover:bg-[#FEEBC8]/50 flex items-center gap-2 font-semibold"
-                    >
-                      <CheckCircle2 className="w-4 h-4 text-[#C05621]" />
-                      <div>
-                        <span className="block">Practice My Mistakes</span>
-                        <span className="text-[10px] text-[#A0AEC0]">Targeted Revision Loop</span>
-                      </div>
-                    </button>
-                  </div>
-                )}
+            {/* Right: Active Exam Status OR Clean Desktop Navigation */}
+            {activeExamTitle ? (
+              <div className="flex items-center gap-2 px-3 py-1 bg-[#FEF7E0] text-[#B06000] border border-[#FBBC05]/40 rounded-full text-xs font-semibold max-w-[200px] sm:max-w-xs truncate">
+                <span className="w-2 h-2 rounded-full bg-[#FBBC05] animate-pulse shrink-0" />
+                <span className="truncate">{activeExamTitle}</span>
               </div>
-
-              {/* Legal Quick Reference Button */}
-              <button
-                onClick={() => handleTabClick('quick-ref')}
-                className={`px-3.5 py-2 rounded-lg text-xs font-semibold flex items-center gap-1.5 transition-all ${currentTab === 'quick-ref'
-                    ? 'bg-[#1A365D] text-white shadow-xs'
-                    : 'text-[#4A5568] hover:text-[#1A365D] hover:bg-[#F1F3F7]'
-                  }`}
-              >
-                <Compass className="w-3.5 h-3.5 text-[#C05621]" />
-                <span>Quick Reference</span>
-                <span className="text-[10px] px-1.5 py-0.2 rounded bg-amber-100 text-amber-900 border border-amber-200">Pilot</span>
-              </button>
-
-              {/* Strategy & Tips Dropdown (AIBE Track) */}
-              {!isCJ && (
-                <div className="relative">
+            ) : (
+              <>
+                <nav className="hidden lg:flex items-center gap-1" aria-label="Primary navigation">
                   <button
-                    onClick={() => {
-                      setStrategyDropdownOpen(!strategyDropdownOpen);
-                      setPracticeDropdownOpen(false);
-                    }}
-                    className={`px-3.5 py-2 rounded-lg text-xs font-semibold flex items-center gap-1.5 transition-all ${isStrategyActive
-                        ? 'bg-[#1A365D] text-white shadow-xs'
-                        : 'text-[#4A5568] hover:text-[#1A365D] hover:bg-[#F1F3F7]'
-                      }`}
+                    type="button"
+                    onClick={() => handleTabClick('home')}
+                    className={`px-3 py-2 rounded-lg text-xs font-semibold transition-colors ${
+                      currentTab === 'home'
+                        ? 'bg-[#1A365D]/8 text-[#1A365D]'
+                        : 'text-[#4A5568] hover:text-[#1A365D] hover:bg-[#FAF8F5]'
+                    }`}
                   >
-                    <Lightbulb className="w-3.5 h-3.5 text-[#D69E2E]" />
-                    <span>Strategy & Tips</span>
-                    <ChevronDown className={`w-3.5 h-3.5 transition-transform ${strategyDropdownOpen ? 'rotate-180' : ''}`} />
+                    Home
                   </button>
 
-                  {strategyDropdownOpen && (
-                    <div className="absolute left-0 mt-2 w-64 rounded-xl bg-white border border-[#E2E8F0] shadow-xl py-2 z-50">
-                      <button
-                        onClick={() => handleTabClick('strategy-overview')}
-                        className="w-full text-left px-4 py-2 text-xs text-[#2D3748] hover:bg-[#F1F3F7] font-semibold"
-                      >
-                        How to Prepare
-                      </button>
-                      <button
-                        onClick={() => handleTabClick('strategy-priority')}
-                        className="w-full text-left px-4 py-2 text-xs text-[#2D3748] hover:bg-[#F1F3F7] font-medium"
-                      >
-                        Subject Priority (Critical / High / Med)
-                      </button>
-                      <button
-                        onClick={() => handleTabClick('strategy-repeats')}
-                        className="w-full text-left px-4 py-2 text-xs text-[#2D3748] hover:bg-[#F1F3F7] font-medium"
-                      >
-                        What Repeats (Provisions & Patterns)
-                      </button>
-                      <button
-                        onClick={() => handleTabClick('strategy-question-types')}
-                        className="w-full text-left px-4 py-2 text-xs text-[#2D3748] hover:bg-[#F1F3F7] font-medium"
-                      >
-                        Question-Type Strategy
-                      </button>
-                      <button
-                        onClick={() => handleTabClick('strategy-plans')}
-                        className="w-full text-left px-4 py-2 text-xs text-[#2D3748] hover:bg-[#F1F3F7] font-medium"
-                      >
-                        Preparation Plans (7 / 15 / 30 Days)
-                      </button>
-                    </div>
-                  )}
-                </div>
-              )}
+                  {/* Practice Dropdown */}
+                  <div className="relative">
+                    <button
+                      type="button"
+                      onClick={() => setOpenMenu(openMenu === 'practice' ? null : 'practice')}
+                      className={`px-3 py-2 rounded-lg text-xs font-semibold flex items-center gap-1 transition-colors ${
+                        isPracticeActive
+                          ? 'bg-[#1A365D]/8 text-[#1A365D]'
+                          : 'text-[#4A5568] hover:text-[#1A365D] hover:bg-[#FAF8F5]'
+                      }`}
+                    >
+                      <span>Practice</span>
+                      <ChevronDown
+                        className={`w-3.5 h-3.5 opacity-70 transition-transform ${
+                          openMenu === 'practice' ? 'rotate-180' : ''
+                        }`}
+                      />
+                    </button>
 
-              <button
-                onClick={() => handleTabClick('performance')}
-                className={`px-3.5 py-2 rounded-lg text-xs font-semibold flex items-center gap-1.5 transition-all ${currentTab === 'performance'
-                    ? 'bg-[#E8F0FE] text-[#1A73E8] font-bold shadow-xs'
-                    : 'text-[#5F6368] hover:text-[#202124] hover:bg-[#F1F3F4]'
-                  }`}
-              >
-                <BarChart2 className="w-3.5 h-3.5 text-[#34A853]" />
-                <span>My Performance</span>
-              </button>
+                    {openMenu === 'practice' && (
+                      <div className="absolute right-0 mt-2 w-60 rounded-xl bg-white border border-[#E8E2DA] shadow-lg py-1.5 z-50">
+                        <button
+                          type="button"
+                          onClick={() => handleTabClick('papers')}
+                          className="w-full text-left px-3.5 py-2.5 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
+                        >
+                          <FileText className="w-4 h-4 text-[#1A365D] shrink-0" />
+                          <div>
+                            <span className="block font-semibold">
+                              {isCJ ? 'PYQ & Subject Sets' : 'Previous Year Papers'}
+                            </span>
+                            <span className="text-[11px] text-[#718096]">
+                              {isCJ ? '14 sets · 1,240 MCQs' : '18 papers · AIBE IV–XXI'}
+                            </span>
+                          </div>
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => handleTabClick('subjects')}
+                          className="w-full text-left px-3.5 py-2.5 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
+                        >
+                          <Layers className="w-4 h-4 text-[#2B6CB0] shrink-0" />
+                          <div>
+                            <span className="block font-semibold">Subject-Wise Practice</span>
+                            <span className="text-[11px] text-[#718096]">
+                              {isCJ ? '13 Civil Judge subjects' : '19 official BCI subjects'}
+                            </span>
+                          </div>
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => handleTabClick('mock')}
+                          className="w-full text-left px-3.5 py-2.5 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
+                        >
+                          <Sparkles className="w-4 h-4 text-[#C05621] shrink-0" />
+                          <div>
+                            <span className="block font-semibold">Mock Test Engine</span>
+                            <span className="text-[11px] text-[#718096]">
+                              {isCJ ? '10–100 Qs · −0.25 neg. mark' : '25, 50, 100 Qs simulation'}
+                            </span>
+                          </div>
+                        </button>
+                        <div className="border-t border-[#F0ECE6] my-1" />
+                        <button
+                          type="button"
+                          onClick={() => handleTabClick('mistakes')}
+                          className="w-full text-left px-3.5 py-2.5 text-xs text-[#C05621] hover:bg-[#FFFBEB] flex items-center gap-2.5 font-semibold"
+                        >
+                          <CheckCircle2 className="w-4 h-4 shrink-0" />
+                          <span>Revise My Mistakes</span>
+                        </button>
+                      </div>
+                    )}
+                  </div>
 
-              {!isCJ && (
-                <button
-                  onClick={() => handleTabClick('about')}
-                  className={`px-3.5 py-2 rounded-lg text-xs font-semibold flex items-center gap-1.5 transition-all ${currentTab === 'about'
-                      ? 'bg-[#E8F0FE] text-[#1A73E8] font-bold shadow-xs'
-                      : 'text-[#5F6368] hover:text-[#202124] hover:bg-[#F1F3F4]'
+                  {/* Study / Reference Dropdown */}
+                  <div className="relative">
+                    <button
+                      type="button"
+                      onClick={() => setOpenMenu(openMenu === 'study' ? null : 'study')}
+                      className={`px-3 py-2 rounded-lg text-xs font-semibold flex items-center gap-1 transition-colors ${
+                        isStudyActive
+                          ? 'bg-[#1A365D]/8 text-[#1A365D]'
+                          : 'text-[#4A5568] hover:text-[#1A365D] hover:bg-[#FAF8F5]'
+                      }`}
+                    >
+                      <span>Study</span>
+                      <ChevronDown
+                        className={`w-3.5 h-3.5 opacity-70 transition-transform ${
+                          openMenu === 'study' ? 'rotate-180' : ''
+                        }`}
+                      />
+                    </button>
+
+                    {openMenu === 'study' && (
+                      <div className="absolute right-0 mt-2 w-56 rounded-xl bg-white border border-[#E8E2DA] shadow-lg py-1.5 z-50">
+                        <button
+                          type="button"
+                          onClick={() => handleTabClick('quick-ref')}
+                          className="w-full text-left px-3.5 py-2.5 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
+                        >
+                          <Compass className="w-4 h-4 text-[#C05621] shrink-0" />
+                          <div>
+                            <span className="block font-semibold">Legal Quick Reference</span>
+                            <span className="text-[11px] text-[#718096]">Mind maps & landmark cases</span>
+                          </div>
+                        </button>
+                        {!isCJ && (
+                          <>
+                            <button
+                              type="button"
+                              onClick={() => handleTabClick('strategy-overview')}
+                              className="w-full text-left px-3.5 py-2.5 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
+                            >
+                              <Lightbulb className="w-4 h-4 text-[#D69E2E] shrink-0" />
+                              <div>
+                                <span className="block font-semibold">Strategy & Plans</span>
+                                <span className="text-[11px] text-[#718096]">Priority, repeats & 7/15/30d</span>
+                              </div>
+                            </button>
+                            <button
+                              type="button"
+                              onClick={() => handleTabClick('about')}
+                              className="w-full text-left px-3.5 py-2 text-xs text-[#4A5568] hover:bg-[#FAF8F5] flex items-center gap-2.5"
+                            >
+                              <Info className="w-4 h-4 text-[#718096] shrink-0" />
+                              <span>About AIBE</span>
+                            </button>
+                          </>
+                        )}
+                      </div>
+                    )}
+                  </div>
+
+                  <button
+                    type="button"
+                    onClick={() => handleTabClick('performance')}
+                    className={`px-3 py-2 rounded-lg text-xs font-semibold transition-colors ${
+                      currentTab === 'performance'
+                        ? 'bg-[#1A365D]/8 text-[#1A365D]'
+                        : 'text-[#4A5568] hover:text-[#1A365D] hover:bg-[#FAF8F5]'
                     }`}
-                >
-                  <Info className="w-3.5 h-3.5 text-[#5F6368]" />
-                  <span>About</span>
-                </button>
-              )}
+                  >
+                    Progress
+                  </button>
 
-              <button
-                onClick={() => handleTabClick('search')}
-                className={`p-2 rounded-lg text-xs transition-colors ml-1 ${currentTab === 'search'
-                    ? 'bg-[#E8F0FE] text-[#1A73E8] font-bold shadow-xs'
-                    : 'text-[#5F6368] hover:text-[#202124] hover:bg-[#F1F3F4]'
-                  }`}
-                title={isCJ ? 'Search 1,240 TN Civil Judge Questions' : 'Search 1,800 AIBE Questions'}
-                aria-label="Search Question Bank"
-              >
-                <Search className="w-4 h-4 text-[#1A73E8]" />
-              </button>
-            </nav>
-          )}
+                  <button
+                    type="button"
+                    onClick={() => handleTabClick('search')}
+                    className={`p-2 rounded-lg transition-colors ml-0.5 ${
+                      currentTab === 'search'
+                        ? 'bg-[#1A365D] text-white'
+                        : 'text-[#4A5568] hover:text-[#1A365D] hover:bg-[#FAF8F5]'
+                    }`}
+                    title={isCJ ? 'Search 1,240 TN Civil Judge Questions' : 'Search 1,800 AIBE Questions'}
+                    aria-label="Search Question Bank"
+                  >
+                    <Search className="w-4 h-4" />
+                  </button>
+                </nav>
 
-          {/* Mobile Menu Button */}
-          <div className="flex lg:hidden items-center gap-2">
-            <button
-              onClick={() => handleTabClick('search')}
-              className="p-2 text-[#4A5568] hover:bg-[#F1F3F7] rounded-lg"
-              aria-label="Search"
-            >
-              <Search className="w-4 h-4" />
-            </button>
-            <button
-              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2 text-[#1A365D] hover:bg-[#F1F3F7] rounded-lg"
-              aria-label="Menu"
-            >
-              {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-            </button>
+                {/* Mobile Right Actions: Search + More Drawer */}
+                <div className="flex lg:hidden items-center gap-1 shrink-0">
+                  <button
+                    type="button"
+                    onClick={() => handleTabClick('search')}
+                    className={`p-2 rounded-lg transition-colors ${
+                      currentTab === 'search'
+                        ? 'bg-[#1A365D] text-white'
+                        : 'text-[#4A5568] hover:bg-[#FAF8F5]'
+                    }`}
+                    aria-label="Search"
+                  >
+                    <Search className="w-4 h-4" />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+                    className="p-2 text-[#1A365D] hover:bg-[#FAF8F5] rounded-lg"
+                    aria-label="More options"
+                  >
+                    {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+                  </button>
+                </div>
+              </>
+            )}
           </div>
         </div>
-      </div>
 
-      {/* Mobile Drawer Menu */}
-      {mobileMenuOpen && (
-        <div className="lg:hidden border-t border-[#E2E8F0] bg-white px-4 pt-3 pb-6 space-y-2">
-          {onSelectTrack && (
-            <div className="grid grid-cols-2 gap-2 pb-3 mb-2 border-b border-[#E2E8F0]">
-              <button
-                onClick={() => handleTrackSwitch('aibe')}
-                className={`py-2 px-3 rounded-lg text-xs font-mono font-bold border ${
-                  !isCJ ? 'bg-[#C70234] text-white border-[#C70234]' : 'bg-[#FAF8F5] text-[#2D3748] border-[#E8E2DA]'
-                }`}
-              >
-                AIBE (1,800 Qs)
-              </button>
-              <button
-                onClick={() => handleTrackSwitch('tn-civil-judge')}
-                className={`py-2 px-3 rounded-lg text-xs font-mono font-bold border ${
-                  isCJ ? 'bg-[#1A365D] text-white border-[#1A365D]' : 'bg-[#FAF8F5] text-[#2D3748] border-[#E8E2DA]'
-                }`}
-              >
-                Civil Judge TN (1,240 Qs)
-              </button>
+        {/* Clean Mobile Slide-Down Drawer (Secondary & Extra Tools) */}
+        {mobileMenuOpen && !activeExamTitle && (
+          <div className="lg:hidden border-t border-[#E8E2DA] bg-white px-4 py-3 space-y-1 shadow-lg">
+            <div className="px-2 pb-1 text-[10px] font-mono uppercase tracking-wider text-[#718096]">
+              Study & Revision Tools
             </div>
-          )}
-          <button
-            onClick={() => handleTabClick('home')}
-            className={`w-full text-left px-3 py-2 rounded-lg text-sm font-semibold ${currentTab === 'home' ? 'bg-[#1A365D] text-white' : 'text-[#2D3748]'
+            <button
+              type="button"
+              onClick={() => handleTabClick('quick-ref')}
+              className={`w-full text-left px-3 py-2.5 rounded-xl text-sm font-medium flex items-center gap-3 ${
+                currentTab === 'quick-ref' ? 'bg-[#1A365D] text-white' : 'text-[#1A365D] hover:bg-[#FAF8F5]'
               }`}
-          >
-            Home
-          </button>
-
-          <div className="pt-2 pb-1 text-[11px] font-mono uppercase tracking-wider text-[#718096] px-3">
-            Practice
+            >
+              <Compass className="w-4 h-4 text-[#C05621]" />
+              <span>Legal Quick Reference (Mind Maps)</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => handleTabClick('mistakes')}
+              className="w-full text-left px-3 py-2.5 rounded-xl text-sm font-medium text-[#C05621] hover:bg-[#FFFBEB] flex items-center gap-3"
+            >
+              <CheckCircle2 className="w-4 h-4" />
+              <span>Revise My Mistakes</span>
+            </button>
+            {!isCJ && (
+              <>
+                <button
+                  type="button"
+                  onClick={() => handleTabClick('strategy-overview')}
+                  className={`w-full text-left px-3 py-2.5 rounded-xl text-sm font-medium flex items-center gap-3 ${
+                    currentTab.startsWith('strategy') ? 'bg-[#1A365D] text-white' : 'text-[#1A365D] hover:bg-[#FAF8F5]'
+                  }`}
+                >
+                  <Lightbulb className="w-4 h-4 text-[#D69E2E]" />
+                  <span>AIBE Strategy & Study Plans</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleTabClick('about')}
+                  className={`w-full text-left px-3 py-2.5 rounded-xl text-sm font-medium flex items-center gap-3 ${
+                    currentTab === 'about' ? 'bg-[#1A365D] text-white' : 'text-[#4A5568] hover:bg-[#FAF8F5]'
+                  }`}
+                >
+                  <Info className="w-4 h-4" />
+                  <span>About AIBE</span>
+                </button>
+              </>
+            )}
           </div>
-          <button
-            onClick={() => handleTabClick('papers')}
-            className={`w-full text-left px-3 py-2 rounded-lg text-sm font-medium ${currentTab === 'papers' ? 'bg-[#1A365D] text-white' : 'text-[#2D3748]'
-              }`}
-          >
-            {isCJ ? 'PYQ & Practice Sets (14 Sets)' : 'Full Exams (18 Papers)'}
-          </button>
-          <button
-            onClick={() => handleTabClick('subjects')}
-            className={`w-full text-left px-3 py-2 rounded-lg text-sm font-medium ${currentTab === 'subjects' ? 'bg-[#1A365D] text-white' : 'text-[#2D3748]'
-              }`}
-          >
-            {isCJ ? 'Subject Practice (13 Subjects)' : 'Subject Practice (19 Subjects)'}
-          </button>
-          <button
-            onClick={() => handleTabClick('mock')}
-            className={`w-full text-left px-3 py-2 rounded-lg text-sm font-medium ${currentTab === 'mock' ? 'bg-[#1A365D] text-white' : 'text-[#2D3748]'
-              }`}
-          >
-            Mock Test Simulation
-          </button>
-          <button
-            onClick={() => handleTabClick('mistakes')}
-            className={`w-full text-left px-3 py-2 rounded-lg text-sm font-semibold text-[#C05621] ${currentTab === 'mistakes' ? 'bg-[#FEEBC8]' : ''
-              }`}
-          >
-            Practice My Mistakes
-          </button>
+        )}
+      </header>
 
-          <button
-            onClick={() => handleTabClick('quick-ref')}
-            className={`w-full text-left px-3 py-2 rounded-lg text-sm font-semibold flex items-center justify-between ${currentTab === 'quick-ref' ? 'bg-[#1A365D] text-white' : 'text-[#2D3748]'
-              }`}
-          >
-            <span>Legal Quick Reference</span>
-            <span className="text-[10px] px-1.5 py-0.5 rounded bg-amber-100 text-amber-900 border border-amber-200">Pilot</span>
-          </button>
-
-          <div className="pt-3 pb-1 text-[11px] font-mono uppercase tracking-wider text-[#718096] px-3">
-            Strategy & Tips
+      {/* Native-App-Style Mobile Bottom Navigation Bar */}
+      {!activeExamTitle && (
+        <nav
+          aria-label="Mobile bottom navigation"
+          className="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur-md border-t border-[#E8E2DA] shadow-[0_-2px_10px_rgba(26,54,93,0.06)] safe-bottom print:hidden"
+        >
+          <div className="grid grid-cols-5 h-16 max-w-lg mx-auto px-1">
+            {[
+              { id: 'home', label: 'Home', icon: Home },
+              { id: 'papers', label: isCJ ? 'Sets' : 'Papers', icon: BookOpen },
+              { id: 'subjects', label: 'Subjects', icon: Layers },
+              { id: 'mock', label: 'Mock', icon: Sparkles },
+              { id: 'performance', label: 'Stats', icon: BarChart2 }
+            ].map(item => {
+              const Icon = item.icon;
+              const active = currentTab === item.id;
+              return (
+                <button
+                  key={item.id}
+                  type="button"
+                  onClick={() => handleTabClick(item.id)}
+                  className={`flex flex-col items-center justify-center gap-1 rounded-xl mx-0.5 my-1 transition-colors ${
+                    active
+                      ? isCJ
+                        ? 'text-[#1A365D] bg-[#1A365D]/8 font-bold'
+                        : 'text-[#C70234] bg-[#FCE8EF]/70 font-bold'
+                      : 'text-[#718096] hover:text-[#1A365D]'
+                  }`}
+                >
+                  <Icon className="w-5 h-5" />
+                  <span className="text-[10px] leading-none">{item.label}</span>
+                </button>
+              );
+            })}
           </div>
-          <button
-            onClick={() => handleTabClick('strategy-overview')}
-            className={`w-full text-left px-3 py-2 rounded-lg text-sm font-medium ${currentTab.startsWith('strategy') ? 'bg-[#1A365D] text-white' : 'text-[#2D3748]'
-              }`}
-          >
-            Strategy & Preparation Plans
-          </button>
-
-          <button
-            onClick={() => handleTabClick('performance')}
-            className={`w-full text-left px-3 py-2 rounded-lg text-sm font-medium ${currentTab === 'performance' ? 'bg-[#1A365D] text-white' : 'text-[#2D3748]'
-              }`}
-          >
-            My Performance
-          </button>
-          <button
-            onClick={() => handleTabClick('about')}
-            className={`w-full text-left px-3 py-2 rounded-lg text-sm font-medium ${currentTab === 'about' ? 'bg-[#1A365D] text-white' : 'text-[#2D3748]'
-              }`}
-          >
-            About AIBE
-          </button>
-        </div>
+        </nav>
       )}
-    </header>
+    </>
   );
 };

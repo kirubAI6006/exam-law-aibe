@@ -50,34 +50,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
   const syllabusSubjects = subjects.filter(s => s.id !== 'general-law');
 
   return (
-    <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-12 font-sans">
-      {/* Multi-Exam Switcher Strip */}
-      {onSelectTrack && (
-        <div className="bg-white rounded-2xl border border-[#E8E2DA] p-3 sm:p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-[0_1px_4px_rgba(26,54,93,0.03)]">
-          <div className="flex items-center gap-2 text-xs font-mono text-[#5F6368]">
-            <span className="font-bold uppercase tracking-wider text-[#1A365D]">Law Exam Track:</span>
-            <span>Switch between AIBE & TN Civil Judge</span>
-          </div>
-          <div className="flex items-center gap-2 w-full sm:w-auto">
-            <button
-              onClick={() => onSelectTrack('aibe')}
-              className="flex-1 sm:flex-initial px-3.5 py-2 rounded-xl bg-[#C70234] text-white border border-[#C70234] text-xs font-mono font-bold shadow-xs flex items-center justify-center gap-1.5"
-            >
-              <Scale className="w-3.5 h-3.5" />
-              <span>AIBE (1,800 Qs) • Active</span>
-            </button>
-            <button
-              onClick={() => onSelectTrack('tn-civil-judge')}
-              className="flex-1 sm:flex-initial px-3.5 py-2 rounded-xl bg-[#FAF8F5] hover:bg-[#1A365D] text-[#1A365D] hover:text-white border border-[#CBD5E1] text-xs font-mono font-bold transition-colors flex items-center justify-center gap-1.5"
-            >
-              <Gavel className="w-3.5 h-3.5 text-[#C05621]" />
-              <span>Civil Judge (TN) • 1,240 Qs</span>
-              <span className="text-[9px] px-1.5 py-0.2 rounded bg-emerald-100 text-emerald-800">NEW</span>
-            </button>
-          </div>
-        </div>
-      )}
-
+    <div className="max-w-6xl mx-auto px-3.5 sm:px-6 lg:px-8 py-5 sm:py-10 space-y-10 sm:space-y-14 font-sans">
       {/* 1. Master Hero Section */}
       <div className="bg-white rounded-2xl border border-[#DADCE0] border-t-4 border-t-[#C70234] p-8 sm:p-12 shadow-sm relative overflow-hidden">
         <div className="max-w-3xl space-y-6">

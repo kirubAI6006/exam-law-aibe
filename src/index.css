@@ -61,11 +61,26 @@
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: none;
     background-image:
       radial-gradient(#DADCE0 0.75px, transparent 0.75px);
     background-size: 24px 24px;
     background-position: 0 0;
     background-attachment: fixed;
+  }
+
+  /* Safe-area support for iOS/Android mobile app view */
+  .safe-bottom {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
   }
 
   h1,

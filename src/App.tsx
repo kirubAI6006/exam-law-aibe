@@ -31,7 +31,7 @@ import { QuickReferenceMindMap } from './components/QuickReferenceMindMap';
 import { getQuickRef } from './data/quick-reference';
 
 export function App() {
-  const [examTrack, setExamTrack] = useState<ExamTrack>('aibe');
+  const [examTrack, setExamTrack] = useState<ExamTrack>('tn-civil-judge');
   const [currentTab, setCurrentTab] = useState<string>('home');
   const [strategySubTab, setStrategySubTab] = useState<string>('how-to-prepare');
   const [quickRefSubjectId, setQuickRefSubjectId] = useState<string | null>(null);
@@ -359,7 +359,7 @@ export function App() {
           examTrack={examTrack}
           onSelectTrack={handleSelectTrack}
         />
-        <main className="flex-1">
+        <main className="flex-1 pb-20 lg:pb-0">
           <ResultView
             title={completedResult.attempt.title}
             result={completedResult.result}
@@ -411,7 +411,7 @@ export function App() {
         onSelectTrack={handleSelectTrack}
       />
 
-      <main className="flex-1">
+      <main className="flex-1 pb-20 lg:pb-0">
         {currentTab === 'home' && examTrack === 'aibe' && (
           <HomeView
             subjects={OFFICIAL_SUBJECTS}
@@ -527,7 +527,7 @@ export function App() {
         )}
       </main>
 
-      <footer className="border-t border-[#E8E2DA] bg-white py-10 mt-16 text-xs text-[#718096]">
+      <footer className="border-t border-[#E8E2DA] bg-white py-8 pb-24 lg:pb-10 mt-12 text-xs text-[#718096] print:hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-2">
             <span className="font-serif font-bold text-sm text-[#1A365D]">Law Exam Prep</span>
