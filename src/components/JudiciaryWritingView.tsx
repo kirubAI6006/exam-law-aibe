@@ -129,36 +129,36 @@ export const JudiciaryWritingView: React.FC<JudiciaryWritingViewProps> = ({
 
   const textScaleClass =
     fontSize === 'large'
-      ? 'text-[16px] sm:text-[17px] leading-[1.85]'
-      : 'text-[14px] sm:text-[15px] leading-[1.75]';
+      ? 'text-[15px] sm:text-[16px] leading-[1.75]'
+      : 'text-[13.5px] sm:text-[14.5px] leading-[1.68]';
 
   const renderStepCard = (step: StructuredStep) => {
-    // 1. Authentic Indian Court Cause Title Template
+    // 1. Authentic Indian Court Cause Title Template (Green & Yellow Accent)
     if (step.kind === 'court-header') {
       return (
         <section
           key={step.id}
           id={step.id}
-          className="rounded-2xl border-2 border-[#1A365D]/25 bg-[#FAF8F5] p-5 sm:p-7 space-y-4 scroll-mt-4"
+          className="rounded-xl border border-[#166534]/30 bg-[#E6F4EA]/35 p-3.5 sm:p-4 space-y-3 scroll-mt-3"
         >
-          <div className="flex items-center justify-between border-b border-[#E8E2DA] pb-2.5">
-            <span className="inline-flex items-center gap-1.5 text-[11px] font-mono font-bold uppercase tracking-wider text-[#1A365D]">
-              <Scale className="w-3.5 h-3.5 text-[#C05621]" />
+          <div className="flex items-center justify-between border-b border-[#166534]/15 pb-2">
+            <span className="inline-flex items-center gap-1.5 text-[11px] font-mono font-bold uppercase tracking-wider text-[#166534]">
+              <Scale className="w-3.5 h-3.5 text-[#B45309]" />
               Step {String(step.stepNumber).padStart(2, '0')} · {step.label}
             </span>
-            <span className="text-[10px] font-mono uppercase px-2 py-0.5 rounded bg-[#1A365D] text-white">
+            <span className="text-[10px] font-mono font-bold uppercase px-2 py-0.5 rounded bg-[#166534] text-[#FBBC05]">
               Court Format
             </span>
           </div>
 
-          <div className="text-center space-y-1.5 py-2">
+          <div className="text-center space-y-1 py-1">
             {step.paragraphs.map((line, i) => (
               <p
                 key={i}
                 className={
                   i === 0
-                    ? 'font-serif font-extrabold text-base sm:text-lg tracking-wide text-[#1A365D] uppercase'
-                    : 'font-serif font-semibold text-sm sm:text-base text-[#2D3748]'
+                    ? 'font-serif font-extrabold text-sm sm:text-base tracking-wide text-[#166534] uppercase'
+                    : 'font-serif font-semibold text-xs sm:text-sm text-[#202124]'
                 }
               >
                 {line}
@@ -167,16 +167,16 @@ export const JudiciaryWritingView: React.FC<JudiciaryWritingViewProps> = ({
           </div>
 
           {step.keyValues && step.keyValues.length > 0 && (
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-3 border-t border-[#E8E2DA]">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 pt-2 border-t border-[#166534]/15">
               {step.keyValues.map((kv, i) => (
                 <div
                   key={i}
-                  className="bg-white rounded-lg border border-[#E8E2DA] px-3 py-2 text-xs flex flex-col"
+                  className="bg-white rounded-lg border border-[#DADCE0] px-2.5 py-1.5 text-xs flex flex-col"
                 >
-                  <span className="font-mono text-[10px] uppercase tracking-wider text-[#718096] font-bold">
+                  <span className="font-mono text-[9px] uppercase tracking-wider text-[#5F6368] font-bold">
                     {kv.key}
                   </span>
-                  <span className="font-serif text-sm text-[#1A365D] font-semibold mt-0.5">
+                  <span className="font-serif text-xs sm:text-sm text-[#166534] font-semibold mt-0.5">
                     {kv.value}
                   </span>
                 </div>
@@ -187,44 +187,44 @@ export const JudiciaryWritingView: React.FC<JudiciaryWritingViewProps> = ({
       );
     }
 
-    // 2. Structured Q&A / Vocabulary Practice Bank Grid (English)
+    // 2. Structured Q&A / Vocabulary Practice Bank Grid (English — Compact 2–3 Cols)
     if (step.kind === 'qa-list' && step.qaItems) {
       return (
         <section
           key={step.id}
           id={step.id}
-          className="rounded-2xl border border-[#E8E2DA] bg-white p-5 sm:p-6 space-y-4 scroll-mt-4"
+          className="rounded-xl border border-[#DADCE0] bg-white p-3.5 sm:p-4 space-y-3 scroll-mt-3"
         >
-          <div className="flex items-center justify-between border-b border-[#F0ECE6] pb-2.5">
-            <span className="text-xs font-mono font-bold uppercase tracking-wider text-[#1A365D]">
+          <div className="flex items-center justify-between border-b border-[#F0ECE6] pb-2">
+            <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-[#166534]">
               Step {String(step.stepNumber).padStart(2, '0')} · {step.label}
             </span>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-2">
             {step.qaItems.map((item, idx) => (
               <div
                 key={`${step.id}-${idx}`}
-                className="p-3.5 rounded-xl bg-[#FAF8F5] border border-[#E8E2DA] space-y-1.5"
+                className="p-2.5 rounded-lg bg-[#F8F9FA] border border-[#E8E2DA] space-y-1"
               >
-                <div className="flex items-start gap-2">
-                  <span className="px-1.5 py-0.5 rounded bg-[#1A365D] text-white font-mono text-[10px] font-bold shrink-0 mt-0.5">
+                <div className="flex items-start gap-1.5">
+                  <span className="px-1.5 py-0.5 rounded bg-[#166534] text-[#FBBC05] font-mono text-[10px] font-bold shrink-0 mt-0.5">
                     #{item.num}
                   </span>
-                  <p className="font-serif font-semibold text-sm text-[#1A365D] leading-snug">
+                  <p className="font-serif font-semibold text-xs sm:text-sm text-[#202124] leading-snug">
                     {item.prompt}
                   </p>
                 </div>
                 {item.details && item.details.length > 0 && (
-                  <div className="pl-7 text-xs text-[#5F6368] space-y-0.5">
+                  <div className="pl-6 text-[11px] text-[#5F6368] space-y-0.5 leading-snug">
                     {item.details.map((d, j) => (
                       <p key={j}>{d}</p>
                     ))}
                   </div>
                 )}
                 {item.answer && (
-                  <div className="pl-7 pt-1">
-                    <span className="inline-block px-2 py-0.5 rounded-md bg-emerald-50 border border-emerald-200 text-[#22543D] text-xs font-semibold">
+                  <div className="pl-6 pt-0.5">
+                    <span className="inline-block px-2 py-0.5 rounded bg-[#E6F4EA] border border-[#166534]/25 text-[#166534] text-[11px] font-semibold">
                       Ans: {item.answer}
                     </span>
                   </div>
@@ -236,35 +236,35 @@ export const JudiciaryWritingView: React.FC<JudiciaryWritingViewProps> = ({
       );
     }
 
-    // 3. Standard / Facts / Issues / Final Order / Grammar Rule Step Card
+    // 3. Standard / Facts / Issues / Final Order / Grammar Rule Step Card (Green & Yellow Theme)
     const stylesByKind: Record<
       string,
       { wrap: string; badge: string; titleColor: string }
     > = {
       facts: {
-        wrap: 'bg-amber-50/50 border-amber-200/80 border-l-4 border-l-[#C05621]',
-        badge: 'bg-amber-100 text-[#C05621]',
-        titleColor: 'text-[#1A365D]'
+        wrap: 'bg-[#FEF7E0]/55 border-[#F59E0B]/40 border-l-4 border-l-[#D97706]',
+        badge: 'bg-[#FBBC05] text-[#202124]',
+        titleColor: 'text-[#92400E]'
       },
       issues: {
-        wrap: 'bg-blue-50/40 border-blue-200/80 border-l-4 border-l-[#2B6CB0]',
-        badge: 'bg-blue-100 text-[#1A365D]',
-        titleColor: 'text-[#1A365D]'
+        wrap: 'bg-[#E6F4EA]/35 border-[#166534]/25 border-l-4 border-l-[#15803D]',
+        badge: 'bg-[#E6F4EA] text-[#166534] border border-[#166534]/25',
+        titleColor: 'text-[#166534]'
       },
       order: {
-        wrap: 'bg-emerald-50/50 border-emerald-200/80 border-l-4 border-l-[#22543D]',
-        badge: 'bg-emerald-100 text-[#22543D]',
-        titleColor: 'text-[#22543D]'
+        wrap: 'bg-[#E6F4EA]/65 border-[#166534]/35 border-l-4 border-l-[#166534]',
+        badge: 'bg-[#166534] text-[#FBBC05]',
+        titleColor: 'text-[#166534]'
       },
       rule: {
-        wrap: 'bg-white border-[#E8E2DA] border-l-4 border-l-[#1A365D]',
-        badge: 'bg-[#FAF8F5] text-[#1A365D] border border-[#E8E2DA]',
-        titleColor: 'text-[#1A365D]'
+        wrap: 'bg-white border-[#DADCE0] border-l-4 border-l-[#166534]',
+        badge: 'bg-[#E6F4EA] text-[#166534] border border-[#166534]/20',
+        titleColor: 'text-[#166534]'
       },
       section: {
-        wrap: 'bg-white border-[#E8E2DA]',
-        badge: 'bg-[#FAF8F5] text-[#4A5568] border border-[#E8E2DA]',
-        titleColor: 'text-[#1A365D]'
+        wrap: 'bg-white border-[#DADCE0]',
+        badge: 'bg-[#FEF7E0] text-[#92400E] border border-[#F59E0B]/30',
+        titleColor: 'text-[#202124]'
       }
     };
 
@@ -274,23 +274,23 @@ export const JudiciaryWritingView: React.FC<JudiciaryWritingViewProps> = ({
       <section
         key={step.id}
         id={step.id}
-        className={`rounded-2xl border p-5 sm:p-6 space-y-3.5 scroll-mt-4 ${st.wrap}`}
+        className={`rounded-xl border p-3.5 sm:p-4 space-y-2.5 scroll-mt-3 ${st.wrap}`}
       >
-        <div className="flex items-center justify-between gap-2 pb-2 border-b border-black/5">
-          <div className="flex items-center gap-2.5">
-            <span className={`px-2 py-0.5 rounded-md font-mono text-[11px] font-bold ${st.badge}`}>
-              STEP {String(step.stepNumber).padStart(2, '0')}
+        <div className="flex items-center justify-between gap-2 pb-1.5 border-b border-black/5">
+          <div className="flex items-center gap-2">
+            <span className={`px-1.5 py-0.5 rounded font-mono text-[10px] font-bold ${st.badge}`}>
+              {String(step.stepNumber).padStart(2, '0')}
             </span>
-            <h3 className={`font-serif font-bold text-base sm:text-lg ${st.titleColor}`}>
+            <h3 className={`font-serif font-bold text-sm sm:text-base ${st.titleColor}`}>
               {step.label}
             </h3>
           </div>
-          {step.kind === 'order' && <CheckCircle2 className="w-4 h-4 text-[#22543D] shrink-0" />}
-          {step.kind === 'issues' && <ListChecks className="w-4 h-4 text-[#2B6CB0] shrink-0" />}
+          {step.kind === 'order' && <CheckCircle2 className="w-4 h-4 text-[#166534] shrink-0" />}
+          {step.kind === 'issues' && <ListChecks className="w-4 h-4 text-[#166534] shrink-0" />}
         </div>
 
         {step.paragraphs.length > 0 && (
-          <div className={`space-y-3 font-serif text-[#2D3748] ${textScaleClass}`}>
+          <div className={`space-y-2 font-serif text-[#202124] ${textScaleClass}`}>
             {step.paragraphs.map((para, idx) => (
               <p key={idx}>{para}</p>
             ))}
@@ -298,10 +298,10 @@ export const JudiciaryWritingView: React.FC<JudiciaryWritingViewProps> = ({
         )}
 
         {step.bullets && step.bullets.length > 0 && (
-          <ul className={`space-y-2 pt-1 font-serif text-[#2D3748] ${textScaleClass}`}>
+          <ul className={`space-y-1.5 pt-0.5 font-serif text-[#202124] ${textScaleClass}`}>
             {step.bullets.map((b, idx) => (
-              <li key={idx} className="flex items-start gap-2.5">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#C05621] mt-2.5 shrink-0" />
+              <li key={idx} className="flex items-start gap-2">
+                <span className="w-1.5 h-1.5 rounded-full bg-[#166534] mt-2 shrink-0" />
                 <span>{b}</span>
               </li>
             ))}
@@ -453,103 +453,101 @@ export const JudiciaryWritingView: React.FC<JudiciaryWritingViewProps> = ({
                 </span>
                 <span className="text-[#718096]">{mod.wordCount.toLocaleString()} words</span>
               </div>
-              <h2 className="font-serif font-bold text-base text-[#1A365D] group-hover:text-[#C05621] transition-colors leading-snug">
+              <h2 className="font-serif font-bold text-sm sm:text-base text-[#202124] group-hover:text-[#166534] transition-colors leading-snug">
                 {mod.title}
               </h2>
               <p className="text-xs text-[#4A5568] leading-relaxed line-clamp-3 font-serif">
                 {mod.summary}
               </p>
             </div>
-            <div className="pt-2.5 border-t border-[#F0ECE6] flex items-center justify-between text-[11px] font-mono text-[#718096]">
-              <span>Structured Step View</span>
-              <span className="text-[#C05621] font-semibold">Read Template →</span>
+            <div className="pt-2 border-t border-[#F0ECE6] flex items-center justify-between text-[11px] font-mono text-[#718096]">
+              <span>Structured Steps</span>
+              <span className="text-[#166534] font-semibold">Read →</span>
             </div>
           </button>
         ))}
       </div>
 
-      {/* Expanded Step-by-Step Judicial Reader Modal */}
+      {/* Compact Green-Yellow Step-by-Step Judicial Reader Modal */}
       {activeModule && (
         <div
           role="dialog"
           aria-modal="true"
           aria-label={activeModule.title}
           className={`fixed inset-0 z-50 bg-black/55 backdrop-blur-xs flex items-center justify-center ${
-            isExpanded ? 'p-0 sm:p-3' : 'p-0 sm:p-6'
+            isExpanded ? 'p-0 sm:p-2.5' : 'p-0 sm:p-5'
           }`}
           onClick={() => setActiveModule(null)}
         >
           <div
-            className={`bg-[#FAF8F5] w-full border border-[#E8E2DA] shadow-2xl flex flex-col overflow-hidden transition-all ${
+            className={`bg-[#F8F9FA] w-full border border-[#DADCE0] border-t-4 border-t-[#166534] shadow-2xl flex flex-col overflow-hidden transition-all ${
               isExpanded
-                ? 'h-full sm:h-[96vh] sm:max-w-6xl sm:rounded-2xl'
-                : 'max-h-[88vh] sm:max-w-3xl rounded-t-2xl sm:rounded-2xl'
+                ? 'h-full sm:h-[95vh] sm:max-w-6xl sm:rounded-xl'
+                : 'max-h-[88vh] sm:max-w-3xl rounded-t-xl sm:rounded-xl'
             }`}
             onClick={e => e.stopPropagation()}
           >
-            {/* Top Reader Toolbar */}
-            <div className="px-4 sm:px-6 py-4 border-b border-[#E8E2DA] bg-white flex items-start justify-between gap-3 shrink-0">
-              <div className="space-y-1 min-w-0">
-                <div className="flex flex-wrap items-center gap-1.5 text-[10px] sm:text-[11px] font-mono">
-                  <span className="px-2 py-0.5 rounded bg-[#1A365D] text-white font-semibold">
-                    {activeModule.category}
-                  </span>
-                  <span className="px-2 py-0.5 rounded bg-[#FAF8F5] border border-[#E8E2DA] text-[#4A5568]">
-                    {structuredSteps.length} Steps · {activeModule.wordCount.toLocaleString()} words
-                  </span>
-                </div>
-                <h2 className="font-serif text-lg sm:text-2xl font-bold text-[#1A365D] leading-snug">
+            {/* Compact Top Reader Toolbar */}
+            <div className="px-3.5 sm:px-5 py-2.5 border-b border-[#DADCE0] bg-white flex items-center justify-between gap-2 shrink-0">
+              <div className="min-w-0 flex items-center gap-2 flex-wrap">
+                <span className="px-2 py-0.5 rounded bg-[#166534] text-[#FBBC05] font-mono text-[10px] font-bold uppercase shrink-0">
+                  {activeModule.category}
+                </span>
+                <h2 className="font-serif text-sm sm:text-lg font-bold text-[#202124] truncate">
                   {activeModule.title}
                 </h2>
+                <span className="hidden md:inline-block px-2 py-0.5 rounded bg-[#FEF7E0] border border-[#F59E0B]/30 text-[#92400E] font-mono text-[10px] font-semibold shrink-0">
+                  {structuredSteps.length} Steps · {activeModule.wordCount.toLocaleString()} words
+                </span>
               </div>
 
               <div className="flex items-center gap-1 shrink-0">
                 <button
                   type="button"
                   onClick={() => setFontSize(f => (f === 'normal' ? 'large' : 'normal'))}
-                  className="px-2.5 py-1.5 rounded-lg bg-[#FAF8F5] hover:bg-[#E8E2DA] border border-[#E8E2DA] text-xs font-mono font-bold text-[#1A365D]"
-                  title="Toggle comfortable reading font size"
+                  className="px-2 py-1 rounded-md bg-[#E6F4EA] hover:bg-[#166534] hover:text-white border border-[#166534]/20 text-[11px] font-mono font-bold text-[#166534] transition-colors"
+                  title="Toggle reading font size"
                 >
                   {fontSize === 'normal' ? 'A+' : 'A−'}
                 </button>
                 <button
                   type="button"
                   onClick={() => window.print()}
-                  className="hidden sm:inline-flex p-1.5 rounded-lg bg-[#FAF8F5] hover:bg-[#E8E2DA] border border-[#E8E2DA] text-[#1A365D]"
+                  className="hidden sm:inline-flex p-1.5 rounded-md bg-[#F8F9FA] hover:bg-[#E6F4EA] border border-[#DADCE0] text-[#166534]"
                   title="Print"
                   aria-label="Print"
                 >
-                  <Printer className="w-4 h-4" />
+                  <Printer className="w-3.5 h-3.5" />
                 </button>
                 <button
                   type="button"
                   onClick={() => setIsExpanded(e => !e)}
-                  className="hidden sm:inline-flex p-1.5 rounded-lg bg-[#FAF8F5] hover:bg-[#E8E2DA] border border-[#E8E2DA] text-[#1A365D]"
+                  className="hidden sm:inline-flex p-1.5 rounded-md bg-[#F8F9FA] hover:bg-[#E6F4EA] border border-[#DADCE0] text-[#166534]"
                   title={isExpanded ? 'Compact view' : 'Expand full screen'}
                   aria-label="Toggle expanded view"
                 >
-                  {isExpanded ? <Minimize2 className="w-4 h-4" /> : <Maximize2 className="w-4 h-4" />}
+                  {isExpanded ? <Minimize2 className="w-3.5 h-3.5" /> : <Maximize2 className="w-3.5 h-3.5" />}
                 </button>
                 <button
                   type="button"
                   onClick={() => setActiveModule(null)}
-                  className="p-1.5 rounded-lg text-[#4A5568] hover:bg-[#FAF8F5] border border-transparent hover:border-[#E8E2DA]"
+                  className="p-1.5 rounded-md text-[#5F6368] hover:bg-[#FEF7E0] hover:text-[#202124]"
                   aria-label="Close"
                 >
-                  <X className="w-5 h-5" />
+                  <X className="w-4 h-4" />
                 </button>
               </div>
             </div>
 
             {/* Mobile Horizontal Step Jump Strip */}
             {structuredSteps.length > 1 && (
-              <div className="lg:hidden px-4 py-2.5 bg-white border-b border-[#E8E2DA] flex items-center gap-1.5 overflow-x-auto no-scrollbar shrink-0">
+              <div className="lg:hidden px-3 py-1.5 bg-white border-b border-[#DADCE0] flex items-center gap-1 overflow-x-auto no-scrollbar shrink-0">
                 {structuredSteps.map(step => (
                   <button
                     key={step.id}
                     type="button"
                     onClick={() => scrollToStep(step.id)}
-                    className="px-2.5 py-1 rounded-lg bg-[#FAF8F5] hover:bg-[#1A365D] hover:text-white border border-[#E8E2DA] text-[11px] font-mono font-semibold text-[#1A365D] shrink-0 transition-colors"
+                    className="px-2 py-1 rounded-md bg-[#E6F4EA]/70 hover:bg-[#166534] hover:text-white border border-[#166534]/20 text-[10px] font-mono font-semibold text-[#166534] shrink-0 transition-colors"
                   >
                     {String(step.stepNumber).padStart(2, '0')} · {step.label}
                   </button>
@@ -557,21 +555,21 @@ export const JudiciaryWritingView: React.FC<JudiciaryWritingViewProps> = ({
               </div>
             )}
 
-            {/* Main Body: Left Step Navigator (Desktop Expanded) + Structured Step Cards */}
+            {/* Main Body: Compact Left Step Navigator + Dense Readable Step Cards */}
             <div className="flex-1 flex overflow-hidden">
               {isExpanded && structuredSteps.length > 1 && (
-                <aside className="hidden lg:flex flex-col w-64 border-r border-[#E8E2DA] bg-white p-4 overflow-y-auto shrink-0 space-y-1.5">
-                  <div className="text-[10px] font-mono font-bold uppercase tracking-wider text-[#718096] px-2 pb-1">
-                    Step Outline ({structuredSteps.length})
+                <aside className="hidden lg:flex flex-col w-52 border-r border-[#DADCE0] bg-white p-2.5 overflow-y-auto shrink-0 space-y-0.5">
+                  <div className="text-[10px] font-mono font-bold uppercase tracking-wider text-[#166534] px-2 pb-1 border-b border-[#F0ECE6] mb-1">
+                    Outline ({structuredSteps.length})
                   </div>
                   {structuredSteps.map(step => (
                     <button
                       key={step.id}
                       type="button"
                       onClick={() => scrollToStep(step.id)}
-                      className="w-full text-left px-3 py-2 rounded-xl hover:bg-[#FAF8F5] text-xs text-[#2D3748] hover:text-[#1A365D] transition-colors flex items-start gap-2"
+                      className="w-full text-left px-2 py-1.5 rounded-lg hover:bg-[#E6F4EA]/70 text-[11px] text-[#202124] hover:text-[#166534] transition-colors flex items-start gap-1.5"
                     >
-                      <span className="font-mono text-[10px] font-bold text-[#C05621] mt-0.5 shrink-0">
+                      <span className="font-mono text-[10px] font-bold text-[#B45309] mt-0.5 shrink-0">
                         {String(step.stepNumber).padStart(2, '0')}
                       </span>
                       <span className="font-medium leading-snug">{step.label}</span>
@@ -580,30 +578,30 @@ export const JudiciaryWritingView: React.FC<JudiciaryWritingViewProps> = ({
                 </aside>
               )}
 
-              <div className="flex-1 overflow-y-auto p-4 sm:p-6 lg:p-8">
-                <div className="max-w-3xl mx-auto space-y-5">
+              <div className="flex-1 overflow-y-auto p-3 sm:p-4 lg:p-5">
+                <div className="max-w-4xl mx-auto space-y-3">
                   {structuredSteps.map(step => renderStepCard(step))}
 
-                  <div className="pt-2 flex items-center gap-2 text-[11px] font-mono text-[#718096]">
-                    <FileText className="w-3.5 h-3.5 shrink-0" />
-                    <span>Source PDF: {activeModule.sourceFile} ({activeModule.pageRange})</span>
+                  <div className="pt-1 flex items-center gap-1.5 text-[10px] font-mono text-[#718096]">
+                    <FileText className="w-3 h-3 shrink-0" />
+                    <span>Source: {activeModule.sourceFile} ({activeModule.pageRange})</span>
                   </div>
                 </div>
               </div>
             </div>
 
-            {/* Bottom Prev / Next Bar */}
-            <div className="px-4 sm:px-6 py-3 border-t border-[#E8E2DA] bg-white flex items-center justify-between gap-2 shrink-0">
+            {/* Compact Bottom Prev / Next Bar */}
+            <div className="px-3.5 sm:px-5 py-2 border-t border-[#DADCE0] bg-white flex items-center justify-between gap-2 shrink-0">
               <button
                 type="button"
                 disabled={activeIdx <= 0}
                 onClick={() => activeIdx > 0 && setActiveModule(filtered[activeIdx - 1])}
-                className="px-3.5 py-1.5 rounded-lg bg-[#FAF8F5] hover:bg-[#E8E2DA] border border-[#E8E2DA] text-xs font-semibold text-[#1A365D] disabled:opacity-40 flex items-center gap-1"
+                className="px-3 py-1 rounded-md bg-[#E6F4EA] hover:bg-[#166534] hover:text-white border border-[#166534]/20 text-xs font-semibold text-[#166534] disabled:opacity-40 flex items-center gap-1 transition-colors"
               >
                 <ChevronLeft className="w-3.5 h-3.5" />
-                <span>Previous</span>
+                <span>Prev</span>
               </button>
-              <span className="text-[11px] font-mono text-[#718096]">
+              <span className="text-[11px] font-mono font-semibold text-[#5F6368]">
                 {activeIdx + 1} / {filtered.length}
               </span>
               <button
@@ -612,7 +610,7 @@ export const JudiciaryWritingView: React.FC<JudiciaryWritingViewProps> = ({
                 onClick={() =>
                   activeIdx >= 0 && activeIdx < filtered.length - 1 && setActiveModule(filtered[activeIdx + 1])
                 }
-                className="px-3.5 py-1.5 rounded-lg bg-[#FAF8F5] hover:bg-[#E8E2DA] border border-[#E8E2DA] text-xs font-semibold text-[#1A365D] disabled:opacity-40 flex items-center gap-1"
+                className="px-3 py-1 rounded-md bg-[#FBBC05] hover:bg-[#F59E0B] text-xs font-bold text-[#202124] disabled:opacity-40 flex items-center gap-1 transition-colors"
               >
                 <span>Next</span>
                 <ChevronRight className="w-3.5 h-3.5" />
