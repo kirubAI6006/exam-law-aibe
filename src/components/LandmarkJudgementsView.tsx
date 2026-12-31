@@ -2,7 +2,9 @@ import React, { useState, useMemo, useEffect } from 'react';
 import {
   LANDMARK_JUDGEMENTS,
   LANDMARK_SUBJECTS,
-  type LandmarkJudgement
+  LANDMARK_CATEGORIES,
+  type LandmarkJudgement,
+  type LandmarkCategoryId
 } from '../data/landmark-judgements';
 import {
   Scale,
@@ -20,6 +22,7 @@ import {
 const PAGE_SIZE = 30;
 
 export const LandmarkJudgementsView: React.FC = () => {
+  const [selectedCategory, setSelectedCategory] = useState<'all' | LandmarkCategoryId>('all');
   const [selectedSubject, setSelectedSubject] = useState<string>('all');
   const [selectedTopic, setSelectedTopic] = useState<string>('all');
   const [recentOnly, setRecentOnly] = useState<boolean>(false);
@@ -28,19 +31,32 @@ export const LandmarkJudgementsView: React.FC = () => {
   const [visibleCount, setVisibleCount] = useState<number>(PAGE_SIZE);
   const [activeCase, setActiveCase] = useState<LandmarkJudgement | null>(null);
 
-  // Available topics for currently selected subject
+  const visibleSubjects = useMemo(() => {
+    if (selectedCategory === 'all') return LANDMARK_SUBJECTS;
+    return LANDMARK_SUBJECTS.filter(s => s.categoryId === selectedCategory);
+  }, [selectedCategory]);
+
+  const subjectIdsInCategory = useMemo(
+    () => new Set(visibleSubjects.map(s => s.id)),
+    [visibleSubjects]
+  );
+
+  // Available topics for currently selected category/subject
   const availableTopics = useMemo(() => {
-    const base = selectedSubject === 'all'
-      ? LANDMARK_JUDGEMENTS
-      : LANDMARK_JUDGEMENTS.filter(c => c.subjectId === selectedSubject);
+    const base = LANDMARK_JUDGEMENTS.filter(c => {
+      if (selectedSubject !== 'all') return c.subjectId === selectedSubject;
+      if (selectedCategory !== 'all') return subjectIdsInCategory.has(c.subjectId);
+      return true;
+    });
     return Array.from(new Set(base.map(c => c.topic))).sort();
-  }, [selectedSubject]);
+  }, [selectedCategory, selectedSubject, subjectIdsInCategory]);
 
   // Filtered judgements
   const filtered = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     return LANDMARK_JUDGEMENTS.filter(c => {
       if (selectedSubject !== 'all' && c.subjectId !== selectedSubject) return false;
+      if (selectedSubject === 'all' && selectedCategory !== 'all' && !subjectIdsInCategory.has(c.subjectId)) return false;
       if (selectedTopic !== 'all' && c.topic !== selectedTopic) return false;
       if (recentOnly && (!c.year || c.year < 2020)) return false;
       if (!q) return true;
@@ -49,10 +65,11 @@ export const LandmarkJudgementsView: React.FC = () => {
         c.holding.toLowerCase().includes(q) ||
         c.topic.toLowerCase().includes(q) ||
         c.subjectName.toLowerCase().includes(q) ||
+        c.category.toLowerCase().includes(q) ||
         (c.year && String(c.year).includes(q))
       );
     });
-  }, [selectedSubject, selectedTopic, recentOnly, searchQuery]);
+  }, [selectedCategory, selectedSubject, subjectIdsInCategory, selectedTopic, recentOnly, searchQuery]);
 
   const visibleCases = useMemo(() => filtered.slice(0, visibleCount), [filtered, visibleCount]);
 
@@ -67,6 +84,13 @@ export const LandmarkJudgementsView: React.FC = () => {
   }, [activeCase]);
 
   const activeIdx = activeCase ? filtered.findIndex(c => c.id === activeCase.id) : -1;
+
+  const handleSelectCategory = (catId: 'all' | LandmarkCategoryId) => {
+    setSelectedCategory(catId);
+    setSelectedSubject('all');
+    setSelectedTopic('all');
+    setVisibleCount(PAGE_SIZE);
+  };
 
   const handleSelectSubject = (subjId: string) => {
     setSelectedSubject(subjId);
@@ -114,40 +138,85 @@ export const LandmarkJudgementsView: React.FC = () => {
           </div>
         </div>
 
-        {/* Subject Filter Strip */}
-        <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1 pt-2 border-t border-[#F0ECE6]">
-          <button
-            type="button"
-            onClick={() => handleSelectSubject('all')}
-            className={`px-3 py-1.5 rounded-lg text-xs font-semibold shrink-0 border transition-colors ${
-              selectedSubject === 'all'
-                ? 'bg-[#1A365D] text-white border-[#1A365D]'
-                : 'bg-[#FAF8F5] text-[#4A5568] border-[#E8E2DA] hover:text-[#1A365D]'
-            }`}
-          >
-            All ({LANDMARK_JUDGEMENTS.length})
-          </button>
-          {LANDMARK_SUBJECTS.map(sub => (
+        {/* Level 1: Student Legal Category Tabs (5 Clean Groups) */}
+        <div className="space-y-2 pt-2 border-t border-[#F0ECE6]">
+          <div className="text-[10px] font-mono font-bold uppercase tracking-wider text-[#718096]">
+            1. Browse by Legal Category
+          </div>
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2">
             <button
-              key={sub.id}
               type="button"
-              onClick={() => handleSelectSubject(sub.id)}
-              className={`px-3 py-1.5 rounded-lg text-xs font-medium shrink-0 border transition-colors flex items-center gap-1.5 ${
-                selectedSubject === sub.id
-                  ? 'bg-[#1A365D] text-white border-[#1A365D] font-semibold'
-                  : 'bg-white text-[#2D3748] border-[#E8E2DA] hover:bg-[#FAF8F5]'
+              onClick={() => handleSelectCategory('all')}
+              className={`p-2.5 rounded-xl border text-left transition-all ${
+                selectedCategory === 'all'
+                  ? 'bg-[#1A365D] text-white border-[#1A365D] shadow-xs'
+                  : 'bg-[#FAF8F5] text-[#1A365D] border-[#E8E2DA] hover:bg-white'
               }`}
             >
-              <span>{sub.shortName}</span>
-              <span
-                className={`text-[10px] font-mono px-1 rounded ${
-                  selectedSubject === sub.id ? 'bg-white/20 text-white' : 'bg-[#FAF8F5] text-[#718096]'
-                }`}
-              >
-                {sub.count}
+              <span className="block text-xs font-bold leading-tight">All Categories</span>
+              <span className={`block text-[10px] font-mono mt-0.5 ${selectedCategory === 'all' ? 'text-amber-300' : 'text-[#718096]'}`}>
+                {LANDMARK_JUDGEMENTS.length} cases · 17 laws
               </span>
             </button>
-          ))}
+            {LANDMARK_CATEGORIES.map(cat => (
+              <button
+                key={cat.id}
+                type="button"
+                onClick={() => handleSelectCategory(cat.id)}
+                className={`p-2.5 rounded-xl border text-left transition-all ${
+                  selectedCategory === cat.id
+                    ? 'bg-[#1A365D] text-white border-[#1A365D] shadow-xs'
+                    : 'bg-[#FAF8F5] text-[#1A365D] border-[#E8E2DA] hover:bg-white'
+                }`}
+              >
+                <span className="block text-xs font-bold leading-tight truncate">{cat.shortName}</span>
+                <span className={`block text-[10px] font-mono mt-0.5 ${selectedCategory === cat.id ? 'text-amber-300' : 'text-[#718096]'}`}>
+                  {cat.count} cases
+                </span>
+              </button>
+            ))}
+          </div>
+        </div>
+
+        {/* Level 2: Subject Pills within Selected Category */}
+        <div className="space-y-2 pt-2 border-t border-[#F0ECE6]">
+          <div className="text-[10px] font-mono font-bold uppercase tracking-wider text-[#718096]">
+            2. Filter by Subject ({visibleSubjects.length} {visibleSubjects.length === 1 ? 'Subject' : 'Subjects'})
+          </div>
+          <div className="flex flex-wrap items-center gap-1.5">
+            <button
+              type="button"
+              onClick={() => handleSelectSubject('all')}
+              className={`px-3 py-1.5 rounded-lg text-xs font-semibold border transition-colors ${
+                selectedSubject === 'all'
+                  ? 'bg-[#C05621] text-white border-[#C05621]'
+                  : 'bg-[#FAF8F5] text-[#4A5568] border-[#E8E2DA] hover:text-[#1A365D]'
+              }`}
+            >
+              All in Category
+            </button>
+            {visibleSubjects.map(sub => (
+              <button
+                key={sub.id}
+                type="button"
+                onClick={() => handleSelectSubject(sub.id)}
+                className={`px-3 py-1.5 rounded-lg text-xs font-medium border transition-colors flex items-center gap-1.5 ${
+                  selectedSubject === sub.id
+                    ? 'bg-[#C05621] text-white border-[#C05621] font-semibold'
+                    : 'bg-white text-[#2D3748] border-[#E8E2DA] hover:bg-[#FAF8F5]'
+                }`}
+              >
+                <span>{sub.shortName}</span>
+                <span
+                  className={`text-[10px] font-mono px-1 rounded ${
+                    selectedSubject === sub.id ? 'bg-white/20 text-white' : 'bg-[#FAF8F5] text-[#718096]'
+                  }`}
+                >
+                  {sub.count}
+                </span>
+              </button>
+            ))}
+          </div>
         </div>
       </div>
 
