@@ -11,7 +11,9 @@ import {
   AlertCircle,
   Play,
   BookOpen,
-  RotateCcw
+  RotateCcw,
+  PenTool,
+  Scale
 } from 'lucide-react';
 
 interface CivilJudgeHomeViewProps {
@@ -75,8 +77,76 @@ export const CivilJudgeHomeView: React.FC<CivilJudgeHomeViewProps> = ({
           </h1>
 
           <p className="text-xs sm:text-base text-[#4A5568] font-serif leading-relaxed max-w-3xl">
-            Practice 1,240 curated MCQs across 13 TNPSC Civil Judge Preliminary subjects — CPC, CrPC/BNSS, Evidence/BSA, Constitution, Contract, TPA, Specific Relief, NI Act, TN Rent Law, Minor Acts, Limitation, GK & Reasoning.
+            Complete Civil Judge preparation: 1,240 Preliminary MCQs across 13 subjects, 10 Judgment Writing models, 11 English Grammar & Writing modules, 10 Legal Essays, and 933 Landmark Judgements.
           </p>
+
+          {/* 5 Core Study Categories Strip */}
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 pt-1">
+            <button
+              type="button"
+              onClick={() => onNavigate('mock')}
+              className="p-3 rounded-xl bg-[#1A365D] text-white text-left hover:bg-[#2B6CB0] transition-colors shadow-xs"
+            >
+              <div className="flex items-center justify-between">
+                <Sparkles className="w-4 h-4 text-[#D69E2E]" />
+                <span className="text-[10px] font-mono bg-white/15 px-1.5 py-0.2 rounded">1,240 Qs</span>
+              </div>
+              <span className="block font-serif font-bold text-xs sm:text-sm mt-2">MCQ Practice</span>
+              <span className="block text-[10px] text-slate-200 mt-0.5">Prelims Mocks & Sets</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() => onNavigate('writing', 'judgment-writing')}
+              className="p-3 rounded-xl bg-[#FAF8F5] hover:bg-white border border-[#E8E2DA] hover:border-[#1A365D]/40 text-left transition-all"
+            >
+              <div className="flex items-center justify-between">
+                <Gavel className="w-4 h-4 text-[#C05621]" />
+                <span className="text-[10px] font-mono text-[#718096]">10 Models</span>
+              </div>
+              <span className="block font-serif font-bold text-xs sm:text-sm text-[#1A365D] mt-2">Judgment Writing</span>
+              <span className="block text-[10px] text-[#718096] mt-0.5">Criminal & Civil Suits</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() => onNavigate('writing', 'english-writing')}
+              className="p-3 rounded-xl bg-[#FAF8F5] hover:bg-white border border-[#E8E2DA] hover:border-[#1A365D]/40 text-left transition-all"
+            >
+              <div className="flex items-center justify-between">
+                <BookOpen className="w-4 h-4 text-[#2B6CB0]" />
+                <span className="text-[10px] font-mono text-[#718096]">11 Modules</span>
+              </div>
+              <span className="block font-serif font-bold text-xs sm:text-sm text-[#1A365D] mt-2">English Writing</span>
+              <span className="block text-[10px] text-[#718096] mt-0.5">Grammar, Voices & Vocab</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() => onNavigate('writing', 'essay')}
+              className="p-3 rounded-xl bg-[#FAF8F5] hover:bg-white border border-[#E8E2DA] hover:border-[#1A365D]/40 text-left transition-all"
+            >
+              <div className="flex items-center justify-between">
+                <PenTool className="w-4 h-4 text-[#22543D]" />
+                <span className="text-[10px] font-mono text-[#718096]">10 Essays</span>
+              </div>
+              <span className="block font-serif font-bold text-xs sm:text-sm text-[#1A365D] mt-2">Essay Writing</span>
+              <span className="block text-[10px] text-[#718096] mt-0.5">Constitutional & Legal</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() => onNavigate('judgements')}
+              className="col-span-2 sm:col-span-1 p-3 rounded-xl bg-[#FAF8F5] hover:bg-white border border-[#E8E2DA] hover:border-[#1A365D]/40 text-left transition-all"
+            >
+              <div className="flex items-center justify-between">
+                <Scale className="w-4 h-4 text-[#1A365D]" />
+                <span className="text-[10px] font-mono text-[#718096]">933 Cases</span>
+              </div>
+              <span className="block font-serif font-bold text-xs sm:text-sm text-[#1A365D] mt-2">Landmark Cases</span>
+              <span className="block text-[10px] text-[#718096] mt-0.5">17 Laws · 5 Categories</span>
+            </button>
+          </div>
 
           {/* Dual Quick Hub: Subject-Wise Practice + PYQ/Practice Sets */}
           <div className="pt-2 space-y-4">

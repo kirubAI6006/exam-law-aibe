@@ -17,12 +17,13 @@ import {
   X,
   Gavel,
   Home,
-  HelpCircle
+  HelpCircle,
+  PenTool
 } from 'lucide-react';
 
 interface NavbarProps {
   currentTab: string;
-  onSelectTab: (tab: string) => void;
+  onSelectTab: (tab: string, subTab?: string) => void;
   examTrack?: ExamTrack;
   onSelectTrack?: (track: ExamTrack) => void;
   activeExamTitle?: string | null;
@@ -62,8 +63,8 @@ export const Navbar: React.FC<NavbarProps> = ({
     };
   }, []);
 
-  const handleTabClick = (tab: string) => {
-    onSelectTab(tab);
+  const handleTabClick = (tab: string, subTab?: string) => {
+    onSelectTab(tab, subTab);
     setOpenMenu(null);
     setMobileMenuOpen(false);
   };
@@ -77,7 +78,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   };
 
   const isPracticeActive = ['papers', 'subjects', 'mock', 'mistakes'].includes(currentTab);
-  const isStudyActive = currentTab === 'quick-ref' || currentTab === 'judgements' || currentTab === 'help' || currentTab.startsWith('strategy') || currentTab === 'about';
+  const isStudyActive = currentTab === 'quick-ref' || currentTab === 'judgements' || currentTab === 'writing' || currentTab === 'help' || currentTab.startsWith('strategy') || currentTab === 'about';
 
   return (
     <>
@@ -267,33 +268,67 @@ export const Navbar: React.FC<NavbarProps> = ({
                     </button>
 
                     {openMenu === 'study' && (
-                      <div className="absolute right-0 mt-2 w-56 rounded-xl bg-white border border-[#E8E2DA] shadow-lg py-1.5 z-50">
+                      <div className="absolute right-0 mt-2 w-64 rounded-xl bg-white border border-[#E8E2DA] shadow-lg py-1.5 z-50">
                         <button
                           type="button"
                           onClick={() => handleTabClick('judgements')}
-                          className="w-full text-left px-3.5 py-2.5 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
+                          className="w-full text-left px-3.5 py-2 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
                         >
                           <Scale className="w-4 h-4 text-[#1A365D] shrink-0" />
                           <div>
                             <span className="block font-semibold">Landmark Judgements</span>
-                            <span className="text-[11px] text-[#718096]">933 cases · 17 law subjects</span>
+                            <span className="text-[11px] text-[#718096]">933 cases · 5 categories</span>
                           </div>
                         </button>
                         <button
                           type="button"
+                          onClick={() => handleTabClick('writing', 'judgment-writing')}
+                          className="w-full text-left px-3.5 py-2 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
+                        >
+                          <Gavel className="w-4 h-4 text-[#C05621] shrink-0" />
+                          <div>
+                            <span className="block font-semibold">Judgment Writing</span>
+                            <span className="text-[11px] text-[#718096]">10 Criminal & Civil models</span>
+                          </div>
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => handleTabClick('writing', 'english-writing')}
+                          className="w-full text-left px-3.5 py-2 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
+                        >
+                          <BookOpen className="w-4 h-4 text-[#2B6CB0] shrink-0" />
+                          <div>
+                            <span className="block font-semibold">English Writing</span>
+                            <span className="text-[11px] text-[#718096]">11 grammar & vocab modules</span>
+                          </div>
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => handleTabClick('writing', 'essay')}
+                          className="w-full text-left px-3.5 py-2 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
+                        >
+                          <PenTool className="w-4 h-4 text-[#22543D] shrink-0" />
+                          <div>
+                            <span className="block font-semibold">Essay Writing</span>
+                            <span className="text-[11px] text-[#718096]">10 judiciary model essays</span>
+                          </div>
+                        </button>
+                        <div className="border-t border-[#F0ECE6] my-1" />
+                        <button
+                          type="button"
                           onClick={() => handleTabClick('quick-ref')}
-                          className="w-full text-left px-3.5 py-2.5 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
+                          className="w-full text-left px-3.5 py-2 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
                         >
                           <Compass className="w-4 h-4 text-[#C05621] shrink-0" />
                           <div>
                             <span className="block font-semibold">Legal Quick Reference</span>
-                            <span className="text-[11px] text-[#718096]">Mind maps & landmark cases</span>
+                            <span className="text-[11px] text-[#718096]">Mind maps & 5-part briefs</span>
                           </div>
                         </button>
                         <button
                           type="button"
                           onClick={() => handleTabClick('help')}
-                          className="w-full text-left px-3.5 py-2.5 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
+                          className="w-full text-left px-3.5 py-2 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
                         >
                           <HelpCircle className="w-4 h-4 text-[#22543D] shrink-0" />
                           <div>
@@ -398,6 +433,30 @@ export const Navbar: React.FC<NavbarProps> = ({
             >
               <Scale className="w-4 h-4 text-[#1A365D]" />
               <span>Landmark Judgements (933)</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => handleTabClick('writing', 'judgment-writing')}
+              className="w-full text-left px-3 py-2.5 rounded-xl text-sm font-medium text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-3"
+            >
+              <Gavel className="w-4 h-4 text-[#C05621]" />
+              <span>Judgment Writing (10 Models)</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => handleTabClick('writing', 'english-writing')}
+              className="w-full text-left px-3 py-2.5 rounded-xl text-sm font-medium text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-3"
+            >
+              <BookOpen className="w-4 h-4 text-[#2B6CB0]" />
+              <span>English Writing & Grammar (11)</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => handleTabClick('writing', 'essay')}
+              className="w-full text-left px-3 py-2.5 rounded-xl text-sm font-medium text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-3"
+            >
+              <PenTool className="w-4 h-4 text-[#22543D]" />
+              <span>Essay Writing (10 Essays)</span>
             </button>
             <button
               type="button"

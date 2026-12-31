@@ -26,6 +26,8 @@ import { StrategyTipsView } from './components/StrategyTipsView';
 import { AboutView } from './components/AboutView';
 import { HelpGuideView } from './components/HelpGuideView';
 import { LandmarkJudgementsView } from './components/LandmarkJudgementsView';
+import { JudiciaryWritingView } from './components/JudiciaryWritingView';
+import type { WritingCategoryType } from './data/judiciary-writing';
 import { ExamView } from './components/ExamView';
 import { ResultView } from './components/ResultView';
 import { QuickReferenceView } from './components/QuickReferenceView';
@@ -36,6 +38,7 @@ export function App() {
   const [examTrack, setExamTrack] = useState<ExamTrack>('tn-civil-judge');
   const [currentTab, setCurrentTab] = useState<string>('home');
   const [strategySubTab, setStrategySubTab] = useState<string>('how-to-prepare');
+  const [writingCategory, setWritingCategory] = useState<WritingCategoryType>('judgment-writing');
   const [quickRefSubjectId, setQuickRefSubjectId] = useState<string | null>(null);
   const [activeSession, setActiveSession] = useState<Attempt | null>(null);
   const [completedResult, setCompletedResult] = useState<{
@@ -73,6 +76,12 @@ export function App() {
         setCurrentTab('help');
       } else if (hash === 'judgements') {
         setCurrentTab('judgements');
+      } else if (hash.startsWith('writing')) {
+        setCurrentTab('writing');
+        const sub = hash.split('/')[1];
+        if (sub === 'judgment-writing' || sub === 'english-writing' || sub === 'essay') {
+          setWritingCategory(sub);
+        }
       }
     };
 
@@ -136,6 +145,11 @@ export function App() {
       setCurrentTab('quick-ref');
       if (subTab) {
         setQuickRefSubjectId(subTab);
+      }
+    } else if (tab === 'writing') {
+      setCurrentTab('writing');
+      if (subTab === 'judgment-writing' || subTab === 'english-writing' || subTab === 'essay') {
+        setWritingCategory(subTab);
       }
     } else {
       setCurrentTab(tab);
@@ -530,6 +544,13 @@ export function App() {
 
         {currentTab === 'judgements' && (
           <LandmarkJudgementsView />
+        )}
+
+        {currentTab === 'writing' && (
+          <JudiciaryWritingView
+            initialCategory={writingCategory}
+            onNavigate={handleSelectTab}
+          />
         )}
 
         {currentTab === 'help' && (
