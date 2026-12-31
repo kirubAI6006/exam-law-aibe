@@ -14,7 +14,9 @@ import {
   LayoutGrid,
   List,
   AlertCircle,
-  Compass
+  Compass,
+  Brain,
+  GitBranch
 } from 'lucide-react';
 
 interface CivilJudgeHomeViewProps {
@@ -97,6 +99,27 @@ export const CivilJudgeHomeView: React.FC<CivilJudgeHomeViewProps> = ({
               >
                 <Scale className="w-3 h-3" />
                 <span>933 Cases</span>
+              </button>
+              <button
+                onClick={() => onNavigate('memory-tips')}
+                className="px-3 py-1.5 rounded-lg bg-[#E6F4EA] hover:bg-[#166534] text-[#166534] hover:text-white font-semibold text-xs border border-[#166534]/30 transition-colors flex items-center gap-1"
+              >
+                <Brain className="w-3 h-3" />
+                <span>Memory Tips</span>
+              </button>
+              <button
+                onClick={() => onNavigate('mindmaps')}
+                className="px-3 py-1.5 rounded-lg bg-[#FEF7E0] hover:bg-[#FBBC05] text-[#92400E] hover:text-[#202124] font-semibold text-xs border border-[#F59E0B]/40 transition-colors flex items-center gap-1"
+              >
+                <GitBranch className="w-3 h-3" />
+                <span>Mindmaps</span>
+              </button>
+              <button
+                onClick={() => onNavigate('quick-ref')}
+                className="px-3 py-1.5 rounded-lg bg-white hover:bg-[#E6F4EA] text-[#166534] font-semibold text-xs border border-[#DADCE0] transition-colors flex items-center gap-1"
+              >
+                <Compass className="w-3 h-3" />
+                <span>Quick Ref</span>
               </button>
               <button
                 onClick={() => onNavigate('help')}

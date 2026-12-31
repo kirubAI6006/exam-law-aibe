@@ -19,7 +19,9 @@ import {
   LayoutGrid,
   List,
   Compass,
-  Gavel
+  Gavel,
+  Brain,
+  GitBranch
 } from 'lucide-react';
 
 interface HomeViewProps {
@@ -84,6 +86,20 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 className="px-3 py-1.5 rounded-lg bg-white hover:bg-[#F1F3F4] text-[#202124] font-semibold text-xs border border-[#DADCE0] transition-colors"
               >
                 Subjects
+              </button>
+              <button
+                onClick={() => onNavigate('memory-tips')}
+                className="px-3 py-1.5 rounded-lg bg-[#FCE8EF] hover:bg-[#C70234] text-[#C70234] hover:text-white font-semibold text-xs border border-[#C70234]/25 transition-colors flex items-center gap-1"
+              >
+                <Brain className="w-3 h-3" />
+                <span>Memory Tips</span>
+              </button>
+              <button
+                onClick={() => onNavigate('mindmaps')}
+                className="px-3 py-1.5 rounded-lg bg-[#E8F0FE] hover:bg-[#1A73E8] text-[#1A73E8] hover:text-white font-semibold text-xs border border-[#1A73E8]/25 transition-colors flex items-center gap-1"
+              >
+                <GitBranch className="w-3 h-3" />
+                <span>Mindmaps</span>
               </button>
               <button
                 onClick={() => onNavigate('strategy-overview')}

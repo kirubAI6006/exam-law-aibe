@@ -18,7 +18,9 @@ import {
   Gavel,
   Home,
   HelpCircle,
-  PenTool
+  PenTool,
+  Brain,
+  GitBranch
 } from 'lucide-react';
 
 interface NavCounts {
@@ -98,7 +100,15 @@ export const Navbar: React.FC<NavbarProps> = ({
   };
 
   const isPracticeActive = ['papers', 'subjects', 'mock', 'mistakes'].includes(currentTab);
-  const isStudyActive = currentTab === 'quick-ref' || currentTab === 'judgements' || currentTab === 'writing' || currentTab === 'help' || currentTab.startsWith('strategy') || currentTab === 'about';
+  const isStudyActive =
+    currentTab === 'quick-ref' ||
+    currentTab === 'judgements' ||
+    currentTab === 'writing' ||
+    currentTab === 'memory-tips' ||
+    currentTab === 'mindmaps' ||
+    currentTab === 'help' ||
+    currentTab.startsWith('strategy') ||
+    currentTab === 'about';
 
   return (
     <>
@@ -351,6 +361,28 @@ export const Navbar: React.FC<NavbarProps> = ({
                         </button>
                         <button
                           type="button"
+                          onClick={() => handleTabClick('memory-tips')}
+                          className="w-full text-left px-3.5 py-2 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
+                        >
+                          <Brain className="w-4 h-4 text-[#166534] shrink-0" />
+                          <div>
+                            <span className="block font-semibold">Memory Tips & Tricks</span>
+                            <span className="text-[11px] text-[#718096]">Mnemonics, formulas & case hooks</span>
+                          </div>
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => handleTabClick('mindmaps')}
+                          className="w-full text-left px-3.5 py-2 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
+                        >
+                          <GitBranch className="w-4 h-4 text-[#B45309] shrink-0" />
+                          <div>
+                            <span className="block font-semibold">Mindmaps & Flowcharts</span>
+                            <span className="text-[11px] text-[#718096]">Subject lifecycles & case chains</span>
+                          </div>
+                        </button>
+                        <button
+                          type="button"
                           onClick={() => handleTabClick('help')}
                           className="w-full text-left px-3.5 py-2 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
                         >
@@ -508,6 +540,26 @@ export const Navbar: React.FC<NavbarProps> = ({
             >
               <Compass className="w-4 h-4 text-[#C05621]" />
               <span>Legal Quick Reference (Mind Maps)</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => handleTabClick('memory-tips')}
+              className={`w-full text-left px-3 py-2.5 rounded-xl text-sm font-medium flex items-center gap-3 ${
+                currentTab === 'memory-tips' ? 'bg-[#166534] text-white' : 'text-[#1A365D] hover:bg-[#FAF8F5]'
+              }`}
+            >
+              <Brain className="w-4 h-4 text-[#166534]" />
+              <span>Memory Tips & Tricks</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => handleTabClick('mindmaps')}
+              className={`w-full text-left px-3 py-2.5 rounded-xl text-sm font-medium flex items-center gap-3 ${
+                currentTab === 'mindmaps' ? 'bg-[#166534] text-white' : 'text-[#1A365D] hover:bg-[#FAF8F5]'
+              }`}
+            >
+              <GitBranch className="w-4 h-4 text-[#B45309]" />
+              <span>Mindmaps & Flowcharts</span>
             </button>
             <button
               type="button"

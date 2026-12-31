@@ -15,6 +15,7 @@ import { StorageService } from './services/storageService';
 import { ExamEngine } from './services/examEngine';
 
 import { Navbar } from './components/Navbar';
+import { Breadcrumbs, type BreadcrumbItem } from './components/Breadcrumbs';
 import { HomeView } from './components/HomeView';
 import { CivilJudgeHomeView } from './components/CivilJudgeHomeView';
 import { PreviousPapersView } from './components/PreviousPapersView';
@@ -43,6 +44,12 @@ const QuickReferenceView = lazy(() =>
 );
 const QuickReferenceMindMap = lazy(() =>
   import('./components/QuickReferenceMindMap').then(m => ({ default: m.QuickReferenceMindMap }))
+);
+const MemoryTipsView = lazy(() =>
+  import('./components/MemoryTipsView').then(m => ({ default: m.MemoryTipsView }))
+);
+const MindmapsFlowchartsView = lazy(() =>
+  import('./components/MindmapsFlowchartsView').then(m => ({ default: m.MindmapsFlowchartsView }))
 );
 
 const ViewFallback = () => (
@@ -89,6 +96,10 @@ export function App() {
         setCurrentTab('help');
       } else if (hash === 'judgements') {
         setCurrentTab('judgements');
+      } else if (hash === 'memory-tips') {
+        setCurrentTab('memory-tips');
+      } else if (hash === 'mindmaps') {
+        setCurrentTab('mindmaps');
       } else if (hash.startsWith('writing')) {
         setCurrentTab('writing');
         const sub = hash.split('/')[1];
@@ -412,6 +423,14 @@ export function App() {
           onSelectTrack={handleSelectTrack}
           counts={navCounts}
         />
+        <Breadcrumbs
+          examTrack={examTrack}
+          items={[{ label: `Result · ${completedResult.attempt.title}` }]}
+          onGoHome={() => {
+            setCompletedResult(null);
+            setCurrentTab('home');
+          }}
+        />
         <main className="flex-1 pb-20 lg:pb-0">
           <ResultView
             title={completedResult.attempt.title}
@@ -461,6 +480,64 @@ export function App() {
     );
   }
 
+  const getBreadcrumbs = (): BreadcrumbItem[] => {
+    switch (currentTab) {
+      case 'home':
+        return [];
+      case 'papers':
+        return [{ label: examTrack === 'tn-civil-judge' ? 'PYQ & Subject Sets' : 'Previous Year Papers' }];
+      case 'subjects':
+        return [{ label: 'Subject-Wise Practice' }];
+      case 'mock':
+        return [{ label: 'Mock Test Builder' }];
+      case 'performance':
+        return [{ label: 'Progress & Analytics' }];
+      case 'search':
+        return [{ label: 'Question Bank Search' }];
+      case 'judgements':
+        return [{ label: 'Landmark Judgements (933)' }];
+      case 'memory-tips':
+        return [{ label: 'Memory Tips & Tricks' }];
+      case 'mindmaps':
+        return [{ label: 'Mindmaps & Flowcharts' }];
+      case 'writing': {
+        const writingLabels: Record<WritingCategoryType, string> = {
+          'judgment-writing': 'Judgment Writing',
+          'english-writing': 'English Writing',
+          essay: 'Essay Writing'
+        };
+        return [
+          { label: 'Writing Hub', onClick: () => setWritingCategory('judgment-writing') },
+          { label: writingLabels[writingCategory] }
+        ];
+      }
+      case 'quick-ref': {
+        if (quickRefSubjectId && getQuickRef(quickRefSubjectId)) {
+          const subObj = OFFICIAL_SUBJECTS.find(s => s.id === quickRefSubjectId);
+          return [
+            {
+              label: 'Quick Reference',
+              onClick: () => {
+                setQuickRefSubjectId(null);
+                window.location.hash = 'quick-ref';
+              }
+            },
+            { label: subObj?.name || quickRefSubjectId }
+          ];
+        }
+        return [{ label: 'Legal Quick Reference' }];
+      }
+      case 'strategy':
+        return [{ label: 'Strategy & Study Plans' }];
+      case 'help':
+        return [{ label: 'Help & Study Guide' }];
+      case 'about':
+        return [{ label: 'About AIBE' }];
+      default:
+        return [{ label: currentTab }];
+    }
+  };
+
   // Render Standard Tabs
   return (
     <div className="min-h-screen bg-[#FAF8F5] text-[#2D3748] flex flex-col font-sans">
@@ -470,6 +547,11 @@ export function App() {
         examTrack={examTrack}
         onSelectTrack={handleSelectTrack}
         counts={navCounts}
+      />
+      <Breadcrumbs
+        examTrack={examTrack}
+        items={getBreadcrumbs()}
+        onGoHome={() => handleSelectTab('home')}
       />
 
       <main className="flex-1 pb-20 lg:pb-0">
@@ -600,6 +682,18 @@ export function App() {
               initialCategory={writingCategory}
               onNavigate={handleSelectTab}
             />
+          </Suspense>
+        )}
+
+        {currentTab === 'memory-tips' && (
+          <Suspense fallback={<ViewFallback />}>
+            <MemoryTipsView examTrack={examTrack} />
+          </Suspense>
+        )}
+
+        {currentTab === 'mindmaps' && (
+          <Suspense fallback={<ViewFallback />}>
+            <MindmapsFlowchartsView examTrack={examTrack} />
           </Suspense>
         )}
 
