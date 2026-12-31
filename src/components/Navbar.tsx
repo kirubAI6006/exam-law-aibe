@@ -116,18 +116,18 @@ export const Navbar: React.FC<NavbarProps> = ({
             >
               <div
                 className={`w-8 h-8 sm:w-9 sm:h-9 rounded-xl flex items-center justify-center shadow-xs transition-colors ${
-                  isCJ ? 'bg-[#1A365D]' : 'bg-[#C70234]'
+                  isCJ ? 'bg-[#166534]' : 'bg-[#C70234]'
                 }`}
               >
                 {isCJ ? (
-                  <Gavel className="w-4 h-4 text-[#D69E2E]" />
+                  <Gavel className="w-4 h-4 text-[#FBBC05]" />
                 ) : (
                   <Scale className="w-4 h-4 text-white" />
                 )}
               </div>
               <div className="leading-none">
-                <span className="font-serif text-base sm:text-lg font-bold tracking-tight text-[#1A365D] block">
-                  Law Exam <span className={isCJ ? 'text-[#C05621]' : 'text-[#C70234]'}>Prep</span>
+                <span className="font-serif text-base sm:text-lg font-bold tracking-tight text-[#202124] block">
+                  Law Exam <span className={isCJ ? 'text-[#166534]' : 'text-[#C70234]'}>Prep</span>
                 </span>
                 <span className="text-[10px] text-[#718096] hidden sm:block mt-0.5 font-sans">
                   {isCJ ? 'TN Civil Judge · TNPSC' : 'AIBE · Bar Council of India'}
@@ -149,8 +149,8 @@ export const Navbar: React.FC<NavbarProps> = ({
                   onClick={() => handleTrackSwitch('tn-civil-judge')}
                   className={`px-2.5 sm:px-3.5 py-1.5 rounded-lg text-[11px] sm:text-xs font-semibold transition-all whitespace-nowrap ${
                     isCJ
-                      ? 'bg-[#1A365D] text-white shadow-xs'
-                      : 'text-[#4A5568] hover:text-[#1A365D]'
+                      ? 'bg-[#166534] text-white shadow-xs ring-1 ring-[#FBBC05]/50'
+                      : 'text-[#4A5568] hover:text-[#166534]'
                   }`}
                 >
                   <span className="sm:hidden">Civil Judge</span>
@@ -588,9 +588,9 @@ export const Navbar: React.FC<NavbarProps> = ({
                   className={`flex flex-col items-center justify-center gap-1 rounded-xl mx-0.5 my-1 transition-colors ${
                     active
                       ? isCJ
-                        ? 'text-[#1A365D] bg-[#1A365D]/8 font-bold'
+                        ? 'text-[#166534] bg-[#E6F4EA] font-bold'
                         : 'text-[#C70234] bg-[#FCE8EF]/70 font-bold'
-                      : 'text-[#718096] hover:text-[#1A365D]'
+                      : 'text-[#718096] hover:text-[#166534]'
                   }`}
                 >
                   <Icon className="w-5 h-5" />

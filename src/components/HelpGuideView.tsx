@@ -67,11 +67,11 @@ export const HelpGuideView: React.FC<HelpGuideViewProps> = ({
                 onClick={() => onSelectTrack('tn-civil-judge')}
                 className={`px-3.5 py-2 rounded-lg text-xs font-semibold flex items-center gap-1.5 transition-all ${
                   isCJ
-                    ? 'bg-[#1A365D] text-white shadow-xs'
-                    : 'text-[#4A5568] hover:text-[#1A365D]'
+                    ? 'bg-[#166534] text-white shadow-xs ring-1 ring-[#FBBC05]/50'
+                    : 'text-[#4A5568] hover:text-[#166534]'
                 }`}
               >
-                <Gavel className="w-3.5 h-3.5 text-[#D69E2E]" />
+                <Gavel className="w-3.5 h-3.5 text-[#FBBC05]" />
                 <span>Civil Judge (TN)</span>
               </button>
               <button

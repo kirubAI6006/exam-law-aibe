@@ -45,7 +45,7 @@ export const PreviousPapersView: React.FC<PreviousPapersViewProps> = ({
         <div className="flex items-center gap-2 mb-1.5">
           <span className={`text-[11px] font-mono font-bold uppercase tracking-widest px-2 py-0.5 rounded border ${
             isCJ
-              ? 'text-[#1A365D] bg-blue-50 border-blue-200'
+              ? 'text-[#166534] bg-[#E6F4EA] border-[#166534]/20'
               : 'text-[#C70234] bg-[#FCE8EF] border-[#C70234]/20'
           }`}>
             {isCJ ? '01 · TN CIVIL JUDGE SETS' : '01 · OFFICIAL PAPERS'}
@@ -56,7 +56,7 @@ export const PreviousPapersView: React.FC<PreviousPapersViewProps> = ({
         </div>
         <h1 className="text-2xl sm:text-3xl font-serif font-bold text-[#202124]">
           {isCJ ? (
-            <>PYQ & Subject <span className="text-[#1A365D]">Question Sets</span></>
+            <>PYQ & Subject <span className="text-[#166534]">Question Sets</span></>
           ) : (
             <>Previous-Year <span className="text-[#C70234]">Papers</span></>
           )}
