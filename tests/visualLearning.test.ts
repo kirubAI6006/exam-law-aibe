@@ -17,10 +17,10 @@ function collectNodeIds(root: VisualMindNode, acc: string[] = []): string[] {
 }
 
 describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
-  it('registers all 15 subjects with 9 complete (CPC, Constitution, Evidence/BSA, TPA, SRA, Limitation, NI Act, IPC/BNS, CrPC/BNSS)', () => {
+  it('registers all 15 subjects with 10 complete (CPC, Constitution, Evidence/BSA, TPA, SRA, Limitation, NI Act, IPC/BNS, CrPC/BNSS, Criminal Minor Acts)', () => {
     expect(VISUAL_SUBJECT_PACKAGES.length).toBe(15);
     const completeIds = VISUAL_SUBJECT_PACKAGES.filter(s => s.status === 'complete').map(s => s.id);
-    expect(completeIds).toEqual(['cpc', 'constitution', 'evidence-bsa', 'tpa', 'sra', 'limitation', 'ni-act', 'ipc-bns', 'crpc-bnss']);
+    expect(completeIds).toEqual(['cpc', 'constitution', 'evidence-bsa', 'tpa', 'sra', 'limitation', 'ni-act', 'ipc-bns', 'crpc-bnss', 'criminal-minor']);
   });
 
   it('ensures every completed subject has unique node IDs, verified statutory metadata, flowcharts & decision trees', () => {
@@ -199,5 +199,17 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
     expect(proc!.landmarkCases?.length).toBe(20);
     expect(ExamEngine.getQuestionsBySubject('tn-cj-crpc-bnss').length).toBeGreaterThan(0);
     expect(ExamEngine.getQuestionsBySubject('crpc').length).toBeGreaterThan(0);
+  });
+
+  it('verifies Criminal Minor Acts complete deliverables (10-branch map, 2 topic maps, 12 comparisons, 7 flowcharts, 5 judge trees, 23 SC cases & 100 live MCQs)', () => {
+    const mn = getVisualSubjectById('criminal-minor');
+    expect(mn).toBeDefined();
+    expect(mn!.overviewMindMap?.children?.length).toBe(10);
+    expect(mn!.topicMindMaps?.length).toBe(2);
+    expect(mn!.actComparisons?.length).toBe(12);
+    expect(mn!.flowcharts?.length).toBe(7);
+    expect(mn!.decisionTrees?.length).toBe(5);
+    expect(mn!.landmarkCases?.length).toBe(23);
+    expect(ExamEngine.getQuestionsBySubject('tn-cj-criminal-minor').length).toBe(100);
   });
 });
