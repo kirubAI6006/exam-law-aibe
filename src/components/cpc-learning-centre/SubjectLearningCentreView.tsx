@@ -74,6 +74,17 @@ import {
   TPA_REVISION_CHEATSHEET,
   getQuestionsForTpaModule
 } from '../../data/tpa-learning-centre';
+import {
+  SRA_EXPLAINERS,
+  SRA_PARTS,
+  SRA_BARE_ACT_PROVISIONS,
+  SRA_CASE_LAWS,
+  SRA_MIND_MAPS,
+  SRA_PRACTICE_MODULES,
+  SRA_MAINS_QUESTIONS,
+  SRA_REVISION_CHEATSHEET,
+  getQuestionsForSraModule
+} from '../../data/sra-learning-centre';
 
 export interface StatuteApplicabilityMode {
   id: string;
@@ -934,4 +945,45 @@ const TPA_CONFIG: SubjectLearningCentreConfig = {
 
 export const TpaLearningCentreView: React.FC<{ onBack?: () => void }> = ({ onBack }) => (
   <SubjectLearningCentreView config={TPA_CONFIG} onBack={onBack} />
+);
+
+const SRA_CONFIG: SubjectLearningCentreConfig = {
+  storageKey: 'sra_learning_progress_v1',
+  breadcrumb: 'Civil Law › Specific Relief Act, 1963 (Subject 06)',
+  title: 'Specific Relief Act, 1963 Learning Centre — Post-2018 Regime (100% In-App)',
+  shortLabel: 'SRA 1963',
+  bareActLabel: 'Bare Act Sections',
+  statutoryLabel: 'Sections',
+  revisionLeftTitle: 'SRA Key Timelines & 2018 Amendment Shifts',
+  revisionRightTitle: 'Injunction Comparison Matrix (Temporary, Perpetual, Mandatory & Negative)',
+  partsTabLabel: 'Parts I–III',
+  parts: SRA_PARTS,
+  applicabilityModes: [
+    {
+      id: 'sra-post-2018',
+      label: 'Current: Post-2018 Amendment (w.e.f. 1 Oct 2018)',
+      badge: 'Current Law',
+      guidance: 'Applies prospectively to contracts/suits post-1 Oct 2018 (Katta Sujatha Reddy 2022 SC): Sec. 10 Specific Performance is MANDATORY ("shall be enforced"); Sec. 20 introduces Substituted Performance (30-day notice); Sec. 20A & 41(ha) bar Infrastructure Project injunctions; Sec. 20C mandates 12+6m disposal.',
+      example: 'In a 2023 real-estate or commercial contract suit, court MUST enforce specific performance u/s 10 unless barred by Secs. 11(2), 14, or 16.'
+    },
+    {
+      id: 'sra-pre-2018',
+      label: 'Historical: Pre-2018 Discretionary Regime',
+      badge: 'Historical Law',
+      guidance: 'Applies to pre-1 Oct 2018 agreements/suits: old Sec. 20 conferred broad judicial discretion to refuse specific performance on hardship, and old Sec. 14(1)(a) barred specific performance where money compensation was adequate.',
+      example: 'A 2014 agreement-to-sell suit still pending in appeal continues to evaluate pre-2018 judicial discretion and "aver and prove" u/old Sec. 16(c).'
+    }
+  ],
+  explainers: SRA_EXPLAINERS,
+  bareActProvisions: SRA_BARE_ACT_PROVISIONS,
+  caseLaws: SRA_CASE_LAWS,
+  mindMaps: SRA_MIND_MAPS,
+  practiceModules: SRA_PRACTICE_MODULES,
+  mainsQuestions: SRA_MAINS_QUESTIONS,
+  revisionCheatsheet: SRA_REVISION_CHEATSHEET,
+  getQuestionsForModule: getQuestionsForSraModule
+};
+
+export const SraLearningCentreView: React.FC<{ onBack?: () => void }> = ({ onBack }) => (
+  <SubjectLearningCentreView config={SRA_CONFIG} onBack={onBack} />
 );

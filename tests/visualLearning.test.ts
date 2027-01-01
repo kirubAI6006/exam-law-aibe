@@ -62,6 +62,16 @@ import {
   TPA_ORIGINAL_ANCHOR_MCQS,
   getQuestionsForTpaModule
 } from '../src/data/tpa-learning-centre';
+import {
+  SRA_EXPLAINERS,
+  SRA_PARTS,
+  SRA_BARE_ACT_PROVISIONS,
+  SRA_CASE_LAWS,
+  SRA_MIND_MAPS,
+  SRA_PRACTICE_MODULES,
+  SRA_ORIGINAL_ANCHOR_MCQS,
+  getQuestionsForSraModule
+} from '../src/data/sra-learning-centre';
 import { computeLimitation } from '../src/utils/limitationCalc';
 import type { VisualMindNode } from '../src/types/visualLearning';
 
@@ -567,6 +577,39 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
 
     for (const mod of TPA_PRACTICE_MODULES) {
       const qs = getQuestionsForTpaModule(mod.id, 20);
+      expect(qs.length).toBe(20);
+      expect(new Set(qs.map(q => q.id)).size).toBe(20);
+      for (const q of qs) {
+        const opts = Object.values(q.options).map(o => o.trim().toLowerCase()).filter(Boolean);
+        expect(new Set(opts).size).toBe(4);
+      }
+    }
+  });
+
+  it('verifies Subject 06 Specific Relief Act, 1963 Learning Centre (21 explainers, 3 Parts, 19 Bare Act groups incl. 2018 Secs. 20A-20C & 41(ha), 22 practice modules, 19 mind maps & 14 landmark cases)', () => {
+    expect(SRA_EXPLAINERS.length).toBe(21);
+    expect(new Set(SRA_EXPLAINERS.map(e => e.id)).size).toBe(21);
+    for (const e of SRA_EXPLAINERS) {
+      expect(e.verificationStatus).toBe('Verified Against Primary Source');
+      expect(e.essentialIngredients.length).toBeGreaterThanOrEqual(2);
+      expect(e.relevantCaseLaw.length).toBeGreaterThanOrEqual(1);
+    }
+    expect(SRA_PARTS.length).toBe(3);
+    expect(SRA_BARE_ACT_PROVISIONS.length).toBe(19);
+    expect(SRA_BARE_ACT_PROVISIONS.some(p => p.number.includes('20A'))).toBe(true);
+    expect(SRA_BARE_ACT_PROVISIONS.some(p => p.statutoryText.includes('41(ha)') || p.heading.includes('41(ha)'))).toBe(true);
+    expect(SRA_PRACTICE_MODULES.length).toBe(22);
+    expect(SRA_ORIGINAL_ANCHOR_MCQS.length).toBe(20);
+    expect(SRA_MIND_MAPS.length).toBe(19);
+    expect(SRA_CASE_LAWS.length).toBe(14);
+    expect(SRA_CASE_LAWS.some(c => c.caseName.includes('Katta Sujatha'))).toBe(true);
+    expect(SRA_CASE_LAWS.some(c => c.caseName.includes('Anathula Sudhakar'))).toBe(true);
+    expect(SRA_CASE_LAWS.some(c => c.caseName.includes('Dorab Cawasji'))).toBe(true);
+    expect(SRA_CASE_LAWS.some(c => c.caseName.includes('Suhrid Singh'))).toBe(true);
+    expect(SRA_CASE_LAWS.some(c => c.caseName.includes('Gujarat Bottling'))).toBe(true);
+
+    for (const mod of SRA_PRACTICE_MODULES) {
+      const qs = getQuestionsForSraModule(mod.id, 20);
       expect(qs.length).toBe(20);
       expect(new Set(qs.map(q => q.id)).size).toBe(20);
       for (const q of qs) {
