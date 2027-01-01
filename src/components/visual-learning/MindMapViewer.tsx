@@ -15,13 +15,15 @@ interface MindMapViewerProps {
   selectedNodeId: string | null;
   onSelectNode: (node: VisualMindNode) => void;
   revisionMode?: boolean;
+  bookmarkedNodeIds?: string[];
 }
 
 export const MindMapViewer: React.FC<MindMapViewerProps> = ({
   rootNode,
   selectedNodeId,
   onSelectNode,
-  revisionMode = false
+  revisionMode = false,
+  bookmarkedNodeIds = []
 }) => {
   const [zoom, setZoom] = useState<number>(1);
   const [focusBranchId, setFocusBranchId] = useState<string | null>(null);
@@ -59,6 +61,12 @@ export const MindMapViewer: React.FC<MindMapViewerProps> = ({
             if (e.key === 'Enter' || e.key === ' ') {
               e.preventDefault();
               onSelectNode(node);
+            } else if (e.key === 'ArrowRight' && hasChildren && isCollapsed) {
+              e.preventDefault();
+              toggleCollapse(node.id);
+            } else if (e.key === 'ArrowLeft' && hasChildren && !isCollapsed) {
+              e.preventDefault();
+              toggleCollapse(node.id);
             }
           }}
           className={`rounded-xl border p-2.5 sm:p-3 cursor-pointer transition-all overflow-hidden ${levelStyle} ${
@@ -82,6 +90,9 @@ export const MindMapViewer: React.FC<MindMapViewerProps> = ({
               )}
               <div className="min-w-0 flex-1">
                 <div className="font-serif font-bold text-xs sm:text-sm leading-snug break-words">
+                  {bookmarkedNodeIds.includes(node.id) && (
+                    <span className="text-[#D97706] mr-1" aria-label="Bookmarked">★</span>
+                  )}
                   {node.title}
                 </div>
                 {!revisionMode && (

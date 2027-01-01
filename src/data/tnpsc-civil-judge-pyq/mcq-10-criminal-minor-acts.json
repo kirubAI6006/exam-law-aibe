@@ -22,9 +22,9 @@
     "explanation": "A child is any person below eighteen years. The Act is gender-neutral in its protection of children.",
     "optionAnalysis": {
       "A": "Correct. A child is any person below eighteen years. The Act is gender-neutral in its protection of children.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"16 years of age\" does not match POCSO Act, Section 2(1)(d); the statutory rule is Option A (\"18 years of age\").",
+      "C": "Incorrect. \"14 years of age\" does not match POCSO Act, Section 2(1)(d); the statutory rule is Option A (\"18 years of age\").",
+      "D": "Incorrect. \"21 years of age\" does not match POCSO Act, Section 2(1)(d); the statutory rule is Option A (\"18 years of age\")."
     },
     "legalProvision": "POCSO Act, Section 2(1)(d)",
     "difficulty": "Easy",
@@ -63,9 +63,9 @@
     "explanation": "The Act creates offences, child-sensitive procedures and special courts for sexual offences against children.",
     "optionAnalysis": {
       "A": "Correct. The Act creates offences, child-sensitive procedures and special courts for sexual offences against children.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Regulate adoption only\" does not match POCSO Act, Sections 3-12 and 28; the statutory rule is Option A (\"Protect children from sexual assault, sexual harassment and pornography and provide special courts\").",
+      "C": "Incorrect. \"Deal exclusively with online fraud\" does not match POCSO Act, Sections 3-12 and 28; the statutory rule is Option A (\"Protect children from sexual assault, sexual harassment and pornography and provide special courts\").",
+      "D": "Incorrect. \"Replace all provisions of the Bharatiya Nyaya Sanhita\" does not match POCSO Act, Sections 3-12 and 28; the statutory rule is Option A (\"Protect children from sexual assault, sexual harassment and pornography and provide special courts\")."
     },
     "legalProvision": "POCSO Act, Sections 3-12 and 28",
     "difficulty": "Easy",
@@ -104,9 +104,9 @@
     "explanation": "Section 3 defines penetrative sexual assault. Punishment is dealt with in Section 4 and related provisions.",
     "optionAnalysis": {
       "A": "Correct. Section 3 defines penetrative sexual assault. Punishment is dealt with in Section 4 and related provisions.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 7\" does not match POCSO Act, Sections 3 and 4; the statutory rule is Option A (\"Section 3\").",
+      "C": "Incorrect. \"Section 11\" does not match POCSO Act, Sections 3 and 4; the statutory rule is Option A (\"Section 3\").",
+      "D": "Incorrect. \"Section 19\" does not match POCSO Act, Sections 3 and 4; the statutory rule is Option A (\"Section 3\")."
     },
     "legalProvision": "POCSO Act, Sections 3 and 4",
     "difficulty": "Easy",
@@ -145,9 +145,9 @@
     "explanation": "Section 7 defines sexual assault, including specified physical contact with sexual intent without penetration.",
     "optionAnalysis": {
       "A": "Correct. Section 7 defines sexual assault, including specified physical contact with sexual intent without penetration.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 3\" does not match POCSO Act, Section 7; the statutory rule is Option A (\"Section 7\").",
+      "C": "Incorrect. \"Section 19\" does not match POCSO Act, Section 7; the statutory rule is Option A (\"Section 7\").",
+      "D": "Incorrect. \"Section 28\" does not match POCSO Act, Section 7; the statutory rule is Option A (\"Section 7\")."
     },
     "legalProvision": "POCSO Act, Section 7",
     "difficulty": "Easy",
@@ -186,9 +186,9 @@
     "explanation": "Section 11 defines sexual harassment of a child. Section 12 prescribes punishment.",
     "optionAnalysis": {
       "A": "Correct. Section 11 defines sexual harassment of a child. Section 12 prescribes punishment.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 5\" does not match POCSO Act, Sections 11 and 12; the statutory rule is Option A (\"Section 11\").",
+      "C": "Incorrect. \"Section 9\" does not match POCSO Act, Sections 11 and 12; the statutory rule is Option A (\"Section 11\").",
+      "D": "Incorrect. \"Section 15\" does not match POCSO Act, Sections 11 and 12; the statutory rule is Option A (\"Section 11\")."
     },
     "legalProvision": "POCSO Act, Sections 11 and 12",
     "difficulty": "Easy",
@@ -227,9 +227,9 @@
     "explanation": "Section 19 provides for reporting to the Special Juvenile Police Unit or local police. Section 21 addresses failure to report, subject to its terms and exceptions.",
     "optionAnalysis": {
       "A": "Correct. Section 19 provides for reporting to the Special Juvenile Police Unit or local police. Section 21 addresses failure to report, subject to its terms and exceptions.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Report only to the media\" does not match POCSO Act, Sections 19 and 21; the statutory rule is Option A (\"Report it to the Special Juvenile Police Unit or local police as provided by the Act\").",
+      "C": "Incorrect. \"Wait for a written complaint from the child\" does not match POCSO Act, Sections 19 and 21; the statutory rule is Option A (\"Report it to the Special Juvenile Police Unit or local police as provided by the Act\").",
+      "D": "Incorrect. \"Report only after obtaining a court order\" does not match POCSO Act, Sections 19 and 21; the statutory rule is Option A (\"Report it to the Special Juvenile Police Unit or local police as provided by the Act\")."
     },
     "legalProvision": "POCSO Act, Sections 19 and 21",
     "difficulty": "Moderate",
@@ -268,9 +268,9 @@
     "explanation": "Section 24 lays down child-friendly safeguards for recording the child's statement, including location and officer requirements.",
     "optionAnalysis": {
       "A": "Correct. Section 24 lays down child-friendly safeguards for recording the child's statement, including location and officer requirements.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Only inside a police station lock-up\" does not match POCSO Act, Section 24; the statutory rule is Option A (\"At the child's residence or place of choice, as far as practicable, by a woman police officer not below the prescribed rank\").",
+      "C": "Incorrect. \"Only in the presence of the accused\" does not match POCSO Act, Section 24; the statutory rule is Option A (\"At the child's residence or place of choice, as far as practicable, by a woman police officer not below the prescribed rank\").",
+      "D": "Incorrect. \"Only after a medical examination\" does not match POCSO Act, Section 24; the statutory rule is Option A (\"At the child's residence or place of choice, as far as practicable, by a woman police officer not below the prescribed rank\")."
     },
     "legalProvision": "POCSO Act, Section 24",
     "difficulty": "Moderate",
@@ -309,9 +309,9 @@
     "explanation": "Section 23 restricts reporting of a child's identity, subject to the statutory exceptions and the Special Court's permission in the child's interest.",
     "optionAnalysis": {
       "A": "Correct. Section 23 restricts reporting of a child's identity, subject to the statutory exceptions and the Special Court's permission in the child's interest.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Must always be published in the charge sheet available to the public\" does not match POCSO Act, Section 23; the statutory rule is Option A (\"Must not be disclosed except as permitted by the Act and the Special Court\").",
+      "C": "Incorrect. \"May be disclosed by any media outlet\" does not match POCSO Act, Section 23; the statutory rule is Option A (\"Must not be disclosed except as permitted by the Act and the Special Court\").",
+      "D": "Incorrect. \"Is protected only if the child requests it\" does not match POCSO Act, Section 23; the statutory rule is Option A (\"Must not be disclosed except as permitted by the Act and the Special Court\")."
     },
     "legalProvision": "POCSO Act, Section 23",
     "difficulty": "Moderate",
@@ -350,9 +350,9 @@
     "explanation": "Section 28 provides for designation of Special Courts for speedy trial of offences under the Act.",
     "optionAnalysis": {
       "A": "Correct. Section 28 provides for designation of Special Courts for speedy trial of offences under the Act.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 11\" does not match POCSO Act, Section 28; the statutory rule is Option A (\"Section 28\").",
+      "C": "Incorrect. \"Section 19\" does not match POCSO Act, Section 28; the statutory rule is Option A (\"Section 28\").",
+      "D": "Incorrect. \"Section 42A\" does not match POCSO Act, Section 28; the statutory rule is Option A (\"Section 28\")."
     },
     "legalProvision": "POCSO Act, Section 28",
     "difficulty": "Easy",
@@ -391,9 +391,9 @@
     "explanation": "Section 35 provides a target for recording the child's evidence within thirty days of the Special Court taking cognizance, with reasons for delay to be recorded.",
     "optionAnalysis": {
       "A": "Correct. Section 35 provides a target for recording the child's evidence within thirty days of the Special Court taking cognizance, with reasons for delay to be recorded.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"One year in every case\" does not match POCSO Act, Section 35; the statutory rule is Option A (\"A period of thirty days from the Special Court taking cognizance, with reasons recorded for delay\").",
+      "C": "Incorrect. \"Seven days from FIR in every case\" does not match POCSO Act, Section 35; the statutory rule is Option A (\"A period of thirty days from the Special Court taking cognizance, with reasons recorded for delay\").",
+      "D": "Incorrect. \"The period fixed by the accused\" does not match POCSO Act, Section 35; the statutory rule is Option A (\"A period of thirty days from the Special Court taking cognizance, with reasons recorded for delay\")."
     },
     "legalProvision": "POCSO Act, Section 35",
     "difficulty": "Difficult",
@@ -432,9 +432,9 @@
     "explanation": "Section 35 provides that the Special Court shall complete the trial, as far as possible, within one year from taking cognizance.",
     "optionAnalysis": {
       "A": "Correct. Section 35 provides that the Special Court shall complete the trial, as far as possible, within one year from taking cognizance.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Five years in every case\" does not match POCSO Act, Section 35; the statutory rule is Option A (\"One year from the date the Special Court takes cognizance\").",
+      "C": "Incorrect. \"Thirty days from FIR\" does not match POCSO Act, Section 35; the statutory rule is Option A (\"One year from the date the Special Court takes cognizance\").",
+      "D": "Incorrect. \"Six months from arrest in every case\" does not match POCSO Act, Section 35; the statutory rule is Option A (\"One year from the date the Special Court takes cognizance\")."
     },
     "legalProvision": "POCSO Act, Section 35",
     "difficulty": "Moderate",
@@ -473,9 +473,9 @@
     "explanation": "Sections 29 and 30 provide statutory presumptions concerning specified offences and culpable mental state, subject to their text and constitutional application.",
     "optionAnalysis": {
       "A": "Correct. Sections 29 and 30 provide statutory presumptions concerning specified offences and culpable mental state, subject to their text and constitutional application.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Sections 2 and 3 only\" does not match POCSO Act, Sections 29 and 30; the statutory rule is Option A (\"Sections 29 and 30\").",
+      "C": "Incorrect. \"Sections 19 and 20 only\" does not match POCSO Act, Sections 29 and 30; the statutory rule is Option A (\"Sections 29 and 30\").",
+      "D": "Incorrect. \"Section 42A only\" does not match POCSO Act, Sections 29 and 30; the statutory rule is Option A (\"Sections 29 and 30\")."
     },
     "legalProvision": "POCSO Act, Sections 29 and 30",
     "difficulty": "Difficult",
@@ -514,9 +514,9 @@
     "explanation": "Section 33(1) empowers the Special Court to take cognizance directly, without committal, as provided by the Act.",
     "optionAnalysis": {
       "A": "Correct. Section 33(1) empowers the Special Court to take cognizance directly, without committal, as provided by the Act.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Only after a Sessions Court committal in every case\" does not match POCSO Act, Section 33(1); the statutory rule is Option A (\"Without the accused being committed to it for trial, as provided by the Act\").",
+      "C": "Incorrect. \"Only on a private complaint by the child\" does not match POCSO Act, Section 33(1); the statutory rule is Option A (\"Without the accused being committed to it for trial, as provided by the Act\").",
+      "D": "Incorrect. \"Only after a civil court decree\" does not match POCSO Act, Section 33(1); the statutory rule is Option A (\"Without the accused being committed to it for trial, as provided by the Act\")."
     },
     "legalProvision": "POCSO Act, Section 33(1)",
     "difficulty": "Moderate",
@@ -555,9 +555,9 @@
     "explanation": "Section 42A gives the Act overriding effect in case of inconsistency, while preserving the operation of other laws to the extent stated in the section.",
     "optionAnalysis": {
       "A": "Correct. Section 42A gives the Act overriding effect in case of inconsistency, while preserving the operation of other laws to the extent stated in the section.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 4\" does not match POCSO Act, Section 42A; the statutory rule is Option A (\"Section 42A\").",
+      "C": "Incorrect. \"Section 19\" does not match POCSO Act, Section 42A; the statutory rule is Option A (\"Section 42A\").",
+      "D": "Incorrect. \"Section 35\" does not match POCSO Act, Section 42A; the statutory rule is Option A (\"Section 42A\")."
     },
     "legalProvision": "POCSO Act, Section 42A",
     "difficulty": "Difficult",
@@ -596,9 +596,9 @@
     "explanation": "The relevant age is the age on the date of commission of the alleged offence, not the date of arrest or trial.",
     "optionAnalysis": {
       "A": "Correct. The relevant age is the age on the date of commission of the alleged offence, not the date of arrest or trial.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"16 years of age on the date of arrest\" does not match JJ Act, Section 2(13); the statutory rule is Option A (\"18 years of age on the date of commission of the offence\").",
+      "C": "Incorrect. \"21 years of age on the date of trial\" does not match JJ Act, Section 2(13); the statutory rule is Option A (\"18 years of age on the date of commission of the offence\").",
+      "D": "Incorrect. \"14 years of age on the date of FIR\" does not match JJ Act, Section 2(13); the statutory rule is Option A (\"18 years of age on the date of commission of the offence\")."
     },
     "legalProvision": "JJ Act, Section 2(13)",
     "difficulty": "Easy",
@@ -637,9 +637,9 @@
     "explanation": "The Board exercises statutory functions concerning children in conflict with law.",
     "optionAnalysis": {
       "A": "Correct. The Board exercises statutory functions concerning children in conflict with law.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"All adult accused persons\" does not match JJ Act, Sections 4 and 8; the statutory rule is Option A (\"Children in conflict with law\").",
+      "C": "Incorrect. \"Civil property disputes\" does not match JJ Act, Sections 4 and 8; the statutory rule is Option A (\"Children in conflict with law\").",
+      "D": "Incorrect. \"Adoption by foreign nationals only\" does not match JJ Act, Sections 4 and 8; the statutory rule is Option A (\"Children in conflict with law\")."
     },
     "legalProvision": "JJ Act, Sections 4 and 8",
     "difficulty": "Easy",
@@ -678,9 +678,9 @@
     "explanation": "The Committee is the competent authority for children in need of care and protection under the Act.",
     "optionAnalysis": {
       "A": "Correct. The Committee is the competent authority for children in need of care and protection under the Act.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"All accused adults\" does not match JJ Act, Sections 27 and 29; the statutory rule is Option A (\"Children in need of care and protection\").",
+      "C": "Incorrect. \"Only matrimonial disputes\" does not match JJ Act, Sections 27 and 29; the statutory rule is Option A (\"Children in need of care and protection\").",
+      "D": "Incorrect. \"Only juvenile traffic violations\" does not match JJ Act, Sections 27 and 29; the statutory rule is Option A (\"Children in need of care and protection\")."
     },
     "legalProvision": "JJ Act, Sections 27 and 29",
     "difficulty": "Easy",
@@ -719,9 +719,9 @@
     "explanation": "The statutory definition uses a minimum punishment of seven years or more, with the Act also addressing offences where no minimum or a minimum below seven years is prescribed but maximum exceeds seven years.",
     "optionAnalysis": {
       "A": "Correct. The statutory definition uses a minimum punishment of seven years or more, with the Act also addressing offences where no minimum or a minimum below seven years is prescribed but maximum exceeds seven years.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Imprisonment for three years or more\" does not match JJ Act, Section 2(33), as amended; the statutory rule is Option A (\"Imprisonment for seven years or more\").",
+      "C": "Incorrect. \"A fine only\" does not match JJ Act, Section 2(33), as amended; the statutory rule is Option A (\"Imprisonment for seven years or more\").",
+      "D": "Incorrect. \"Death in every case\" does not match JJ Act, Section 2(33), as amended; the statutory rule is Option A (\"Imprisonment for seven years or more\")."
     },
     "legalProvision": "JJ Act, Section 2(33), as amended",
     "difficulty": "Difficult",
@@ -760,9 +760,9 @@
     "explanation": "Section 15 requires the Board to conduct a preliminary assessment of the child's mental and physical capacity, ability to understand consequences and circumstances of the offence.",
     "optionAnalysis": {
       "A": "Correct. Section 15 requires the Board to conduct a preliminary assessment of the child's mental and physical capacity, ability to understand consequences and circumstances of the offence.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Automatic trial as an adult in every case\" does not match JJ Act, Section 15; the statutory rule is Option A (\"A preliminary assessment by the Juvenile Justice Board under the Act\").",
+      "C": "Incorrect. \"Automatic acquittal\" does not match JJ Act, Section 15; the statutory rule is Option A (\"A preliminary assessment by the Juvenile Justice Board under the Act\").",
+      "D": "Incorrect. \"Trial by a Magistrate without any juvenile process\" does not match JJ Act, Section 15; the statutory rule is Option A (\"A preliminary assessment by the Juvenile Justice Board under the Act\")."
     },
     "legalProvision": "JJ Act, Section 15",
     "difficulty": "Moderate",
@@ -801,9 +801,9 @@
     "explanation": "The assessment is not a trial; it assists the Board in deciding the statutory route for a child aged 16 to 18 alleged to have committed a heinous offence.",
     "optionAnalysis": {
       "A": "Correct. The assessment is not a trial; it assists the Board in deciding the statutory route for a child aged 16 to 18 alleged to have committed a heinous offence.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"A final determination of guilt\" does not match JJ Act, Section 15; the statutory rule is Option A (\"Not a trial and is intended to assess the statutory factors\").",
+      "C": "Incorrect. \"A substitute for evidence at trial\" does not match JJ Act, Section 15; the statutory rule is Option A (\"Not a trial and is intended to assess the statutory factors\").",
+      "D": "Incorrect. \"A sentencing hearing in every case\" does not match JJ Act, Section 15; the statutory rule is Option A (\"Not a trial and is intended to assess the statutory factors\")."
     },
     "legalProvision": "JJ Act, Section 15",
     "difficulty": "Difficult",
@@ -842,9 +842,9 @@
     "explanation": "Section 94 provides the procedure for presumption and determination of age, including the hierarchy of documents and medical assessment where needed.",
     "optionAnalysis": {
       "A": "Correct. Section 94 provides the procedure for presumption and determination of age, including the hierarchy of documents and medical assessment where needed.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 15\" does not match JJ Act, Section 94; the statutory rule is Option A (\"Section 94\").",
+      "C": "Incorrect. \"Section 27\" does not match JJ Act, Section 94; the statutory rule is Option A (\"Section 94\").",
+      "D": "Incorrect. \"Section 74\" does not match JJ Act, Section 94; the statutory rule is Option A (\"Section 94\")."
     },
     "legalProvision": "JJ Act, Section 94",
     "difficulty": "Moderate",
@@ -883,9 +883,9 @@
     "explanation": "Section 74 prohibits disclosure of the identity of a child in conflict with law or a child in need of care and protection, subject to statutory exceptions.",
     "optionAnalysis": {
       "A": "Correct. Section 74 prohibits disclosure of the identity of a child in conflict with law or a child in need of care and protection, subject to statutory exceptions.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 15\" does not match JJ Act, Section 74; the statutory rule is Option A (\"Section 74\").",
+      "C": "Incorrect. \"Section 94\" does not match JJ Act, Section 74; the statutory rule is Option A (\"Section 74\").",
+      "D": "Incorrect. \"Section 101\" does not match JJ Act, Section 74; the statutory rule is Option A (\"Section 74\")."
     },
     "legalProvision": "JJ Act, Section 74",
     "difficulty": "Easy",
@@ -924,9 +924,9 @@
     "explanation": "The Act requires separate treatment and prohibits joint proceedings in the circumstances stated by its provisions.",
     "optionAnalysis": {
       "A": "Correct. The Act requires separate treatment and prohibits joint proceedings in the circumstances stated by its provisions.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"The adult must always be tried by the Board\" does not match JJ Act, Section 23; the statutory rule is Option A (\"The child must be dealt with under the special juvenile process\").",
+      "C": "Incorrect. \"The child is automatically exempt from inquiry\" does not match JJ Act, Section 23; the statutory rule is Option A (\"The child must be dealt with under the special juvenile process\").",
+      "D": "Incorrect. \"The adult's trial must be transferred to a family court\" does not match JJ Act, Section 23; the statutory rule is Option A (\"The child must be dealt with under the special juvenile process\")."
     },
     "legalProvision": "JJ Act, Section 23",
     "difficulty": "Moderate",
@@ -965,9 +965,9 @@
     "explanation": "Section 101 provides the statutory appellate mechanism against orders of the Board and Committee, subject to its terms.",
     "optionAnalysis": {
       "A": "Correct. Section 101 provides the statutory appellate mechanism against orders of the Board and Committee, subject to its terms.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 74\" does not match JJ Act, Section 101; the statutory rule is Option A (\"Section 101\").",
+      "C": "Incorrect. \"Section 94\" does not match JJ Act, Section 101; the statutory rule is Option A (\"Section 101\").",
+      "D": "Incorrect. \"Section 15\" does not match JJ Act, Section 101; the statutory rule is Option A (\"Section 101\")."
     },
     "legalProvision": "JJ Act, Section 101",
     "difficulty": "Moderate",
@@ -1006,9 +1006,9 @@
     "explanation": "The Act creates specified offences, special courts, victim protections and relief and rehabilitation measures.",
     "optionAnalysis": {
       "A": "Correct. The Act creates specified offences, special courts, victim protections and relief and rehabilitation measures.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Regulate tenancy agreements\" does not match SC/ST Act, Preamble and Sections 3, 14 and 15A; the statutory rule is Option A (\"Prevent atrocities against members of Scheduled Castes and Scheduled Tribes and provide special courts and relief\").",
+      "C": "Incorrect. \"Replace the Bharatiya Sakshya Adhiniyam\" does not match SC/ST Act, Preamble and Sections 3, 14 and 15A; the statutory rule is Option A (\"Prevent atrocities against members of Scheduled Castes and Scheduled Tribes and provide special courts and relief\").",
+      "D": "Incorrect. \"Govern company incorporation\" does not match SC/ST Act, Preamble and Sections 3, 14 and 15A; the statutory rule is Option A (\"Prevent atrocities against members of Scheduled Castes and Scheduled Tribes and provide special courts and relief\")."
     },
     "legalProvision": "SC/ST Act, Preamble and Sections 3, 14 and 15A",
     "difficulty": "Easy",
@@ -1047,9 +1047,9 @@
     "explanation": "Section 3(1) applies to a person not being a member of an SC or ST who commits an enumerated act against a member of an SC or ST, subject to the specific ingredients.",
     "optionAnalysis": {
       "A": "Correct. Section 3(1) applies to a person not being a member of an SC or ST who commits an enumerated act against a member of an SC or ST, subject to the specific ingredients.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"A member of the same SC community in every case\" does not match SC/ST Act, Section 3(1); the statutory rule is Option A (\"A person not being a member of a Scheduled Caste or Scheduled Tribe, as specified by the provision\").",
+      "C": "Incorrect. \"A public servant in every case\" does not match SC/ST Act, Section 3(1); the statutory rule is Option A (\"A person not being a member of a Scheduled Caste or Scheduled Tribe, as specified by the provision\").",
+      "D": "Incorrect. \"A police officer in every case\" does not match SC/ST Act, Section 3(1); the statutory rule is Option A (\"A person not being a member of a Scheduled Caste or Scheduled Tribe, as specified by the provision\")."
     },
     "legalProvision": "SC/ST Act, Section 3(1)",
     "difficulty": "Moderate",
@@ -1088,9 +1088,9 @@
     "explanation": "Certain clauses expressly require the act to occur in a place within public view. The ingredient must be examined clause by clause.",
     "optionAnalysis": {
       "A": "Correct. Certain clauses expressly require the act to occur in a place within public view. The ingredient must be examined clause by clause.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Every offence under the Act\" does not match SC/ST Act, Section 3(1)(r) and (s); the statutory rule is Option A (\"The statutory ingredient of specified acts of insult or intimidation\").",
+      "C": "Incorrect. \"Only offences committed inside a police station\" does not match SC/ST Act, Section 3(1)(r) and (s); the statutory rule is Option A (\"The statutory ingredient of specified acts of insult or intimidation\").",
+      "D": "Incorrect. \"The victim's residence status\" does not match SC/ST Act, Section 3(1)(r) and (s); the statutory rule is Option A (\"The statutory ingredient of specified acts of insult or intimidation\")."
     },
     "legalProvision": "SC/ST Act, Section 3(1)(r) and (s)",
     "difficulty": "Difficult",
@@ -1129,9 +1129,9 @@
     "explanation": "Section 14 provides for Special Courts and Exclusive Special Courts for speedy trial of offences under the Act.",
     "optionAnalysis": {
       "A": "Correct. Section 14 provides for Special Courts and Exclusive Special Courts for speedy trial of offences under the Act.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 3\" does not match SC/ST Act, Section 14; the statutory rule is Option A (\"Section 14\").",
+      "C": "Incorrect. \"Section 18\" does not match SC/ST Act, Section 14; the statutory rule is Option A (\"Section 14\").",
+      "D": "Incorrect. \"Section 21\" does not match SC/ST Act, Section 14; the statutory rule is Option A (\"Section 14\")."
     },
     "legalProvision": "SC/ST Act, Section 14",
     "difficulty": "Easy",
@@ -1170,9 +1170,9 @@
     "explanation": "Section 18 excludes application of Section 438 CrPC in relation to arrests for offences under the Act, subject to judicial interpretation and the statutory framework.",
     "optionAnalysis": {
       "A": "Correct. Section 18 excludes application of Section 438 CrPC in relation to arrests for offences under the Act, subject to judicial interpretation and the statutory framework.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Compensation to victims\" does not match SC/ST Act, Section 18; the statutory rule is Option A (\"Bar on anticipatory bail in the circumstances covered by the Act\").",
+      "C": "Incorrect. \"Appointment of special public prosecutors\" does not match SC/ST Act, Section 18; the statutory rule is Option A (\"Bar on anticipatory bail in the circumstances covered by the Act\").",
+      "D": "Incorrect. \"Appeals from Special Courts\" does not match SC/ST Act, Section 18; the statutory rule is Option A (\"Bar on anticipatory bail in the circumstances covered by the Act\")."
     },
     "legalProvision": "SC/ST Act, Section 18",
     "difficulty": "Moderate",
@@ -1211,9 +1211,9 @@
     "explanation": "Section 18A clarifies that a preliminary inquiry is not required for registration of an FIR and prior approval is not required for arrest, subject to constitutional and judicial interpretation.",
     "optionAnalysis": {
       "A": "Correct. Section 18A clarifies that a preliminary inquiry is not required for registration of an FIR and prior approval is not required for arrest, subject to constitutional and judicial interpretation.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"The creation of a Rent Tribunal\" does not match SC/ST Act, Section 18A; the statutory rule is Option A (\"The application and non-requirement of preliminary inquiry or prior approval for registration of FIR and arrest, subject to law\").",
+      "C": "Incorrect. \"The definition of a child\" does not match SC/ST Act, Section 18A; the statutory rule is Option A (\"The application and non-requirement of preliminary inquiry or prior approval for registration of FIR and arrest, subject to law\").",
+      "D": "Incorrect. \"The limitation period for cheque complaints\" does not match SC/ST Act, Section 18A; the statutory rule is Option A (\"The application and non-requirement of preliminary inquiry or prior approval for registration of FIR and arrest, subject to law\")."
     },
     "legalProvision": "SC/ST Act, Section 18A",
     "difficulty": "Difficult",
@@ -1252,9 +1252,9 @@
     "explanation": "Section 15A sets out rights of victims and witnesses, including protection and participation rights.",
     "optionAnalysis": {
       "A": "Correct. Section 15A sets out rights of victims and witnesses, including protection and participation rights.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 18\" does not match SC/ST Act, Section 15A; the statutory rule is Option A (\"Section 15A\").",
+      "C": "Incorrect. \"Section 3 only\" does not match SC/ST Act, Section 15A; the statutory rule is Option A (\"Section 15A\").",
+      "D": "Incorrect. \"Section 23\" does not match SC/ST Act, Section 15A; the statutory rule is Option A (\"Section 15A\")."
     },
     "legalProvision": "SC/ST Act, Section 15A",
     "difficulty": "Moderate",
@@ -1293,9 +1293,9 @@
     "explanation": "Section 15 provides for appointment of Special Public Prosecutors for cases under the Act.",
     "optionAnalysis": {
       "A": "Correct. Section 15 provides for appointment of Special Public Prosecutors for cases under the Act.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 18A\" does not match SC/ST Act, Section 15; the statutory rule is Option A (\"Section 15\").",
+      "C": "Incorrect. \"Section 3\" does not match SC/ST Act, Section 15; the statutory rule is Option A (\"Section 15\").",
+      "D": "Incorrect. \"Section 21\" does not match SC/ST Act, Section 15; the statutory rule is Option A (\"Section 15\")."
     },
     "legalProvision": "SC/ST Act, Section 15",
     "difficulty": "Easy",
@@ -1334,9 +1334,9 @@
     "explanation": "Courts examine whether the allegations prima facie attract the Act. The statutory bar does not operate where no prima facie offence is made out.",
     "optionAnalysis": {
       "A": "Correct. Courts examine whether the allegations prima facie attract the Act. The statutory bar does not operate where no prima facie offence is made out.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Automatically whenever the complainant belongs to an SC or ST\" does not match SC/ST Act, Section 18; judicial interpretation; the statutory rule is Option A (\"After examining whether the complaint prima facie makes out an offence under the Act\").",
+      "C": "Incorrect. \"Without reading the allegations\" does not match SC/ST Act, Section 18; judicial interpretation; the statutory rule is Option A (\"After examining whether the complaint prima facie makes out an offence under the Act\").",
+      "D": "Incorrect. \"Only after conviction\" does not match SC/ST Act, Section 18; judicial interpretation; the statutory rule is Option A (\"After examining whether the complaint prima facie makes out an offence under the Act\")."
     },
     "legalProvision": "SC/ST Act, Section 18; judicial interpretation",
     "difficulty": "Difficult",
@@ -1375,9 +1375,9 @@
     "explanation": "The Act provides civil remedies such as protection, residence, monetary and custody orders, with breach of a protection order criminalised.",
     "optionAnalysis": {
       "A": "Correct. The Act provides civil remedies such as protection, residence, monetary and custody orders, with breach of a protection order criminalised.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"A statute dealing only with divorce\" does not match PWDVA, Sections 12, 18-23 and 31; the statutory rule is Option A (\"A civil-protective statute providing remedies to women facing domestic violence\").",
+      "C": "Incorrect. \"A criminal code replacing the BNS\" does not match PWDVA, Sections 12, 18-23 and 31; the statutory rule is Option A (\"A civil-protective statute providing remedies to women facing domestic violence\").",
+      "D": "Incorrect. \"A law governing company disputes\" does not match PWDVA, Sections 12, 18-23 and 31; the statutory rule is Option A (\"A civil-protective statute providing remedies to women facing domestic violence\")."
     },
     "legalProvision": "PWDVA, Sections 12, 18-23 and 31",
     "difficulty": "Easy",
@@ -1416,9 +1416,9 @@
     "explanation": "Section 12 permits an application by the aggrieved person, a Protection Officer or any other person on her behalf.",
     "optionAnalysis": {
       "A": "Correct. Section 12 permits an application by the aggrieved person, a Protection Officer or any other person on her behalf.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Only the police commissioner\" does not match PWDVA, Section 12; the statutory rule is Option A (\"The aggrieved person, a Protection Officer or any other person on her behalf, as provided by law\").",
+      "C": "Incorrect. \"Only the husband\" does not match PWDVA, Section 12; the statutory rule is Option A (\"The aggrieved person, a Protection Officer or any other person on her behalf, as provided by law\").",
+      "D": "Incorrect. \"Only a civil court judge\" does not match PWDVA, Section 12; the statutory rule is Option A (\"The aggrieved person, a Protection Officer or any other person on her behalf, as provided by law\")."
     },
     "legalProvision": "PWDVA, Section 12",
     "difficulty": "Easy",
@@ -1457,9 +1457,9 @@
     "explanation": "The concept is central to the residence protections and orders under the Act; it does not automatically confer ownership.",
     "optionAnalysis": {
       "A": "Correct. The concept is central to the residence protections and orders under the Act; it does not automatically confer ownership.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Ownership transfer to the woman\" does not match PWDVA, Sections 2(s) and 17; the statutory rule is Option A (\"The woman's statutory residence rights\").",
+      "C": "Incorrect. \"Automatic dissolution of marriage\" does not match PWDVA, Sections 2(s) and 17; the statutory rule is Option A (\"The woman's statutory residence rights\").",
+      "D": "Incorrect. \"Criminal sentencing only\" does not match PWDVA, Sections 2(s) and 17; the statutory rule is Option A (\"The woman's statutory residence rights\")."
     },
     "legalProvision": "PWDVA, Sections 2(s) and 17",
     "difficulty": "Moderate",
@@ -1498,9 +1498,9 @@
     "explanation": "Section 17 recognises the right of every woman in a domestic relationship to reside in the shared household, subject to the Act.",
     "optionAnalysis": {
       "A": "Correct. Section 17 recognises the right of every woman in a domestic relationship to reside in the shared household, subject to the Act.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 31\" does not match PWDVA, Section 17; the statutory rule is Option A (\"Section 17\").",
+      "C": "Incorrect. \"Section 12\" does not match PWDVA, Section 17; the statutory rule is Option A (\"Section 17\").",
+      "D": "Incorrect. \"Section 23\" does not match PWDVA, Section 17; the statutory rule is Option A (\"Section 17\")."
     },
     "legalProvision": "PWDVA, Section 17",
     "difficulty": "Easy",
@@ -1539,9 +1539,9 @@
     "explanation": "Section 18 empowers the Magistrate to grant protection orders prohibiting specified acts of domestic violence.",
     "optionAnalysis": {
       "A": "Correct. Section 18 empowers the Magistrate to grant protection orders prohibiting specified acts of domestic violence.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 19\" does not match PWDVA, Section 18; the statutory rule is Option A (\"Section 18\").",
+      "C": "Incorrect. \"Section 20\" does not match PWDVA, Section 18; the statutory rule is Option A (\"Section 18\").",
+      "D": "Incorrect. \"Section 22\" does not match PWDVA, Section 18; the statutory rule is Option A (\"Section 18\")."
     },
     "legalProvision": "PWDVA, Section 18",
     "difficulty": "Easy",
@@ -1580,9 +1580,9 @@
     "explanation": "Section 19 provides for residence orders, including specified restraints and directions concerning the shared household.",
     "optionAnalysis": {
       "A": "Correct. Section 19 provides for residence orders, including specified restraints and directions concerning the shared household.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 18\" does not match PWDVA, Section 19; the statutory rule is Option A (\"Section 19\").",
+      "C": "Incorrect. \"Section 31\" does not match PWDVA, Section 19; the statutory rule is Option A (\"Section 19\").",
+      "D": "Incorrect. \"Section 12\" does not match PWDVA, Section 19; the statutory rule is Option A (\"Section 19\")."
     },
     "legalProvision": "PWDVA, Section 19",
     "difficulty": "Easy",
@@ -1621,9 +1621,9 @@
     "explanation": "Section 20 authorises monetary relief for expenses and losses suffered as a result of domestic violence.",
     "optionAnalysis": {
       "A": "Correct. Section 20 authorises monetary relief for expenses and losses suffered as a result of domestic violence.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 22\" does not match PWDVA, Section 20; the statutory rule is Option A (\"Section 20\").",
+      "C": "Incorrect. \"Section 23\" does not match PWDVA, Section 20; the statutory rule is Option A (\"Section 20\").",
+      "D": "Incorrect. \"Section 31\" does not match PWDVA, Section 20; the statutory rule is Option A (\"Section 20\")."
     },
     "legalProvision": "PWDVA, Section 20",
     "difficulty": "Easy",
@@ -1662,9 +1662,9 @@
     "explanation": "Section 22 empowers the Magistrate to award compensation and damages for injuries, including mental torture and emotional distress.",
     "optionAnalysis": {
       "A": "Correct. Section 22 empowers the Magistrate to award compensation and damages for injuries, including mental torture and emotional distress.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 17\" does not match PWDVA, Section 22; the statutory rule is Option A (\"Section 22\").",
+      "C": "Incorrect. \"Section 18\" does not match PWDVA, Section 22; the statutory rule is Option A (\"Section 22\").",
+      "D": "Incorrect. \"Section 31\" does not match PWDVA, Section 22; the statutory rule is Option A (\"Section 22\")."
     },
     "legalProvision": "PWDVA, Section 22",
     "difficulty": "Moderate",
@@ -1703,9 +1703,9 @@
     "explanation": "Section 23 empowers the Magistrate to grant interim and ex parte orders on the basis of the prescribed affidavit and circumstances.",
     "optionAnalysis": {
       "A": "Correct. Section 23 empowers the Magistrate to grant interim and ex parte orders on the basis of the prescribed affidavit and circumstances.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 20\" does not match PWDVA, Section 23; the statutory rule is Option A (\"Section 23\").",
+      "C": "Incorrect. \"Section 31\" does not match PWDVA, Section 23; the statutory rule is Option A (\"Section 23\").",
+      "D": "Incorrect. \"Section 12\" does not match PWDVA, Section 23; the statutory rule is Option A (\"Section 23\")."
     },
     "legalProvision": "PWDVA, Section 23",
     "difficulty": "Moderate",
@@ -1744,9 +1744,9 @@
     "explanation": "Section 31 makes breach of a protection order or interim protection order an offence, with punishment prescribed in the section.",
     "optionAnalysis": {
       "A": "Correct. Section 31 makes breach of a protection order or interim protection order an offence, with punishment prescribed in the section.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Only a civil wrong\" does not match PWDVA, Section 31; the statutory rule is Option A (\"An offence under Section 31\").",
+      "C": "Incorrect. \"Not punishable\" does not match PWDVA, Section 31; the statutory rule is Option A (\"An offence under Section 31\").",
+      "D": "Incorrect. \"An offence only if property damage occurs\" does not match PWDVA, Section 31; the statutory rule is Option A (\"An offence under Section 31\")."
     },
     "legalProvision": "PWDVA, Section 31",
     "difficulty": "Easy",
@@ -1785,9 +1785,9 @@
     "explanation": "Section 12(4) and (5) prescribe the first-hearing timeline and an endeavour to dispose of the application within sixty days from the first hearing.",
     "optionAnalysis": {
       "A": "Correct. Section 12(4) and (5) prescribe the first-hearing timeline and an endeavour to dispose of the application within sixty days from the first hearing.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Seven days from filing in every case\" does not match PWDVA, Section 12(4)-(5); the statutory rule is Option A (\"The first date of hearing should ordinarily be fixed within three days of receipt, and the court shall endeavour to dispose of the application within sixty days from the first hearing\").",
+      "C": "Incorrect. \"One year from filing\" does not match PWDVA, Section 12(4)-(5); the statutory rule is Option A (\"The first date of hearing should ordinarily be fixed within three days of receipt, and the court shall endeavour to dispose of the application within sixty days from the first hearing\").",
+      "D": "Incorrect. \"Thirty days from police report\" does not match PWDVA, Section 12(4)-(5); the statutory rule is Option A (\"The first date of hearing should ordinarily be fixed within three days of receipt, and the court shall endeavour to dispose of the application within sixty days from the first hearing\")."
     },
     "legalProvision": "PWDVA, Section 12(4)-(5)",
     "difficulty": "Difficult",
@@ -1826,9 +1826,9 @@
     "explanation": "The Act prohibits giving, taking and abetting dowry, while distinguishing presents given at the time of marriage in accordance with the statutory rules.",
     "optionAnalysis": {
       "A": "Correct. The Act prohibits giving, taking and abetting dowry, while distinguishing presents given at the time of marriage in accordance with the statutory rules.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"All gifts exchanged at weddings without exception\" does not match Dowry Prohibition Act, Sections 3 and 4; the statutory rule is Option A (\"Giving, taking or abetting the giving or taking of dowry\").",
+      "C": "Incorrect. \"Payment of maintenance\" does not match Dowry Prohibition Act, Sections 3 and 4; the statutory rule is Option A (\"Giving, taking or abetting the giving or taking of dowry\").",
+      "D": "Incorrect. \"Registration of marriage\" does not match Dowry Prohibition Act, Sections 3 and 4; the statutory rule is Option A (\"Giving, taking or abetting the giving or taking of dowry\")."
     },
     "legalProvision": "Dowry Prohibition Act, Sections 3 and 4",
     "difficulty": "Easy",
@@ -1867,9 +1867,9 @@
     "explanation": "Section 2 defines dowry by reference to property or valuable security given or agreed to be given in connection with marriage, subject to the statutory wording.",
     "optionAnalysis": {
       "A": "Correct. Section 2 defines dowry by reference to property or valuable security given or agreed to be given in connection with marriage, subject to the statutory wording.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 3\" does not match Dowry Prohibition Act, Section 2; the statutory rule is Option A (\"Section 2\").",
+      "C": "Incorrect. \"Section 4\" does not match Dowry Prohibition Act, Section 2; the statutory rule is Option A (\"Section 2\").",
+      "D": "Incorrect. \"Section 6\" does not match Dowry Prohibition Act, Section 2; the statutory rule is Option A (\"Section 2\")."
     },
     "legalProvision": "Dowry Prohibition Act, Section 2",
     "difficulty": "Easy",
@@ -1908,9 +1908,9 @@
     "explanation": "Section 4 prescribes punishment for directly or indirectly demanding dowry from the parents, relatives or guardian of a bride or bridegroom.",
     "optionAnalysis": {
       "A": "Correct. Section 4 prescribes punishment for directly or indirectly demanding dowry from the parents, relatives or guardian of a bride or bridegroom.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 2\" does not match Dowry Prohibition Act, Section 4; the statutory rule is Option A (\"Section 4\").",
+      "C": "Incorrect. \"Section 6\" does not match Dowry Prohibition Act, Section 4; the statutory rule is Option A (\"Section 4\").",
+      "D": "Incorrect. \"Section 8\" does not match Dowry Prohibition Act, Section 4; the statutory rule is Option A (\"Section 4\")."
     },
     "legalProvision": "Dowry Prohibition Act, Section 4",
     "difficulty": "Easy",
@@ -1949,9 +1949,9 @@
     "explanation": "Section 6 and the Dowry Prohibition Rules prescribe the time and manner for transferring dowry to the woman. The applicable category must be checked.",
     "optionAnalysis": {
       "A": "Correct. Section 6 and the Dowry Prohibition Rules prescribe the time and manner for transferring dowry to the woman. The applicable category must be checked.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"One year in every case\" does not match Dowry Prohibition Act, Section 6; Dowry Prohibition Rules, 1985; the statutory rule is Option A (\"The period prescribed by the Rules, depending on whether it was received before, at or after marriage\").",
+      "C": "Incorrect. \"Thirty days in every case\" does not match Dowry Prohibition Act, Section 6; Dowry Prohibition Rules, 1985; the statutory rule is Option A (\"The period prescribed by the Rules, depending on whether it was received before, at or after marriage\").",
+      "D": "Incorrect. \"No time limit\" does not match Dowry Prohibition Act, Section 6; Dowry Prohibition Rules, 1985; the statutory rule is Option A (\"The period prescribed by the Rules, depending on whether it was received before, at or after marriage\")."
     },
     "legalProvision": "Dowry Prohibition Act, Section 6; Dowry Prohibition Rules, 1985",
     "difficulty": "Difficult",
@@ -1990,9 +1990,9 @@
     "explanation": "Section 8A places the burden of proof on the person prosecuted for taking or abetting the taking of dowry, subject to the section's scope.",
     "optionAnalysis": {
       "A": "Correct. Section 8A places the burden of proof on the person prosecuted for taking or abetting the taking of dowry, subject to the section's scope.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 2\" does not match Dowry Prohibition Act, Section 8A; the statutory rule is Option A (\"Section 8A\").",
+      "C": "Incorrect. \"Section 6\" does not match Dowry Prohibition Act, Section 8A; the statutory rule is Option A (\"Section 8A\").",
+      "D": "Incorrect. \"Section 10\" does not match Dowry Prohibition Act, Section 8A; the statutory rule is Option A (\"Section 8A\")."
     },
     "legalProvision": "Dowry Prohibition Act, Section 8A",
     "difficulty": "Moderate",
@@ -2031,9 +2031,9 @@
     "explanation": "Section 8 specifies the cognizable and non-bailable character and restricts compounding, subject to the precise statutory provisions.",
     "optionAnalysis": {
       "A": "Correct. Section 8 specifies the cognizable and non-bailable character and restricts compounding, subject to the precise statutory provisions.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Always bailable and compoundable\" does not match Dowry Prohibition Act, Section 8; the statutory rule is Option A (\"Cognizable, non-bailable and non-compoundable, subject to the statutory text\").",
+      "C": "Incorrect. \"Non-cognizable in every case\" does not match Dowry Prohibition Act, Section 8; the statutory rule is Option A (\"Cognizable, non-bailable and non-compoundable, subject to the statutory text\").",
+      "D": "Incorrect. \"Civil disputes only\" does not match Dowry Prohibition Act, Section 8; the statutory rule is Option A (\"Cognizable, non-bailable and non-compoundable, subject to the statutory text\")."
     },
     "legalProvision": "Dowry Prohibition Act, Section 8",
     "difficulty": "Moderate",
@@ -2072,9 +2072,9 @@
     "explanation": "The Act recognises electronic records and electronic signatures and provides a legal framework for electronic transactions.",
     "optionAnalysis": {
       "A": "Correct. The Act recognises electronic records and electronic signatures and provides a legal framework for electronic transactions.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Only handwritten contracts\" does not match IT Act, Sections 4 and 5; the statutory rule is Option A (\"Electronic records and electronic signatures, subject to the Act\").",
+      "C": "Incorrect. \"Only registered sale deeds\" does not match IT Act, Sections 4 and 5; the statutory rule is Option A (\"Electronic records and electronic signatures, subject to the Act\").",
+      "D": "Incorrect. \"Only oral agreements\" does not match IT Act, Sections 4 and 5; the statutory rule is Option A (\"Electronic records and electronic signatures, subject to the Act\")."
     },
     "legalProvision": "IT Act, Sections 4 and 5",
     "difficulty": "Easy",
@@ -2113,9 +2113,9 @@
     "explanation": "Section 43 lists acts such as unauthorised access, downloading, introducing contaminants and damaging computer resources, with compensation liability.",
     "optionAnalysis": {
       "A": "Correct. Section 43 lists acts such as unauthorised access, downloading, introducing contaminants and damaging computer resources, with compensation liability.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. Section 66A IT Act was struck down as unconstitutional in Shreya Singhal v. Union of India (2015); the applicable rule here is IT Act, Section 43 (Option A: \"Section 43\").",
+      "C": "Incorrect. \"Section 69A\" does not match IT Act, Section 43; the statutory rule is Option A (\"Section 43\").",
+      "D": "Incorrect. \"Section 79\" does not match IT Act, Section 43; the statutory rule is Option A (\"Section 43\")."
     },
     "legalProvision": "IT Act, Section 43",
     "difficulty": "Moderate",
@@ -2154,9 +2154,9 @@
     "explanation": "Section 66 criminalises specified Section 43 acts when done dishonestly or fraudulently.",
     "optionAnalysis": {
       "A": "Correct. Section 66 criminalises specified Section 43 acts when done dishonestly or fraudulently.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 43A\" does not match IT Act, Sections 43 and 66; the statutory rule is Option A (\"Section 66\").",
+      "C": "Incorrect. \"Section 67B\" does not match IT Act, Sections 43 and 66; the statutory rule is Option A (\"Section 66\").",
+      "D": "Incorrect. \"Section 79\" does not match IT Act, Sections 43 and 66; the statutory rule is Option A (\"Section 66\")."
     },
     "legalProvision": "IT Act, Sections 43 and 66",
     "difficulty": "Moderate",
@@ -2195,9 +2195,9 @@
     "explanation": "The Supreme Court struck down Section 66A in Shreya Singhal v. Union of India (2015). It cannot be treated as an operative offence.",
     "optionAnalysis": {
       "A": "Correct. The Supreme Court struck down Section 66A in Shreya Singhal v. Union of India (2015). It cannot be treated as an operative offence.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"A valid provision for all online speech\" does not match IT Act, Section 66A; Shreya Singhal v. Union of India (2015); the statutory rule is Option A (\"Struck down by the Supreme Court and not enforceable\").",
+      "C": "Incorrect. \"A provision governing electronic signatures\" does not match IT Act, Section 66A; Shreya Singhal v. Union of India (2015); the statutory rule is Option A (\"Struck down by the Supreme Court and not enforceable\").",
+      "D": "Incorrect. \"A provision on data protection audits\" does not match IT Act, Section 66A; Shreya Singhal v. Union of India (2015); the statutory rule is Option A (\"Struck down by the Supreme Court and not enforceable\")."
     },
     "legalProvision": "IT Act, Section 66A; Shreya Singhal v. Union of India (2015)",
     "difficulty": "Easy",
@@ -2236,9 +2236,9 @@
     "explanation": "Section 66E addresses violation of privacy by intentionally or knowingly capturing, publishing or transmitting images of a private area without consent in circumstances violating privacy.",
     "optionAnalysis": {
       "A": "Correct. Section 66E addresses violation of privacy by intentionally or knowingly capturing, publishing or transmitting images of a private area without consent in circumstances violating privacy.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 43A\" does not match IT Act, Section 66E; the statutory rule is Option A (\"Section 66E\").",
+      "C": "Incorrect. \"Section 69\" does not match IT Act, Section 66E; the statutory rule is Option A (\"Section 66E\").",
+      "D": "Incorrect. \"Section 79\" does not match IT Act, Section 66E; the statutory rule is Option A (\"Section 66E\")."
     },
     "legalProvision": "IT Act, Section 66E",
     "difficulty": "Moderate",
@@ -2277,9 +2277,9 @@
     "explanation": "Section 67 criminalises publishing or transmitting obscene material in electronic form, subject to its ingredients and exceptions.",
     "optionAnalysis": {
       "A": "Correct. Section 67 criminalises publishing or transmitting obscene material in electronic form, subject to its ingredients and exceptions.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 66C\" does not match IT Act, Section 67; the statutory rule is Option A (\"Section 67\").",
+      "C": "Incorrect. \"Section 70\" does not match IT Act, Section 67; the statutory rule is Option A (\"Section 67\").",
+      "D": "Incorrect. \"Section 79\" does not match IT Act, Section 67; the statutory rule is Option A (\"Section 67\")."
     },
     "legalProvision": "IT Act, Section 67",
     "difficulty": "Easy",
@@ -2318,9 +2318,9 @@
     "explanation": "Section 67B deals with specified electronic material involving children in sexually explicit acts and related conduct.",
     "optionAnalysis": {
       "A": "Correct. Section 67B deals with specified electronic material involving children in sexually explicit acts and related conduct.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 66D\" does not match IT Act, Section 67B; the statutory rule is Option A (\"Section 67B\").",
+      "C": "Incorrect. \"Section 69A\" does not match IT Act, Section 67B; the statutory rule is Option A (\"Section 67B\").",
+      "D": "Incorrect. \"Section 72\" does not match IT Act, Section 67B; the statutory rule is Option A (\"Section 67B\")."
     },
     "legalProvision": "IT Act, Section 67B",
     "difficulty": "Moderate",
@@ -2359,9 +2359,9 @@
     "explanation": "Section 66C punishes fraudulent or dishonest use of another person's electronic signature, password or unique identification feature.",
     "optionAnalysis": {
       "A": "Correct. Section 66C punishes fraudulent or dishonest use of another person's electronic signature, password or unique identification feature.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 66E\" does not match IT Act, Section 66C; the statutory rule is Option A (\"Section 66C\").",
+      "C": "Incorrect. \"Section 67\" does not match IT Act, Section 66C; the statutory rule is Option A (\"Section 66C\").",
+      "D": "Incorrect. \"Section 70\" does not match IT Act, Section 66C; the statutory rule is Option A (\"Section 66C\")."
     },
     "legalProvision": "IT Act, Section 66C",
     "difficulty": "Easy",
@@ -2400,9 +2400,9 @@
     "explanation": "Section 66D deals with cheating by personation by means of a communication device or computer resource.",
     "optionAnalysis": {
       "A": "Correct. Section 66D deals with cheating by personation by means of a communication device or computer resource.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 66C\" does not match IT Act, Section 66D; the statutory rule is Option A (\"Section 66D\").",
+      "C": "Incorrect. \"Section 43\" does not match IT Act, Section 66D; the statutory rule is Option A (\"Section 66D\").",
+      "D": "Incorrect. \"Section 72\" does not match IT Act, Section 66D; the statutory rule is Option A (\"Section 66D\")."
     },
     "legalProvision": "IT Act, Section 66D",
     "difficulty": "Easy",
@@ -2441,9 +2441,9 @@
     "explanation": "Section 69A empowers the Central Government or an authorised officer to direct blocking of public access on specified grounds and subject to procedure.",
     "optionAnalysis": {
       "A": "Correct. Section 69A empowers the Central Government or an authorised officer to direct blocking of public access on specified grounds and subject to procedure.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. Section 66A IT Act was struck down as unconstitutional in Shreya Singhal v. Union of India (2015); the applicable rule here is IT Act, Section 69A (Option A: \"Section 69A\").",
+      "C": "Incorrect. \"Section 43\" does not match IT Act, Section 69A; the statutory rule is Option A (\"Section 69A\").",
+      "D": "Incorrect. \"Section 79\" does not match IT Act, Section 69A; the statutory rule is Option A (\"Section 69A\")."
     },
     "legalProvision": "IT Act, Section 69A",
     "difficulty": "Moderate",
@@ -2482,9 +2482,9 @@
     "explanation": "Section 79 provides conditional exemption from liability for intermediaries, subject to statutory conditions and due diligence requirements.",
     "optionAnalysis": {
       "A": "Correct. Section 79 provides conditional exemption from liability for intermediaries, subject to statutory conditions and due diligence requirements.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 66\" does not match IT Act, Section 79; the statutory rule is Option A (\"Section 79\").",
+      "C": "Incorrect. \"Section 43\" does not match IT Act, Section 79; the statutory rule is Option A (\"Section 79\").",
+      "D": "Incorrect. \"Section 67\" does not match IT Act, Section 79; the statutory rule is Option A (\"Section 79\")."
     },
     "legalProvision": "IT Act, Section 79",
     "difficulty": "Moderate",
@@ -2523,9 +2523,9 @@
     "explanation": "The NDPS Act prohibits, controls and regulates specified operations involving narcotic drugs and psychotropic substances, subject to statutory exceptions.",
     "optionAnalysis": {
       "A": "Correct. The NDPS Act prohibits, controls and regulates specified operations involving narcotic drugs and psychotropic substances, subject to statutory exceptions.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Only alcohol licensing\" does not match NDPS Act, Sections 8 and 9; the statutory rule is Option A (\"Operations relating to narcotic drugs and psychotropic substances and provides for control and punishment\").",
+      "C": "Incorrect. \"Only pharmaceutical patents\" does not match NDPS Act, Sections 8 and 9; the statutory rule is Option A (\"Operations relating to narcotic drugs and psychotropic substances and provides for control and punishment\").",
+      "D": "Incorrect. \"Only customs valuation\" does not match NDPS Act, Sections 8 and 9; the statutory rule is Option A (\"Operations relating to narcotic drugs and psychotropic substances and provides for control and punishment\")."
     },
     "legalProvision": "NDPS Act, Sections 8 and 9",
     "difficulty": "Easy",
@@ -2564,9 +2564,9 @@
     "explanation": "Section 8 prohibits specified activities except for medical or scientific purposes and in the manner and to the extent provided by the Act and Rules.",
     "optionAnalysis": {
       "A": "Correct. Section 8 prohibits specified activities except for medical or scientific purposes and in the manner and to the extent provided by the Act and Rules.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"All medical treatment\" does not match NDPS Act, Section 8; the statutory rule is Option A (\"Specified operations involving narcotic drugs and psychotropic substances except for medical or scientific purposes and as authorised by law\").",
+      "C": "Incorrect. \"All agricultural activity\" does not match NDPS Act, Section 8; the statutory rule is Option A (\"Specified operations involving narcotic drugs and psychotropic substances except for medical or scientific purposes and as authorised by law\").",
+      "D": "Incorrect. \"All imports of ordinary food\" does not match NDPS Act, Section 8; the statutory rule is Option A (\"Specified operations involving narcotic drugs and psychotropic substances except for medical or scientific purposes and as authorised by law\")."
     },
     "legalProvision": "NDPS Act, Section 8",
     "difficulty": "Moderate",
@@ -2605,9 +2605,9 @@
     "explanation": "Punishment depends on the specific substance and offence provision, with quantity categories defined through statutory notifications and the relevant section.",
     "optionAnalysis": {
       "A": "Correct. Punishment depends on the specific substance and offence provision, with quantity categories defined through statutory notifications and the relevant section.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 50 alone\" does not match NDPS Act, Sections 21 and 22; notified quantities; the statutory rule is Option A (\"Section 21, 22 or other relevant offence provision read with the quantity-based framework\").",
+      "C": "Incorrect. \"Section 67 only\" does not match NDPS Act, Sections 21 and 22; notified quantities; the statutory rule is Option A (\"Section 21, 22 or other relevant offence provision read with the quantity-based framework\").",
+      "D": "Incorrect. \"The Evidence Act alone\" does not match NDPS Act, Sections 21 and 22; notified quantities; the statutory rule is Option A (\"Section 21, 22 or other relevant offence provision read with the quantity-based framework\")."
     },
     "legalProvision": "NDPS Act, Sections 21 and 22; notified quantities",
     "difficulty": "Difficult",
@@ -2646,9 +2646,9 @@
     "explanation": "Section 50 prescribes safeguards for personal search, including the right to be taken to the nearest Gazetted Officer or Magistrate in the circumstances covered.",
     "optionAnalysis": {
       "A": "Correct. Section 50 prescribes safeguards for personal search, including the right to be taken to the nearest Gazetted Officer or Magistrate in the circumstances covered.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 8\" does not match NDPS Act, Section 50; the statutory rule is Option A (\"Section 50\").",
+      "C": "Incorrect. \"Section 37\" does not match NDPS Act, Section 50; the statutory rule is Option A (\"Section 50\").",
+      "D": "Incorrect. \"Section 67\" does not match NDPS Act, Section 50; the statutory rule is Option A (\"Section 50\")."
     },
     "legalProvision": "NDPS Act, Section 50",
     "difficulty": "Moderate",
@@ -2687,9 +2687,9 @@
     "explanation": "Section 37 imposes twin conditions for bail in specified offences, in addition to the ordinary requirements of criminal procedure.",
     "optionAnalysis": {
       "A": "Correct. Section 37 imposes twin conditions for bail in specified offences, in addition to the ordinary requirements of criminal procedure.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 50\" does not match NDPS Act, Section 37; the statutory rule is Option A (\"Section 37\").",
+      "C": "Incorrect. \"Section 8\" does not match NDPS Act, Section 37; the statutory rule is Option A (\"Section 37\").",
+      "D": "Incorrect. \"Section 67\" does not match NDPS Act, Section 37; the statutory rule is Option A (\"Section 37\")."
     },
     "legalProvision": "NDPS Act, Section 37",
     "difficulty": "Difficult",
@@ -2728,9 +2728,9 @@
     "explanation": "Section 42 contains safeguards for entry, search, seizure and arrest based on information, including recording and communication requirements subject to statutory exceptions and case law.",
     "optionAnalysis": {
       "A": "Correct. Section 42 contains safeguards for entry, search, seizure and arrest based on information, including recording and communication requirements subject to statutory exceptions and case law.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"No procedural safeguards\" does not match NDPS Act, Section 42; the statutory rule is Option A (\"The statutory requirements concerning prior information, recording and communication, with the provisions applied as interpreted by courts\").",
+      "C": "Incorrect. \"A requirement of a civil decree\" does not match NDPS Act, Section 42; the statutory rule is Option A (\"The statutory requirements concerning prior information, recording and communication, with the provisions applied as interpreted by courts\").",
+      "D": "Incorrect. \"The tenant's written consent in every case\" does not match NDPS Act, Section 42; the statutory rule is Option A (\"The statutory requirements concerning prior information, recording and communication, with the provisions applied as interpreted by courts\")."
     },
     "legalProvision": "NDPS Act, Section 42",
     "difficulty": "Difficult",
@@ -2769,9 +2769,9 @@
     "explanation": "Section 57 requires a full report of arrest or seizure particulars to the immediate official superior within forty-eight hours.",
     "optionAnalysis": {
       "A": "Correct. Section 57 requires a full report of arrest or seizure particulars to the immediate official superior within forty-eight hours.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Obtain a civil court decree\" does not match NDPS Act, Section 57; the statutory rule is Option A (\"Make a full report of the particulars to the immediate official superior within the prescribed period\").",
+      "C": "Incorrect. \"Publish the seizure in a newspaper\" does not match NDPS Act, Section 57; the statutory rule is Option A (\"Make a full report of the particulars to the immediate official superior within the prescribed period\").",
+      "D": "Incorrect. \"Send the report only to the accused\" does not match NDPS Act, Section 57; the statutory rule is Option A (\"Make a full report of the particulars to the immediate official superior within the prescribed period\")."
     },
     "legalProvision": "NDPS Act, Section 57",
     "difficulty": "Moderate",
@@ -2810,9 +2810,9 @@
     "explanation": "Section 35 provides a presumption of culpable mental state, subject to the accused's opportunity to prove absence of such mental state as specified.",
     "optionAnalysis": {
       "A": "Correct. Section 35 provides a presumption of culpable mental state, subject to the accused's opportunity to prove absence of such mental state as specified.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 37\" does not match NDPS Act, Section 35; the statutory rule is Option A (\"Section 35\").",
+      "C": "Incorrect. \"Section 50\" does not match NDPS Act, Section 35; the statutory rule is Option A (\"Section 35\").",
+      "D": "Incorrect. \"Section 57\" does not match NDPS Act, Section 35; the statutory rule is Option A (\"Section 35\")."
     },
     "legalProvision": "NDPS Act, Section 35",
     "difficulty": "Difficult",
@@ -2851,9 +2851,9 @@
     "explanation": "The Act criminalises specified forms of bribery and misconduct involving public servants and provides a framework for investigation and trial.",
     "optionAnalysis": {
       "A": "Correct. The Act criminalises specified forms of bribery and misconduct involving public servants and provides a framework for investigation and trial.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Only private contractual defaults\" does not match PC Act, Sections 7, 7A, 8, 9 and 13; the statutory rule is Option A (\"Criminal misconduct and bribery involving public servants and related persons\").",
+      "C": "Incorrect. \"Only election petitions\" does not match PC Act, Sections 7, 7A, 8, 9 and 13; the statutory rule is Option A (\"Criminal misconduct and bribery involving public servants and related persons\").",
+      "D": "Incorrect. \"Only offences against children\" does not match PC Act, Sections 7, 7A, 8, 9 and 13; the statutory rule is Option A (\"Criminal misconduct and bribery involving public servants and related persons\")."
     },
     "legalProvision": "PC Act, Sections 7, 7A, 8, 9 and 13",
     "difficulty": "Easy",
@@ -2892,9 +2892,9 @@
     "explanation": "Section 7, as amended, addresses a public servant being bribed. The exact ingredients and statutory defences must be applied.",
     "optionAnalysis": {
       "A": "Correct. Section 7, as amended, addresses a public servant being bribed. The exact ingredients and statutory defences must be applied.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 13 only\" does not match PC Act, Section 7; the statutory rule is Option A (\"Section 7\").",
+      "C": "Incorrect. \"Section 17A\" does not match PC Act, Section 7; the statutory rule is Option A (\"Section 7\").",
+      "D": "Incorrect. \"Section 20 only\" does not match PC Act, Section 7; the statutory rule is Option A (\"Section 7\")."
     },
     "legalProvision": "PC Act, Section 7",
     "difficulty": "Moderate",
@@ -2933,9 +2933,9 @@
     "explanation": "Section 8 addresses the offence of bribing a public servant, subject to the statutory exception for compelled payment and reporting within the prescribed period.",
     "optionAnalysis": {
       "A": "Correct. Section 8 addresses the offence of bribing a public servant, subject to the statutory exception for compelled payment and reporting within the prescribed period.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 7A\" does not match PC Act, Section 8; the statutory rule is Option A (\"Section 8\").",
+      "C": "Incorrect. \"Section 17\" does not match PC Act, Section 8; the statutory rule is Option A (\"Section 8\").",
+      "D": "Incorrect. \"Section 20\" does not match PC Act, Section 8; the statutory rule is Option A (\"Section 8\")."
     },
     "legalProvision": "PC Act, Section 8",
     "difficulty": "Moderate",
@@ -2974,9 +2974,9 @@
     "explanation": "Section 17A requires previous approval in specified cases involving recommendations made or decisions taken by a public servant in discharge of official functions, subject to exceptions.",
     "optionAnalysis": {
       "A": "Correct. Section 17A requires previous approval in specified cases involving recommendations made or decisions taken by a public servant in discharge of official functions, subject to exceptions.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 7\" does not match PC Act, Section 17A; the statutory rule is Option A (\"Section 17A\").",
+      "C": "Incorrect. \"Section 20\" does not match PC Act, Section 17A; the statutory rule is Option A (\"Section 17A\").",
+      "D": "Incorrect. \"Section 13\" does not match PC Act, Section 17A; the statutory rule is Option A (\"Section 17A\")."
     },
     "legalProvision": "PC Act, Section 17A",
     "difficulty": "Difficult",
@@ -3015,9 +3015,9 @@
     "explanation": "Section 20 provides a statutory presumption in trials for specified offences, subject to the statutory conditions and rebuttal.",
     "optionAnalysis": {
       "A": "Correct. Section 20 provides a statutory presumption in trials for specified offences, subject to the statutory conditions and rebuttal.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 17A\" does not match PC Act, Section 20; the statutory rule is Option A (\"Section 20\").",
+      "C": "Incorrect. \"Section 13\" does not match PC Act, Section 20; the statutory rule is Option A (\"Section 20\").",
+      "D": "Incorrect. \"Section 19\" does not match PC Act, Section 20; the statutory rule is Option A (\"Section 20\")."
     },
     "legalProvision": "PC Act, Section 20",
     "difficulty": "Difficult",
@@ -3056,9 +3056,9 @@
     "explanation": "Section 19 requires previous sanction for prosecution of specified public servants for offences under the Act, subject to the provision's scope and exceptions.",
     "optionAnalysis": {
       "A": "Correct. Section 19 requires previous sanction for prosecution of specified public servants for offences under the Act, subject to the provision's scope and exceptions.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 17A\" does not match PC Act, Section 19; the statutory rule is Option A (\"Section 19\").",
+      "C": "Incorrect. \"Section 7A\" does not match PC Act, Section 19; the statutory rule is Option A (\"Section 19\").",
+      "D": "Incorrect. \"Section 20\" does not match PC Act, Section 19; the statutory rule is Option A (\"Section 19\")."
     },
     "legalProvision": "PC Act, Section 19",
     "difficulty": "Moderate",
@@ -3097,9 +3097,9 @@
     "explanation": "Section 13 defines criminal misconduct in its amended form, including specified dishonest or fraudulent misappropriation and illicit enrichment.",
     "optionAnalysis": {
       "A": "Correct. Section 13 defines criminal misconduct in its amended form, including specified dishonest or fraudulent misappropriation and illicit enrichment.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 7\" does not match PC Act, Section 13; the statutory rule is Option A (\"Section 13\").",
+      "C": "Incorrect. \"Section 8\" does not match PC Act, Section 13; the statutory rule is Option A (\"Section 13\").",
+      "D": "Incorrect. \"Section 17A\" does not match PC Act, Section 13; the statutory rule is Option A (\"Section 13\")."
     },
     "legalProvision": "PC Act, Section 13",
     "difficulty": "Difficult",
@@ -3138,9 +3138,9 @@
     "explanation": "The Act addresses commercial sexual exploitation and specified activities such as keeping or managing brothels and procuring persons for prostitution.",
     "optionAnalysis": {
       "A": "Correct. The Act addresses commercial sexual exploitation and specified activities such as keeping or managing brothels and procuring persons for prostitution.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Regulating all consensual adult relationships\" does not match ITPA, Sections 3-7; the statutory rule is Option A (\"Preventing and combating commercial sexual exploitation and trafficking-related activities specified by the Act\").",
+      "C": "Incorrect. \"Licensing all hotels\" does not match ITPA, Sections 3-7; the statutory rule is Option A (\"Preventing and combating commercial sexual exploitation and trafficking-related activities specified by the Act\").",
+      "D": "Incorrect. \"Regulating marriage registration\" does not match ITPA, Sections 3-7; the statutory rule is Option A (\"Preventing and combating commercial sexual exploitation and trafficking-related activities specified by the Act\")."
     },
     "legalProvision": "ITPA, Sections 3-7",
     "difficulty": "Moderate",
@@ -3179,9 +3179,9 @@
     "explanation": "Section 3 criminalises keeping or managing, or acting or assisting in the keeping or management of, a brothel.",
     "optionAnalysis": {
       "A": "Correct. Section 3 criminalises keeping or managing, or acting or assisting in the keeping or management of, a brothel.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 4\" does not match ITPA, Section 3; the statutory rule is Option A (\"Section 3\").",
+      "C": "Incorrect. \"Section 5\" does not match ITPA, Section 3; the statutory rule is Option A (\"Section 3\").",
+      "D": "Incorrect. \"Section 7\" does not match ITPA, Section 3; the statutory rule is Option A (\"Section 3\")."
     },
     "legalProvision": "ITPA, Section 3",
     "difficulty": "Easy",
@@ -3220,9 +3220,9 @@
     "explanation": "Section 4 punishes living on the earnings of prostitution of another person in the circumstances specified by the Act.",
     "optionAnalysis": {
       "A": "Correct. Section 4 punishes living on the earnings of prostitution of another person in the circumstances specified by the Act.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 3\" does not match ITPA, Section 4; the statutory rule is Option A (\"Section 4\").",
+      "C": "Incorrect. \"Section 6\" does not match ITPA, Section 4; the statutory rule is Option A (\"Section 4\").",
+      "D": "Incorrect. \"Section 8\" does not match ITPA, Section 4; the statutory rule is Option A (\"Section 4\")."
     },
     "legalProvision": "ITPA, Section 4",
     "difficulty": "Moderate",
@@ -3261,9 +3261,9 @@
     "explanation": "Section 5 addresses procuring, inducing or taking a person for the sake of prostitution, subject to the statutory ingredients.",
     "optionAnalysis": {
       "A": "Correct. Section 5 addresses procuring, inducing or taking a person for the sake of prostitution, subject to the statutory ingredients.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 3\" does not match ITPA, Section 5; the statutory rule is Option A (\"Section 5\").",
+      "C": "Incorrect. \"Section 7\" does not match ITPA, Section 5; the statutory rule is Option A (\"Section 5\").",
+      "D": "Incorrect. \"Section 10\" does not match ITPA, Section 5; the statutory rule is Option A (\"Section 5\")."
     },
     "legalProvision": "ITPA, Section 5",
     "difficulty": "Moderate",
@@ -3302,9 +3302,9 @@
     "explanation": "The Act defines a male child as a person who has not completed twenty-one years and a female child as a person who has not completed eighteen years.",
     "optionAnalysis": {
       "A": "Correct. The Act defines a male child as a person who has not completed twenty-one years and a female child as a person who has not completed eighteen years.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"18 years\" does not match PCMA, Section 2(a); the statutory rule is Option A (\"21 years\").",
+      "C": "Incorrect. \"16 years\" does not match PCMA, Section 2(a); the statutory rule is Option A (\"21 years\").",
+      "D": "Incorrect. \"25 years\" does not match PCMA, Section 2(a); the statutory rule is Option A (\"21 years\")."
     },
     "legalProvision": "PCMA, Section 2(a)",
     "difficulty": "Easy",
@@ -3343,9 +3343,9 @@
     "explanation": "The statutory definition sets eighteen years as the age threshold for a female child.",
     "optionAnalysis": {
       "A": "Correct. The statutory definition sets eighteen years as the age threshold for a female child.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"21 years\" does not match PCMA, Section 2(a); the statutory rule is Option A (\"18 years\").",
+      "C": "Incorrect. \"16 years\" does not match PCMA, Section 2(a); the statutory rule is Option A (\"18 years\").",
+      "D": "Incorrect. \"20 years\" does not match PCMA, Section 2(a); the statutory rule is Option A (\"18 years\")."
     },
     "legalProvision": "PCMA, Section 2(a)",
     "difficulty": "Easy",
@@ -3384,9 +3384,9 @@
     "explanation": "Section 3 makes child marriages voidable at the option of the contracting party who was a child, subject to the Act's provisions and exceptions.",
     "optionAnalysis": {
       "A": "Correct. Section 3 makes child marriages voidable at the option of the contracting party who was a child, subject to the Act's provisions and exceptions.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Void in every case throughout India\" does not match PCMA, Section 3; the statutory rule is Option A (\"Voidable at the option of the contracting party who was a child, subject to statutory exceptions\").",
+      "C": "Incorrect. \"Valid and incapable of challenge\" does not match PCMA, Section 3; the statutory rule is Option A (\"Voidable at the option of the contracting party who was a child, subject to statutory exceptions\").",
+      "D": "Incorrect. \"Automatically a divorce\" does not match PCMA, Section 3; the statutory rule is Option A (\"Voidable at the option of the contracting party who was a child, subject to statutory exceptions\")."
     },
     "legalProvision": "PCMA, Section 3",
     "difficulty": "Moderate",
@@ -3425,9 +3425,9 @@
     "explanation": "Sections 12 and 14 specify circumstances in which child marriages are void, including where the child is taken or enticed, compelled or sold or trafficked for marriage.",
     "optionAnalysis": {
       "A": "Correct. Sections 12 and 14 specify circumstances in which child marriages are void, including where the child is taken or enticed, compelled or sold or trafficked for marriage.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 3 in every case\" does not match PCMA, Sections 12 and 14; the statutory rule is Option A (\"Section 12 and Section 14 in specified circumstances\").",
+      "C": "Incorrect. \"Section 9 only\" does not match PCMA, Sections 12 and 14; the statutory rule is Option A (\"Section 12 and Section 14 in specified circumstances\").",
+      "D": "Incorrect. \"Section 16 only\" does not match PCMA, Sections 12 and 14; the statutory rule is Option A (\"Section 12 and Section 14 in specified circumstances\")."
     },
     "legalProvision": "PCMA, Sections 12 and 14",
     "difficulty": "Difficult",
@@ -3466,9 +3466,9 @@
     "explanation": "Section 9 punishes a male adult above eighteen years who contracts a child marriage, subject to the section's terms.",
     "optionAnalysis": {
       "A": "Correct. Section 9 punishes a male adult above eighteen years who contracts a child marriage, subject to the section's terms.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 10\" does not match PCMA, Section 9; the statutory rule is Option A (\"Section 9\").",
+      "C": "Incorrect. \"Section 11\" does not match PCMA, Section 9; the statutory rule is Option A (\"Section 9\").",
+      "D": "Incorrect. \"Section 13\" does not match PCMA, Section 9; the statutory rule is Option A (\"Section 9\")."
     },
     "legalProvision": "PCMA, Section 9",
     "difficulty": "Moderate",
@@ -3507,9 +3507,9 @@
     "explanation": "Section 10 addresses punishment for solemnising a child marriage, subject to the statutory ingredients and exceptions.",
     "optionAnalysis": {
       "A": "Correct. Section 10 addresses punishment for solemnising a child marriage, subject to the statutory ingredients and exceptions.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 9\" does not match PCMA, Section 10; the statutory rule is Option A (\"Section 10\").",
+      "C": "Incorrect. \"Section 11\" does not match PCMA, Section 10; the statutory rule is Option A (\"Section 10\").",
+      "D": "Incorrect. \"Section 15\" does not match PCMA, Section 10; the statutory rule is Option A (\"Section 10\")."
     },
     "legalProvision": "PCMA, Section 10",
     "difficulty": "Moderate",
@@ -3548,9 +3548,9 @@
     "explanation": "Section 15 makes offences under the Act cognizable and non-bailable.",
     "optionAnalysis": {
       "A": "Correct. Section 15 makes offences under the Act cognizable and non-bailable.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Non-cognizable and bailable\" does not match PCMA, Section 15; the statutory rule is Option A (\"Cognizable and non-bailable\").",
+      "C": "Incorrect. \"Compoundable as of right\" does not match PCMA, Section 15; the statutory rule is Option A (\"Cognizable and non-bailable\").",
+      "D": "Incorrect. \"Civil only\" does not match PCMA, Section 15; the statutory rule is Option A (\"Cognizable and non-bailable\")."
     },
     "legalProvision": "PCMA, Section 15",
     "difficulty": "Easy",
@@ -3589,9 +3589,9 @@
     "explanation": "Section 16 provides for appointment of Child Marriage Prohibition Officers and specifies their functions.",
     "optionAnalysis": {
       "A": "Correct. Section 16 provides for appointment of Child Marriage Prohibition Officers and specifies their functions.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Section 15\" does not match PCMA, Section 16; the statutory rule is Option A (\"Section 16\").",
+      "C": "Incorrect. \"Section 9\" does not match PCMA, Section 16; the statutory rule is Option A (\"Section 16\").",
+      "D": "Incorrect. \"Section 3\" does not match PCMA, Section 16; the statutory rule is Option A (\"Section 16\")."
     },
     "legalProvision": "PCMA, Section 16",
     "difficulty": "Easy",
@@ -3630,9 +3630,9 @@
     "explanation": "The Act is a state enactment dealing with prohibition and control of intoxicating liquor and related offences, subject to amendments and rules.",
     "optionAnalysis": {
       "A": "Correct. The Act is a state enactment dealing with prohibition and control of intoxicating liquor and related offences, subject to amendments and rules.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Motor vehicle registration\" does not match Tamil Nadu Prohibition Act, 1937; the statutory rule is Option A (\"Prohibition and control of intoxicating liquor and related activities in Tamil Nadu\").",
+      "C": "Incorrect. \"Landlord-tenant disputes\" does not match Tamil Nadu Prohibition Act, 1937; the statutory rule is Option A (\"Prohibition and control of intoxicating liquor and related activities in Tamil Nadu\").",
+      "D": "Incorrect. \"Child adoption\" does not match Tamil Nadu Prohibition Act, 1937; the statutory rule is Option A (\"Prohibition and control of intoxicating liquor and related activities in Tamil Nadu\")."
     },
     "legalProvision": "Tamil Nadu Prohibition Act, 1937",
     "difficulty": "Easy",
@@ -3671,9 +3671,9 @@
     "explanation": "State prohibition provisions have been amended over time. The precise offence, ingredients, exceptions and applicable notification must be identified.",
     "optionAnalysis": {
       "A": "Correct. State prohibition provisions have been amended over time. The precise offence, ingredients, exceptions and applicable notification must be identified.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Only the quantity of property owned by the accused\" does not match Tamil Nadu Prohibition Act, 1937, as amended; the statutory rule is Option A (\"The exact offence provision, applicable amendment and relevant notification or licence conditions\").",
+      "C": "Incorrect. \"Only the accused's occupation\" does not match Tamil Nadu Prohibition Act, 1937, as amended; the statutory rule is Option A (\"The exact offence provision, applicable amendment and relevant notification or licence conditions\").",
+      "D": "Incorrect. \"Only the police station's location\" does not match Tamil Nadu Prohibition Act, 1937, as amended; the statutory rule is Option A (\"The exact offence provision, applicable amendment and relevant notification or licence conditions\")."
     },
     "legalProvision": "Tamil Nadu Prohibition Act, 1937, as amended",
     "difficulty": "Difficult",
@@ -3712,9 +3712,9 @@
     "explanation": "Criminal liability must be based on the ingredients of the offence provision. Licensing and administrative breaches may have distinct consequences.",
     "optionAnalysis": {
       "A": "Correct. Criminal liability must be based on the ingredients of the offence provision. Licensing and administrative breaches may have distinct consequences.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"A civil lease from a mortgage only\" does not match Tamil Nadu Prohibition Act, 1937; applicable Rules; the statutory rule is Option A (\"The statutory offence and its ingredients from administrative licensing violations\").",
+      "C": "Incorrect. \"A child from an adult only\" does not match Tamil Nadu Prohibition Act, 1937; applicable Rules; the statutory rule is Option A (\"The statutory offence and its ingredients from administrative licensing violations\").",
+      "D": "Incorrect. \"A cheque from a promissory note only\" does not match Tamil Nadu Prohibition Act, 1937; applicable Rules; the statutory rule is Option A (\"The statutory offence and its ingredients from administrative licensing violations\")."
     },
     "legalProvision": "Tamil Nadu Prohibition Act, 1937; applicable Rules",
     "difficulty": "Moderate",
@@ -3753,9 +3753,9 @@
     "explanation": "The Act and Rules may contain permit, licence and exception provisions. Their applicability depends on the exact facts and statutory text.",
     "optionAnalysis": {
       "A": "Correct. The Act and Rules may contain permit, licence and exception provisions. Their applicability depends on the exact facts and statutory text.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Assuming every possession is lawful\" does not match Tamil Nadu Prohibition Act, 1937; applicable Rules; the statutory rule is Option A (\"Reading the relevant exception, permit or licence provision and the evidence\").",
+      "C": "Incorrect. \"Assuming every possession is criminal without exception\" does not match Tamil Nadu Prohibition Act, 1937; applicable Rules; the statutory rule is Option A (\"Reading the relevant exception, permit or licence provision and the evidence\").",
+      "D": "Incorrect. \"Applying the NDPS Act automatically\" does not match Tamil Nadu Prohibition Act, 1937; applicable Rules; the statutory rule is Option A (\"Reading the relevant exception, permit or licence provision and the evidence\")."
     },
     "legalProvision": "Tamil Nadu Prohibition Act, 1937; applicable Rules",
     "difficulty": "Difficult",
@@ -3794,9 +3794,9 @@
     "explanation": "Special statutes may modify general procedure. The court must read the special provision with the general law and applicable savings and constitutional principles.",
     "optionAnalysis": {
       "A": "Correct. Special statutes may modify general procedure. The court must read the special provision with the general law and applicable savings and constitutional principles.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Ignore the special statute\" does not match Relevant special statute; BNSS, 2023; the statutory rule is Option A (\"Apply the special provision to the extent of inconsistency, subject to the statute and constitutional limits\").",
+      "C": "Incorrect. \"Always apply the general procedure without exception\" does not match Relevant special statute; BNSS, 2023; the statutory rule is Option A (\"Apply the special provision to the extent of inconsistency, subject to the statute and constitutional limits\").",
+      "D": "Incorrect. \"Allow the police to choose any procedure\" does not match Relevant special statute; BNSS, 2023; the statutory rule is Option A (\"Apply the special provision to the extent of inconsistency, subject to the statute and constitutional limits\")."
     },
     "legalProvision": "Relevant special statute; BNSS, 2023",
     "difficulty": "Difficult",
@@ -3835,9 +3835,9 @@
     "explanation": "The BNSS came into force on 1 July 2024. Applicability to pending matters must be assessed under its repeal and savings provisions.",
     "optionAnalysis": {
       "A": "Correct. The BNSS came into force on 1 July 2024. Applicability to pending matters must be assessed under its repeal and savings provisions.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Code of Criminal Procedure, 1973 in every case\" does not match BNSS, 2023; commencement and Section 531; the statutory rule is Option A (\"Bharatiya Nagarik Suraksha Sanhita, 2023, subject to its savings and transitional provisions\").",
+      "C": "Incorrect. \"Indian Evidence Act, 1872\" does not match BNSS, 2023; commencement and Section 531; the statutory rule is Option A (\"Bharatiya Nagarik Suraksha Sanhita, 2023, subject to its savings and transitional provisions\").",
+      "D": "Incorrect. \"Transfer of Property Act, 1882\" does not match BNSS, 2023; commencement and Section 531; the statutory rule is Option A (\"Bharatiya Nagarik Suraksha Sanhita, 2023, subject to its savings and transitional provisions\")."
     },
     "legalProvision": "BNSS, 2023; commencement and Section 531",
     "difficulty": "Moderate",
@@ -3876,9 +3876,9 @@
     "explanation": "The BNS came into force on 1 July 2024. The IPC remains relevant to earlier offences under applicable savings and constitutional principles.",
     "optionAnalysis": {
       "A": "Correct. The BNS came into force on 1 July 2024. The IPC remains relevant to earlier offences under applicable savings and constitutional principles.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Indian Penal Code, 1860 in every case\" does not match BNS, 2023; commencement and Section 358; the statutory rule is Option A (\"Bharatiya Nyaya Sanhita, 2023, subject to its savings and transitional provisions\").",
+      "C": "Incorrect. \"Bharatiya Sakshya Adhiniyam, 2023\" does not match BNS, 2023; commencement and Section 358; the statutory rule is Option A (\"Bharatiya Nyaya Sanhita, 2023, subject to its savings and transitional provisions\").",
+      "D": "Incorrect. \"Code of Civil Procedure, 1908\" does not match BNS, 2023; commencement and Section 358; the statutory rule is Option A (\"Bharatiya Nyaya Sanhita, 2023, subject to its savings and transitional provisions\")."
     },
     "legalProvision": "BNS, 2023; commencement and Section 358",
     "difficulty": "Moderate",
@@ -3917,9 +3917,9 @@
     "explanation": "Reverse-burden provisions must be applied according to their text and constitutional interpretation. Foundational facts and statutory conditions remain important.",
     "optionAnalysis": {
       "A": "Correct. Reverse-burden provisions must be applied according to their text and constitutional interpretation. Foundational facts and statutory conditions remain important.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Without any foundational evidence\" does not match Relevant special statute; constitutional principles; the statutory rule is Option A (\"Only after the prosecution establishes the foundational facts required by the statute\").",
+      "C": "Incorrect. \"As a substitute for jurisdiction\" does not match Relevant special statute; constitutional principles; the statutory rule is Option A (\"Only after the prosecution establishes the foundational facts required by the statute\").",
+      "D": "Incorrect. \"As an automatic presumption of guilt in every case\" does not match Relevant special statute; constitutional principles; the statutory rule is Option A (\"Only after the prosecution establishes the foundational facts required by the statute\")."
     },
     "legalProvision": "Relevant special statute; constitutional principles",
     "difficulty": "Difficult",
@@ -3958,9 +3958,9 @@
     "explanation": "The scope and rebuttability of a presumption depend on the language of the special statute and judicial interpretation.",
     "optionAnalysis": {
       "A": "Correct. The scope and rebuttability of a presumption depend on the language of the special statute and judicial interpretation.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Always irrebuttable\" does not match Relevant special statute; the statutory rule is Option A (\"Rebuttable or conclusive only to the extent the statute expressly provides\").",
+      "C": "Incorrect. \"Never relevant to criminal trials\" does not match Relevant special statute; the statutory rule is Option A (\"Rebuttable or conclusive only to the extent the statute expressly provides\").",
+      "D": "Incorrect. \"A substitute for proving jurisdiction\" does not match Relevant special statute; the statutory rule is Option A (\"Rebuttable or conclusive only to the extent the statute expressly provides\")."
     },
     "legalProvision": "Relevant special statute",
     "difficulty": "Moderate",
@@ -3999,9 +3999,9 @@
     "explanation": "Multiple statutes may apply if their ingredients are satisfied, but the court must analyse overlap, statutory bars, double jeopardy and special provisions.",
     "optionAnalysis": {
       "A": "Correct. Multiple statutes may apply if their ingredients are satisfied, but the court must analyse overlap, statutory bars, double jeopardy and special provisions.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Assume only one statute can ever apply\" does not match Constitution, Article 20(2); relevant special statutes; the statutory rule is Option A (\"Examine the ingredients, overlap, special provisions and any express overriding clause\").",
+      "C": "Incorrect. \"Convict under both without analysing ingredients\" does not match Constitution, Article 20(2); relevant special statutes; the statutory rule is Option A (\"Examine the ingredients, overlap, special provisions and any express overriding clause\").",
+      "D": "Incorrect. \"Ignore the facts\" does not match Constitution, Article 20(2); relevant special statutes; the statutory rule is Option A (\"Examine the ingredients, overlap, special provisions and any express overriding clause\")."
     },
     "legalProvision": "Constitution, Article 20(2); relevant special statutes",
     "difficulty": "Difficult",
@@ -4040,9 +4040,9 @@
     "explanation": "Article 20(2) protects against prosecution and punishment for the same offence more than once, subject to its interpretation and scope.",
     "optionAnalysis": {
       "A": "Correct. Article 20(2) protects against prosecution and punishment for the same offence more than once, subject to its interpretation and scope.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"Article 14\" does not match Constitution of India, Article 20(2); the statutory rule is Option A (\"Article 20(2)\").",
+      "C": "Incorrect. \"Article 19(1)(a)\" does not match Constitution of India, Article 20(2); the statutory rule is Option A (\"Article 20(2)\").",
+      "D": "Incorrect. \"Article 32\" does not match Constitution of India, Article 20(2); the statutory rule is Option A (\"Article 20(2)\")."
     },
     "legalProvision": "Constitution of India, Article 20(2)",
     "difficulty": "Easy",
@@ -4081,9 +4081,9 @@
     "explanation": "Special courts are statutory forums. Their subject-matter and territorial jurisdiction must be traced to the enabling statute and applicable rules.",
     "optionAnalysis": {
       "A": "Correct. Special courts are statutory forums. Their subject-matter and territorial jurisdiction must be traced to the enabling statute and applicable rules.",
-      "B": "Incorrect. This option does not state the applicable statutory rule.",
-      "C": "Incorrect. This option does not state the applicable statutory rule.",
-      "D": "Incorrect. This option does not state the applicable statutory rule."
+      "B": "Incorrect. \"The parties' private agreement\" does not match Relevant special statute; the statutory rule is Option A (\"The statute creating it and applicable procedural provisions\").",
+      "C": "Incorrect. \"The police station's administrative preference\" does not match Relevant special statute; the statutory rule is Option A (\"The statute creating it and applicable procedural provisions\").",
+      "D": "Incorrect. \"The accused's place of employment\" does not match Relevant special statute; the statutory rule is Option A (\"The statute creating it and applicable procedural provisions\")."
     },
     "legalProvision": "Relevant special statute",
     "difficulty": "Easy",

@@ -30,7 +30,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Scope"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-002",
@@ -63,7 +64,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Definition"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-003",
@@ -96,7 +98,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Living Person"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-004",
@@ -129,7 +132,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Scope"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-005",
@@ -162,7 +166,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Transferability"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-006",
@@ -195,7 +200,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Spes Successionis"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-007",
@@ -228,7 +234,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Right Of Re Entry"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-008",
@@ -261,7 +268,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Easement"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-009",
@@ -294,7 +302,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Personal Interest"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-010",
@@ -327,7 +336,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Maintenance"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-011",
@@ -360,7 +370,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Right To Sue"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-012",
@@ -393,7 +404,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Public Office"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-013",
@@ -426,7 +438,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Competence"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-014",
@@ -459,7 +472,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Operation Of Transfer"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-015",
@@ -492,7 +506,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Oral Transfer"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-016",
@@ -525,7 +540,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Restraint On Alienation"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-017",
@@ -558,7 +574,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Restraint On Alienation"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-018",
@@ -591,7 +608,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Determinable Interest"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-019",
@@ -624,7 +642,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Unborn Person"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-020",
@@ -657,7 +676,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Unborn Person"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-021",
@@ -690,7 +710,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Perpetuity"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-022",
@@ -723,7 +744,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Public Benefit"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-023",
@@ -756,7 +778,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Class Transfer"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-024",
@@ -789,7 +812,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Ulterior Disposition"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-025",
@@ -822,7 +846,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Accumulation"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-026",
@@ -855,7 +880,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Vested Interest"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-027",
@@ -888,7 +914,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Unborn Person"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-028",
@@ -921,7 +948,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Contingent Interest"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-029",
@@ -954,7 +982,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Class Interest"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-030",
@@ -987,7 +1016,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Contingency"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-031",
@@ -1020,7 +1050,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Contingency"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-032",
@@ -1053,7 +1084,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Condition Precedent"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-033",
@@ -1086,7 +1118,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Condition Subsequent"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-034",
@@ -1119,7 +1152,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Invalid Condition"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-035",
@@ -1152,7 +1186,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Unborn Person"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-036",
@@ -1185,7 +1220,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Ostensible Owner"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-037",
@@ -1218,7 +1254,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Feeding The Grant"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-038",
@@ -1251,7 +1288,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Co Owner"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-039",
@@ -1284,7 +1322,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Dwelling House"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-040",
@@ -1317,7 +1356,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Joint Transfer"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-041",
@@ -1350,7 +1390,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Co Owner"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-042",
@@ -1383,7 +1424,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Priority"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-043",
@@ -1416,7 +1458,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Revocation"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-044",
@@ -1449,7 +1492,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Lis Pendens"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-045",
@@ -1482,7 +1526,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Lis Pendens"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-046",
@@ -1515,7 +1560,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Part Performance"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-047",
@@ -1548,7 +1594,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Part Performance"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-048",
@@ -1581,7 +1628,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Fraudulent Transfer"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-049",
@@ -1614,7 +1662,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Sale"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-050",
@@ -1647,7 +1696,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Sale Formalities"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-051",
@@ -1680,7 +1730,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Contract For Sale"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-052",
@@ -1713,7 +1764,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Seller Duties"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-053",
@@ -1746,7 +1798,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Seller Duties"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-054",
@@ -1779,7 +1832,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Seller Duties"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-055",
@@ -1812,7 +1866,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Buyer Duties"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-056",
@@ -1845,7 +1900,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Sale Incidents"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-057",
@@ -1878,7 +1934,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Buyer Rights"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-058",
@@ -1911,7 +1968,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Mortgage"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-059",
@@ -1944,7 +2002,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Mortgage Parties"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-060",
@@ -1977,7 +2036,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Mortgage Parties"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-061",
@@ -2010,7 +2070,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Simple Mortgage"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-062",
@@ -2043,7 +2104,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Conditional Sale"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-063",
@@ -2076,7 +2138,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Usufructuary Mortgage"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-064",
@@ -2109,7 +2172,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "English Mortgage"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-065",
@@ -2142,7 +2206,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Equitable Mortgage"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-066",
@@ -2175,7 +2240,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Anomalous Mortgage"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-067",
@@ -2208,7 +2274,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Mortgage Formalities"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-068",
@@ -2241,7 +2308,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Redemption"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-069",
@@ -2274,7 +2342,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Clog On Redemption"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-070",
@@ -2307,7 +2376,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Usufructuary Mortgage"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-071",
@@ -2340,7 +2410,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Mortgagee Remedies"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-072",
@@ -2373,7 +2444,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Power Of Sale"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-073",
@@ -2406,7 +2478,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Mortgage Money"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-074",
@@ -2439,7 +2512,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Accession"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-075",
@@ -2472,7 +2546,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Marshalling"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-076",
@@ -2505,7 +2580,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Contribution"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-077",
@@ -2538,7 +2614,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Charge"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-078",
@@ -2571,7 +2648,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Charge"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-079",
@@ -2604,7 +2682,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Lease"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-080",
@@ -2637,7 +2716,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Lease Parties"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-081",
@@ -2670,7 +2750,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Lease Parties"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-082",
@@ -2703,7 +2784,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Lease Formalities"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-083",
@@ -2736,7 +2818,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Lease Duration"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-084",
@@ -2769,7 +2852,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Lease Duration"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-085",
@@ -2802,7 +2886,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Determination Of Lease"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-086",
@@ -2835,7 +2920,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Forfeiture"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-087",
@@ -2868,7 +2954,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Waiver"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-088",
@@ -2901,7 +2988,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Notice To Quit"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-089",
@@ -2934,7 +3022,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Relief Against Forfeiture"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-090",
@@ -2967,7 +3056,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Relief Against Forfeiture"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-091",
@@ -3000,7 +3090,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Holding Over"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-092",
@@ -3033,7 +3124,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Surrender"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-093",
@@ -3066,7 +3158,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Gift"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-094",
@@ -3099,7 +3192,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Gift Acceptance"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-095",
@@ -3132,7 +3226,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Gift Formalities"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-096",
@@ -3165,7 +3260,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Movable Gift"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-097",
@@ -3198,7 +3294,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Future Property"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-098",
@@ -3231,7 +3328,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Revocation Of Gift"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-099",
@@ -3264,7 +3362,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Revocation Of Gift"
   },
   {
     "id": "06_TN_Civil_Judge_TPA_MCQ_Set_1_100Q::TPA-100",
@@ -3297,6 +3396,7 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Onerous Gift"
   }
 ]

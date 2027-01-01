@@ -30,7 +30,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Definitions"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-002",
@@ -63,7 +64,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Proposal"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-003",
@@ -96,7 +98,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Acceptance"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-004",
@@ -129,7 +132,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Consideration"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-005",
@@ -162,7 +166,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Agreement"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-006",
@@ -195,7 +200,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Reciprocal Promises"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-007",
@@ -228,7 +234,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Void Agreement"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-008",
@@ -261,7 +268,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Voidable Contract"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-009",
@@ -294,7 +302,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Void Contract"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-010",
@@ -327,7 +336,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Essentials"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-011",
@@ -360,7 +370,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Capacity"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-012",
@@ -393,7 +404,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Sound Mind"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-013",
@@ -426,7 +438,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Minor"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-014",
@@ -459,7 +472,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Minor"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-015",
@@ -492,7 +506,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Necessaries"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-016",
@@ -525,7 +540,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Consideration"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-017",
@@ -558,7 +574,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Consideration"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-018",
@@ -591,7 +608,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Consideration"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-019",
@@ -624,7 +642,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Exceptions"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-020",
@@ -657,7 +676,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Free Consent"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-021",
@@ -690,7 +710,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Coercion"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-022",
@@ -723,7 +744,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Undue Influence"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-023",
@@ -756,7 +778,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Fraud"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-024",
@@ -789,7 +812,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Misrepresentation"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-025",
@@ -822,7 +846,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Voidability"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-026",
@@ -855,7 +880,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Undue Influence"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-027",
@@ -888,7 +914,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Mistake"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-028",
@@ -921,7 +948,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Mistake"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-029",
@@ -954,7 +982,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Mistake"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-030",
@@ -987,7 +1016,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Lawful Object"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-031",
@@ -1020,7 +1050,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Unlawful Consideration"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-032",
@@ -1053,7 +1084,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Marriage Restraint"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-033",
@@ -1086,7 +1118,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Trade Restraint"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-034",
@@ -1119,7 +1152,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Legal Proceedings"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-035",
@@ -1152,7 +1186,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Uncertainty"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-036",
@@ -1185,7 +1220,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Wager"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-037",
@@ -1218,7 +1254,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Contingent Contract"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-038",
@@ -1251,7 +1288,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Contingent Contract"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-039",
@@ -1284,7 +1322,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Contingent Contract"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-040",
@@ -1317,7 +1356,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Impossibility"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-041",
@@ -1350,7 +1390,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Frustration"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-042",
@@ -1383,7 +1424,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Frustration"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-043",
@@ -1416,7 +1458,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Damages"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-044",
@@ -1449,7 +1492,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Penalty"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-045",
@@ -1482,7 +1526,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Rescission"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-046",
@@ -1515,7 +1560,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Restitution"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-047",
@@ -1548,7 +1594,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Quasi Contract"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-048",
@@ -1581,7 +1628,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Reimbursement"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-049",
@@ -1614,7 +1662,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Indemnity"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-050",
@@ -1647,7 +1696,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Indemnity"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-051",
@@ -1680,7 +1730,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Guarantee"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-052",
@@ -1713,7 +1764,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Guarantee"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-053",
@@ -1746,7 +1798,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Surety"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-054",
@@ -1779,7 +1832,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Continuing Guarantee"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-055",
@@ -1812,7 +1866,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Revocation"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-056",
@@ -1845,7 +1900,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Surety Death"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-057",
@@ -1878,7 +1934,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Surety Discharge"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-058",
@@ -1911,7 +1968,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Surety Discharge"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-059",
@@ -1944,7 +2002,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Surety Discharge"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-060",
@@ -1977,7 +2036,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Forbearance"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-061",
@@ -2010,7 +2070,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Subrogation"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-062",
@@ -2043,7 +2104,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Surety Securities"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-063",
@@ -2076,7 +2138,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Guarantee"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-064",
@@ -2109,7 +2172,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Guarantee"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-065",
@@ -2142,7 +2206,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Co Surety"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-066",
@@ -2175,7 +2240,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Co Surety"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-067",
@@ -2208,7 +2274,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Bailment"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-068",
@@ -2241,7 +2308,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Bailment"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-069",
@@ -2274,7 +2342,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Bailee Duty"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-070",
@@ -2307,7 +2376,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Bailee Liability"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-071",
@@ -2340,7 +2410,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Bailment"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-072",
@@ -2373,7 +2444,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Return Of Goods"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-073",
@@ -2406,7 +2478,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Delay In Return"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-074",
@@ -2439,7 +2512,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Finder Of Goods"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-075",
@@ -2472,7 +2546,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Lien"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-076",
@@ -2505,7 +2580,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "General Lien"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-077",
@@ -2538,7 +2614,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Pledge"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-078",
@@ -2571,7 +2648,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Pledge"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-079",
@@ -2604,7 +2682,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Pledge"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-080",
@@ -2637,7 +2716,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Redemption"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-081",
@@ -2670,7 +2750,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Agency"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-082",
@@ -2703,7 +2784,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Agency Capacity"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-083",
@@ -2736,7 +2818,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Agency Capacity"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-084",
@@ -2769,7 +2852,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Agency"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-085",
@@ -2802,7 +2886,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Authority"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-086",
@@ -2835,7 +2920,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Authority"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-087",
@@ -2868,7 +2954,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Authority"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-088",
@@ -2901,7 +2988,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Emergency"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-089",
@@ -2934,7 +3022,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Delegation"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-090",
@@ -2967,7 +3056,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Sub Agent"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-091",
@@ -3000,7 +3090,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Ratification"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-092",
@@ -3033,7 +3124,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Ratification"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-093",
@@ -3066,7 +3158,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Ratification"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-094",
@@ -3099,7 +3192,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Ratification"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-095",
@@ -3132,7 +3226,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Termination"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-096",
@@ -3165,7 +3260,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Agency Coupled With Interest"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-097",
@@ -3198,7 +3294,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Revocation"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-098",
@@ -3231,7 +3328,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Notice"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-099",
@@ -3264,7 +3362,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Third Parties"
   },
   {
     "id": "05_TN_Civil_Judge_Contract_Act_MCQ_Set_1_100Q::CON-100",
@@ -3297,6 +3396,7 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Agent Duties"
   }
 ]

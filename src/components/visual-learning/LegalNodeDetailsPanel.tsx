@@ -9,13 +9,16 @@ import {
   Play,
   Link2,
   FileText,
-  X
+  X,
+  Bookmark
 } from 'lucide-react';
 
 interface LegalNodeDetailsPanelProps {
   node: VisualMindNode | null;
   connectedEdges: LegalConnectivityEdge[];
   relatedMcqCount: number;
+  isBookmarked?: boolean;
+  onToggleBookmark?: (nodeId: string) => void;
   onPracticeTopic?: () => void;
   onNavigateSubjectNode?: (subjectId: string, nodeId?: string) => void;
   onOpenNotesTab?: (tab: string) => void;
@@ -26,6 +29,8 @@ export const LegalNodeDetailsPanel: React.FC<LegalNodeDetailsPanelProps> = ({
   node,
   connectedEdges,
   relatedMcqCount,
+  isBookmarked = false,
+  onToggleBookmark,
   onPracticeTopic,
   onNavigateSubjectNode,
   onOpenNotesTab,
@@ -70,16 +75,33 @@ export const LegalNodeDetailsPanel: React.FC<LegalNodeDetailsPanelProps> = ({
             {node.title}
           </h3>
         </div>
-        {onClose && (
-          <button
-            type="button"
-            onClick={onClose}
-            aria-label="Close details panel"
-            className="p-1 rounded-lg text-[#5F6368] hover:bg-[#F1F3F4] shrink-0"
-          >
-            <X className="w-4 h-4" />
-          </button>
-        )}
+        <div className="flex items-center gap-1 shrink-0">
+          {onToggleBookmark && (
+            <button
+              type="button"
+              onClick={() => onToggleBookmark(node.id)}
+              aria-label={isBookmarked ? 'Remove bookmark' : 'Bookmark node'}
+              title={isBookmarked ? 'Bookmarked' : 'Bookmark for revision'}
+              className={`p-1 rounded-lg border transition-colors ${
+                isBookmarked
+                  ? 'bg-[#FEF7E0] text-[#D97706] border-[#F59E0B]/60'
+                  : 'text-[#5F6368] border-transparent hover:bg-[#F1F3F4]'
+              }`}
+            >
+              <Bookmark className={`w-4 h-4 ${isBookmarked ? 'fill-current' : ''}`} />
+            </button>
+          )}
+          {onClose && (
+            <button
+              type="button"
+              onClick={onClose}
+              aria-label="Close details panel"
+              className="p-1 rounded-lg text-[#5F6368] hover:bg-[#F1F3F4]"
+            >
+              <X className="w-4 h-4" />
+            </button>
+          )}
+        </div>
       </div>
 
       {/* 1. Concept Explanation */}

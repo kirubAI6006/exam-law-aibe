@@ -30,7 +30,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Scope"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-002",
@@ -63,7 +64,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Scope"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-003",
@@ -96,7 +98,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Commencement"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-004",
@@ -129,7 +132,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "2018 Amendment"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-005",
@@ -162,7 +166,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Specific Performance"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-006",
@@ -195,7 +200,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Readiness Willingness"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-007",
@@ -228,7 +234,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Specific Performance"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-008",
@@ -261,7 +268,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Excluded Contracts"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-009",
@@ -294,7 +302,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Excluded Contracts"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-010",
@@ -327,7 +336,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Personal Qualifications"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-011",
@@ -360,7 +370,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Substituted Performance"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-012",
@@ -393,7 +404,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Substituted Performance"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-013",
@@ -426,7 +438,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Substituted Performance"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-014",
@@ -459,7 +472,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Substituted Performance"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-015",
@@ -492,7 +506,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Compensation"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-016",
@@ -525,7 +540,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Compensation"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-017",
@@ -558,7 +574,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Additional Relief"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-018",
@@ -591,7 +608,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Additional Relief"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-019",
@@ -624,7 +642,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Liquidated Damages"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-020",
@@ -657,7 +676,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Part Performance"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-021",
@@ -690,7 +710,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Part Performance"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-022",
@@ -723,7 +744,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Part Performance"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-023",
@@ -756,7 +778,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Part Performance"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-024",
@@ -789,7 +812,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Imperfect Title"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-025",
@@ -822,7 +846,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Imperfect Title"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-026",
@@ -855,7 +880,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Arbitration"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-027",
@@ -888,7 +914,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Persons Entitled"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-028",
@@ -921,7 +948,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Successor In Interest"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-029",
@@ -954,7 +982,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Personal Bars"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-030",
@@ -987,7 +1016,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Personal Bars"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-031",
@@ -1020,7 +1050,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Readiness Willingness"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-032",
@@ -1053,7 +1084,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Readiness Willingness"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-033",
@@ -1086,7 +1118,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Imperfect Title"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-034",
@@ -1119,7 +1152,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Against Whom Enforceable"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-035",
@@ -1152,7 +1186,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Subsequent Transferee"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-036",
@@ -1185,7 +1220,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Subsequent Transferee"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-037",
@@ -1218,7 +1254,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Imperfect Title"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-038",
@@ -1251,7 +1288,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "After Acquired Title"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-039",
@@ -1284,7 +1322,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Compensation"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-040",
@@ -1317,7 +1356,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Declaration"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-041",
@@ -1350,7 +1390,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Declaration"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-042",
@@ -1383,7 +1424,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Declaration"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-043",
@@ -1416,7 +1458,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Declaration"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-044",
@@ -1449,7 +1492,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Cancellation"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-045",
@@ -1482,7 +1526,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Cancellation"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-046",
@@ -1515,7 +1560,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Partial Cancellation"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-047",
@@ -1548,7 +1594,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Restoration"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-048",
@@ -1581,7 +1628,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Restoration"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-049",
@@ -1614,7 +1662,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Recovery Possession"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-050",
@@ -1647,7 +1696,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Summary Possession"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-051",
@@ -1680,7 +1730,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Summary Possession"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-052",
@@ -1713,7 +1764,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Summary Possession"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-053",
@@ -1746,7 +1798,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Summary Possession"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-054",
@@ -1779,7 +1832,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Summary Possession"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-055",
@@ -1812,7 +1866,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Movable Property"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-056",
@@ -1845,7 +1900,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Movable Property"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-057",
@@ -1878,7 +1934,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Part Performance"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-058",
@@ -1911,7 +1968,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Excluded Contracts"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-059",
@@ -1944,7 +2002,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Persons Entitled"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-060",
@@ -1977,7 +2036,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Personal Bars"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-061",
@@ -2010,7 +2070,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Enforcement"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-062",
@@ -2043,7 +2104,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Injunctions"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-063",
@@ -2076,7 +2138,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Preventive Relief"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-064",
@@ -2109,7 +2172,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Temporary Injunction"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-065",
@@ -2142,7 +2206,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Perpetual Injunction"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-066",
@@ -2175,7 +2240,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Perpetual Injunction"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-067",
@@ -2208,7 +2274,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Mandatory Injunction"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-068",
@@ -2241,7 +2308,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Damages Injunction"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-069",
@@ -2274,7 +2342,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Injunction Restrictions"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-070",
@@ -2307,7 +2376,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Injunction Restrictions"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-071",
@@ -2340,7 +2410,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Injunction Restrictions"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-072",
@@ -2373,7 +2444,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Injunction Restrictions"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-073",
@@ -2406,7 +2478,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Injunction Restrictions"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-074",
@@ -2439,7 +2512,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Alternative Remedy"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-075",
@@ -2472,7 +2546,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Acquiescence"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-076",
@@ -2505,7 +2580,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Conduct"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-077",
@@ -2538,7 +2614,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Personal Interest"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-078",
@@ -2571,7 +2648,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Negative Covenant"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-079",
@@ -2604,7 +2682,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Negative Covenant"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-080",
@@ -2637,7 +2716,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Declaration"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-081",
@@ -2670,7 +2750,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Cancellation"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-082",
@@ -2703,7 +2784,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Declaration"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-083",
@@ -2736,7 +2818,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Summary Possession"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-084",
@@ -2769,7 +2852,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Limitation"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-085",
@@ -2802,7 +2886,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Government"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-086",
@@ -2835,7 +2920,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Injunction Types"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-087",
@@ -2868,7 +2954,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Mandatory Injunction"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-088",
@@ -2901,7 +2988,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Damages"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-089",
@@ -2934,7 +3022,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Conduct"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-090",
@@ -2967,7 +3056,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Negative Covenant"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-091",
@@ -3000,7 +3090,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Movable Property"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-092",
@@ -3033,7 +3124,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Immovable Property"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-093",
@@ -3066,7 +3158,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Due Process"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-094",
@@ -3099,7 +3192,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Special Courts"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-095",
@@ -3132,7 +3226,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Expeditious Disposal"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-096",
@@ -3165,7 +3260,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Expeditious Disposal"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-097",
@@ -3198,7 +3294,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Experts"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-098",
@@ -3231,7 +3328,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Experts"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-099",
@@ -3264,7 +3362,8 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Infrastructure"
   },
   {
     "id": "07_TN_Civil_Judge_Specific_Relief_Act_MCQ_Set_1_100Q::SRA-100",
@@ -3297,6 +3396,7 @@
     "verified": false,
     "verificationStatus": "editorial_review_required",
     "status": "active",
-    "scorable": true
+    "scorable": true,
+    "topicId": "Infrastructure"
   }
 ]

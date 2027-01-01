@@ -31,7 +31,8 @@ import {
   ExternalLink,
   BookOpen,
   Award,
-  Calculator
+  Calculator,
+  Download
 } from 'lucide-react';
 
 interface SubjectVisualDashboardProps {
@@ -71,6 +72,48 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
   const [revisionMode, setRevisionMode] = useState(false);
   const [fullScreen, setFullScreen] = useState(false);
   const [mobileDetailOpen, setMobileDetailOpen] = useState(false);
+  const [bookmarkedNodeIds, setBookmarkedNodeIds] = useState<string[]>(() => {
+    try {
+      const raw = localStorage.getItem('vl_bookmarked_nodes_v1');
+      return raw ? (JSON.parse(raw) as string[]) : [];
+    } catch {
+      return [];
+    }
+  });
+
+  const handleToggleBookmark = (nodeId: string) => {
+    setBookmarkedNodeIds(prev => {
+      const next = prev.includes(nodeId) ? prev.filter(id => id !== nodeId) : [...prev, nodeId];
+      try {
+        localStorage.setItem('vl_bookmarked_nodes_v1', JSON.stringify(next));
+      } catch {
+        // ignore storage quota errors
+      }
+      return next;
+    });
+  };
+
+  const handleExportProgress = () => {
+    try {
+      const snapshot: Record<string, string | null> = {};
+      for (let i = 0; i < localStorage.length; i++) {
+        const k = localStorage.key(i);
+        if (k) snapshot[k] = localStorage.getItem(k);
+      }
+      const blob = new Blob(
+        [JSON.stringify({ exportedAt: new Date().toISOString(), app: 'tn-civil-judge-aibe', data: snapshot }, null, 2)],
+        { type: 'application/json' }
+      );
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `law-exam-progress-backup-${new Date().toISOString().slice(0, 10)}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+    } catch {
+      // ignore export errors in restricted environments
+    }
+  };
 
   const isCJ = examTrack === 'tn-civil-judge';
   const accentBg = isCJ ? 'bg-[#166534]' : 'bg-[#C70234]';
@@ -204,6 +247,16 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
               aria-label="Toggle Full Screen"
             >
               {fullScreen ? <Minimize2 className="w-4 h-4" /> : <Maximize2 className="w-4 h-4" />}
+            </button>
+
+            <button
+              type="button"
+              onClick={handleExportProgress}
+              className="p-1.5 rounded-lg border border-[#DADCE0] bg-white hover:border-[#166534] text-[#4A5568]"
+              title="Export Study Progress & Bookmarks (JSON Backup)"
+              aria-label="Export Study Progress"
+            >
+              <Download className="w-4 h-4" />
             </button>
 
             <button
@@ -441,6 +494,7 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
                     selectedNodeId={selectedNode?.id || null}
                     onSelectNode={handleSelectMindNode}
                     revisionMode={revisionMode}
+                    bookmarkedNodeIds={bookmarkedNodeIds}
                   />
                 </div>
                 <div className="hidden lg:block lg:col-span-5 xl:col-span-4 lg:sticky lg:top-16">
@@ -448,6 +502,8 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
                     node={selectedNode}
                     connectedEdges={nodeEdges}
                     relatedMcqCount={relatedMcqCount}
+                    isBookmarked={Boolean(selectedNode && bookmarkedNodeIds.includes(selectedNode.id))}
+                    onToggleBookmark={handleToggleBookmark}
                     onPracticeTopic={
                       linkedAppSubjectId && onPracticeSubject
                         ? () => onPracticeSubject(linkedAppSubjectId, Math.min(15, relatedMcqCount))
@@ -476,6 +532,8 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
                       node={selectedNode}
                       connectedEdges={nodeEdges}
                       relatedMcqCount={relatedMcqCount}
+                      isBookmarked={Boolean(selectedNode && bookmarkedNodeIds.includes(selectedNode.id))}
+                      onToggleBookmark={handleToggleBookmark}
                       onPracticeTopic={
                         linkedAppSubjectId && onPracticeSubject
                           ? () => {

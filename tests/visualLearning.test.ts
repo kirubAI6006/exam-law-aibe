@@ -275,12 +275,27 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
     expect(ExamEngine.getQuestionsBySubject('tn-cj-contract').length).toBe(100);
   });
 
-  it('ensures ZERO TN Civil Judge MCQs have duplicate or blank options (regression guard for RM082)', () => {
+  it('ensures ZERO TN Civil Judge MCQs have duplicate/blank options, missing topicId, or boilerplate optionAnalysis', () => {
     expect(TN_CJ_QUESTIONS.length).toBe(1240);
     for (const q of TN_CJ_QUESTIONS) {
       const vals = Object.values(q.options).map(v => v.trim().toLowerCase()).filter(Boolean);
       expect(vals.length).toBe(4);
       expect(new Set(vals).size).toBe(4);
+      expect(q.topicId && q.topicId.trim().length > 0).toBe(true);
+      const oaText = JSON.stringify(q.optionAnalysis || {});
+      expect(oaText.includes('does not state the applicable statutory rule')).toBe(false);
+      expect(oaText.includes('does not satisfy the stated pattern')).toBe(false);
     }
+  });
+
+  it('verifies upgraded CPC complete deliverables (14-branch map, 2 topic maps, 10 comparisons, 6 flowcharts, 5 judge trees & 16 SC cases)', () => {
+    const cpc = getVisualSubjectById('cpc');
+    expect(cpc).toBeDefined();
+    expect(cpc!.overviewMindMap?.children?.length).toBe(14);
+    expect(cpc!.topicMindMaps?.length).toBe(2);
+    expect(cpc!.actComparisons?.length).toBe(10);
+    expect(cpc!.flowcharts?.length).toBe(6);
+    expect(cpc!.decisionTrees?.length).toBe(5);
+    expect(cpc!.landmarkCases?.length).toBe(16);
   });
 });
