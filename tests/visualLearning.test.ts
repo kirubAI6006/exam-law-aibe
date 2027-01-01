@@ -17,10 +17,10 @@ function collectNodeIds(root: VisualMindNode, acc: string[] = []): string[] {
 }
 
 describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
-  it('registers all 15 subjects with 12 complete (CPC, Constitution, Evidence/BSA, TPA, SRA, Limitation, NI Act, IPC/BNS, CrPC/BNSS, Criminal Minor Acts, TN Tenancy, Family Laws)', () => {
+  it('registers all 15 subjects with 13 complete (CPC, Constitution, Evidence/BSA, TPA, SRA, Limitation, NI Act, IPC/BNS, CrPC/BNSS, Criminal Minor Acts, TN Tenancy, Family Laws, GK)', () => {
     expect(VISUAL_SUBJECT_PACKAGES.length).toBe(15);
     const completeIds = VISUAL_SUBJECT_PACKAGES.filter(s => s.status === 'complete').map(s => s.id);
-    expect(completeIds).toEqual(['cpc', 'constitution', 'evidence-bsa', 'tpa', 'sra', 'limitation', 'ni-act', 'ipc-bns', 'crpc-bnss', 'criminal-minor', 'tn-tenancy', 'family-law']);
+    expect(completeIds).toEqual(['cpc', 'constitution', 'evidence-bsa', 'tpa', 'sra', 'limitation', 'ni-act', 'ipc-bns', 'crpc-bnss', 'criminal-minor', 'tn-tenancy', 'family-law', 'gk']);
   });
 
   it('ensures every completed subject has unique node IDs, verified statutory metadata, flowcharts & decision trees', () => {
@@ -236,5 +236,17 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
     expect(fam!.landmarkCases?.length).toBe(28);
     expect(fam!.interactiveMapPath).toBe('maps/family-law-mindmap.html');
     expect(ExamEngine.getQuestionsBySubject('family-law').length).toBeGreaterThan(0);
+  });
+
+  it('verifies General Knowledge & Current Affairs complete deliverables (10-branch map, 2 topic maps, 10 comparisons, 4 flowcharts, 3 drills, 12 verified milestones & 100 live MCQs)', () => {
+    const gk = getVisualSubjectById('gk');
+    expect(gk).toBeDefined();
+    expect(gk!.overviewMindMap?.children?.length).toBe(10);
+    expect(gk!.topicMindMaps?.length).toBe(2);
+    expect(gk!.actComparisons?.length).toBe(10);
+    expect(gk!.flowcharts?.length).toBe(4);
+    expect(gk!.decisionTrees?.length).toBe(3);
+    expect(gk!.landmarkCases?.length).toBe(12);
+    expect(ExamEngine.getQuestionsBySubject('tn-cj-gk').length).toBe(100);
   });
 });

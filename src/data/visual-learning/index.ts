@@ -11,11 +11,11 @@ import { CRPC_BNSS_VISUAL_PACKAGE, CRPC_BNSS_CONNECTIVITY_EDGES } from './crpcBn
 import { CRIMINAL_MINOR_VISUAL_PACKAGE, CRIMINAL_MINOR_CONNECTIVITY_EDGES } from './criminalMinor';
 import { TN_TENANCY_VISUAL_PACKAGE, TN_TENANCY_CONNECTIVITY_EDGES } from './tnTenancy';
 import { FAMILY_LAW_VISUAL_PACKAGE, FAMILY_LAW_CONNECTIVITY_EDGES } from './familyLaw';
+import { GK_VISUAL_PACKAGE, GK_CONNECTIVITY_EDGES } from './gk';
 
-// Remaining 3 subjects queued for Phases 3 & 5 (honestly marked status: 'planned' — never falsely marked complete)
+// Remaining 2 subjects queued for Phases 3 & 5 (honestly marked status: 'planned' — never falsely marked complete)
 const PLANNED_SUBJECTS: VisualSubjectPackage[] = [
   { id: 'contract', name: 'Indian Contract Act, 1872', shortName: 'Contract Act', tnCjSubjectId: 'tn-cj-contract', aibeSubjectId: 'contract-property-ni', phase: 3, status: 'planned', priority: 'Critical', overviewSummary: 'Phase 3: Offer, acceptance, consideration, capacity, free consent, void agreements, breach, damages, indemnity, guarantee, bailment, pledge & agency.' },
-  { id: 'gk', name: 'General Knowledge & Current Affairs', shortName: 'General Knowledge', tnCjSubjectId: 'tn-cj-gk', phase: 5, status: 'planned', priority: 'Medium', overviewSummary: 'Phase 5: Indian polity, Tamil Nadu administration, history, geography, economy, science, environment & institutional structure.' },
   { id: 'reasoning', name: 'Reasoning & Mental Ability', shortName: 'Reasoning', tnCjSubjectId: 'tn-cj-reasoning', phase: 5, status: 'planned', priority: 'Medium', overviewSummary: 'Phase 5: Series, analogy, coding, syllogism, directions, ranking, arrangements & data interpretation.' }
 ];
 
@@ -32,6 +32,7 @@ export const VISUAL_SUBJECT_PACKAGES: VisualSubjectPackage[] = [
   CRIMINAL_MINOR_VISUAL_PACKAGE,
   TN_TENANCY_VISUAL_PACKAGE,
   FAMILY_LAW_VISUAL_PACKAGE,
+  GK_VISUAL_PACKAGE,
   ...PLANNED_SUBJECTS
 ];
 
@@ -47,7 +48,8 @@ export const LEGAL_CONNECTIVITY_EDGES: LegalConnectivityEdge[] = [
   ...CRPC_BNSS_CONNECTIVITY_EDGES,
   ...CRIMINAL_MINOR_CONNECTIVITY_EDGES,
   ...TN_TENANCY_CONNECTIVITY_EDGES,
-  ...FAMILY_LAW_CONNECTIVITY_EDGES
+  ...FAMILY_LAW_CONNECTIVITY_EDGES,
+  ...GK_CONNECTIVITY_EDGES
 ];
 
 export function getVisualSubjectById(id: string): VisualSubjectPackage | undefined {
