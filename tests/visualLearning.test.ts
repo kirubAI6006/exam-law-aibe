@@ -17,10 +17,10 @@ function collectNodeIds(root: VisualMindNode, acc: string[] = []): string[] {
 }
 
 describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
-  it('registers all 15 subjects with 13 complete (CPC, Constitution, Evidence/BSA, TPA, SRA, Limitation, NI Act, IPC/BNS, CrPC/BNSS, Criminal Minor Acts, TN Tenancy, Family Laws, GK)', () => {
+  it('registers all 15 subjects with 14 complete (all except Contract Act)', () => {
     expect(VISUAL_SUBJECT_PACKAGES.length).toBe(15);
     const completeIds = VISUAL_SUBJECT_PACKAGES.filter(s => s.status === 'complete').map(s => s.id);
-    expect(completeIds).toEqual(['cpc', 'constitution', 'evidence-bsa', 'tpa', 'sra', 'limitation', 'ni-act', 'ipc-bns', 'crpc-bnss', 'criminal-minor', 'tn-tenancy', 'family-law', 'gk']);
+    expect(completeIds).toEqual(['cpc', 'constitution', 'evidence-bsa', 'tpa', 'sra', 'limitation', 'ni-act', 'ipc-bns', 'crpc-bnss', 'criminal-minor', 'tn-tenancy', 'family-law', 'gk', 'reasoning']);
   });
 
   it('ensures every completed subject has unique node IDs, verified statutory metadata, flowcharts & decision trees', () => {
@@ -248,5 +248,17 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
     expect(gk!.decisionTrees?.length).toBe(3);
     expect(gk!.landmarkCases?.length).toBe(12);
     expect(ExamEngine.getQuestionsBySubject('tn-cj-gk').length).toBe(100);
+  });
+
+  it('verifies Reasoning & Mental Ability complete deliverables (7-branch map, 2 topic maps, 10 comparisons, 5 flowcharts, 3 drills, 10 worked examples & 100 balanced MCQs)', () => {
+    const reas = getVisualSubjectById('reasoning');
+    expect(reas).toBeDefined();
+    expect(reas!.overviewMindMap?.children?.length).toBe(7);
+    expect(reas!.topicMindMaps?.length).toBe(2);
+    expect(reas!.actComparisons?.length).toBe(10);
+    expect(reas!.flowcharts?.length).toBe(5);
+    expect(reas!.decisionTrees?.length).toBe(3);
+    expect(reas!.landmarkCases?.length).toBe(10);
+    expect(ExamEngine.getQuestionsBySubject('tn-cj-reasoning').length).toBe(100);
   });
 });

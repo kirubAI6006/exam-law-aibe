@@ -12,11 +12,11 @@ import { CRIMINAL_MINOR_VISUAL_PACKAGE, CRIMINAL_MINOR_CONNECTIVITY_EDGES } from
 import { TN_TENANCY_VISUAL_PACKAGE, TN_TENANCY_CONNECTIVITY_EDGES } from './tnTenancy';
 import { FAMILY_LAW_VISUAL_PACKAGE, FAMILY_LAW_CONNECTIVITY_EDGES } from './familyLaw';
 import { GK_VISUAL_PACKAGE, GK_CONNECTIVITY_EDGES } from './gk';
+import { REASONING_VISUAL_PACKAGE, REASONING_CONNECTIVITY_EDGES } from './reasoning';
 
-// Remaining 2 subjects queued for Phases 3 & 5 (honestly marked status: 'planned' — never falsely marked complete)
+// Remaining 1 subject queued for Phase 3 (honestly marked status: 'planned' — never falsely marked complete)
 const PLANNED_SUBJECTS: VisualSubjectPackage[] = [
-  { id: 'contract', name: 'Indian Contract Act, 1872', shortName: 'Contract Act', tnCjSubjectId: 'tn-cj-contract', aibeSubjectId: 'contract-property-ni', phase: 3, status: 'planned', priority: 'Critical', overviewSummary: 'Phase 3: Offer, acceptance, consideration, capacity, free consent, void agreements, breach, damages, indemnity, guarantee, bailment, pledge & agency.' },
-  { id: 'reasoning', name: 'Reasoning & Mental Ability', shortName: 'Reasoning', tnCjSubjectId: 'tn-cj-reasoning', phase: 5, status: 'planned', priority: 'Medium', overviewSummary: 'Phase 5: Series, analogy, coding, syllogism, directions, ranking, arrangements & data interpretation.' }
+  { id: 'contract', name: 'Indian Contract Act, 1872', shortName: 'Contract Act', tnCjSubjectId: 'tn-cj-contract', aibeSubjectId: 'contract-property-ni', phase: 3, status: 'planned', priority: 'Critical', overviewSummary: 'Phase 3: Offer, acceptance, consideration, capacity, free consent, void agreements, breach, damages, indemnity, guarantee, bailment, pledge & agency.' }
 ];
 
 export const VISUAL_SUBJECT_PACKAGES: VisualSubjectPackage[] = [
@@ -33,6 +33,7 @@ export const VISUAL_SUBJECT_PACKAGES: VisualSubjectPackage[] = [
   TN_TENANCY_VISUAL_PACKAGE,
   FAMILY_LAW_VISUAL_PACKAGE,
   GK_VISUAL_PACKAGE,
+  REASONING_VISUAL_PACKAGE,
   ...PLANNED_SUBJECTS
 ];
 
@@ -49,7 +50,8 @@ export const LEGAL_CONNECTIVITY_EDGES: LegalConnectivityEdge[] = [
   ...CRIMINAL_MINOR_CONNECTIVITY_EDGES,
   ...TN_TENANCY_CONNECTIVITY_EDGES,
   ...FAMILY_LAW_CONNECTIVITY_EDGES,
-  ...GK_CONNECTIVITY_EDGES
+  ...GK_CONNECTIVITY_EDGES,
+  ...REASONING_CONNECTIVITY_EDGES
 ];
 
 export function getVisualSubjectById(id: string): VisualSubjectPackage | undefined {
