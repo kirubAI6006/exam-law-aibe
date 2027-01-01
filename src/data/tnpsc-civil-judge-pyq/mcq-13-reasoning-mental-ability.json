@@ -3163,9 +3163,9 @@
     "question": "If COURT is coded as FRXUW by shifting each letter three places forward, how is JUDGE coded?",
     "options": {
       "A": "MXGJH",
-      "B": "MXGJH",
-      "C": "MXGJH",
-      "D": "MXGJH"
+      "B": "MXGJI",
+      "C": "MWGJH",
+      "D": "LXGJH"
     },
     "correctAnswer": "A",
     "subjectId": "tn-cj-reasoning",

@@ -5,6 +5,7 @@ import {
   getVisualSubjectById
 } from '../src/data/visual-learning';
 import { ExamEngine } from '../src/services/examEngine';
+import { TN_CJ_QUESTIONS } from '../src/data/tnpsc-civil-judge-pyq';
 import { computeLimitation } from '../src/utils/limitationCalc';
 import type { VisualMindNode } from '../src/types/visualLearning';
 
@@ -17,10 +18,10 @@ function collectNodeIds(root: VisualMindNode, acc: string[] = []): string[] {
 }
 
 describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
-  it('registers all 15 subjects with 14 complete (all except Contract Act)', () => {
+  it('registers all 15 subjects with ALL 15 complete (100% Visual Learning coverage)', () => {
     expect(VISUAL_SUBJECT_PACKAGES.length).toBe(15);
     const completeIds = VISUAL_SUBJECT_PACKAGES.filter(s => s.status === 'complete').map(s => s.id);
-    expect(completeIds).toEqual(['cpc', 'constitution', 'evidence-bsa', 'tpa', 'sra', 'limitation', 'ni-act', 'ipc-bns', 'crpc-bnss', 'criminal-minor', 'tn-tenancy', 'family-law', 'gk', 'reasoning']);
+    expect(completeIds).toEqual(['cpc', 'constitution', 'evidence-bsa', 'contract', 'tpa', 'sra', 'limitation', 'ni-act', 'ipc-bns', 'crpc-bnss', 'criminal-minor', 'tn-tenancy', 'family-law', 'gk', 'reasoning']);
   });
 
   it('ensures every completed subject has unique node IDs, verified statutory metadata, flowcharts & decision trees', () => {
@@ -260,5 +261,26 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
     expect(reas!.decisionTrees?.length).toBe(3);
     expect(reas!.landmarkCases?.length).toBe(10);
     expect(ExamEngine.getQuestionsBySubject('tn-cj-reasoning').length).toBe(100);
+  });
+
+  it('verifies Indian Contract Act complete deliverables (10-branch map, 2 topic maps, 10 comparisons, 6 flowcharts, 5 judge trees, 16 SC/PC cases & 100 live MCQs)', () => {
+    const ica = getVisualSubjectById('contract');
+    expect(ica).toBeDefined();
+    expect(ica!.overviewMindMap?.children?.length).toBe(10);
+    expect(ica!.topicMindMaps?.length).toBe(2);
+    expect(ica!.actComparisons?.length).toBe(10);
+    expect(ica!.flowcharts?.length).toBe(6);
+    expect(ica!.decisionTrees?.length).toBe(5);
+    expect(ica!.landmarkCases?.length).toBe(16);
+    expect(ExamEngine.getQuestionsBySubject('tn-cj-contract').length).toBe(100);
+  });
+
+  it('ensures ZERO TN Civil Judge MCQs have duplicate or blank options (regression guard for RM082)', () => {
+    expect(TN_CJ_QUESTIONS.length).toBe(1240);
+    for (const q of TN_CJ_QUESTIONS) {
+      const vals = Object.values(q.options).map(v => v.trim().toLowerCase()).filter(Boolean);
+      expect(vals.length).toBe(4);
+      expect(new Set(vals).size).toBe(4);
+    }
   });
 });

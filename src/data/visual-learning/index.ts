@@ -2,6 +2,7 @@ import type { VisualSubjectPackage, LegalConnectivityEdge } from '../../types/vi
 import { CPC_VISUAL_PACKAGE, CPC_CONNECTIVITY_EDGES } from './cpc';
 import { CONSTITUTION_VISUAL_PACKAGE, CONSTITUTION_CONNECTIVITY_EDGES } from './constitution';
 import { EVIDENCE_BSA_VISUAL_PACKAGE, EVIDENCE_CONNECTIVITY_EDGES } from './evidenceBsa';
+import { CONTRACT_VISUAL_PACKAGE, CONTRACT_CONNECTIVITY_EDGES } from './contract';
 import { TPA_VISUAL_PACKAGE, TPA_CONNECTIVITY_EDGES } from './tpa';
 import { SRA_VISUAL_PACKAGE, SRA_CONNECTIVITY_EDGES } from './sra';
 import { LIMITATION_VISUAL_PACKAGE, LIMITATION_CONNECTIVITY_EDGES } from './limitation';
@@ -14,15 +15,12 @@ import { FAMILY_LAW_VISUAL_PACKAGE, FAMILY_LAW_CONNECTIVITY_EDGES } from './fami
 import { GK_VISUAL_PACKAGE, GK_CONNECTIVITY_EDGES } from './gk';
 import { REASONING_VISUAL_PACKAGE, REASONING_CONNECTIVITY_EDGES } from './reasoning';
 
-// Remaining 1 subject queued for Phase 3 (honestly marked status: 'planned' — never falsely marked complete)
-const PLANNED_SUBJECTS: VisualSubjectPackage[] = [
-  { id: 'contract', name: 'Indian Contract Act, 1872', shortName: 'Contract Act', tnCjSubjectId: 'tn-cj-contract', aibeSubjectId: 'contract-property-ni', phase: 3, status: 'planned', priority: 'Critical', overviewSummary: 'Phase 3: Offer, acceptance, consideration, capacity, free consent, void agreements, breach, damages, indemnity, guarantee, bailment, pledge & agency.' }
-];
-
+// All 15 official TN Civil Judge Visual Learning subjects are now complete (0 planned remaining)
 export const VISUAL_SUBJECT_PACKAGES: VisualSubjectPackage[] = [
   CPC_VISUAL_PACKAGE,
   CONSTITUTION_VISUAL_PACKAGE,
   EVIDENCE_BSA_VISUAL_PACKAGE,
+  CONTRACT_VISUAL_PACKAGE,
   TPA_VISUAL_PACKAGE,
   SRA_VISUAL_PACKAGE,
   LIMITATION_VISUAL_PACKAGE,
@@ -33,14 +31,14 @@ export const VISUAL_SUBJECT_PACKAGES: VisualSubjectPackage[] = [
   TN_TENANCY_VISUAL_PACKAGE,
   FAMILY_LAW_VISUAL_PACKAGE,
   GK_VISUAL_PACKAGE,
-  REASONING_VISUAL_PACKAGE,
-  ...PLANNED_SUBJECTS
+  REASONING_VISUAL_PACKAGE
 ];
 
 export const LEGAL_CONNECTIVITY_EDGES: LegalConnectivityEdge[] = [
   ...CPC_CONNECTIVITY_EDGES,
   ...CONSTITUTION_CONNECTIVITY_EDGES,
   ...EVIDENCE_CONNECTIVITY_EDGES,
+  ...CONTRACT_CONNECTIVITY_EDGES,
   ...TPA_CONNECTIVITY_EDGES,
   ...SRA_CONNECTIVITY_EDGES,
   ...LIMITATION_CONNECTIVITY_EDGES,
