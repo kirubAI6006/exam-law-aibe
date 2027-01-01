@@ -13,14 +13,15 @@ import {
   Search,
   AlertTriangle
 } from 'lucide-react';
-import type { QuickRefSubject, QuickRefChapter, QuickRefConceptChain, QuickRefQuestionLink, QuickRefCase, QuickRefSection } from '../types';
+import type { QuickRefSubject, QuickRefChapter, QuickRefCase, QuickRefSection } from '../types';
 import { QuickRefMindmap } from './QuickRefMindmap';
 import { QuickRefCaseList } from './QuickRefCaseList';
 import { QuickRefSectionTable } from './QuickRefSectionTable';
 import { QuickRefTop15 } from './QuickRefTop15';
 import { QuickRefBridges } from './QuickRefBridges';
-import { QuickInfoModal, buildCaseInfoPayload, buildSectionInfoPayload } from './QuickInfoModal';
+import { QuickInfoModal } from './QuickInfoModal';
 import type { QuickInfoPayload } from './QuickInfoModal';
+import { buildCaseInfoPayload, buildSectionInfoPayload } from '../utils/quickInfoBuilders';
 
 interface QuickReferenceMindMapProps {
   subject: QuickRefSubject;

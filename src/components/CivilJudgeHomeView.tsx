@@ -7,7 +7,6 @@ import {
   ArrowRight,
   Sparkles,
   FileText,
-  BookOpen,
   RotateCcw,
   PenTool,
   HelpCircle,

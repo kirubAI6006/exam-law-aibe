@@ -200,6 +200,158 @@ export const SUBJECT_MEMORY_TIPS: SubjectMemoryTip[] = [
       'Notice period for revision of rent or termination must strictly follow agreement terms & statutory notice.'
     ],
     quickRule: 'Sec. 4 Written Agreement + Registration · Sec. 21 Eviction · Sec. 40 Civil Court Bar.'
+  },
+  {
+    id: 'mem-family',
+    subject: 'Family Law (Hindu & Muslim)',
+    shortName: 'Family Law',
+    category: 'Personal Law',
+    mnemonic: '5-9-10-13-13B (HMA) + 6-8-14-15 (HSA)',
+    mnemonicExpansion: 'HMA: 5 Conditions · 9 RCR · 10 Judicial Separation · 13 Divorce · 13B Mutual Consent | HSA: 6 Coparcenary (2005 Daughter Equal) · 8 Class I Heirs · 14 Woman Absolute Owner',
+    numberAnchors: [
+      'HMA Sec. 13B Cooling-Off = 6 months (waivable — Amardeep Singh v. Harveen Kaur 2017)',
+      'HSA 2005 (Vineeta Sharma v. Rakesh Sharma 2020) = Daughter is coparcener by birth even if father died before 2005',
+      'Muslim Law: Mahr = Mandatory dower; Iddat = 3 lunar months (divorce) / 4m 10d (death); Triple Talaq void (Shayara Bano 2017)',
+      'Sec. 125 CrPC / 144 BNSS Maintenance = Secular remedy (Shah Bano 1985; Danial Latifi 2001)'
+    ],
+    examTraps: [
+      'Void marriage (Sec. 11 HMA) vs Voidable (Sec. 12): Bigamy, Sapinda, Prohibited degrees are Void; Impotency/Fraud are Voidable.',
+      'Under HMA Sec. 16, children of void/voidable marriages are legitimate and inherit parents’ property (Revanasiddappa 2023).'
+    ],
+    quickRule: 'HMA 5-9-10-13-13B · HSA Sec. 6 Daughter by Birth · Sec. 14 Absolute Estate · Sec. 125 Secular Maintenance.'
+  },
+  {
+    id: 'mem-admin',
+    subject: 'Administrative Law',
+    shortName: 'Admin Law',
+    category: 'Public Law',
+    mnemonic: 'N-A-R (Natural Justice = Nemo + Audi + Reasoned Order)',
+    mnemonicExpansion: 'Nemo Judex in Causa Sua (No Bias) · Audi Alteram Partem (Hear Other Side) · Reasoned Decisions (Speaking Order)',
+    numberAnchors: [
+      '3 Types of Bias = Pecuniary (automatic disqualification), Personal, Official/Subject-Matter',
+      'Wednesbury Unreasonableness vs Proportionality (now preferred for FRs)',
+      'Delegated Legislation = Essential legislative function CANNOT be delegated (In re Delhi Laws Act 1951)',
+      '5 Writs (Art. 32/226) = Habeas Corpus, Mandamus, Prohibition, Certiorari, Quo Warranto'
+    ],
+    examTraps: [
+      'Certiorari QUASHES an order already passed; Prohibition STOPS a pending proceeding before final order.',
+      'A.K. Kraipak (1969): Natural justice applies even to administrative actions with civil consequences.'
+    ],
+    quickRule: 'N-A-R Natural Justice · Prohibition (Before) vs Certiorari (After) · No Essential Policy Delegation.'
+  },
+  {
+    id: 'mem-adr',
+    subject: 'Arbitration & ADR (1996 Act)',
+    shortName: 'ADR / Arbitration',
+    category: 'Dispute Resolution',
+    mnemonic: '7-8-9-11-16-34-36 (Arbitration Ladder)',
+    mnemonicExpansion: '7 Agreement · 8 Refer to Arbitration · 9 Court Interim Relief · 11 Appointment · 16 Kompetenz-Kompetenz · 34 Set Aside (3m+30d) · 36 Enforcement',
+    numberAnchors: [
+      'Sec. 34 Setting Aside Limitation = 3 months + max 30 days (Sec. 5 Limitation Act does NOT apply beyond 30 days!)',
+      'Sec. 29A Award Time Limit = 12 months from pleadings completion (+6m by party consent)',
+      'Sec. 11(6A): Court only examines existence of arbitration agreement at appointment stage',
+      'Sec. 89 CPC = 4 ADR modes: Arbitration, Conciliation, Judicial Settlement (Lok Adalat), Mediation'
+    ],
+    examTraps: [
+      'Sec. 34 is NOT an appeal on merits — only patent illegality (domestic) or public policy violation.',
+      'Lok Adalat Award (Sec. 21 LSA Act) = Final, binding like Civil Court decree, NO appeal lies.'
+    ],
+    quickRule: '7-8-9-11-16-34-36 · Sec. 34 = 3m+30d Hard Cap · Lok Adalat Award = Decree + No Appeal.'
+  },
+  {
+    id: 'mem-torts-consumer',
+    subject: 'Law of Torts, MV Act & Consumer',
+    shortName: 'Torts & Consumer',
+    category: 'Civil Wrongs',
+    mnemonic: 'D-I-V-S-A (Tort Defences & Liability)',
+    mnemonicExpansion: 'Damnum Sine Injuria (No Remedy) · Injuria Sine Damno (Actionable — Ashby v. White) · Volenti Non Fit Injuria · Strict (Rylands) · Absolute (M.C. Mehta)',
+    numberAnchors: [
+      'Consumer Protection Act 2019 Pecuniary Limits (Revised 2021): District ≤ ₹50 Lakh · State ₹50L–₹2 Cr · National > ₹2 Cr',
+      'Consumer Complaint Limitation = 2 years from cause of action (Sec. 69 CPA 2019)',
+      'Absolute Liability (M.C. Mehta 1987) = Strict Liability MINUS all exceptions (hazardous enterprises)',
+      'Vicarious Liability = Qui facit per alium facit per se · State immunity shrunk (Kasturi Lal vs Vidyawati)'
+    ],
+    examTraps: [
+      'CPA 2019 pecuniary jurisdiction is based on CONSIDERATION PAID, not total claim/compensation demanded!',
+      'Donoghue v. Stevenson (1932) = Neighbour Principle (Duty of Care in Negligence).'
+    ],
+    quickRule: 'Injuria Sine Damno Wins · Absolute = Strict − Exceptions · CPA 2019 = ₹50L / ₹2Cr on Paid Value.'
+  },
+  {
+    id: 'mem-company',
+    subject: 'Company Law (Companies Act, 2013)',
+    shortName: 'Company Law',
+    category: 'Corporate Law',
+    mnemonic: 'S-U-I-C-O (Core Doctrines)',
+    mnemonicExpansion: 'Separate Legal Entity (Salomon) · Ultra Vires (Ashbury) · Indoor Management (Turquand) · Constructive Notice · Oppression & Mismanagement (Sec. 241)',
+    numberAnchors: [
+      'Members Min/Max: OPC (1) · Private (2–200) · Public (7–Unlimited)',
+      'Directors Min: OPC (1) · Private (2) · Public (3) · Max (15, more via Special Resolution)',
+      'CSR Mandatory (Sec. 135) = Net worth ≥ ₹500 Cr OR Turnover ≥ ₹1,000 Cr OR Net Profit ≥ ₹5 Cr → Spend 2%',
+      'NCLT (Original) → NCLAT (Appeal within 45 days) → Supreme Court (60 days)'
+    ],
+    examTraps: [
+      'Indoor Management (Turquand Rule) protects OUTSIDERS against internal irregularities; Constructive Notice protects the COMPANY.',
+      'Foss v. Harbottle = Majority Rule (courts don’t interfere in internal management unless fraud/ultra vires).'
+    ],
+    quickRule: 'Salomon Entity · Turquand Protects Outsiders · CSR 500/1000/5 → 2% · 1-2-7 Members / 1-2-3 Directors.'
+  },
+  {
+    id: 'mem-ipr',
+    subject: 'Intellectual Property Rights (IPR)',
+    shortName: 'IPR',
+    category: 'Commercial Law',
+    mnemonic: 'P20 · T10∞ · C60 · D10+5 · G10',
+    mnemonicExpansion: 'Patent = 20 yrs · Trademark = 10 yrs (renewable forever) · Copyright = Life + 60 yrs · Design = 10 + 5 yrs · GI = 10 yrs (renewable)',
+    numberAnchors: [
+      'Patents Act Sec. 3(d) = Anti-evergreening (Novartis v. Union of India 2013 — Glivec)',
+      'Copyright = Protects EXPRESSION, never raw ideas; registration optional',
+      'Passing Off (Unregistered TM) vs Infringement (Registered TM)',
+      'Compulsory License (Sec. 84 Patents Act) = After 3 years from grant if public need unmet'
+    ],
+    examTraps: [
+      'Copyright exists automatically upon creation; registration is only prima facie evidence, not mandatory.',
+      'Algorithms & mathematical methods per se are NOT patentable under Sec. 3(k) Patents Act.'
+    ],
+    quickRule: 'P20 · T10∞ · C(Life+60) · D15 · Sec. 3(d) Novartis · Copyright = Expression Only.'
+  },
+  {
+    id: 'mem-cyber',
+    subject: 'Cyber Law (IT Act, 2000)',
+    shortName: 'Cyber Law',
+    category: 'Tech & Evidence',
+    mnemonic: '43-65-66-67-69-79 (IT Act Spine)',
+    mnemonicExpansion: '43 Civil Compensation · 65 Source Code Tampering · 66 Computer Offences (66C Identity Theft, 66D Cheating) · 67 Obscenity · 69 Interception · 79 Intermediary Safe Harbour',
+    numberAnchors: [
+      'Sec. 66A Struck Down = Shreya Singhal v. Union of India (2015) (violated Art. 19(1)(a))',
+      'Sec. 79 Safe Harbour = Intermediary exempt if passive conduit & obeys takedown (court/govt order)',
+      'Sec. 65B IEA / Sec. 63 BSA = Certificate required for secondary electronic evidence',
+      'CERT-In = Sec. 70B national cybersecurity nodal agency'
+    ],
+    examTraps: [
+      'Sec. 66A is UNCONSTITUTIONAL since 2015 — do not treat it as an active offence in MCQs.',
+      'Sec. 43 is CIVIL liability (compensation); Sec. 66 adds "dishonestly or fraudulently" making it CRIMINAL.'
+    ],
+    quickRule: '43 Civil vs 66 Criminal · 66A Struck Down (Shreya Singhal) · 79 Safe Harbour.'
+  },
+  {
+    id: 'mem-labour-env-tax',
+    subject: 'Labour, Environment, Tax & Ethics',
+    shortName: 'Labour / Env / Ethics',
+    category: 'AIBE High-Yield Mix',
+    mnemonic: 'P-P-P-S (Env) + 35-49 (Advocates Act)',
+    mnemonicExpansion: 'Env: Polluter Pays · Precautionary Principle · Public Trust · Sustainable Development | Advocates Act: Sec. 35 Professional Misconduct · Sec. 49 BCI Rules',
+    numberAnchors: [
+      'M.C. Mehta Cases: Oleum Gas (Absolute Liability) · Taj Trapezium · Ganga Pollution · Kamal Nath (Public Trust)',
+      'Industrial Disputes Act: Lay-off (2(kkk)), Retrenchment (2(oo) — 1 month notice + 15 days avg pay/yr), Strike/Lockout (22–24)',
+      'Advocates Act 1961: Disciplinary Committee of State Bar Council (Sec. 35) → BCI Appeal (60 days, Sec. 37) → SC (60 days, Sec. 38)',
+      'GST = 101st Constitutional Amendment (Art. 246A, 279A GST Council) · Direct (Income Tax) vs Indirect (GST)'
+    ],
+    examTraps: [
+      'Advocate CANNOT solicit work, advertise (Rule 36 BCI), or charge contingent fees (percentage of decretal amount).',
+      'NGT Act 2010: National Green Tribunal appeals go directly to Supreme Court within 90 days (Sec. 22).'
+    ],
+    quickRule: 'Env = Polluter Pays + Public Trust · Ethics = Sec. 35 SBC → 37 BCI (60d) → 38 SC (60d) · GST = 101st Amend.'
   }
 ];
 

@@ -5,9 +5,6 @@ import {
   Award, 
   FileCheck, 
   CheckCircle2, 
-  AlertCircle, 
-  ExternalLink,
-  ShieldAlert,
   Info
 } from 'lucide-react';
 

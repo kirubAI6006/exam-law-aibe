@@ -9,8 +9,7 @@ import {
   CheckCircle2, 
   RotateCcw, 
   ShieldAlert,
-  Info,
-  Layers
+  Info
 } from 'lucide-react';
 
 interface ExamViewProps {

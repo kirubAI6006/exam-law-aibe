@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import type { Question, Answer, ExamResult } from '../types';
 import { ExamEngine } from '../services/examEngine';
 import {
-  HelpCircle,
   Flag,
   RotateCcw,
   Check,
@@ -319,7 +318,7 @@ export const ResultView: React.FC<ResultViewProps> = ({
         {/* QUESTIONS DISPLAY */}
         {viewMode === 'card' ? (
           <div className="space-y-4">
-            {filteredQuestions.map((q, idx) => {
+            {filteredQuestions.map((q) => {
               const isWithdrawn = q.status === "withdrawn" || q.scorable === false;
               const userChoice = answers[q.id] || null;
               const isCorrect = ExamEngine.isAnswerCorrect(userChoice, q.correctAnswer);

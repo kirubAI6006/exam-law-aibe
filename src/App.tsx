@@ -659,11 +659,13 @@ export function App() {
               />
             ) : (
               <QuickReferenceView
+                examTrack={examTrack}
                 onSelectSubject={(subjId) => {
                   setQuickRefSubjectId(subjId);
                   window.location.hash = `quick-ref/${subjId}`;
                 }}
                 onStartPractice={(subjId, limit) => handleStartSubjectPractice(subjId, limit)}
+                onNavigate={handleSelectTab}
               />
             )}
           </Suspense>

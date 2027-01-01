@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import type { StrategyItem, SyllabusItem } from '../types';
+import type { StrategyItem } from '../types';
 import { OFFICIAL_SUBJECTS } from '../data/subjects';
 import { 
   Compass, 
@@ -8,13 +8,10 @@ import {
   HelpCircle, 
   Calendar, 
   RotateCcw, 
-  BookOpen, 
-  CheckCircle2, 
   AlertTriangle, 
   ArrowRight,
   ShieldCheck,
-  Check,
-  Filter
+  Check
 } from 'lucide-react';
 
 interface StrategyTipsViewProps {

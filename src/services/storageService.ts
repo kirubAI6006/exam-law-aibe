@@ -1,4 +1,4 @@
-import type { Attempt, QuestionPerformance, Answer } from '../types';
+import type { Attempt, QuestionPerformance } from '../types';
 
 const STORAGE_VERSION = 1;
 const STORAGE_PREFIX = `aibe_prep_v${STORAGE_VERSION}_`;

@@ -28,9 +28,11 @@ A free, mobile-first Indian law examination preparation web & PWA application co
 - Complete coverage across **18 official Bar Council of India examinations** (**AIBE IV through AIBE XXI**).
 - Exactly **1,800 validated questions** (100 questions per exam) with zero negative marking and BCI withdrawn/multi-answer handling preserved unchanged.
 
-### 4. Legal Quick Reference & 5-Part Case Briefs (`QuickReferenceMindMap.tsx`)
-- Interactive **Constitutional Law** pilot with 7 branches (`ChapterMindMap`, `CaseLawMindMap`, `SectionConnectorTable`, `ConceptConnector`, `HotPoints`, `15MinuteRevision`, `AIBEQuestionLinks`).
-- In-page `QuickInfoModal` popups for all 15 landmark cases structured with **Facts, Issues, Legal Provisions, Reasons & Applications, and Summary**.
+### 4. Legal Quick Reference, Memory Tips & Mindmaps/Flowcharts
+- **Track-Aware Breadcrumbs (`Breadcrumbs.tsx`)**: Persistent navigation trail across every sub-screen and exam result view (Forest Green/Yellow for Civil Judge TN, Crimson/Blue for AIBE).
+- **Legal Quick Reference (`QuickReferenceView.tsx` & `QuickReferenceMindMap.tsx`)**: Track-aware hub with interactive **Constitutional Law** 7-branch pilot (`ChapterMindMap`, `CaseLawMindMap`, `SectionConnectorTable`, `ConceptConnector`, `HotPoints`, `15MinuteRevision`, `AIBEQuestionLinks`) + 5-part `QuickInfoModal` case briefs (Facts, Issues, Legal Provisions, Reasons & Applications, Summary), plus 1-click links to Memory Tips, Flowcharts, and 10Q Practice for every syllabus subject.
+- **Memory Tips & Tricks (`MemoryTipsView.tsx`)**: 17 law subjects (mnemonics, section/number anchors, exam traps), Criminal (`C-F-C-P-E-R-O`) & Civil (`C-P-I-E-F-D`) Judgment Writing formulas, and 14 landmark case memory hooks with Hide/Reveal active-recall mode.
+- **Mindmaps & Flowcharts (`MindmapsFlowchartsView.tsx`)**: 12 visual subject lifecycles/decision maps (CPC, CrPC/BNSS, Evidence/BSA, Constitution, NI Act, Contract, Limitation, TPA/SRA, ADR, Family, Corporate/IPR/Cyber, TN Rent) and 6 chronological Supreme Court judgement evolution chains.
 
 ### 5. Interactive Help & Study Guide (`HelpGuideView.tsx`)
 - Built-in **Help & Guide** screen explaining **How to Use This App** and **How to Study** for both **Civil Judge (TN)** and **AIBE**, with an inline track switcher.
@@ -100,9 +102,13 @@ aibe-exam-preparation-agent/
 │   └── extract_judiciary_pdfs.py                # Recursive PDF-to-JSON extractor (pypdf)
 ├── src/
 │   ├── components/
+│   │   ├── Breadcrumbs.tsx                      # Track-aware navigation trail across all sub-screens
 │   │   ├── CivilJudgeHomeView.tsx               # Default TN CJ Home: 5-pillar hub, 13 subjects & mocks
 │   │   ├── JudiciaryWritingView.tsx             # Judgment (10), English (11) & Essay (10) Writing Hub
 │   │   ├── LandmarkJudgementsView.tsx           # 933 Landmark Cases (5 categories -> 17 subjects)
+│   │   ├── MemoryTipsView.tsx                   # 17-subject mnemonics, judgment formulas & case hooks
+│   │   ├── MindmapsFlowchartsView.tsx           # 12 subject flowcharts/maps & 6 SC evolution chains
+│   │   ├── QuickReferenceView.tsx               # Track-aware Quick Reference hub & subject launcher
 │   │   ├── HelpGuideView.tsx                    # How to Study & Use App guide with track switcher
 │   │   ├── HomeView.tsx                         # AIBE Home: 18 papers, Quick Ref pills & syllabus
 │   │   ├── Navbar.tsx                           # Clean desktop header + mobile bottom tab bar
@@ -132,18 +138,22 @@ aibe-exam-preparation-agent/
 │   │   │   ├── judgements-crim-01-crpc.json … judgements-crim-02-ipc.json
 │   │   │   ├── judgements-civil-01-contract.json … judgements-civil-08-partnership.json
 │   │   │   └── judgements-family-01-hindu-law.json … judgements-family-02-muslim-law.json
+│   │   ├── memory-tips/index.ts                 # 17 subjects, 2 judgment formulas & 14 case hooks
+│   │   ├── mindmaps/index.ts                    # 12 subject flowcharts & 6 SC judgement chains
 │   │   ├── quick-reference/                     # Constitutional Law pilot (15 5-part case briefs)
 │   │   └── exams.ts / questions.ts / subjects.ts # AIBE 18 exams, 1,800 Qs, 19 subjects
 │   ├── services/
 │   │   ├── examEngine.ts                        # Multi-track scoring, negative marks, shuffle & analytics
 │   │   └── storageService.ts                    # LocalStorage persistence for attempts & mistake loop
+│   ├── utils/quickInfoBuilders.ts               # QuickInfoModal payload builders
 │   └── types/index.ts                           # Strict TypeScript models (ExamTrack, Question, etc.)
 └── tests/
     ├── examEngine.test.ts                       # AIBE scoring & withdrawn regression tests (4)
     ├── quickRef.test.ts                         # Quick Reference graph integrity tests (6)
     ├── tnCivilJudge.test.ts                     # TN CJ MCQs, negative marks, shuffle & analytics (7)
     ├── landmarkJudgements.test.ts               # 933 Landmark Judgements integrity tests (2)
-    └── judiciaryWriting.test.ts                 # 31 Judgment/English/Essay modules tests (2)
+    ├── judiciaryWriting.test.ts                 # 31 Judgment/English/Essay modules tests (3)
+    └── studyTools.test.ts                       # Memory Tips & Mindmaps/Flowcharts integrity tests (5)
 ```
 
 ---

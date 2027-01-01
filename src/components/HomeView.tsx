@@ -3,23 +3,14 @@ import type { Subject, Exam, Question, AibeStatistic, ExamTrack } from '../types
 import statisticsData from '../data/aibeStatistics.json';
 import { QUICK_REF } from '../data/quick-reference';
 import {
-  BookOpen,
   Sparkles,
-  Clock,
   ArrowRight,
   Scale,
   RotateCcw,
-  CheckCircle2,
   FileText,
-  TrendingUp,
-  ExternalLink,
-  ShieldCheck,
-  Award,
-  Layers,
   LayoutGrid,
   List,
   Compass,
-  Gavel,
   Brain,
   GitBranch
 } from 'lucide-react';
@@ -40,7 +31,6 @@ export const HomeView: React.FC<HomeViewProps> = ({
   exams,
   questions,
   onNavigate,
-  onSelectTrack,
   onStartExam,
   onPracticeMistakes,
   mistakesCount

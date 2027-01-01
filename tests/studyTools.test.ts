@@ -11,7 +11,7 @@ import {
 
 describe('Study Tools Datasets (Memory Tips & Mindmaps/Flowcharts)', () => {
   it('SUBJECT_MEMORY_TIPS has unique IDs and non-empty mnemonics, anchors, and traps', () => {
-    expect(SUBJECT_MEMORY_TIPS.length).toBeGreaterThanOrEqual(8);
+    expect(SUBJECT_MEMORY_TIPS.length).toBeGreaterThanOrEqual(16);
     const ids = new Set(SUBJECT_MEMORY_TIPS.map(s => s.id));
     expect(ids.size).toBe(SUBJECT_MEMORY_TIPS.length);
 
@@ -46,7 +46,7 @@ describe('Study Tools Datasets (Memory Tips & Mindmaps/Flowcharts)', () => {
   });
 
   it('SUBJECT_FLOWCHARTS has unique IDs and connected non-empty nodes', () => {
-    expect(SUBJECT_FLOWCHARTS.length).toBeGreaterThanOrEqual(6);
+    expect(SUBJECT_FLOWCHARTS.length).toBeGreaterThanOrEqual(12);
     const ids = new Set(SUBJECT_FLOWCHARTS.map(f => f.id));
     expect(ids.size).toBe(SUBJECT_FLOWCHARTS.length);
     for (const flow of SUBJECT_FLOWCHARTS) {
@@ -59,7 +59,7 @@ describe('Study Tools Datasets (Memory Tips & Mindmaps/Flowcharts)', () => {
   });
 
   it('JUDGEMENT_CHAINS has unique IDs and ordered chronological case nodes', () => {
-    expect(JUDGEMENT_CHAINS.length).toBeGreaterThanOrEqual(4);
+    expect(JUDGEMENT_CHAINS.length).toBeGreaterThanOrEqual(6);
     const ids = new Set(JUDGEMENT_CHAINS.map(c => c.id));
     expect(ids.size).toBe(JUDGEMENT_CHAINS.length);
     for (const chain of JUDGEMENT_CHAINS) {

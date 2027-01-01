@@ -138,6 +138,79 @@ export const SUBJECT_FLOWCHARTS: SubjectFlowchart[] = [
       { step: '04', title: 'Fresh Period Extensions', provision: 'Sec. 18 & 19', detail: 'Written signed acknowledgement (18) or part payment (19) BEFORE expiry starts fresh period.' },
       { step: '05', title: 'Condonation vs Extinguishment', provision: 'Sec. 5 & Sec. 27', detail: 'Sec. 5 condones appeals/apps only (never suits); Sec. 27 extinguishes property title after 12 yrs.' }
     ]
+  },
+  {
+    id: 'flow-tpa-sra',
+    subject: 'Property (TPA) & Specific Relief (SRA)',
+    shortName: 'TPA & SRA',
+    kind: 'mindmap',
+    title: 'Property Transfers & Equitable Remedies Map',
+    subtitle: 'Transfer Rules → 6 Mortgages → Part Performance → Specific Performance',
+    nodes: [
+      { step: '01', title: 'What Can Be Transferred?', provision: 'Sec. 5 & 6 TPA', detail: 'Living person to living person; Sec. 6 bars transfer of Spes Successionis, mere right to sue, public office.', trap: 'Sec. 52 Lis Pendens: Transfer during pending suit is NOT void, only subservient to decree.' },
+      { step: '02', title: 'Doctrine of Election & Part Performance', provision: 'Sec. 35 & 53A TPA', detail: 'Cannot approbate & reprobate (35); Written contract + possession + readiness shields transferee (53A).', trap: 'Sec. 53A is a SHIELD only, never a sword to claim title.' },
+      { step: '03', title: 'Sale, Mortgage, Lease & Gift', provision: 'Sec. 54, 58, 105, 122 TPA', detail: 'Sale ≥ ₹100 needs registration; 6 Mortgages (S-C-U-E-T-A); Lease > 1 yr registered; Gift needs acceptance.' },
+      { step: '04', title: 'Specific Performance (2018 Rule)', provision: 'Sec. 10, 14, 16, 20A SRA', detail: 'Post-2018 amendment, Specific Performance is mandatory rule unless barred u/s 14 or 16.', trap: 'Sec. 20A bars injunctions delaying infrastructure projects.' },
+      { step: '05', title: 'Possession, Declaration & Injunction', provision: 'Sec. 6, 34, 38 SRA', detail: 'Sec. 6 summary possession within 6 months (no appeal/review); Sec. 34 declaration needs further relief if able.' }
+    ]
+  },
+  {
+    id: 'flow-adr',
+    subject: 'Arbitration & Conciliation Act, 1996',
+    shortName: 'ADR / Arbitration',
+    kind: 'flowchart',
+    title: 'Arbitration Lifecycle Flowchart',
+    subtitle: 'Agreement → Reference → Interim Relief → Award → Sec. 34 Challenge → Execution',
+    nodes: [
+      { step: '01', title: 'Valid Arbitration Agreement', provision: 'Sec. 7', detail: 'Must be in writing (clause or separate agreement, including exchange of emails/letters).' },
+      { step: '02', title: 'Judicial Reference & Appointment', provision: 'Sec. 8 & Sec. 11', detail: 'Court refers parties u/s 8; HC/SC appoints arbitrator u/s 11 if parties fail to agree.' },
+      { step: '03', title: 'Interim Measures & Jurisdiction', provision: 'Sec. 9, 16, 17', detail: 'Court (Sec. 9) or Tribunal (Sec. 17) grants interim protection; Tribunal rules on own jurisdiction (Sec. 16).' },
+      { step: '04', title: 'Arbitral Award (12-Month Clock)', provision: 'Sec. 29A & 31', detail: 'Reasoned signed award within 12 months of pleadings completion (+6m by mutual consent).' },
+      { step: '05', title: 'Setting Aside & Enforcement', provision: 'Sec. 34 & 36', detail: 'Challenge within 3 months (+30 days max) only on limited grounds; enforced as CPC decree u/s 36.', trap: 'Sec. 5 Limitation Act CANNOT condone delay beyond 3m + 30d.' }
+    ]
+  },
+  {
+    id: 'flow-family',
+    subject: 'Family Law (Hindu & Muslim)',
+    shortName: 'Family Law',
+    kind: 'mindmap',
+    title: 'Matrimonial Relief & Succession Map',
+    subtitle: 'Validity → Remedies (RCR/JS/Divorce) → Maintenance → Coparcenary',
+    nodes: [
+      { step: '01', title: 'Marriage Validity Check', provision: 'Sec. 5, 11, 12 HMA', detail: 'Bigamy, Sapinda, Prohibited degrees = Void (11); Impotency, Fraud, Unsound mind = Voidable (12).' },
+      { step: '02', title: 'Matrimonial Remedies', provision: 'Sec. 9, 10, 13, 13B HMA', detail: 'RCR (9), Judicial Separation (10), Fault Divorce (13), Mutual Consent (13B — 6m cooling off waivable).' },
+      { step: '03', title: 'Maintenance & Alimony', provision: 'Sec. 24, 25 HMA · Sec. 125 CrPC / 144 BNSS', detail: 'Pendente lite (24), Permanent alimony (25), Secular summary maintenance for all religions (125/144).' },
+      { step: '04', title: 'Hindu Succession & Coparcenary', provision: 'Sec. 6, 8, 14 HSA 1956', detail: 'Daughter is coparcener by birth (Vineeta Sharma 2020); Hindu female is absolute owner (Sec. 14).' },
+      { step: '05', title: 'Muslim Personal Law Essentials', provision: 'Mahr, Iddat, Talaq, Hiba', detail: 'Triple Talaq unconstitutional (Shayara Bano 2017); Hiba = Declaration + Acceptance + Delivery of Possession.' }
+    ]
+  },
+  {
+    id: 'flow-company-ipr',
+    subject: 'Company Law, IPR & Cyber Law',
+    shortName: 'Corporate / IPR / Cyber',
+    kind: 'mindmap',
+    title: 'Corporate, IPR & Cyber Law Quick Map',
+    subtitle: 'Doctrines, Statutory Durations & IT Act Liability Split',
+    nodes: [
+      { step: '01', title: 'Company Core Doctrines', provision: 'Companies Act, 2013', detail: 'Separate Entity (Salomon), Ultra Vires (Ashbury), Indoor Management (Turquand), Lifting Corporate Veil.' },
+      { step: '02', title: 'Corporate Governance & NCLT', provision: 'Sec. 135, 149, 241', detail: 'CSR 2% rule (500/1000/5 Cr); Independent & Woman Directors; Oppression/Mismanagement before NCLT → NCLAT (45d).' },
+      { step: '03', title: 'IPR Protection Durations', provision: 'Patents / TM / Copyright', detail: 'Patent 20 yrs (Sec. 3(d) Novartis); Trademark 10 yrs ∞; Copyright Life+60 yrs (expression only); Design 10+5 yrs.' },
+      { step: '04', title: 'Cyber Liability & Safe Harbour', provision: 'Sec. 43, 66, 79 IT Act', detail: 'Sec. 43 Civil compensation vs Sec. 66 Criminal fraud; Sec. 66A struck down (Shreya Singhal); Sec. 79 Intermediary immunity.' }
+    ]
+  },
+  {
+    id: 'flow-tn-local',
+    subject: 'TN Local Acts & Civil Appeals',
+    shortName: 'TN Rent & Local',
+    kind: 'flowchart',
+    title: 'TN RRLT Act 2017 Tenancy Dispute Flow',
+    subtitle: 'Written Agreement → Rent Authority → Rent Court → Rent Tribunal',
+    nodes: [
+      { step: '01', title: 'Mandatory Written Agreement', provision: 'Sec. 4 TN RRLT Act', detail: 'All tenancies must be in writing and registered with Rent Authority; security deposit capped at 3 months (residential).' },
+      { step: '02', title: 'Rent Authority (Admin & Registration)', provision: 'Sec. 30–31', detail: 'Deputy Collector rank; registers agreements, resolves rent revision & essential service disputes.' },
+      { step: '03', title: 'Rent Court (Eviction Proceedings)', provision: 'Sec. 21 & 32', detail: 'Civil Judge rank; handles eviction for default (2m), sub-letting, misuse, bona fide requirement, or no written agreement.', trap: 'Sec. 21(2)(a): Failure to execute written agreement itself is an eviction ground!' },
+      { step: '04', title: 'Rent Tribunal & Civil Court Bar', provision: 'Sec. 38 & 40', detail: 'Appeal lies to Rent Tribunal (District Judge) within 30 days; Civil Court jurisdiction barred u/s 40.' }
+    ]
   }
 ];
 
@@ -191,6 +264,30 @@ export const JUDGEMENT_CHAINS: JudgementChain[] = [
       { year: 2014, name: 'Anvar P.V. v. P.K. Basheer', provision: 'Sec. 65B IEA', shift: 'Overruled Navjot Sandhu; Sec. 65B is a complete code — certificate mandatory.' },
       { year: 2018, name: 'Shafhi Mohammad v. State of H.P.', provision: 'Sec. 65B(4)', shift: 'Relaxed certificate requirement where party is not in possession of device.' },
       { year: 2020, name: 'Arjun Panditrao Khotkar v. Kailash Kushanrao', provision: 'Sec. 65B / 63 BSA', shift: 'Overruled Shafhi Mohammad; reaffirmed Anvar P.V. — certificate mandatory for secondary copies.' }
+    ]
+  },
+  {
+    id: 'chain-federalism-356',
+    subject: 'Constitution (Federalism & Secularism)',
+    title: 'President’s Rule (Art. 356) & Judicial Review Chain',
+    theme: 'From Non-Justiciable Political Question to Strict Floor Test',
+    cases: [
+      { year: 1977, name: 'State of Rajasthan v. Union of India', provision: 'Art. 356', shift: 'Wide executive latitude, but held mala fide or wholly extraneous proclamation can be reviewed.' },
+      { year: 1994, name: 'S.R. Bommai v. Union of India', provision: 'Art. 356 & Secularism', shift: '9-judge bench: Art. 356 is justiciable; majority proved only via Floor Test; Secularism & Federalism are Basic Structure.' },
+      { year: 2006, name: 'Rameshwar Prasad v. Union of India', provision: 'Art. 356', shift: 'Struck down dissolution of Bihar Assembly based on Governor’s unverified report of horse-trading.' },
+      { year: 2016, name: 'Nabam Rebia v. Deputy Speaker', provision: 'Art. 163 & 174', shift: 'Governor cannot summon/advance Assembly session at own discretion bypassing Council of Ministers.' }
+    ]
+  },
+  {
+    id: 'chain-env-torts',
+    subject: 'Environmental & Tort Liability',
+    title: 'Strict Liability to Absolute Liability & Public Trust',
+    theme: 'Evolution of Industrial & Environmental Accountability in India',
+    cases: [
+      { year: 1868, name: 'Rylands v. Fletcher', provision: 'Strict Liability', shift: 'Escape of non-natural dangerous thing creates liability, subject to Act of God / third-party exceptions.' },
+      { year: 1987, name: 'M.C. Mehta v. Union of India (Oleum Gas)', provision: 'Art. 21 & 32', shift: 'Created Absolute Liability in India — NO exceptions for hazardous industries; compensation scales with capacity.' },
+      { year: 1996, name: 'Vellore Citizens Welfare Forum v. UOI', provision: 'Art. 21 & EPA', shift: 'Incorporated Precautionary Principle & Polluter Pays Principle into Indian municipal law.' },
+      { year: 1997, name: 'M.C. Mehta v. Kamal Nath', provision: 'Public Trust Doctrine', shift: 'State holds natural resources (rivers, forests, air) as trustee for the public; cannot alienate for private gain.' }
     ]
   }
 ];
