@@ -125,6 +125,17 @@ import {
   CMA_PRACTICE_QUESTIONS,
   getQuestionsForCmaModule
 } from '../src/data/cma-learning-centre';
+import {
+  TENANCY_EXPLAINERS,
+  TENANCY_CHAPTERS,
+  TENANCY_BARE_ACT_PROVISIONS,
+  TENANCY_CASE_LAWS,
+  TENANCY_MIND_MAPS,
+  TENANCY_PRACTICE_MODULES,
+  TENANCY_ORIGINAL_ANCHOR_MCQS,
+  TENANCY_PRACTICE_QUESTIONS,
+  getQuestionsForTenancyModule
+} from '../src/data/tenancy-learning-centre';
 import { computeLimitation } from '../src/utils/limitationCalc';
 import { computeNi138Timeline } from '../src/utils/ni138TimelineCalc';
 import type { VisualMindNode } from '../src/types/visualLearning';
@@ -861,6 +872,42 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
 
     for (const mod of CMA_PRACTICE_MODULES) {
       const qs = getQuestionsForCmaModule(mod.id, mod.defaultQuestionCount);
+      expect(qs.length).toBe(mod.defaultQuestionCount);
+      expect(new Set(qs.map(q => q.id)).size).toBe(mod.defaultQuestionCount);
+      for (const q of qs) {
+        const opts = Object.values(q.options).map(o => o.trim().toLowerCase()).filter(Boolean);
+        expect(new Set(opts).size).toBe(4);
+      }
+    }
+  });
+
+  it('verifies Subject 12 Tamil Nadu Tenancy Laws Learning Centre (15 explainers, 8 Official 2017 Act Chapters + Repealed 1960 Act, 16 Bare Act groups, 12 practice modules, 120+ verified MCQs, 15 mind maps & 15 SC/Madras HC cases)', () => {
+    expect(TENANCY_EXPLAINERS.length).toBe(15);
+    expect(new Set(TENANCY_EXPLAINERS.map(e => e.id)).size).toBe(15);
+    for (const e of TENANCY_EXPLAINERS) {
+      expect(e.verificationStatus).toBe('Verified Against Primary Source');
+      expect(e.essentialIngredients.length).toBeGreaterThanOrEqual(1);
+      expect(e.relevantCaseLaw.length).toBeGreaterThanOrEqual(1);
+    }
+    expect(TENANCY_CHAPTERS.length).toBe(9);
+    expect(TENANCY_CHAPTERS.some(c => c.status === 'Repealed' && c.title.includes('1960'))).toBe(true);
+    expect(TENANCY_BARE_ACT_PROVISIONS.length).toBe(16);
+    expect(TENANCY_BARE_ACT_PROVISIONS.some(p => p.statutoryText.includes('Sec. 47(1)'))).toBe(true);
+    expect(TENANCY_BARE_ACT_PROVISIONS.some(p => p.statutoryText.includes('TN Act 39 of 2018'))).toBe(true);
+    expect(TENANCY_PRACTICE_MODULES.length).toBe(12);
+    expect(TENANCY_ORIGINAL_ANCHOR_MCQS.length).toBe(40);
+    expect(TENANCY_PRACTICE_QUESTIONS.length).toBeGreaterThanOrEqual(120);
+    expect(TENANCY_MIND_MAPS.length).toBe(15);
+    expect(TENANCY_CASE_LAWS.length).toBe(15);
+    expect(TENANCY_CASE_LAWS.some(c => c.caseName.includes('Muruganandam'))).toBe(true);
+    expect(TENANCY_CASE_LAWS.some(c => c.caseName.includes('Shanmugam'))).toBe(true);
+    expect(TENANCY_CASE_LAWS.some(c => c.caseName.includes('Bhupal Prasad'))).toBe(true);
+    expect(TENANCY_CASE_LAWS.some(c => c.caseName.includes('Dilbahar Singh'))).toBe(true);
+    expect(TENANCY_CASE_LAWS.some(c => c.caseName.includes('East India Corporation'))).toBe(true);
+    expect(TENANCY_CASE_LAWS.some(c => c.caseName.includes('Natraj Studios'))).toBe(true);
+
+    for (const mod of TENANCY_PRACTICE_MODULES) {
+      const qs = getQuestionsForTenancyModule(mod.id, mod.defaultQuestionCount);
       expect(qs.length).toBe(mod.defaultQuestionCount);
       expect(new Set(qs.map(q => q.id)).size).toBe(mod.defaultQuestionCount);
       for (const q of qs) {

@@ -140,6 +140,17 @@ import {
   CMA_REVISION_CHEATSHEET,
   getQuestionsForCmaModule
 } from '../../data/cma-learning-centre';
+import {
+  TENANCY_EXPLAINERS,
+  TENANCY_CHAPTERS,
+  TENANCY_BARE_ACT_PROVISIONS,
+  TENANCY_CASE_LAWS,
+  TENANCY_MIND_MAPS,
+  TENANCY_PRACTICE_MODULES,
+  TENANCY_MAINS_QUESTIONS,
+  TENANCY_REVISION_CHEATSHEET,
+  getQuestionsForTenancyModule
+} from '../../data/tenancy-learning-centre';
 import { SCHEDULE_PRESETS, computeLimitation } from '../../utils/limitationCalc';
 import { computeNi138Timeline } from '../../utils/ni138TimelineCalc';
 
@@ -1485,4 +1496,52 @@ const CMA_CONFIG: SubjectLearningCentreConfig = {
 
 export const CmaLearningCentreView: React.FC<{ onBack?: () => void }> = ({ onBack }) => (
   <SubjectLearningCentreView config={CMA_CONFIG} onBack={onBack} />
+);
+
+const TENANCY_CONFIG: SubjectLearningCentreConfig = {
+  storageKey: 'tn_tenancy_learning_progress_v1',
+  breadcrumb: 'Tamil Nadu State Property Law › TN Tenancy Laws 2017 (Subject 12)',
+  title: 'Tamil Nadu Tenancy Laws Learning Centre — TN Act 42 of 2017, 2019 Rules, 1960 Historical Act, TPA & CPC (100% In-App)',
+  shortLabel: 'TN Tenancy 2017',
+  bareActLabel: '2017 Act / Rules / TPA',
+  statutoryLabel: 'TN Tenancy',
+  revisionLeftTitle: 'TN Act 42 of 2017 Statutory Timelines & Disposal Clocks',
+  revisionRightTitle: 'TN Amendments, Forum Split, Double Rent & 1960 vs 2017 Traps',
+  partsTabLabel: 'Chapters I–VIII',
+  parts: TENANCY_CHAPTERS,
+  applicabilityModes: [
+    {
+      id: 'tn-2017-current',
+      label: 'Current: TN Act 42 of 2017 (w.e.f. 22 Feb 2019)',
+      badge: 'Current Law',
+      guidance: 'Governs all urban tenancies in Tamil Nadu (8 Chapters, 47 Sections, 3 Schedules + 2019 Rules). Mandatory written agreement & 90-day Rent Authority registration (Sec. 4); contractual agreed rent (Sec. 8 — NO fair rent); security deposit "as agreed" u/TN Act 39 of 2018; Rent Authority (4/10/14/20) vs Rent Court (21–24, 60d/90d summary trial) vs Rent Tribunal (30d appeal, FINAL u/38(5) — Art. 227 only!).',
+      example: 'For a pre-2019 oral tenant who failed to sign a written agreement within 575 days, the landlord can seek eviction directly u/s 21(2)(a) before the Rent Court (Muruganandam v. J. Joseph, Madras HC 2022).'
+    },
+    {
+      id: 'tn-1960-historical',
+      label: 'Historical / Repealed: 1960 Rent Control Act',
+      badge: 'Repealed w/ Savings',
+      guidance: 'TN Buildings (Lease & Rent Control) Act, 1960 was REPEALED u/s 47(1) w.e.f. 22 Feb 2019. Saved u/s 47(2) ONLY for pre-22 Feb 2019 pending RCOP/RCA/CRP proceedings (which retain 9%/12% Fair Rent, Wilful Default, 15-day appeal, and Sec. 25 HC Revision). Never apply 1960 Act to new post-2019 filings!',
+      example: 'An RCOP filed in 2018 for wilful default continues under the 1960 Act u/s 47(2) unless withdrawn within 270 days to re-file under the 2017 Act.'
+    },
+    {
+      id: 'tn-tpa-cpc',
+      label: 'TPA 1882 & CPC 1908 Integration (Exempt & Title Suits)',
+      badge: 'TPA / CPC Bridge',
+      guidance: 'Premises exempt u/s 3 (Govt, local authorities, Factories Act, notified trusts) and rural/agricultural leases follow TPA Secs. 105–117 (15-day notice u/s 106). Under Sec. 40(1), Civil Courts & Arbitration (Natraj Studios) are BARRED for covered urban evictions, while Sec. 40(2) EXPRESSLY SAVES Civil Court jurisdiction over Title & Ownership.',
+      example: 'A landlord selling tenanted premises automatically transfers all lessor rights to the buyer u/s 109 TPA & Sec. 2(c) TN Act 42 of 2017.'
+    }
+  ],
+  explainers: TENANCY_EXPLAINERS,
+  bareActProvisions: TENANCY_BARE_ACT_PROVISIONS,
+  caseLaws: TENANCY_CASE_LAWS,
+  mindMaps: TENANCY_MIND_MAPS,
+  practiceModules: TENANCY_PRACTICE_MODULES,
+  mainsQuestions: TENANCY_MAINS_QUESTIONS,
+  revisionCheatsheet: TENANCY_REVISION_CHEATSHEET,
+  getQuestionsForModule: getQuestionsForTenancyModule
+};
+
+export const TenancyLearningCentreView: React.FC<{ onBack?: () => void }> = ({ onBack }) => (
+  <SubjectLearningCentreView config={TENANCY_CONFIG} onBack={onBack} />
 );
