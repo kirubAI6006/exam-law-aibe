@@ -72,6 +72,16 @@ import {
   SRA_ORIGINAL_ANCHOR_MCQS,
   getQuestionsForSraModule
 } from '../src/data/sra-learning-centre';
+import {
+  LIMITATION_EXPLAINERS,
+  LIMITATION_PARTS,
+  LIMITATION_BARE_ACT_PROVISIONS,
+  LIMITATION_CASE_LAWS,
+  LIMITATION_MIND_MAPS,
+  LIMITATION_PRACTICE_MODULES,
+  LIMITATION_ORIGINAL_ANCHOR_MCQS,
+  getQuestionsForLimitationModule
+} from '../src/data/limitation-learning-centre';
 import { computeLimitation } from '../src/utils/limitationCalc';
 import type { VisualMindNode } from '../src/types/visualLearning';
 
@@ -612,6 +622,39 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
       const qs = getQuestionsForSraModule(mod.id, 20);
       expect(qs.length).toBe(20);
       expect(new Set(qs.map(q => q.id)).size).toBe(20);
+      for (const q of qs) {
+        const opts = Object.values(q.options).map(o => o.trim().toLowerCase()).filter(Boolean);
+        expect(new Set(opts).size).toBe(4);
+      }
+    }
+  });
+
+  it('verifies Subject 07 Limitation Act, 1963 Learning Centre (18 explainers, 5 Parts, 19 Secs/Schedule entries incl. Repealed Sec. 28, 16 practice modules, 25 original + 200 bank MCQs, 17 mind maps & all 18 SC cases)', () => {
+    expect(LIMITATION_EXPLAINERS.length).toBe(18);
+    expect(new Set(LIMITATION_EXPLAINERS.map(e => e.id)).size).toBe(18);
+    for (const e of LIMITATION_EXPLAINERS) {
+      expect(e.verificationStatus).toBe('Verified Against Primary Source');
+      expect(e.essentialIngredients.length).toBeGreaterThanOrEqual(2);
+      expect(e.relevantCaseLaw.length).toBeGreaterThanOrEqual(1);
+    }
+    expect(LIMITATION_PARTS.length).toBe(5);
+    expect(LIMITATION_BARE_ACT_PROVISIONS.length).toBe(19);
+    expect(LIMITATION_BARE_ACT_PROVISIONS.some(p => p.number.includes('28') && p.statutoryText.includes('Repealed'))).toBe(true);
+    expect(LIMITATION_PRACTICE_MODULES.length).toBe(16);
+    expect(LIMITATION_ORIGINAL_ANCHOR_MCQS.length).toBe(25);
+    expect(LIMITATION_MIND_MAPS.length).toBe(17);
+    expect(LIMITATION_CASE_LAWS.length).toBe(18);
+    expect(LIMITATION_CASE_LAWS.some(c => c.caseName.includes('Katiji'))).toBe(true);
+    expect(LIMITATION_CASE_LAWS.some(c => c.caseName.includes('Consolidated Engineering'))).toBe(true);
+    expect(LIMITATION_CASE_LAWS.some(c => c.caseName.includes('Shapoor Freedom Mazda'))).toBe(true);
+    expect(LIMITATION_CASE_LAWS.some(c => c.caseName.includes('Ravinder Kaur Grewal'))).toBe(true);
+    expect(LIMITATION_CASE_LAWS.some(c => c.caseName.includes('Khatri Hotels'))).toBe(true);
+    expect(LIMITATION_CASE_LAWS.some(c => c.caseName.includes('Dahiben'))).toBe(true);
+
+    for (const mod of LIMITATION_PRACTICE_MODULES) {
+      const qs = getQuestionsForLimitationModule(mod.id, mod.defaultQuestionCount);
+      expect(qs.length).toBe(mod.defaultQuestionCount);
+      expect(new Set(qs.map(q => q.id)).size).toBe(mod.defaultQuestionCount);
       for (const q of qs) {
         const opts = Object.values(q.options).map(o => o.trim().toLowerCase()).filter(Boolean);
         expect(new Set(opts).size).toBe(4);

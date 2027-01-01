@@ -85,6 +85,18 @@ import {
   SRA_REVISION_CHEATSHEET,
   getQuestionsForSraModule
 } from '../../data/sra-learning-centre';
+import {
+  LIMITATION_EXPLAINERS,
+  LIMITATION_PARTS,
+  LIMITATION_BARE_ACT_PROVISIONS,
+  LIMITATION_CASE_LAWS,
+  LIMITATION_MIND_MAPS,
+  LIMITATION_PRACTICE_MODULES,
+  LIMITATION_MAINS_QUESTIONS,
+  LIMITATION_REVISION_CHEATSHEET,
+  getQuestionsForLimitationModule
+} from '../../data/limitation-learning-centre';
+import { SCHEDULE_PRESETS, computeLimitation } from '../../utils/limitationCalc';
 
 export interface StatuteApplicabilityMode {
   id: string;
@@ -986,4 +998,176 @@ const SRA_CONFIG: SubjectLearningCentreConfig = {
 
 export const SraLearningCentreView: React.FC<{ onBack?: () => void }> = ({ onBack }) => (
   <SubjectLearningCentreView config={SRA_CONFIG} onBack={onBack} />
+);
+
+const LIMITATION_CONFIG: SubjectLearningCentreConfig = {
+  storageKey: 'limitation_learning_progress_v1',
+  breadcrumb: 'Civil Law › Limitation Act, 1963 (Subject 07)',
+  title: 'Limitation Act, 1963 Learning Centre — Sections, Schedule & Calc Lab (100% In-App)',
+  shortLabel: 'Limitation Act',
+  bareActLabel: 'Sections & Schedule',
+  statutoryLabel: 'Secs./Arts.',
+  revisionLeftTitle: 'Master Schedule Timelines (Suits, Appeals & Applications)',
+  revisionRightTitle: '7 Mandatory Legal Distinctions & TN Exam Traps',
+  partsTabLabel: 'Parts I–V',
+  parts: LIMITATION_PARTS,
+  explainers: LIMITATION_EXPLAINERS,
+  bareActProvisions: LIMITATION_BARE_ACT_PROVISIONS,
+  caseLaws: LIMITATION_CASE_LAWS,
+  mindMaps: LIMITATION_MIND_MAPS,
+  practiceModules: LIMITATION_PRACTICE_MODULES,
+  mainsQuestions: LIMITATION_MAINS_QUESTIONS,
+  revisionCheatsheet: LIMITATION_REVISION_CHEATSHEET,
+  getQuestionsForModule: getQuestionsForLimitationModule
+};
+
+const LimitationCalcLabPanel: React.FC = () => {
+  const [open, setOpen] = useState(false);
+  const [presetId, setPresetId] = useState('art-54');
+  const [accrualDate, setAccrualDate] = useState('2024-03-01');
+  const [filingDate, setFilingDate] = useState('2027-02-15');
+  const [excludedDays, setExcludedDays] = useState(0);
+  const [ackDate, setAckDate] = useState('');
+  const [courtClosed, setCourtClosed] = useState(false);
+
+  const result = useMemo(
+    () =>
+      computeLimitation({
+        presetId,
+        accrualDate,
+        filingDate,
+        excludedDays,
+        acknowledgmentDate: ackDate.trim() || undefined,
+        courtClosedOnExpiry: courtClosed
+      }),
+    [presetId, accrualDate, filingDate, excludedDays, ackDate, courtClosed]
+  );
+
+  return (
+    <div className="bg-white border border-[#E8E2DA] rounded-2xl p-4 space-y-3">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <div className="text-[11px] font-mono font-bold uppercase text-[#166534]">
+            Interactive Limitation Calculation Laboratory (Secs. 4, 12, 14 &amp; 18)
+          </div>
+          <p className="text-xs text-[#5F6368]">
+            Test Schedule Articles, Sec. 12/14 excluded days, Sec. 18 written acknowledgments, and Sec. 4 court closure live in-app.
+          </p>
+        </div>
+        <button
+          type="button"
+          onClick={() => setOpen(v => !v)}
+          className="px-3 py-1.5 rounded-xl bg-[#1A365D] hover:bg-[#2A4A7F] text-white text-xs font-semibold"
+        >
+          {open ? 'Hide Calculator' : 'Open Calculation Lab'}
+        </button>
+      </div>
+
+      {open && (
+        <div className="pt-3 border-t border-[#F0ECE6] space-y-3">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 text-xs">
+            <label className="space-y-1">
+              <span className="font-semibold text-[#1A365D]">Schedule Article</span>
+              <select
+                value={presetId}
+                onChange={e => setPresetId(e.target.value)}
+                className="w-full px-2.5 py-1.5 rounded-lg border border-[#E8E2DA] bg-[#FAF8F5]"
+              >
+                {SCHEDULE_PRESETS.map(p => (
+                  <option key={p.id} value={p.id}>
+                    {p.article} — {p.title}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <label className="space-y-1">
+              <span className="font-semibold text-[#1A365D]">Accrual / Decree Date</span>
+              <input
+                type="date"
+                value={accrualDate}
+                onChange={e => setAccrualDate(e.target.value)}
+                className="w-full px-2.5 py-1.5 rounded-lg border border-[#E8E2DA]"
+              />
+            </label>
+            <label className="space-y-1">
+              <span className="font-semibold text-[#1A365D]">Filing Date</span>
+              <input
+                type="date"
+                value={filingDate}
+                onChange={e => setFilingDate(e.target.value)}
+                className="w-full px-2.5 py-1.5 rounded-lg border border-[#E8E2DA]"
+              />
+            </label>
+            <label className="space-y-1">
+              <span className="font-semibold text-[#1A365D]">Excluded Days (Sec. 12 / 14 / 15)</span>
+              <input
+                type="number"
+                min={0}
+                value={excludedDays}
+                onChange={e => setExcludedDays(Math.max(0, Number(e.target.value) || 0))}
+                className="w-full px-2.5 py-1.5 rounded-lg border border-[#E8E2DA]"
+              />
+            </label>
+            <label className="space-y-1">
+              <span className="font-semibold text-[#1A365D]">Sec. 18 Acknowledgment Date (Optional)</span>
+              <input
+                type="date"
+                value={ackDate}
+                onChange={e => setAckDate(e.target.value)}
+                className="w-full px-2.5 py-1.5 rounded-lg border border-[#E8E2DA]"
+              />
+            </label>
+            <label className="flex items-center gap-2 pt-5">
+              <input
+                type="checkbox"
+                checked={courtClosed}
+                onChange={e => setCourtClosed(e.target.checked)}
+              />
+              <span className="font-semibold text-[#1A365D]">Court Closed on Expiry (Sec. 4)</span>
+            </label>
+          </div>
+
+          {result.valid ? (
+            <div className="p-3 rounded-xl bg-[#FAF8F5] border border-[#E8E2DA] space-y-1.5 text-xs">
+              <div className="flex flex-wrap items-center gap-2">
+                <span
+                  className={`px-2 py-0.5 rounded font-mono font-bold uppercase text-[10px] ${
+                    result.status === 'barred'
+                      ? 'bg-[#FCE8E6] text-[#C5221F]'
+                      : 'bg-[#E6F4EA] text-[#166534]'
+                  }`}
+                >
+                  {result.status === 'within'
+                    ? 'Within Limitation'
+                    : result.status === 'sec4-saved'
+                    ? 'Saved by Sec. 4 Reopening Day'
+                    : 'Barred u/s 3 Limitation Act'}
+                </span>
+                <span className="font-mono text-[#1A365D]">
+                  Start (Sec. 12(1)): <strong>{result.startDateIso}</strong> | Final Deadline: <strong>{result.finalExpiryIso}</strong>
+                </span>
+              </div>
+              <div className="text-[#2D3748]">
+                <strong>Starting Point ({result.preset.article}):</strong> {result.preset.startingPoint}
+              </div>
+              <div className="text-[#4A5568]">{result.sec5Note}</div>
+              {result.ackWarning && <div className="text-[#C5221F] font-semibold">{result.ackWarning}</div>}
+              <div className="text-[11px] text-[#718096] italic pt-1 border-t border-[#E8E2DA]">
+                Educational Simulation Notice: Simplified calendar calculation for exam training — actual court computation requires verifying local holiday notifications, special law ceilings (Sec. 29(2)), and certified copy endorsement stamps.
+              </div>
+            </div>
+          ) : (
+            <div className="text-xs text-[#C5221F]">{result.error}</div>
+          )}
+        </div>
+      )}
+    </div>
+  );
+};
+
+export const LimitationLearningCentreView: React.FC<{ onBack?: () => void }> = ({ onBack }) => (
+  <div className="space-y-4">
+    <SubjectLearningCentreView config={LIMITATION_CONFIG} onBack={onBack} />
+    <LimitationCalcLabPanel />
+  </div>
 );

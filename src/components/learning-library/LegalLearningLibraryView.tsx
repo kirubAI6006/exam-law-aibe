@@ -38,7 +38,8 @@ import {
   EvidenceLearningCentreView,
   ContractLearningCentreView,
   TpaLearningCentreView,
-  SraLearningCentreView
+  SraLearningCentreView,
+  LimitationLearningCentreView
 } from '../cpc-learning-centre/SubjectLearningCentreView';
 
 interface LegalLearningLibraryViewProps {
@@ -56,7 +57,7 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
   onPracticeSubject
 }) => {
   const [activeTab, setActiveTab] = useState<LibraryTab>('subjects');
-  const [activeCentre, setActiveCentre] = useState<'none' | 'cpc' | 'constitution' | 'evidence' | 'contract' | 'tpa' | 'sra'>('none');
+  const [activeCentre, setActiveCentre] = useState<'none' | 'cpc' | 'constitution' | 'evidence' | 'contract' | 'tpa' | 'sra' | 'limitation'>('none');
   const [selectedSubject, setSelectedSubject] = useState<ReferenceInventorySubject | null>(null);
   const [inAppTopicModal, setInAppTopicModal] = useState<{ title: string; contentType: string; subjectName: string; mappedVisualId: string | null } | null>(null);
   const [dirSearch, setDirSearch] = useState('');
@@ -282,6 +283,14 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
     );
   }
 
+  if (activeCentre === 'limitation') {
+    return (
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-4">
+        <LimitationLearningCentreView onBack={() => setActiveCentre('none')} />
+      </div>
+    );
+  }
+
   return (
     <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-4 space-y-4">
       {/* Compact Header Banner */}
@@ -347,6 +356,14 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
             >
               <Sparkles className="w-3.5 h-3.5 text-[#FBBC05]" />
               <span>SRA 1963 (06)</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => setActiveCentre('limitation')}
+              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[#1E40AF] hover:bg-[#1E3A8A] text-xs font-semibold text-white shadow-xs"
+            >
+              <Clock className="w-3.5 h-3.5 text-[#FBBC05]" />
+              <span>Limitation (07)</span>
             </button>
           </div>
         </div>
@@ -490,6 +507,10 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
                           setActiveCentre('sra');
                           return;
                         }
+                        if (subj.slug === 'limitation') {
+                          setActiveCentre('limitation');
+                          return;
+                        }
                         setSelectedSubject(subj);
                         setDirSearch('');
                         setDirTypeFilter('all');
@@ -509,6 +530,8 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
                         ? 'Open TPA Centre'
                         : subj.slug === 'specific-relief'
                         ? 'Open SRA Centre'
+                        : subj.slug === 'limitation'
+                        ? 'Open Limitation Centre'
                         : 'Open Subject Hub'}
                     </button>
                     {subj.mappedVisualSubjectId && onOpenVisualSubject && (
@@ -533,6 +556,8 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
                         ? '27 Explainers • 31 Tests • 26 Maps • 8 Chs'
                         : subj.slug === 'specific-relief'
                         ? '21 Explainers • 22 Tests • 19 Maps • 2018'
+                        : subj.slug === 'limitation'
+                        ? '18 Explainers • 16 Tests • 17 Maps • Calc Lab'
                         : 'In-App Verified'}
                     </span>
                   </div>
