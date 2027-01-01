@@ -16,10 +16,10 @@ function collectNodeIds(root: VisualMindNode, acc: string[] = []): string[] {
 }
 
 describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
-  it('registers all 15 subjects with CPC, Constitution, Evidence/BSA, and TPA complete', () => {
+  it('registers all 15 subjects with CPC, Constitution, Evidence/BSA, TPA, and SRA complete', () => {
     expect(VISUAL_SUBJECT_PACKAGES.length).toBe(15);
     const completeIds = VISUAL_SUBJECT_PACKAGES.filter(s => s.status === 'complete').map(s => s.id);
-    expect(completeIds).toEqual(['cpc', 'constitution', 'evidence-bsa', 'tpa']);
+    expect(completeIds).toEqual(['cpc', 'constitution', 'evidence-bsa', 'tpa', 'sra']);
   });
 
   it('ensures every completed subject has unique node IDs, verified statutory metadata, flowcharts & decision trees', () => {
@@ -105,5 +105,17 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
     expect(tpa!.decisionTrees?.length).toBe(5);
     expect(tpa!.landmarkCases?.length).toBe(13);
     expect(ExamEngine.getQuestionsBySubject('tn-cj-tpa').length).toBeGreaterThan(0);
+  });
+
+  it('verifies Specific Relief Act complete deliverables (8-branch map, 2 topic maps, 10 2018-amendment rows, 5 flowcharts, 10 judge scenarios, 17 SC cases)', () => {
+    const sra = getVisualSubjectById('sra');
+    expect(sra).toBeDefined();
+    expect(sra!.overviewMindMap?.children?.length).toBe(8);
+    expect(sra!.topicMindMaps?.length).toBe(2);
+    expect(sra!.actComparisons?.length).toBe(10);
+    expect(sra!.flowcharts?.length).toBe(5);
+    expect(sra!.decisionTrees?.length).toBe(10);
+    expect(sra!.landmarkCases?.length).toBe(17);
+    expect(ExamEngine.getQuestionsBySubject('tn-cj-sra').length).toBeGreaterThan(0);
   });
 });

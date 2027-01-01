@@ -3,11 +3,11 @@ import { CPC_VISUAL_PACKAGE, CPC_CONNECTIVITY_EDGES } from './cpc';
 import { CONSTITUTION_VISUAL_PACKAGE, CONSTITUTION_CONNECTIVITY_EDGES } from './constitution';
 import { EVIDENCE_BSA_VISUAL_PACKAGE, EVIDENCE_CONNECTIVITY_EDGES } from './evidenceBsa';
 import { TPA_VISUAL_PACKAGE, TPA_CONNECTIVITY_EDGES } from './tpa';
+import { SRA_VISUAL_PACKAGE, SRA_CONNECTIVITY_EDGES } from './sra';
 
 // Remaining 12 subjects queued for Phases 3–5 (honestly marked status: 'planned' — never falsely marked complete)
 const PLANNED_SUBJECTS: VisualSubjectPackage[] = [
   { id: 'contract', name: 'Indian Contract Act, 1872', shortName: 'Contract Act', tnCjSubjectId: 'tn-cj-contract', aibeSubjectId: 'contract-property-ni', phase: 3, status: 'planned', priority: 'Critical', overviewSummary: 'Phase 3: Offer, acceptance, consideration, capacity, free consent, void agreements, breach, damages, indemnity, guarantee, bailment, pledge & agency.' },
-  { id: 'sra', name: 'Specific Relief Act, 1963', shortName: 'Specific Relief', tnCjSubjectId: 'tn-cj-sra', aibeSubjectId: 'contract-property-ni', phase: 3, status: 'planned', priority: 'High', overviewSummary: 'Phase 3: Specific performance (2018 Amendment), injunctions, declaratory decrees, rescission & rectification.' },
   { id: 'limitation', name: 'Limitation Act, 1963', shortName: 'Limitation Act', tnCjSubjectId: 'tn-cj-limitation', phase: 3, status: 'planned', priority: 'High', overviewSummary: 'Phase 3: Computation, exclusion (Sec. 12–15), acknowledgment (Sec. 18–19), disability, continuing wrong & condonation (Sec. 5).' },
   { id: 'ni-act', name: 'Negotiable Instruments Act, 1881', shortName: 'NI Act', tnCjSubjectId: 'tn-cj-ni-act', aibeSubjectId: 'contract-property-ni', phase: 3, status: 'planned', priority: 'High', overviewSummary: 'Phase 3: Endorsement, Holder in Due Course, Sec. 138 cheque dishonour clock, Sec. 139/118 presumptions & Sec. 141 company liability.' },
   { id: 'ipc-bns', name: 'IPC 1860 & Bharatiya Nyaya Sanhita 2023', shortName: 'IPC / BNS', aibeSubjectId: 'ipc', phase: 4, status: 'planned', priority: 'Critical', overviewSummary: 'Interactive 8-Branch BNS 2023 Radial Mindmap (358 Sections, 2 Flowcharts, 14 SC Cases, BNS vs IPC Shifts) live below; full Phase 4 structured decision trees scheduled.', interactiveMapPath: 'maps/bns-2023-mindmap.html' },
@@ -24,6 +24,7 @@ export const VISUAL_SUBJECT_PACKAGES: VisualSubjectPackage[] = [
   CONSTITUTION_VISUAL_PACKAGE,
   EVIDENCE_BSA_VISUAL_PACKAGE,
   TPA_VISUAL_PACKAGE,
+  SRA_VISUAL_PACKAGE,
   ...PLANNED_SUBJECTS
 ];
 
@@ -31,7 +32,8 @@ export const LEGAL_CONNECTIVITY_EDGES: LegalConnectivityEdge[] = [
   ...CPC_CONNECTIVITY_EDGES,
   ...CONSTITUTION_CONNECTIVITY_EDGES,
   ...EVIDENCE_CONNECTIVITY_EDGES,
-  ...TPA_CONNECTIVITY_EDGES
+  ...TPA_CONNECTIVITY_EDGES,
+  ...SRA_CONNECTIVITY_EDGES
 ];
 
 export function getVisualSubjectById(id: string): VisualSubjectPackage | undefined {
