@@ -17,10 +17,10 @@ function collectNodeIds(root: VisualMindNode, acc: string[] = []): string[] {
 }
 
 describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
-  it('registers all 15 subjects with 10 complete (CPC, Constitution, Evidence/BSA, TPA, SRA, Limitation, NI Act, IPC/BNS, CrPC/BNSS, Criminal Minor Acts)', () => {
+  it('registers all 15 subjects with 11 complete (CPC, Constitution, Evidence/BSA, TPA, SRA, Limitation, NI Act, IPC/BNS, CrPC/BNSS, Criminal Minor Acts, TN Tenancy)', () => {
     expect(VISUAL_SUBJECT_PACKAGES.length).toBe(15);
     const completeIds = VISUAL_SUBJECT_PACKAGES.filter(s => s.status === 'complete').map(s => s.id);
-    expect(completeIds).toEqual(['cpc', 'constitution', 'evidence-bsa', 'tpa', 'sra', 'limitation', 'ni-act', 'ipc-bns', 'crpc-bnss', 'criminal-minor']);
+    expect(completeIds).toEqual(['cpc', 'constitution', 'evidence-bsa', 'tpa', 'sra', 'limitation', 'ni-act', 'ipc-bns', 'crpc-bnss', 'criminal-minor', 'tn-tenancy']);
   });
 
   it('ensures every completed subject has unique node IDs, verified statutory metadata, flowcharts & decision trees', () => {
@@ -211,5 +211,17 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
     expect(mn!.decisionTrees?.length).toBe(5);
     expect(mn!.landmarkCases?.length).toBe(23);
     expect(ExamEngine.getQuestionsBySubject('tn-cj-criminal-minor').length).toBe(100);
+  });
+
+  it('verifies Tamil Nadu Tenancy Laws complete deliverables (10-branch map, 2 topic maps, 10 historical-current comparisons, 6 flowcharts, 5 judge trees, 13 SC/Madras HC cases & 100 live MCQs)', () => {
+    const tnt = getVisualSubjectById('tn-tenancy');
+    expect(tnt).toBeDefined();
+    expect(tnt!.overviewMindMap?.children?.length).toBe(10);
+    expect(tnt!.topicMindMaps?.length).toBe(2);
+    expect(tnt!.actComparisons?.length).toBe(10);
+    expect(tnt!.flowcharts?.length).toBe(6);
+    expect(tnt!.decisionTrees?.length).toBe(5);
+    expect(tnt!.landmarkCases?.length).toBe(13);
+    expect(ExamEngine.getQuestionsBySubject('tn-cj-rent-law').length).toBe(100);
   });
 });
