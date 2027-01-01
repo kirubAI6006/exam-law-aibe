@@ -118,6 +118,17 @@ import {
   BNS_REVISION_CHEATSHEET,
   getQuestionsForBnsModule
 } from '../../data/bns-learning-centre';
+import {
+  BNSS_EXPLAINERS,
+  BNSS_CHAPTERS,
+  BNSS_BARE_ACT_PROVISIONS,
+  BNSS_CASE_LAWS,
+  BNSS_MIND_MAPS,
+  BNSS_PRACTICE_MODULES,
+  BNSS_MAINS_QUESTIONS,
+  BNSS_REVISION_CHEATSHEET,
+  getQuestionsForBnssModule
+} from '../../data/bnss-learning-centre';
 import { SCHEDULE_PRESETS, computeLimitation } from '../../utils/limitationCalc';
 import { computeNi138Timeline } from '../../utils/ni138TimelineCalc';
 
@@ -1367,4 +1378,52 @@ const BNS_CONFIG: SubjectLearningCentreConfig = {
 
 export const BnsLearningCentreView: React.FC<{ onBack?: () => void }> = ({ onBack }) => (
   <SubjectLearningCentreView config={BNS_CONFIG} onBack={onBack} />
+);
+
+const BNSS_CONFIG: SubjectLearningCentreConfig = {
+  storageKey: 'bnss_crpc_learning_progress_v1',
+  breadcrumb: 'Criminal Procedural Law › CrPC 1973 & BNSS 2023 (Subject 10)',
+  title: 'CrPC 1973 & BNSS 2023 Learning Centre — Chapters I–XXXIX, Timelines & Sec. 531 Savings (100% In-App)',
+  shortLabel: 'CrPC / BNSS 2023',
+  bareActLabel: 'BNSS / CrPC Sections',
+  statutoryLabel: 'BNSS/CrPC',
+  revisionLeftTitle: 'BNSS 2023 Reforms, Timelines & High-Frequency Traps',
+  revisionRightTitle: 'Master CrPC 1973 → BNSS 2023 Provision Mapping Matrix',
+  partsTabLabel: 'Chapters I–XXXIX',
+  parts: BNSS_CHAPTERS,
+  applicabilityModes: [
+    {
+      id: 'bnss-current',
+      label: 'Current: BNSS 2023 (w.e.f. 1 July 2024)',
+      badge: 'Current Law',
+      guidance: 'Governs all fresh FIRs, inquiries, trials, and proceedings initiated ON OR AFTER 1 July 2024 (531 sections, 39 chapters — S.O. 848(E)). Introduces Zero/e-FIR (173), 14-day PI (173(3)), Audio-Video Search (105), Staggered 15-day PC in 40/60d (187), Pre-Cognizance Accused Hearing (223), 120d Deemed Sanction (218), Trial in Absentia (356), 1/3rd First-Time Undertrial Bail (479), and e-Trials (530).',
+      example: 'An FIR registered on 10 July 2024 for a ≥7-year offence requires a mandatory forensic expert visit u/s 176(3) BNSS and audio-video seizure recording u/s 105 BNSS.'
+    },
+    {
+      id: 'crpc-historical',
+      label: 'Historical: CrPC 1973 (Repealed w/ Sec. 531 Savings)',
+      badge: 'Historical Law',
+      guidance: 'Under Sec. 531(2)(a) BNSS, ANY appeal, application, trial, inquiry, or investigation PENDING immediately before 1 July 2024 continues to be governed by the Code of Criminal Procedure, 1973 (484 sections). Do NOT apply CrPC as default law to fresh post-1 July 2024 proceedings.',
+      example: 'A criminal investigation registered on 20 June 2024 and its resulting trial continue under CrPC 1973 (including Anupam Kulkarni’s first-15-day PC rule u/s 167 CrPC).'
+    },
+    {
+      id: 'bnss-sec531-transitional',
+      label: 'Transitional: Sec. 531 BNSS Dual-Track Matrix',
+      badge: 'Transitional Rule',
+      guidance: 'Substantive law follows DATE OF OFFENCE (IPC u/Art. 20(1) & Sec. 358 BNS if before 1 July 2024), whereas procedural law follows DATE OF INITIATION / PENDENCY (BNSS if FIR registered on/after 1 July 2024; CrPC if already pending u/s 531(2)(a)). Classic SC precedents (Lalita Kumari, D.K. Basu, Arnesh Kumar, Sushila Aggarwal, Bhajan Lal) remain binding except where BNSS wording expressly modifies them (e.g., Sec. 173(3) PI & Sec. 187 staggered PC).',
+      example: 'Offence committed in May 2024 + FIR filed in August 2024 → Substantive IPC 1860 + Procedural BNSS 2023!'
+    }
+  ],
+  explainers: BNSS_EXPLAINERS,
+  bareActProvisions: BNSS_BARE_ACT_PROVISIONS,
+  caseLaws: BNSS_CASE_LAWS,
+  mindMaps: BNSS_MIND_MAPS,
+  practiceModules: BNSS_PRACTICE_MODULES,
+  mainsQuestions: BNSS_MAINS_QUESTIONS,
+  revisionCheatsheet: BNSS_REVISION_CHEATSHEET,
+  getQuestionsForModule: getQuestionsForBnssModule
+};
+
+export const BnssLearningCentreView: React.FC<{ onBack?: () => void }> = ({ onBack }) => (
+  <SubjectLearningCentreView config={BNSS_CONFIG} onBack={onBack} />
 );

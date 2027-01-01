@@ -103,6 +103,17 @@ import {
   getQuestionsForBnsModule,
   getTotalBnsPoolSize
 } from '../src/data/bns-learning-centre';
+import {
+  BNSS_EXPLAINERS,
+  BNSS_CHAPTERS,
+  BNSS_BARE_ACT_PROVISIONS,
+  BNSS_CASE_LAWS,
+  BNSS_MIND_MAPS,
+  BNSS_PRACTICE_MODULES,
+  BNSS_ORIGINAL_ANCHOR_MCQS,
+  BNSS_PRACTICE_QUESTIONS,
+  getQuestionsForBnssModule
+} from '../src/data/bnss-learning-centre';
 import { computeLimitation } from '../src/utils/limitationCalc';
 import { computeNi138Timeline } from '../src/utils/ni138TimelineCalc';
 import type { VisualMindNode } from '../src/types/visualLearning';
@@ -766,6 +777,41 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
 
     for (const mod of BNS_PRACTICE_MODULES) {
       const qs = getQuestionsForBnsModule(mod.id, mod.defaultQuestionCount);
+      expect(qs.length).toBe(mod.defaultQuestionCount);
+      expect(new Set(qs.map(q => q.id)).size).toBe(mod.defaultQuestionCount);
+      for (const q of qs) {
+        const opts = Object.values(q.options).map(o => o.trim().toLowerCase()).filter(Boolean);
+        expect(new Set(opts).size).toBe(4);
+      }
+    }
+  });
+
+  it('verifies Subject 10 CrPC 1973 & BNSS 2023 Learning Centre (18 explainers, 39 Official BNSS Chapters, 20 paired Bare Act groups incl. Sec. 531, 12 practice modules, 180+ verified MCQs, 20 mind maps & 20 SC cases)', () => {
+    expect(BNSS_EXPLAINERS.length).toBe(18);
+    expect(new Set(BNSS_EXPLAINERS.map(e => e.id)).size).toBe(18);
+    for (const e of BNSS_EXPLAINERS) {
+      expect(e.verificationStatus).toBe('Verified Against Primary Source');
+      expect(e.essentialIngredients.length).toBeGreaterThanOrEqual(2);
+      expect(e.relevantCaseLaw.length).toBeGreaterThanOrEqual(1);
+    }
+    expect(BNSS_CHAPTERS.length).toBe(39);
+    expect(BNSS_BARE_ACT_PROVISIONS.length).toBe(20);
+    expect(BNSS_BARE_ACT_PROVISIONS.some(p => p.statutoryText.includes('531'))).toBe(true);
+    expect(BNSS_BARE_ACT_PROVISIONS.some(p => p.statutoryText.includes('144') && p.statutoryText.includes('163'))).toBe(true);
+    expect(BNSS_PRACTICE_MODULES.length).toBe(12);
+    expect(BNSS_ORIGINAL_ANCHOR_MCQS.length).toBe(40);
+    expect(BNSS_PRACTICE_QUESTIONS.length).toBeGreaterThanOrEqual(180);
+    expect(BNSS_MIND_MAPS.length).toBe(20);
+    expect(BNSS_CASE_LAWS.length).toBe(20);
+    expect(BNSS_CASE_LAWS.some(c => c.caseName.includes('Lalita Kumari'))).toBe(true);
+    expect(BNSS_CASE_LAWS.some(c => c.caseName.includes('D.K. Basu'))).toBe(true);
+    expect(BNSS_CASE_LAWS.some(c => c.caseName.includes('Sushila Aggarwal'))).toBe(true);
+    expect(BNSS_CASE_LAWS.some(c => c.caseName.includes('Bhajan Lal'))).toBe(true);
+    expect(BNSS_CASE_LAWS.some(c => c.caseName.includes('Neeharika Infrastructure'))).toBe(true);
+    expect(BNSS_CASE_LAWS.some(c => c.caseName.includes('Satish Chandra Verma'))).toBe(true);
+
+    for (const mod of BNSS_PRACTICE_MODULES) {
+      const qs = getQuestionsForBnssModule(mod.id, mod.defaultQuestionCount);
       expect(qs.length).toBe(mod.defaultQuestionCount);
       expect(new Set(qs.map(q => q.id)).size).toBe(mod.defaultQuestionCount);
       for (const q of qs) {

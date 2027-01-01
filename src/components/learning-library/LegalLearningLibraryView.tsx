@@ -41,7 +41,8 @@ import {
   SraLearningCentreView,
   LimitationLearningCentreView,
   NiActLearningCentreView,
-  BnsLearningCentreView
+  BnsLearningCentreView,
+  BnssLearningCentreView
 } from '../cpc-learning-centre/SubjectLearningCentreView';
 
 interface LegalLearningLibraryViewProps {
@@ -59,7 +60,7 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
   onPracticeSubject
 }) => {
   const [activeTab, setActiveTab] = useState<LibraryTab>('subjects');
-  const [activeCentre, setActiveCentre] = useState<'none' | 'cpc' | 'constitution' | 'evidence' | 'contract' | 'tpa' | 'sra' | 'limitation' | 'ni-act' | 'bns'>('none');
+  const [activeCentre, setActiveCentre] = useState<'none' | 'cpc' | 'constitution' | 'evidence' | 'contract' | 'tpa' | 'sra' | 'limitation' | 'ni-act' | 'bns' | 'bnss'>('none');
   const [selectedSubject, setSelectedSubject] = useState<ReferenceInventorySubject | null>(null);
   const [inAppTopicModal, setInAppTopicModal] = useState<{ title: string; contentType: string; subjectName: string; mappedVisualId: string | null } | null>(null);
   const [dirSearch, setDirSearch] = useState('');
@@ -309,6 +310,14 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
     );
   }
 
+  if (activeCentre === 'bnss') {
+    return (
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-4">
+        <BnssLearningCentreView onBack={() => setActiveCentre('none')} />
+      </div>
+    );
+  }
+
   return (
     <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-4 space-y-4">
       {/* Compact Header Banner */}
@@ -398,6 +407,14 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
             >
               <AlertTriangle className="w-3.5 h-3.5 text-[#FBBC05]" />
               <span>IPC / BNS (09)</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => setActiveCentre('bnss')}
+              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[#0C4A6E] hover:bg-[#075985] text-xs font-semibold text-white shadow-xs"
+            >
+              <Scale className="w-3.5 h-3.5 text-[#FBBC05]" />
+              <span>CrPC / BNSS (10)</span>
             </button>
           </div>
         </div>
@@ -549,6 +566,10 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
                           setActiveCentre('bns');
                           return;
                         }
+                        if (subj.slug === 'bnss') {
+                          setActiveCentre('bnss');
+                          return;
+                        }
                         setSelectedSubject(subj);
                         setDirSearch('');
                         setDirTypeFilter('all');
@@ -572,6 +593,8 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
                         ? 'Open Limitation Centre'
                         : subj.slug === 'bns'
                         ? 'Open IPC / BNS Centre'
+                        : subj.slug === 'bnss'
+                        ? 'Open CrPC / BNSS Centre'
                         : 'Open Subject Hub'}
                     </button>
                     {subj.mappedVisualSubjectId && onOpenVisualSubject && (
@@ -600,6 +623,8 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
                         ? '18 Explainers • 16 Tests • 17 Maps • Calc Lab'
                         : subj.slug === 'bns'
                         ? '17 Explainers • 12 Tests • 20 Maps • 20 Chs'
+                        : subj.slug === 'bnss'
+                        ? '18 Explainers • 12 Tests • 20 Maps • 39 Chs'
                         : 'In-App Verified'}
                     </span>
                   </div>
