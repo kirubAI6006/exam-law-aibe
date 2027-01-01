@@ -32,13 +32,15 @@ import {
 } from './CpcModals';
 import {
   CONSTITUTION_EXPLAINERS,
+  CONSTITUTION_PARTS,
   CONSTITUTION_BARE_ACT_PROVISIONS,
   CONSTITUTION_CASE_LAWS,
   CONSTITUTION_MIND_MAPS,
   CONSTITUTION_PRACTICE_MODULES,
   CONSTITUTION_MAINS_QUESTIONS,
   CONSTITUTION_REVISION_CHEATSHEET,
-  getQuestionsForConstitutionModule
+  getQuestionsForConstitutionModule,
+  type ConstitutionPartEntry
 } from '../../data/constitution-learning-centre';
 
 export interface SubjectLearningCentreConfig {
@@ -50,6 +52,7 @@ export interface SubjectLearningCentreConfig {
   statutoryLabel: string;
   revisionLeftTitle: string;
   revisionRightTitle: string;
+  parts?: ConstitutionPartEntry[];
   explainers: CpcExplainer[];
   bareActProvisions: CpcBareActProvision[];
   caseLaws: CpcCaseLaw[];
@@ -89,6 +92,7 @@ function loadProgress(key: string): ProgressState {
 
 type SectionId =
   | 'concept-library'
+  | 'parts'
   | 'bare-act'
   | 'explainers'
   | 'practice'
@@ -310,6 +314,7 @@ export const SubjectLearningCentreView: React.FC<{
           {(
             [
               { id: 'concept-library', label: `Concept Library (${config.explainers.length})`, icon: Layers },
+              ...(config.parts ? [{ id: 'parts' as const, label: `Parts I–XXII (${config.parts.length})`, icon: BookOpen }] : []),
               { id: 'bare-act', label: `${config.bareActLabel} (${config.bareActProvisions.length})`, icon: Scale },
               { id: 'explainers', label: 'Explainer Centre', icon: BookOpen },
               { id: 'practice', label: `Practice Centre (${config.practiceModules.length})`, icon: Play },
@@ -407,6 +412,64 @@ export const SubjectLearningCentreView: React.FC<{
               </div>
             </div>
           ))}
+        </div>
+      )}
+
+      {activeSection === 'parts' && config.parts && (
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          {config.parts
+            .filter(
+              p =>
+                !q ||
+                p.part.toLowerCase().includes(q) ||
+                p.title.toLowerCase().includes(q) ||
+                p.articles.toLowerCase().includes(q) ||
+                p.summary.toLowerCase().includes(q)
+            )
+            .map(p => (
+              <div key={p.part} className="bg-white border border-[#E8E2DA] rounded-xl p-4 flex flex-col justify-between gap-2.5">
+                <div>
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-xs font-mono font-bold text-[#166534]">{p.part} • {p.articles}</span>
+                    <span
+                      className={`text-[10px] font-mono px-2 py-0.5 rounded-full ${
+                        p.status === 'Repealed'
+                          ? 'bg-[#FCE8EF] text-[#C70234]'
+                          : p.status === 'Inserted'
+                          ? 'bg-[#FEF7E0] text-[#92400E]'
+                          : 'bg-[#E6F4EA] text-[#166534]'
+                      }`}
+                    >
+                      {p.status}
+                    </span>
+                  </div>
+                  <h3 className="font-serif font-bold text-sm text-[#1A365D] mt-1">{p.title}</h3>
+                  <p className="text-xs text-[#4A5568] mt-1 leading-relaxed">{p.summary}</p>
+                </div>
+                <div className="flex flex-wrap gap-1.5 pt-2 border-t border-[#F0ECE6]">
+                  {p.relatedBareActIds.slice(0, 2).map(bid => (
+                    <button
+                      key={bid}
+                      type="button"
+                      onClick={() => openBareAct(bid)}
+                      className="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-[#166534] text-white"
+                    >
+                      Article Popup
+                    </button>
+                  ))}
+                  {p.relatedExplainerIds.slice(0, 1).map(eid => (
+                    <button
+                      key={eid}
+                      type="button"
+                      onClick={() => openExplainer(eid)}
+                      className="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-[#FAF8F5] border border-[#E8E2DA] text-[#1A365D]"
+                    >
+                      Open Explainer
+                    </button>
+                  ))}
+                </div>
+              </div>
+            ))}
         </div>
       )}
 
@@ -639,6 +702,7 @@ const CONSTITUTION_CONFIG: SubjectLearningCentreConfig = {
   statutoryLabel: 'Articles',
   revisionLeftTitle: 'Constitutional Timelines & Windows Cheat Sheet',
   revisionRightTitle: 'Landmark Constitutional Amendments (1st to 106th)',
+  parts: CONSTITUTION_PARTS,
   explainers: CONSTITUTION_EXPLAINERS,
   bareActProvisions: CONSTITUTION_BARE_ACT_PROVISIONS,
   caseLaws: CONSTITUTION_CASE_LAWS,

@@ -430,7 +430,7 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
                       {subj.slug === 'cpc'
                         ? '35 Explainers • 30 Tests • 17 Maps'
                         : subj.slug === 'constitution'
-                        ? '34 Explainers • 33 Tests • 21 Maps'
+                        ? '49 Explainers • 43 Tests • 39 Maps • 26 Parts'
                         : 'In-App Verified'}
                     </span>
                   </div>

@@ -25,6 +25,7 @@ import {
 } from '../src/data/cpc-learning-centre';
 import {
   CONSTITUTION_EXPLAINERS,
+  CONSTITUTION_PARTS,
   CONSTITUTION_BARE_ACT_PROVISIONS,
   CONSTITUTION_CASE_LAWS,
   CONSTITUTION_MIND_MAPS,
@@ -423,18 +424,20 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
     }
   });
 
-  it('verifies Subject 02 Constitution Learning Centre (34 explainers, 27 Articles/Schedules, 33 practice modules, 21 mind maps & 18 SC cases)', () => {
-    expect(CONSTITUTION_EXPLAINERS.length).toBe(34);
-    expect(new Set(CONSTITUTION_EXPLAINERS.map(e => e.id)).size).toBe(34);
+  it('verifies Subject 02 Constitution Learning Centre (49 explainers, 26 Parts I-XXII, 27 Articles/Schedules, 43 practice modules, 39 mind maps & 18 SC cases)', () => {
+    expect(CONSTITUTION_EXPLAINERS.length).toBe(49);
+    expect(new Set(CONSTITUTION_EXPLAINERS.map(e => e.id)).size).toBe(49);
     for (const e of CONSTITUTION_EXPLAINERS) {
       expect(e.verificationStatus).toBe('Verified Against Primary Source');
       expect(e.essentialIngredients.length).toBeGreaterThanOrEqual(2);
       expect(e.relevantCaseLaw.length).toBeGreaterThanOrEqual(1);
     }
+    expect(CONSTITUTION_PARTS.length).toBe(26);
+    expect(CONSTITUTION_PARTS.some(p => p.part === 'Part VII' && p.status === 'Repealed')).toBe(true);
     expect(CONSTITUTION_BARE_ACT_PROVISIONS.length).toBe(27);
-    expect(CONSTITUTION_PRACTICE_MODULES.length).toBe(33);
+    expect(CONSTITUTION_PRACTICE_MODULES.length).toBe(43);
     expect(CONSTITUTION_ORIGINAL_ANCHOR_MCQS.length).toBe(20);
-    expect(CONSTITUTION_MIND_MAPS.length).toBeGreaterThanOrEqual(20);
+    expect(CONSTITUTION_MIND_MAPS.length).toBe(39);
     expect(CONSTITUTION_CASE_LAWS.length).toBe(18);
     expect(CONSTITUTION_CASE_LAWS.some(c => c.caseName.includes('Kesavananda'))).toBe(true);
     expect(CONSTITUTION_CASE_LAWS.some(c => c.caseName.includes('Article 370'))).toBe(true);

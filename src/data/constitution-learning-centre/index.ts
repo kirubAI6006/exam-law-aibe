@@ -1,4 +1,8 @@
-export { CONSTITUTION_EXPLAINERS } from './constitutionExplainers';
+import { CONSTITUTION_EXPLAINERS as BASE_EXPLAINERS } from './constitutionExplainers';
+import { CONSTITUTION_EXTRA_DOCTRINES, CONSTITUTION_PARTS, type ConstitutionPartEntry } from './constitutionDoctrinesExtra';
+
+export const CONSTITUTION_EXPLAINERS = [...BASE_EXPLAINERS, ...CONSTITUTION_EXTRA_DOCTRINES];
+export { CONSTITUTION_PARTS, type ConstitutionPartEntry };
 export {
   CONSTITUTION_BARE_ACT_PROVISIONS,
   CONSTITUTION_CASE_LAWS,
