@@ -136,6 +136,21 @@ import {
   TENANCY_PRACTICE_QUESTIONS,
   getQuestionsForTenancyModule
 } from '../src/data/tenancy-learning-centre';
+import {
+  FAMILY_EXPLAINERS,
+  FAMILY_STATUTE_CHAPTERS,
+  FAMILY_BARE_ACT_PROVISIONS,
+  FAMILY_CASE_LAWS,
+  FAMILY_MIND_MAPS,
+  FAMILY_PRACTICE_MODULES,
+  FAMILY_ORIGINAL_ANCHOR_MCQS,
+  FAMILY_PRACTICE_QUESTIONS,
+  getQuestionsForFamilyModule
+} from '../src/data/family-learning-centre';
+import {
+  computeHinduSuccession,
+  computeMuslimSunniSuccession
+} from '../src/utils/familySuccessionCalc';
 import { computeLimitation } from '../src/utils/limitationCalc';
 import { computeNi138Timeline } from '../src/utils/ni138TimelineCalc';
 import type { VisualMindNode } from '../src/types/visualLearning';
@@ -915,5 +930,54 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
         expect(new Set(opts).size).toBe(4);
       }
     }
+  });
+
+  it('verifies Subject 13 Family Laws Learning Centre (16 explainers, 12 statute tracks, 20 Bare Act groups, 14 modules, 200+ verified MCQs, 20 mind maps, 26 SC cases & Hindu/Muslim Succession Calculator)', () => {
+    expect(FAMILY_EXPLAINERS.length).toBe(16);
+    expect(new Set(FAMILY_EXPLAINERS.map(e => e.id)).size).toBe(16);
+    for (const e of FAMILY_EXPLAINERS) {
+      expect(e.verificationStatus).toBe('Verified Against Primary Source');
+      expect(e.essentialIngredients.length).toBeGreaterThanOrEqual(2);
+      expect(e.relevantCaseLaw.length).toBeGreaterThanOrEqual(1);
+    }
+    expect(FAMILY_STATUTE_CHAPTERS.length).toBe(12);
+    expect(FAMILY_BARE_ACT_PROVISIONS.length).toBe(20);
+    expect(FAMILY_PRACTICE_MODULES.length).toBe(14);
+    expect(FAMILY_ORIGINAL_ANCHOR_MCQS.length).toBe(140);
+    expect(FAMILY_PRACTICE_QUESTIONS.length).toBeGreaterThanOrEqual(200);
+    expect(FAMILY_MIND_MAPS.length).toBe(20);
+    expect(FAMILY_CASE_LAWS.length).toBe(26);
+    expect(FAMILY_CASE_LAWS.some(c => c.caseName.includes('Vineeta Sharma'))).toBe(true);
+    expect(FAMILY_CASE_LAWS.some(c => c.caseName.includes('Prakash v. Phulavati') && c.verificationStatus === 'Outdated or Superseded')).toBe(true);
+    expect(FAMILY_CASE_LAWS.some(c => c.caseName.includes('Shilpa Sailesh'))).toBe(true);
+    expect(FAMILY_CASE_LAWS.some(c => c.caseName.includes('Shayara Bano'))).toBe(true);
+    expect(FAMILY_CASE_LAWS.some(c => c.caseName.includes('Danial Latifi'))).toBe(true);
+    expect(FAMILY_CASE_LAWS.some(c => c.caseName.includes('Rajnesh v. Neha'))).toBe(true);
+
+    for (const mod of FAMILY_PRACTICE_MODULES) {
+      const qs = getQuestionsForFamilyModule(mod.id, mod.defaultQuestionCount);
+      expect(qs.length).toBe(mod.defaultQuestionCount);
+      expect(new Set(qs.map(q => q.id)).size).toBe(mod.defaultQuestionCount);
+      for (const q of qs) {
+        const opts = Object.values(q.options).map(o => o.trim().toLowerCase()).filter(Boolean);
+        expect(new Set(opts).size).toBe(4);
+      }
+    }
+
+    // Verify deterministic Hindu Coparcenary (Vineeta Sharma) & Sunni Hanafi (Aul & Radd) calculations
+    const hinduCop = computeHinduSuccession({ estateValue: 3600000, isCoparcenary: true, hasSpouse: true, hasMother: false, sons: 1, daughters: 1 });
+    expect(hinduCop.valid).toBe(true);
+    expect(hinduCop.shares.find(s => s.heir.includes('Daughter'))?.amount).toBe(1600000);
+    expect(hinduCop.shares.find(s => s.heir.includes('Widow'))?.amount).toBe(400000);
+
+    const muslimRadd = computeMuslimSunniSuccession({ estateValue: 800000, deceasedGender: 'male', hasSpouse: false, hasFather: false, hasMother: true, sons: 0, daughters: 1 });
+    expect(muslimRadd.valid).toBe(true);
+    expect(muslimRadd.doctrineApplied).toContain('Radd');
+    expect(muslimRadd.shares.find(s => s.heir === 'Daughter')?.amount).toBe(600000);
+    expect(muslimRadd.shares.find(s => s.heir === 'Mother')?.amount).toBe(200000);
+
+    const muslimAul = computeMuslimSunniSuccession({ estateValue: 1300000, deceasedGender: 'female', hasSpouse: true, hasFather: true, hasMother: true, sons: 0, daughters: 2 });
+    expect(muslimAul.valid).toBe(true);
+    expect(muslimAul.doctrineApplied).toContain('Aul');
   });
 });

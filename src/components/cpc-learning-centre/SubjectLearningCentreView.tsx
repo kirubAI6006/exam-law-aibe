@@ -151,6 +151,21 @@ import {
   TENANCY_REVISION_CHEATSHEET,
   getQuestionsForTenancyModule
 } from '../../data/tenancy-learning-centre';
+import {
+  FAMILY_EXPLAINERS,
+  FAMILY_STATUTE_CHAPTERS,
+  FAMILY_BARE_ACT_PROVISIONS,
+  FAMILY_CASE_LAWS,
+  FAMILY_MIND_MAPS,
+  FAMILY_PRACTICE_MODULES,
+  FAMILY_MAINS_QUESTIONS,
+  FAMILY_REVISION_CHEATSHEET,
+  getQuestionsForFamilyModule
+} from '../../data/family-learning-centre';
+import {
+  computeHinduSuccession,
+  computeMuslimSunniSuccession
+} from '../../utils/familySuccessionCalc';
 import { SCHEDULE_PRESETS, computeLimitation } from '../../utils/limitationCalc';
 import { computeNi138Timeline } from '../../utils/ni138TimelineCalc';
 
@@ -1544,4 +1559,201 @@ const TENANCY_CONFIG: SubjectLearningCentreConfig = {
 
 export const TenancyLearningCentreView: React.FC<{ onBack?: () => void }> = ({ onBack }) => (
   <SubjectLearningCentreView config={TENANCY_CONFIG} onBack={onBack} />
+);
+
+const FAMILY_CONFIG: SubjectLearningCentreConfig = {
+  storageKey: 'family_law_learning_progress_v1',
+  breadcrumb: 'Personal & Family Laws › Family Laws (Subject 13)',
+  title: 'Family Laws Learning Centre — Hindu, Muslim, Christian, SMA, FCA, Maintenance & Succession Lab (100% In-App)',
+  shortLabel: 'Family Laws',
+  bareActLabel: 'Personal Law Provisions',
+  statutoryLabel: 'Family Laws',
+  revisionLeftTitle: 'Family Law Timelines, Cooling-Off & Appeal Clocks',
+  revisionRightTitle: 'Overrulings, Succession Rules, Witness Inversions & Traps',
+  partsTabLabel: '12 Statutes & Tracks',
+  parts: FAMILY_STATUTE_CHAPTERS,
+  applicabilityModes: [
+    {
+      id: 'fam-hindu',
+      label: 'Hindu Law (HMA, HSA 2005, HMGA, HAMA)',
+      badge: 'Hindu Quartet',
+      guidance: 'Governs Hindus, Buddhists, Jains & Sikhs. Key pillars: HMA Sec. 11/12/13B (Amardeep Singh; Shilpa Sailesh Art. 142), TN Sec. 7-A Suyamariyathai, HSA Sec. 6 birthright daughter coparcenary (Vineeta Sharma overruled Prakash v. Phulavati), Sec. 14(1) Tulasamma, HMGA Sec. 6 (Githa Hariharan) & Sec. 8(3) voidable vs Sec. 11 void, HAMA 21-yr gap.',
+      example: 'A Hindu father dies in 2002 leaving ₹36L coparcenary land, widow, 1 son & 1 daughter. Under Vineeta Sharma (2020), daughter gets ₹16L (4/9), son ₹16L (4/9), widow ₹4L (1/9).'
+    },
+    {
+      id: 'fam-muslim',
+      label: 'Muslim Personal Law (Sunni / Shia & 2019 Act)',
+      badge: 'Muslim Law',
+      guidance: 'Nikah civil contract (Abdul Kadir); Sahih/Fasid/Batil; Prompt vs Deferred Mehr & Widow’s Retention Right; Triple Talaq VOID & 3-yr Crime (Shayara Bano + MWPRMA 2019); Shamim Ara Talaq proof; Lifetime fair provision (Danial Latifi) + concurrent Sec. 144 BNSS (Mohd. Abdul Samad 2024); Sunni Aul/Radd vs Shia; Oral Hiba (Sec. 129 TPA).',
+      example: 'Sunni woman leaves Husband (1/2) + 2 Full Sisters (2/3) = 7/6 > 1 → Doctrine of Aul reduces shares to 3/7 & 4/7.'
+    },
+    {
+      id: 'fam-secular-maint',
+      label: 'Secular & Maintenance (SMA, Christian, FCA, GWA & Rajnesh)',
+      badge: 'Secular / Unified',
+      guidance: 'SMA 1954 (30d notice, 3 witnesses, Sec. 21 ISA vs 21A HSA); Christian Divorce Act (2001 reforms); Family Courts Act (Sec. 9 conciliation, Sec. 13/14, 30d HC Div. Bench appeal overriding 90d HMA!); GWA (ABC v. State unwed mother); Rajnesh v. Neha (2021) Asset Disclosure Affidavit, Date of Application & Set-Off.',
+      example: 'An appeal from a Family Court divorce decree MUST be filed in the High Court within 30 days u/s 19(3) FCA (not 90 days u/s 28 HMA!).'
+    }
+  ],
+  explainers: FAMILY_EXPLAINERS,
+  bareActProvisions: FAMILY_BARE_ACT_PROVISIONS,
+  caseLaws: FAMILY_CASE_LAWS,
+  mindMaps: FAMILY_MIND_MAPS,
+  practiceModules: FAMILY_PRACTICE_MODULES,
+  mainsQuestions: FAMILY_MAINS_QUESTIONS,
+  revisionCheatsheet: FAMILY_REVISION_CHEATSHEET,
+  getQuestionsForModule: getQuestionsForFamilyModule
+};
+
+const FamilySuccessionLabPanel: React.FC = () => {
+  const [open, setOpen] = useState(false);
+  const [mode, setMode] = useState<'hindu' | 'muslim'>('hindu');
+  const [estateValue, setEstateValue] = useState(3600000);
+  const [isCoparcenary, setIsCoparcenary] = useState(true);
+  const [deceasedGender, setDeceasedGender] = useState<'male' | 'female'>('male');
+  const [hasSpouse, setHasSpouse] = useState(true);
+  const [hasFather, setHasFather] = useState(false);
+  const [hasMother, setHasMother] = useState(false);
+  const [sons, setSons] = useState(1);
+  const [daughters, setDaughters] = useState(1);
+
+  const res =
+    mode === 'hindu'
+      ? computeHinduSuccession({ estateValue, isCoparcenary, hasSpouse, hasMother, sons, daughters })
+      : computeMuslimSunniSuccession({ estateValue, deceasedGender, hasSpouse, hasFather, hasMother, sons, daughters });
+
+  return (
+    <div className="bg-white border border-[#E8E2DA] rounded-2xl p-4 shadow-xs">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <div className="text-[10px] font-mono uppercase text-[#6B21A8] font-bold">
+            Interactive In-App Tool • HSA Sec. 6 (Vineeta Sharma) &amp; Sunni Hanafi (Aul / Radd)
+          </div>
+          <h3 className="font-serif text-base font-bold text-[#1A365D]">
+            Family Law Succession Share Calculator Lab
+          </h3>
+        </div>
+        <button
+          type="button"
+          onClick={() => setOpen(v => !v)}
+          className="px-3 py-1.5 rounded-xl bg-[#6B21A8] text-white text-xs font-semibold hover:bg-[#581C87]"
+        >
+          {open ? 'Hide Calculator' : 'Open Succession Calculator'}
+        </button>
+      </div>
+      {open && (
+        <div className="mt-3 pt-3 border-t border-[#E8E2DA] space-y-3 text-xs">
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onClick={() => setMode('hindu')}
+              className={`px-3 py-1.5 rounded-lg font-semibold ${mode === 'hindu' ? 'bg-[#166534] text-white' : 'bg-[#FAF8F5] text-[#2D3748] border border-[#E8E2DA]'}`}
+            >
+              Hindu (HSA Post-2005)
+            </button>
+            <button
+              type="button"
+              onClick={() => setMode('muslim')}
+              className={`px-3 py-1.5 rounded-lg font-semibold ${mode === 'muslim' ? 'bg-[#0C4A6E] text-white' : 'bg-[#FAF8F5] text-[#2D3748] border border-[#E8E2DA]'}`}
+            >
+              Muslim (Sunni Hanafi • Aul/Radd)
+            </button>
+          </div>
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+            <label className="flex flex-col gap-1">
+              <span className="font-semibold text-[#4A5568]">Estate Value (₹)</span>
+              <input
+                type="number"
+                value={estateValue}
+                onChange={e => setEstateValue(Number(e.target.value) || 0)}
+                className="px-2 py-1 rounded border border-[#E8E2DA]"
+              />
+            </label>
+            <label className="flex flex-col gap-1">
+              <span className="font-semibold text-[#4A5568]">Sons</span>
+              <input
+                type="number"
+                min={0}
+                max={10}
+                value={sons}
+                onChange={e => setSons(Math.max(0, Number(e.target.value) || 0))}
+                className="px-2 py-1 rounded border border-[#E8E2DA]"
+              />
+            </label>
+            <label className="flex flex-col gap-1">
+              <span className="font-semibold text-[#4A5568]">Daughters</span>
+              <input
+                type="number"
+                min={0}
+                max={10}
+                value={daughters}
+                onChange={e => setDaughters(Math.max(0, Number(e.target.value) || 0))}
+                className="px-2 py-1 rounded border border-[#E8E2DA]"
+              />
+            </label>
+            {mode === 'hindu' ? (
+              <label className="flex items-center gap-1.5 pt-4 font-semibold text-[#2D3748]">
+                <input type="checkbox" checked={isCoparcenary} onChange={e => setIsCoparcenary(e.target.checked)} />
+                Coparcenary (Sec. 6)
+              </label>
+            ) : (
+              <label className="flex flex-col gap-1">
+                <span className="font-semibold text-[#4A5568]">Deceased</span>
+                <select
+                  value={deceasedGender}
+                  onChange={e => setDeceasedGender(e.target.value as 'male' | 'female')}
+                  className="px-2 py-1 rounded border border-[#E8E2DA]"
+                >
+                  <option value="male">Male (Leaves Wife)</option>
+                  <option value="female">Female (Leaves Husband)</option>
+                </select>
+              </label>
+            )}
+          </div>
+          <div className="flex flex-wrap gap-4">
+            <label className="flex items-center gap-1.5 font-semibold text-[#2D3748]">
+              <input type="checkbox" checked={hasSpouse} onChange={e => setHasSpouse(e.target.checked)} />
+              Surviving Spouse
+            </label>
+            <label className="flex items-center gap-1.5 font-semibold text-[#2D3748]">
+              <input type="checkbox" checked={hasMother} onChange={e => setHasMother(e.target.checked)} />
+              Mother
+            </label>
+            {mode === 'muslim' && (
+              <label className="flex items-center gap-1.5 font-semibold text-[#2D3748]">
+                <input type="checkbox" checked={hasFather} onChange={e => setHasFather(e.target.checked)} />
+                Father
+              </label>
+            )}
+          </div>
+          {res.valid ? (
+            <div className="p-3 rounded-xl bg-[#FAF8F5] border border-[#E8E2DA] space-y-2">
+              <div className="font-semibold text-[#1A365D]">{res.doctrineApplied}</div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+                {res.shares.map((s, idx) => (
+                  <div key={idx} className="p-2 rounded-lg bg-white border border-[#E8E2DA]">
+                    <div className="flex justify-between font-bold text-[#1A365D]">
+                      <span>{s.heir}</span>
+                      <span className="text-[#166534]">₹{s.amount.toLocaleString('en-IN')} ({s.fraction})</span>
+                    </div>
+                    <div className="text-[11px] text-[#5F6368]">{s.basis}</div>
+                  </div>
+                ))}
+              </div>
+              <div className="text-[11px] text-[#4A5568]">{res.summary}</div>
+            </div>
+          ) : (
+            <div className="text-xs text-[#C5221F]">{res.error}</div>
+          )}
+        </div>
+      )}
+    </div>
+  );
+};
+
+export const FamilyLearningCentreView: React.FC<{ onBack?: () => void }> = ({ onBack }) => (
+  <div className="space-y-4">
+    <SubjectLearningCentreView config={FAMILY_CONFIG} onBack={onBack} />
+    <FamilySuccessionLabPanel />
+  </div>
 );
