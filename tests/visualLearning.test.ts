@@ -92,6 +92,17 @@ import {
   NI_ORIGINAL_ANCHOR_MCQS,
   getQuestionsForNiModule
 } from '../src/data/ni-learning-centre';
+import {
+  BNS_EXPLAINERS,
+  BNS_CHAPTERS,
+  BNS_BARE_ACT_PROVISIONS,
+  BNS_CASE_LAWS,
+  BNS_MIND_MAPS,
+  BNS_PRACTICE_MODULES,
+  BNS_ORIGINAL_ANCHOR_MCQS,
+  getQuestionsForBnsModule,
+  getTotalBnsPoolSize
+} from '../src/data/bns-learning-centre';
 import { computeLimitation } from '../src/utils/limitationCalc';
 import { computeNi138Timeline } from '../src/utils/ni138TimelineCalc';
 import type { VisualMindNode } from '../src/types/visualLearning';
@@ -728,5 +739,39 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
       complaintFilingDate: '2025-03-15'
     });
     expect(premature.complaintStatus).toBe('premature');
+  });
+
+  it('verifies Subject 09 IPC 1860 & BNS 2023 Learning Centre (17 explainers, 20 Official BNS Chapters, 17 paired Bare Act groups incl. Sec. 358, 12 practice modules, 150+ verified MCQs, 20 mind maps & 24 SC/PC cases)', () => {
+    expect(BNS_EXPLAINERS.length).toBe(17);
+    expect(new Set(BNS_EXPLAINERS.map(e => e.id)).size).toBe(17);
+    for (const e of BNS_EXPLAINERS) {
+      expect(e.verificationStatus).toBe('Verified Against Primary Source');
+      expect(e.essentialIngredients.length).toBeGreaterThanOrEqual(2);
+      expect(e.relevantCaseLaw.length).toBeGreaterThanOrEqual(1);
+    }
+    expect(BNS_CHAPTERS.length).toBe(20);
+    expect(BNS_BARE_ACT_PROVISIONS.length).toBe(17);
+    expect(BNS_BARE_ACT_PROVISIONS.some(p => p.statutoryText.includes('358'))).toBe(true);
+    expect(BNS_PRACTICE_MODULES.length).toBe(12);
+    expect(BNS_ORIGINAL_ANCHOR_MCQS.length).toBe(30);
+    expect(getTotalBnsPoolSize()).toBeGreaterThanOrEqual(150);
+    expect(BNS_MIND_MAPS.length).toBe(20);
+    expect(BNS_CASE_LAWS.length).toBe(24);
+    expect(BNS_CASE_LAWS.some(c => c.caseName.includes('Virsa Singh'))).toBe(true);
+    expect(BNS_CASE_LAWS.some(c => c.caseName.includes('Nanavati'))).toBe(true);
+    expect(BNS_CASE_LAWS.some(c => c.caseName.includes('Bachan Singh'))).toBe(true);
+    expect(BNS_CASE_LAWS.some(c => c.caseName.includes('Darshan Singh'))).toBe(true);
+    expect(BNS_CASE_LAWS.some(c => c.caseName.includes('Palanitkar'))).toBe(true);
+    expect(BNS_CASE_LAWS.some(c => c.caseName.includes('Arnesh Kumar'))).toBe(true);
+
+    for (const mod of BNS_PRACTICE_MODULES) {
+      const qs = getQuestionsForBnsModule(mod.id, mod.defaultQuestionCount);
+      expect(qs.length).toBe(mod.defaultQuestionCount);
+      expect(new Set(qs.map(q => q.id)).size).toBe(mod.defaultQuestionCount);
+      for (const q of qs) {
+        const opts = Object.values(q.options).map(o => o.trim().toLowerCase()).filter(Boolean);
+        expect(new Set(opts).size).toBe(4);
+      }
+    }
   });
 });

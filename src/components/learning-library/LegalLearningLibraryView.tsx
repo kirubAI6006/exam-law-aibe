@@ -40,7 +40,8 @@ import {
   TpaLearningCentreView,
   SraLearningCentreView,
   LimitationLearningCentreView,
-  NiActLearningCentreView
+  NiActLearningCentreView,
+  BnsLearningCentreView
 } from '../cpc-learning-centre/SubjectLearningCentreView';
 
 interface LegalLearningLibraryViewProps {
@@ -58,7 +59,7 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
   onPracticeSubject
 }) => {
   const [activeTab, setActiveTab] = useState<LibraryTab>('subjects');
-  const [activeCentre, setActiveCentre] = useState<'none' | 'cpc' | 'constitution' | 'evidence' | 'contract' | 'tpa' | 'sra' | 'limitation' | 'ni-act'>('none');
+  const [activeCentre, setActiveCentre] = useState<'none' | 'cpc' | 'constitution' | 'evidence' | 'contract' | 'tpa' | 'sra' | 'limitation' | 'ni-act' | 'bns'>('none');
   const [selectedSubject, setSelectedSubject] = useState<ReferenceInventorySubject | null>(null);
   const [inAppTopicModal, setInAppTopicModal] = useState<{ title: string; contentType: string; subjectName: string; mappedVisualId: string | null } | null>(null);
   const [dirSearch, setDirSearch] = useState('');
@@ -300,6 +301,14 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
     );
   }
 
+  if (activeCentre === 'bns') {
+    return (
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-4">
+        <BnsLearningCentreView onBack={() => setActiveCentre('none')} />
+      </div>
+    );
+  }
+
   return (
     <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-4 space-y-4">
       {/* Compact Header Banner */}
@@ -381,6 +390,14 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
             >
               <Award className="w-3.5 h-3.5 text-[#FBBC05]" />
               <span>NI Act (08)</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => setActiveCentre('bns')}
+              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[#991B1B] hover:bg-[#7F1D1D] text-xs font-semibold text-white shadow-xs"
+            >
+              <AlertTriangle className="w-3.5 h-3.5 text-[#FBBC05]" />
+              <span>IPC / BNS (09)</span>
             </button>
           </div>
         </div>
@@ -528,6 +545,10 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
                           setActiveCentre('limitation');
                           return;
                         }
+                        if (subj.slug === 'bns') {
+                          setActiveCentre('bns');
+                          return;
+                        }
                         setSelectedSubject(subj);
                         setDirSearch('');
                         setDirTypeFilter('all');
@@ -549,6 +570,8 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
                         ? 'Open SRA Centre'
                         : subj.slug === 'limitation'
                         ? 'Open Limitation Centre'
+                        : subj.slug === 'bns'
+                        ? 'Open IPC / BNS Centre'
                         : 'Open Subject Hub'}
                     </button>
                     {subj.mappedVisualSubjectId && onOpenVisualSubject && (
@@ -575,6 +598,8 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
                         ? '21 Explainers • 22 Tests • 19 Maps • 2018'
                         : subj.slug === 'limitation'
                         ? '18 Explainers • 16 Tests • 17 Maps • Calc Lab'
+                        : subj.slug === 'bns'
+                        ? '17 Explainers • 12 Tests • 20 Maps • 20 Chs'
                         : 'In-App Verified'}
                     </span>
                   </div>

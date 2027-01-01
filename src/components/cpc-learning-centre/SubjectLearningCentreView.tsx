@@ -107,6 +107,17 @@ import {
   NI_REVISION_CHEATSHEET,
   getQuestionsForNiModule
 } from '../../data/ni-learning-centre';
+import {
+  BNS_EXPLAINERS,
+  BNS_CHAPTERS,
+  BNS_BARE_ACT_PROVISIONS,
+  BNS_CASE_LAWS,
+  BNS_MIND_MAPS,
+  BNS_PRACTICE_MODULES,
+  BNS_MAINS_QUESTIONS,
+  BNS_REVISION_CHEATSHEET,
+  getQuestionsForBnsModule
+} from '../../data/bns-learning-centre';
 import { SCHEDULE_PRESETS, computeLimitation } from '../../utils/limitationCalc';
 import { computeNi138Timeline } from '../../utils/ni138TimelineCalc';
 
@@ -1308,4 +1319,52 @@ export const NiActLearningCentreView: React.FC<{ onBack?: () => void }> = ({ onB
     <SubjectLearningCentreView config={NI_CONFIG} onBack={onBack} />
     <Ni138TimelineLabPanel />
   </div>
+);
+
+const BNS_CONFIG: SubjectLearningCentreConfig = {
+  storageKey: 'bns_ipc_learning_progress_v1',
+  breadcrumb: 'Criminal Substantive Law › IPC 1860 & BNS 2023 (Subject 09)',
+  title: 'IPC 1860 & BNS 2023 Learning Centre — Chapters I–XX & Transition Matrix (100% In-App)',
+  shortLabel: 'IPC / BNS 2023',
+  bareActLabel: 'BNS / IPC Sections',
+  statutoryLabel: 'BNS/IPC',
+  revisionLeftTitle: 'BNS 2023 New Offences, Omissions & Commencement Rules',
+  revisionRightTitle: 'Master IPC 1860 → BNS 2023 Section Mapping Matrix',
+  partsTabLabel: 'Chapters I–XX',
+  parts: BNS_CHAPTERS,
+  applicabilityModes: [
+    {
+      id: 'bns-current',
+      label: 'Current: BNS 2023 (w.e.f. 1 July 2024)',
+      badge: 'Current Law',
+      guidance: 'Governs all offences committed ON OR AFTER 1 July 2024 (358 sections, 20 chapters). Introduces Community Service (4(f)), Deceitful Sex (69), Mob Lynching (103(2)), Organised/Petty/Terrorist Acts (111–113), Sec. 152 Sovereignty, and Snatching (304). NOTE: Sec. 106(2) hit-and-run was kept on hold u/S.O. 850(E).',
+      example: 'A chain-snatching committed on 15 August 2024 is charged under Sec. 304 BNS (not old IPC Sec. 379).'
+    },
+    {
+      id: 'ipc-historical',
+      label: 'Historical: IPC 1860 (Pre-1 July 2024)',
+      badge: 'Historical Law',
+      guidance: 'Under Article 20(1) Constitution (protection against ex post facto criminal law) & Sec. 358(2) BNS, ALL offences committed BEFORE 1 July 2024 remain governed substantively by the Indian Penal Code, 1860 (Secs. 1–511), even if the FIR is registered after 1 July 2024!',
+      example: 'A cheating offence committed in May 2024 whose FIR is filed in September 2024 is substantively charged under Sec. 420 IPC, NOT Sec. 318 BNS.'
+    },
+    {
+      id: 'bns-sec358-transitional',
+      label: 'Transitional: Sec. 358 BNS Repeal & Savings',
+      badge: 'Transitional Rule',
+      guidance: 'Sec. 358(1) repeals IPC 1860, while Sec. 358(2) saves all prior rights, liabilities, penalties, punishments, investigations, and pending trials under IPC 1860. Classic IPC Supreme Court precedents (Virsa Singh, Punnayya, Nanavati, Bachan Singh, Palanitkar) remain authoritative wherever BNS retains the same ingredients.',
+      example: 'A 2022 sessions trial for murder u/s 302 IPC continues under IPC 1860 until final judgment & appeal.'
+    }
+  ],
+  explainers: BNS_EXPLAINERS,
+  bareActProvisions: BNS_BARE_ACT_PROVISIONS,
+  caseLaws: BNS_CASE_LAWS,
+  mindMaps: BNS_MIND_MAPS,
+  practiceModules: BNS_PRACTICE_MODULES,
+  mainsQuestions: BNS_MAINS_QUESTIONS,
+  revisionCheatsheet: BNS_REVISION_CHEATSHEET,
+  getQuestionsForModule: getQuestionsForBnsModule
+};
+
+export const BnsLearningCentreView: React.FC<{ onBack?: () => void }> = ({ onBack }) => (
+  <SubjectLearningCentreView config={BNS_CONFIG} onBack={onBack} />
 );
