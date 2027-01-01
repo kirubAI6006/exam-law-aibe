@@ -5,6 +5,7 @@ import {
   getVisualSubjectById
 } from '../src/data/visual-learning';
 import { ExamEngine } from '../src/services/examEngine';
+import { computeLimitation } from '../src/utils/limitationCalc';
 import type { VisualMindNode } from '../src/types/visualLearning';
 
 function collectNodeIds(root: VisualMindNode, acc: string[] = []): string[] {
@@ -16,10 +17,10 @@ function collectNodeIds(root: VisualMindNode, acc: string[] = []): string[] {
 }
 
 describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
-  it('registers all 15 subjects with CPC, Constitution, Evidence/BSA, TPA, and SRA complete', () => {
+  it('registers all 15 subjects with CPC, Constitution, Evidence/BSA, TPA, SRA, and Limitation complete', () => {
     expect(VISUAL_SUBJECT_PACKAGES.length).toBe(15);
     const completeIds = VISUAL_SUBJECT_PACKAGES.filter(s => s.status === 'complete').map(s => s.id);
-    expect(completeIds).toEqual(['cpc', 'constitution', 'evidence-bsa', 'tpa', 'sra']);
+    expect(completeIds).toEqual(['cpc', 'constitution', 'evidence-bsa', 'tpa', 'sra', 'limitation']);
   });
 
   it('ensures every completed subject has unique node IDs, verified statutory metadata, flowcharts & decision trees', () => {
@@ -117,5 +118,49 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
     expect(sra!.decisionTrees?.length).toBe(10);
     expect(sra!.landmarkCases?.length).toBe(17);
     expect(ExamEngine.getQuestionsBySubject('tn-cj-sra').length).toBeGreaterThan(0);
+  });
+
+  it('verifies Limitation Act deliverables & leap-year/Sec. 18/Sec. 4 Calculator accuracy', () => {
+    const lim = getVisualSubjectById('limitation');
+    expect(lim).toBeDefined();
+    expect(lim!.overviewMindMap?.children?.length).toBe(6);
+    expect(lim!.flowcharts?.length).toBe(8);
+    expect(lim!.actComparisons?.length).toBe(10);
+    expect(lim!.landmarkCases?.length).toBe(14);
+    expect(ExamEngine.getQuestionsBySubject('tn-cj-limitation').length).toBe(200);
+
+    // Leap year test: 2024-02-29 + 3 years (Art. 54) -> 2027-02-28
+    const leap = computeLimitation({
+      presetId: 'art-54',
+      accrualDate: '2024-02-29',
+      filingDate: '2027-02-28',
+      excludedDays: 0
+    });
+    expect(leap.valid).toBe(true);
+    expect(leap.baseExpiryIso).toBe('2027-02-28');
+    expect(leap.status).toBe('within');
+
+    // Post-expiry acknowledgment must NOT extend limitation (Sampuran Singh)
+    const postAck = computeLimitation({
+      presetId: 'art-54',
+      accrualDate: '2020-01-01',
+      filingDate: '2024-06-01',
+      excludedDays: 0,
+      acknowledgmentDate: '2023-06-01'
+    });
+    expect(postAck.ackApplied).toBe(false);
+    expect(postAck.status).toBe('barred');
+    expect(postAck.ackWarning).toContain('AFTER expiry');
+
+    // Sec. 4 Court closed on expiry date saves filing on next day
+    const sec4 = computeLimitation({
+      presetId: 'art-116a',
+      accrualDate: '2025-01-01',
+      filingDate: '2025-04-02',
+      excludedDays: 0,
+      courtClosedOnExpiry: true
+    });
+    expect(sec4.baseExpiryIso).toBe('2025-04-01');
+    expect(sec4.status).toBe('sec4-saved');
   });
 });

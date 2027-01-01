@@ -315,6 +315,12 @@ export const CivilJudgeHomeView: React.FC<CivilJudgeHomeViewProps> = ({
                 SRA 1963 Map
               </button>
               <button
+                onClick={() => onNavigate('visual-learning', 'limitation')}
+                className="px-2.5 py-1 rounded-md font-mono text-[11px] transition-all border bg-[#166534] text-white font-bold border-[#166534] hover:bg-[#14532D]"
+              >
+                Limitation + Calc
+              </button>
+              <button
                 onClick={() => onNavigate('visual-learning', 'ipc-bns')}
                 className="px-2.5 py-1 rounded-md font-mono text-[11px] transition-all border bg-[#FBBC05] text-[#202124] font-bold border-[#D97706] hover:bg-[#F59E0B]"
               >

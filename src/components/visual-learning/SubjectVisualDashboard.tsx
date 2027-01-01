@@ -12,6 +12,7 @@ import { FlowchartViewer } from './FlowchartViewer';
 import { LegalConnectivityGraph } from './LegalConnectivityGraph';
 import { JudicialDecisionTree } from './JudicialDecisionTree';
 import { LegalNodeDetailsPanel } from './LegalNodeDetailsPanel';
+import { LimitationCalculator } from './LimitationCalculator';
 import {
   Network,
   GitBranch,
@@ -28,7 +29,8 @@ import {
   Play,
   ExternalLink,
   BookOpen,
-  Award
+  Award,
+  Calculator
 } from 'lucide-react';
 
 interface SubjectVisualDashboardProps {
@@ -38,7 +40,7 @@ interface SubjectVisualDashboardProps {
   onNavigate?: (tab: string) => void;
 }
 
-type VisualTab = 'mindmap' | 'flowcharts' | 'doctrines' | 'cases' | 'connectivity' | 'decision-trees' | 'comparison';
+type VisualTab = 'mindmap' | 'flowcharts' | 'calculator' | 'doctrines' | 'cases' | 'connectivity' | 'decision-trees' | 'comparison';
 
 function findNodeById(root: VisualMindNode | undefined, id: string): VisualMindNode | null {
   if (!root) return null;
@@ -282,6 +284,9 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
             {[
               { id: 'mindmap' as VisualTab, label: `Mind Maps (${allSubjectMaps.length})`, icon: Network },
               { id: 'flowcharts' as VisualTab, label: `Flowcharts (${activeSubject.flowcharts?.length || 0})`, icon: GitBranch },
+              ...(activeSubject.id === 'limitation'
+                ? [{ id: 'calculator' as VisualTab, label: 'Date Calculator', icon: Calculator }]
+                : []),
               ...(activeSubject.doctrines?.length
                 ? [{ id: 'doctrines' as VisualTab, label: `Doctrines (${activeSubject.doctrines.length})`, icon: BookOpen }]
                 : []),
@@ -498,6 +503,10 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
 
           {activeTab === 'flowcharts' && (
             <FlowchartViewer flowcharts={activeSubject.flowcharts || []} />
+          )}
+
+          {activeTab === 'calculator' && activeSubject.id === 'limitation' && (
+            <LimitationCalculator />
           )}
 
           {activeTab === 'connectivity' && (
