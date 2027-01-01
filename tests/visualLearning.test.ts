@@ -17,10 +17,10 @@ function collectNodeIds(root: VisualMindNode, acc: string[] = []): string[] {
 }
 
 describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
-  it('registers all 15 subjects with CPC, Constitution, Evidence/BSA, TPA, SRA, Limitation, and NI Act complete', () => {
+  it('registers all 15 subjects with 8 complete (CPC, Constitution, Evidence/BSA, TPA, SRA, Limitation, NI Act, IPC/BNS)', () => {
     expect(VISUAL_SUBJECT_PACKAGES.length).toBe(15);
     const completeIds = VISUAL_SUBJECT_PACKAGES.filter(s => s.status === 'complete').map(s => s.id);
-    expect(completeIds).toEqual(['cpc', 'constitution', 'evidence-bsa', 'tpa', 'sra', 'limitation', 'ni-act']);
+    expect(completeIds).toEqual(['cpc', 'constitution', 'evidence-bsa', 'tpa', 'sra', 'limitation', 'ni-act', 'ipc-bns']);
   });
 
   it('ensures every completed subject has unique node IDs, verified statutory metadata, flowcharts & decision trees', () => {
@@ -173,5 +173,18 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
     expect(ni!.decisionTrees?.length).toBe(4);
     expect(ni!.landmarkCases?.length).toBe(18);
     expect(ExamEngine.getQuestionsBySubject('tn-cj-ni-act').length).toBe(100);
+  });
+
+  it('verifies IPC 1860 & BNS 2023 complete deliverables (10-branch map, 2 topic maps, 16 IPC-BNS comparisons, 7 flowcharts, 4 judge trees, 24 cases & radial map)', () => {
+    const pb = getVisualSubjectById('ipc-bns');
+    expect(pb).toBeDefined();
+    expect(pb!.overviewMindMap?.children?.length).toBe(10);
+    expect(pb!.topicMindMaps?.length).toBe(2);
+    expect(pb!.actComparisons?.length).toBe(16);
+    expect(pb!.flowcharts?.length).toBe(7);
+    expect(pb!.decisionTrees?.length).toBe(4);
+    expect(pb!.landmarkCases?.length).toBe(24);
+    expect(pb!.interactiveMapPath).toBe('maps/bns-2023-mindmap.html');
+    expect(ExamEngine.getQuestionsBySubject('ipc').length).toBeGreaterThan(0);
   });
 });

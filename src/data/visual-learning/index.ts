@@ -6,11 +6,11 @@ import { TPA_VISUAL_PACKAGE, TPA_CONNECTIVITY_EDGES } from './tpa';
 import { SRA_VISUAL_PACKAGE, SRA_CONNECTIVITY_EDGES } from './sra';
 import { LIMITATION_VISUAL_PACKAGE, LIMITATION_CONNECTIVITY_EDGES } from './limitation';
 import { NI_ACT_VISUAL_PACKAGE, NI_CONNECTIVITY_EDGES } from './niAct';
+import { IPC_BNS_VISUAL_PACKAGE, IPC_BNS_CONNECTIVITY_EDGES } from './ipcBns';
 
 // Remaining 12 subjects queued for Phases 3–5 (honestly marked status: 'planned' — never falsely marked complete)
 const PLANNED_SUBJECTS: VisualSubjectPackage[] = [
   { id: 'contract', name: 'Indian Contract Act, 1872', shortName: 'Contract Act', tnCjSubjectId: 'tn-cj-contract', aibeSubjectId: 'contract-property-ni', phase: 3, status: 'planned', priority: 'Critical', overviewSummary: 'Phase 3: Offer, acceptance, consideration, capacity, free consent, void agreements, breach, damages, indemnity, guarantee, bailment, pledge & agency.' },
-  { id: 'ipc-bns', name: 'IPC 1860 & Bharatiya Nyaya Sanhita 2023', shortName: 'IPC / BNS', aibeSubjectId: 'ipc', phase: 4, status: 'planned', priority: 'Critical', overviewSummary: 'Interactive 8-Branch BNS 2023 Radial Mindmap (358 Sections, 2 Flowcharts, 14 SC Cases, BNS vs IPC Shifts) live below; full Phase 4 structured decision trees scheduled.', interactiveMapPath: 'maps/bns-2023-mindmap.html' },
   { id: 'crpc-bnss', name: 'CrPC 1973 & BNSS 2023', shortName: 'CrPC / BNSS', tnCjSubjectId: 'tn-cj-crpc-bnss', aibeSubjectId: 'crpc', phase: 4, status: 'planned', priority: 'Critical', overviewSummary: 'Phase 4: Separate CrPC vs BNSS numbering — FIR, investigation, arrest, remand, default & anticipatory bail, cognizance, charge, trial, appeal & revision.' },
   { id: 'criminal-minor', name: 'Criminal Minor Acts', shortName: 'Minor Acts', tnCjSubjectId: 'tn-cj-criminal-minor', phase: 4, status: 'planned', priority: 'High', overviewSummary: 'Phase 4: POCSO, JJ Act, DV Act, Dowry Prohibition, POSH Act, SC/ST Atrocities Act & Prevention of Corruption Act.' },
   { id: 'tn-tenancy', name: 'Tamil Nadu Tenancy Laws (TN RRLT Act 2017)', shortName: 'TN Tenancy', tnCjSubjectId: 'tn-cj-rent-law', phase: 5, status: 'planned', priority: 'High', overviewSummary: 'Phase 5: Mandatory written agreements, Rent Authority, Rent Court eviction grounds, rent revision, security deposits, appeals & Sec. 40 bar.' },
@@ -27,6 +27,7 @@ export const VISUAL_SUBJECT_PACKAGES: VisualSubjectPackage[] = [
   SRA_VISUAL_PACKAGE,
   LIMITATION_VISUAL_PACKAGE,
   NI_ACT_VISUAL_PACKAGE,
+  IPC_BNS_VISUAL_PACKAGE,
   ...PLANNED_SUBJECTS
 ];
 
@@ -37,7 +38,8 @@ export const LEGAL_CONNECTIVITY_EDGES: LegalConnectivityEdge[] = [
   ...TPA_CONNECTIVITY_EDGES,
   ...SRA_CONNECTIVITY_EDGES,
   ...LIMITATION_CONNECTIVITY_EDGES,
-  ...NI_CONNECTIVITY_EDGES
+  ...NI_CONNECTIVITY_EDGES,
+  ...IPC_BNS_CONNECTIVITY_EDGES
 ];
 
 export function getVisualSubjectById(id: string): VisualSubjectPackage | undefined {

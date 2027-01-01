@@ -41,7 +41,7 @@ interface SubjectVisualDashboardProps {
   onNavigate?: (tab: string) => void;
 }
 
-type VisualTab = 'mindmap' | 'flowcharts' | 'calculator' | 'sec138-timeline' | 'doctrines' | 'cases' | 'connectivity' | 'decision-trees' | 'comparison';
+type VisualTab = 'mindmap' | 'radial-map' | 'flowcharts' | 'calculator' | 'sec138-timeline' | 'doctrines' | 'cases' | 'connectivity' | 'decision-trees' | 'comparison';
 
 function findNodeById(root: VisualMindNode | undefined, id: string): VisualMindNode | null {
   if (!root) return null;
@@ -284,6 +284,9 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
           <div className="flex items-center gap-1.5 overflow-x-auto pb-1 border-t border-[#F0ECE6] pt-2.5 print:hidden">
             {[
               { id: 'mindmap' as VisualTab, label: `Mind Maps (${allSubjectMaps.length})`, icon: Network },
+              ...(activeSubject.interactiveMapPath
+                ? [{ id: 'radial-map' as VisualTab, label: 'Radial SVG Map', icon: Network }]
+                : []),
               { id: 'flowcharts' as VisualTab, label: `Flowcharts (${activeSubject.flowcharts?.length || 0})`, icon: GitBranch },
               ...(activeSubject.id === 'limitation'
                 ? [{ id: 'calculator' as VisualTab, label: 'Date Calculator', icon: Calculator }]
@@ -515,6 +518,31 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
 
           {activeTab === 'sec138-timeline' && activeSubject.id === 'ni-act' && (
             <Sec138Timeline />
+          )}
+
+          {activeTab === 'radial-map' && activeSubject.interactiveMapPath && (
+            <div className="bg-white rounded-xl border border-[#DADCE0] overflow-hidden shadow-xs">
+              <div className="px-4 py-2.5 bg-[#E6F4EA]/60 border-b border-[#DADCE0] flex flex-wrap items-center justify-between gap-2">
+                <div className="flex items-center gap-2 text-xs font-semibold text-[#166534]">
+                  <Network className="w-4 h-4" />
+                  <span>Interactive Radial Mindmap — {activeSubject.name}</span>
+                </div>
+                <a
+                  href={`${import.meta.env.BASE_URL}${activeSubject.interactiveMapPath}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-[#166534] hover:bg-[#14532D] text-white text-xs font-semibold transition-colors"
+                >
+                  <span>Open Full-Page Map</span>
+                  <ExternalLink className="w-3 h-3" />
+                </a>
+              </div>
+              <iframe
+                src={`${import.meta.env.BASE_URL}${activeSubject.interactiveMapPath}`}
+                title={`${activeSubject.name} Radial Mindmap`}
+                className="w-full h-[78vh] min-h-[640px] border-0 bg-[#FAF8F5]"
+              />
+            </div>
           )}
 
           {activeTab === 'connectivity' && (
