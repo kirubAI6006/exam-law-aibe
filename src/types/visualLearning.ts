@@ -23,7 +23,15 @@ export type LegalRelationType =
   | 'connected_to'
   | 'applied_in'
   | 'distinguished_from'
-  | 'amended_by';
+  | 'amended_by'
+  | 'admissibility_for'
+  | 'proves'
+  | 'contradicts'
+  | 'corroborates'
+  | 'shifts_burden_to'
+  | 'presumed_under'
+  | 'governed_by'
+  | 'cross_references';
 
 export interface StatutoryMeta {
   actName: string;

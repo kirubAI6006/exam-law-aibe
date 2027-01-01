@@ -83,4 +83,15 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
     expect(c!.landmarkCases?.length).toBe(14);
     expect(c!.decisionTrees?.length).toBe(4);
   });
+
+  it('verifies Subject 3 Evidence/BSA complete deliverables (14-part map, 4 topic maps, 4 flowcharts, 6 decision trees, 15 IEA-BSA comparisons, 11 SC cases)', () => {
+    const ev = getVisualSubjectById('evidence-bsa');
+    expect(ev).toBeDefined();
+    expect(ev!.overviewMindMap?.children?.length).toBe(14);
+    expect(ev!.topicMindMaps?.length).toBe(4);
+    expect(ev!.flowcharts?.length).toBe(4);
+    expect(ev!.decisionTrees?.length).toBe(6);
+    expect(ev!.actComparisons?.length).toBe(15);
+    expect(ev!.landmarkCases?.length).toBe(11);
+  });
 });
