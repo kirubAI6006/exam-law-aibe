@@ -89,14 +89,14 @@ export const MindMapViewer: React.FC<MindMapViewerProps> = ({
                 </button>
               )}
               <div className="min-w-0 flex-1">
-                <div className="font-serif font-bold text-xs sm:text-sm leading-snug break-words">
+                <div className="font-serif font-bold text-[14px] sm:text-[15px] leading-snug break-words">
                   {bookmarkedNodeIds.includes(node.id) && (
                     <span className="text-[#D97706] mr-1" aria-label="Bookmarked">★</span>
                   )}
                   {node.title}
                 </div>
                 {!revisionMode && (
-                  <p className={`text-[11px] mt-0.5 leading-snug break-words ${node.level === 'subject' ? 'text-white/90' : 'text-[#4A5568]'}`}>
+                  <p className={`text-[13px] sm:text-xs mt-1 leading-relaxed break-words ${node.level === 'subject' ? 'text-white/95' : 'text-[#4A5568]'}`}>
                     {node.shortExplanation}
                   </p>
                 )}

@@ -57,7 +57,7 @@ export const LegalNodeDetailsPanel: React.FC<LegalNodeDetailsPanelProps> = ({
   return (
     <aside
       aria-label="Legal node details"
-      className="bg-white rounded-xl border border-[#DADCE0] border-t-4 border-t-[#166534] p-4 space-y-3 text-xs font-sans shadow-xs"
+      className="bg-white rounded-xl border border-[#DADCE0] border-t-4 border-t-[#166534] p-4 space-y-3.5 text-[13px] sm:text-xs font-sans shadow-xs leading-relaxed"
     >
       {/* Header */}
       <div className="flex items-start justify-between gap-2 pb-2 border-b border-[#F0ECE6]">

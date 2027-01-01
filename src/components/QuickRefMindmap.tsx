@@ -38,7 +38,7 @@ const MindmapNodeItem: React.FC<{
   return (
     <div
       id={node.id}
-      className={`transition-all duration-300 rounded-lg ${depth === 0 ? 'bg-white p-4 shadow-sm border border-[#E8E2DA]' : 'mt-2 border-l-2 pl-3 border-[#E8E2DA]/80'}`}
+      className={`transition-all duration-300 rounded-lg ${depth === 0 ? 'bg-white p-3 sm:p-4 shadow-sm border border-[#E8E2DA]' : 'mt-2 border-l-2 pl-2 sm:pl-3 border-[#E8E2DA]/80'}`}
     >
       <details
         open={isOpen}
@@ -68,7 +68,7 @@ const MindmapNodeItem: React.FC<{
             </div>
 
             {node.description && (
-              <p className="text-xs text-slate-600 mt-1 leading-relaxed">{node.description}</p>
+              <p className="text-[13px] sm:text-xs text-slate-600 mt-1 leading-relaxed break-words">{node.description}</p>
             )}
 
             {node.article && (
@@ -78,10 +78,10 @@ const MindmapNodeItem: React.FC<{
                   e.stopPropagation();
                   if (onInspectArticle) onInspectArticle(node.article!);
                 }}
-                className="flex items-center gap-1.5 mt-1.5 text-xs text-[#1A365D] hover:text-[#C05621] font-medium transition-colors text-left"
+                className="flex items-start gap-1.5 mt-1.5 text-[13px] sm:text-xs text-[#1A365D] hover:text-[#C05621] font-medium transition-colors text-left break-words"
               >
-                <BookOpen className="w-3.5 h-3.5 text-[#C05621]" />
-                <span className="underline decoration-dotted">Ref: {node.article}</span>
+                <BookOpen className="w-3.5 h-3.5 text-[#C05621] shrink-0 mt-0.5" />
+                <span className="underline decoration-dotted break-words">Ref: {node.article}</span>
               </button>
             )}
 
@@ -92,12 +92,12 @@ const MindmapNodeItem: React.FC<{
                   e.stopPropagation();
                   if (onInspectCaseName) onInspectCaseName(node.caseName!);
                 }}
-                className="flex items-center gap-1.5 mt-1 text-xs text-purple-900 hover:text-purple-700 font-medium transition-colors text-left"
+                className="flex items-start gap-1.5 mt-1 text-[13px] sm:text-xs text-purple-900 hover:text-purple-700 font-medium transition-colors text-left break-words"
                 title="Click for quick case popup"
               >
-                <Scale className="w-3.5 h-3.5 text-purple-700" />
-                <span className="italic underline decoration-dotted">{node.caseName}</span>
-                <span className="text-[9px] bg-purple-100 text-purple-800 px-1 rounded ml-1 font-sans">
+                <Scale className="w-3.5 h-3.5 text-purple-700 shrink-0 mt-0.5" />
+                <span className="italic underline decoration-dotted break-words">{node.caseName}</span>
+                <span className="text-[10px] bg-purple-100 text-purple-800 px-1.5 py-0.5 rounded ml-1 font-sans shrink-0">
                   Quick Info
                 </span>
               </button>

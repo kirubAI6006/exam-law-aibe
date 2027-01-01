@@ -80,8 +80,8 @@ export const MindmapsFlowchartsView: React.FC<MindmapsFlowchartsViewProps> = ({
           </div>
         </div>
 
-        {/* Selector Pills */}
-        <div className="flex flex-wrap items-center gap-1.5 pt-2 border-t border-[#F0ECE6]">
+        {/* Selector Pills (Swipeable on mobile, wrapped on tablet/desktop) */}
+        <div className="flex sm:flex-wrap items-center gap-1.5 pt-2 pb-1.5 sm:pb-0 border-t border-[#F0ECE6] overflow-x-auto sm:overflow-visible -mx-1 px-1 [&>button]:shrink-0 [&>button]:whitespace-nowrap">
           {activeTab === 'subjects'
             ? SUBJECT_FLOWCHARTS.map(f => (
                 <button
@@ -140,18 +140,18 @@ export const MindmapsFlowchartsView: React.FC<MindmapsFlowchartsViewProps> = ({
                   <div className={`w-8 h-8 rounded-lg ${accentBg} text-[#FBBC05] font-mono text-xs font-extrabold flex items-center justify-center shrink-0`}>
                     {node.step}
                   </div>
-                  <div className="min-w-0 flex-1 space-y-1">
-                    <div className="flex flex-wrap items-center justify-between gap-2">
-                      <h3 className={`font-serif font-bold text-sm sm:text-base ${accentText}`}>
+                  <div className="min-w-0 flex-1 space-y-1.5">
+                    <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 sm:gap-2">
+                      <h3 className={`font-serif font-bold text-[15px] sm:text-base leading-snug break-words ${accentText}`}>
                         {node.title}
                       </h3>
                       {node.provision && (
-                        <span className="px-2 py-0.5 rounded bg-[#FEF7E0] border border-[#F59E0B]/30 text-[#92400E] font-mono text-[10px] font-bold">
+                        <span className="self-start sm:self-auto px-2 py-0.5 rounded bg-[#FEF7E0] border border-[#F59E0B]/30 text-[#92400E] font-mono text-[11px] font-bold break-words">
                           {node.provision}
                         </span>
                       )}
                     </div>
-                    <p className="text-xs sm:text-sm text-[#202124] font-serif leading-snug">
+                    <p className="text-[13px] sm:text-sm text-[#202124] font-serif leading-relaxed break-words">
                       {node.detail}
                     </p>
                     {node.trap && (

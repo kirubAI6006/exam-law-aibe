@@ -56,6 +56,15 @@
       100% { box-shadow: 0 0 0 0 rgba(217, 119, 6, 0); }
     }
 
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 14px;
+      line-height: 1.5;
+      -webkit-text-size-adjust: 100%;
+    }
+    h1, h2, h3 {
+      font-family: Georgia, "Times New Roman", serif;
+    }
     .zoom-stage {
       transform-origin: top left;
       transition: transform 0.18s ease;
@@ -102,12 +111,12 @@
 
       <!-- Color Legend + Search Row -->
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pt-2 border-t border-[var(--card-border)]">
-        <div class="flex flex-wrap items-center gap-1.5 text-xs">
-          <button type="button" data-filter="all" class="filter-pill px-2.5 py-1 rounded-full border border-[var(--border)] font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]">All</button>
-          <button type="button" data-filter="green" class="filter-pill px-2.5 py-1 rounded-full border tag-green font-semibold">■ Substantive Rights</button>
-          <button type="button" data-filter="blue" class="filter-pill px-2.5 py-1 rounded-full border tag-blue font-semibold">■ Procedural / CPC</button>
-          <button type="button" data-filter="gold" class="filter-pill px-2.5 py-1 rounded-full border tag-gold font-semibold">■ Landmark Cases</button>
-          <button type="button" data-filter="red" class="filter-pill px-2.5 py-1 rounded-full border tag-red font-semibold">■ Exam Traps (−0.25)</button>
+        <div class="flex sm:flex-wrap items-center gap-1.5 text-xs overflow-x-auto sm:overflow-visible no-scrollbar pb-1 sm:pb-0 -mx-1 px-1">
+          <button type="button" data-filter="all" class="filter-pill shrink-0 whitespace-nowrap px-2.5 py-1 rounded-full border border-[var(--border)] font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]">All</button>
+          <button type="button" data-filter="green" class="filter-pill shrink-0 whitespace-nowrap px-2.5 py-1 rounded-full border tag-green font-semibold">■ Substantive Rights</button>
+          <button type="button" data-filter="blue" class="filter-pill shrink-0 whitespace-nowrap px-2.5 py-1 rounded-full border tag-blue font-semibold">■ Procedural / CPC</button>
+          <button type="button" data-filter="gold" class="filter-pill shrink-0 whitespace-nowrap px-2.5 py-1 rounded-full border tag-gold font-semibold">■ Landmark Cases</button>
+          <button type="button" data-filter="red" class="filter-pill shrink-0 whitespace-nowrap px-2.5 py-1 rounded-full border tag-red font-semibold">■ Exam Traps (−0.25)</button>
         </div>
 
         <div class="relative w-full sm:w-64">
@@ -1009,14 +1018,14 @@
         const summary = document.createElement('summary');
         summary.className = 'cursor-pointer select-none px-3.5 py-2.5 flex items-center justify-between gap-2 border-b border-[var(--card-border)] hover:bg-[var(--background)]';
         summary.innerHTML = `
-          <div class="min-w-0">
-            <div class="flex items-center gap-2">
-              <span class="text-xs font-mono font-bold px-1.5 py-0.5 rounded border ${colorBadgeClass(branch.color)}">${branch.num}</span>
-              <h3 class="text-sm font-bold truncate">${branch.title}</h3>
+          <div class="min-w-0 flex-1">
+            <div class="flex items-start gap-2">
+              <span class="text-xs font-mono font-bold px-1.5 py-0.5 rounded border shrink-0 mt-0.5 ${colorBadgeClass(branch.color)}">${branch.num}</span>
+              <h3 class="text-[15px] font-bold leading-snug break-words">${branch.title}</h3>
             </div>
-            <p class="text-xs text-[var(--muted-foreground)] mt-0.5 truncate">${branch.subtitle}</p>
+            <p class="text-[13px] text-[var(--muted-foreground)] mt-0.5 leading-snug break-words">${branch.subtitle}</p>
           </div>
-          <span class="text-xs font-mono text-[var(--muted-foreground)] shrink-0">${visibleNodes.length} nodes ▾</span>
+          <span class="text-xs font-mono text-[var(--muted-foreground)] shrink-0">${visibleNodes.length} ▾</span>
         `;
 
         const list = document.createElement('div');
@@ -1035,13 +1044,13 @@
           `).join('');
 
           btn.innerHTML = `
-            <div class="flex items-start justify-between gap-2">
-              <div class="font-semibold text-xs sm:text-sm leading-snug">${node.title}</div>
-              <span class="text-xs font-mono px-1.5 py-0.5 rounded border shrink-0 ${colorBadgeClass(node.color)}">${node.badge}</span>
+            <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-1.5">
+              <div class="font-semibold text-[14px] leading-snug break-words">${node.title}</div>
+              <span class="self-start text-[11px] font-mono px-2 py-0.5 rounded border break-words sm:shrink-0 ${colorBadgeClass(node.color)}">${node.badge}</span>
             </div>
-            <p class="text-xs text-[var(--muted-foreground)] mt-1 leading-relaxed">${node.short}</p>
-            ${node.trap ? `<div class="mt-1.5 text-xs px-2 py-1 rounded border tag-red"><strong>Trap:</strong> ${node.trap.slice(0, 115)}${node.trap.length > 115 ? '…' : ''}</div>` : ''}
-            ${linkChips ? `<div class="mt-2 flex flex-wrap gap-1">${linkChips}</div>` : ''}
+            <p class="text-[13px] text-[var(--muted-foreground)] mt-1.5 leading-relaxed break-words">${node.short}</p>
+            ${node.trap ? `<div class="mt-2 text-xs px-2.5 py-1 rounded border break-words tag-red"><strong>Trap:</strong> ${node.trap.slice(0, 130)}${node.trap.length > 130 ? '…' : ''}</div>` : ''}
+            ${linkChips ? `<div class="mt-2 flex flex-wrap gap-1.5">${linkChips}</div>` : ''}
           `;
           list.appendChild(btn);
         });
