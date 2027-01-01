@@ -147,4 +147,5 @@ export interface VisualSubjectPackage {
   decisionTrees?: JudicialDecisionTree[];
   actComparisons?: ActComparisonRow[];
   quickRevisionPoints?: string[];
+  interactiveMapPath?: string;
 }

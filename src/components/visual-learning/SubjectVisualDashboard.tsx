@@ -25,7 +25,8 @@ import {
   Printer,
   CheckCircle2,
   Clock,
-  Play
+  Play,
+  ExternalLink
 } from 'lucide-react';
 
 interface SubjectVisualDashboardProps {
@@ -196,6 +197,7 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
           {filteredSubjects.map(subj => {
             const active = subj.id === activeSubject.id;
             const isComplete = subj.status === 'complete';
+            const hasInteractiveMap = Boolean(subj.interactiveMapPath);
             return (
               <button
                 key={subj.id}
@@ -206,11 +208,15 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
                     ? `${accentBg} text-white border-transparent shadow-xs`
                     : isComplete
                     ? 'bg-[#E6F4EA]/60 text-[#166534] border-[#166534]/30 hover:bg-[#E6F4EA]'
+                    : hasInteractiveMap
+                    ? 'bg-[#FEF7E0] text-[#92400E] border-[#F59E0B]/50 hover:bg-[#FBBC05]/40'
                     : 'bg-[#F8F9FA] text-[#5F6368] border-[#DADCE0] hover:border-[#166534]/40'
                 }`}
               >
                 {isComplete ? (
                   <CheckCircle2 className="w-3 h-3 shrink-0" />
+                ) : hasInteractiveMap ? (
+                  <Network className="w-3 h-3 shrink-0" />
                 ) : (
                   <Clock className="w-3 h-3 shrink-0 opacity-70" />
                 )}
@@ -291,7 +297,30 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
       </div>
 
       {/* Main Content Area */}
-      {activeSubject.status === 'planned' ? (
+      {activeSubject.status === 'planned' && activeSubject.interactiveMapPath ? (
+        <div className="bg-white rounded-xl border border-[#DADCE0] overflow-hidden shadow-xs">
+          <div className="px-4 py-2.5 bg-[#E6F4EA]/60 border-b border-[#DADCE0] flex flex-wrap items-center justify-between gap-2">
+            <div className="flex items-center gap-2 text-xs font-semibold text-[#166534]">
+              <Network className="w-4 h-4" />
+              <span>Interactive Radial Mindmap &amp; Flowchart Hybrid — {activeSubject.name}</span>
+            </div>
+            <a
+              href={`${import.meta.env.BASE_URL}${activeSubject.interactiveMapPath}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-[#166534] hover:bg-[#14532D] text-white text-xs font-semibold transition-colors"
+            >
+              <span>Open Full-Page Map</span>
+              <ExternalLink className="w-3 h-3" />
+            </a>
+          </div>
+          <iframe
+            src={`${import.meta.env.BASE_URL}${activeSubject.interactiveMapPath}`}
+            title={`${activeSubject.name} Interactive Mindmap`}
+            className="w-full h-[78vh] min-h-[640px] border-0 bg-[#FAF8F5]"
+          />
+        </div>
+      ) : activeSubject.status === 'planned' ? (
         <div className="bg-white rounded-xl border border-[#DADCE0] p-6 text-center space-y-2.5">
           <Clock className="w-7 h-7 text-[#B45309] mx-auto" />
           <h2 className="font-serif text-base font-bold text-[#202124]">

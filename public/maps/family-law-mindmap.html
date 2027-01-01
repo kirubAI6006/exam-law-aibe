@@ -1,0 +1,1270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Family Law in India – Interactive Mindmap &amp; Flowchart Hybrid</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --background: #FAF8F5;
+      --card: #FFFFFF;
+      --foreground: #202124;
+      --muted-foreground: #5F6368;
+      --border: #DADCE0;
+      --card-border: #E8E2DA;
+      --primary: #166534;
+      --primary-foreground: #FFFFFF;
+      --placeholder: #718096;
+    }
+    .tag-blue {
+      background: rgba(37, 99, 235, 0.12);
+      border-color: rgba(37, 99, 235, 0.45);
+      color: #2563eb;
+    }
+    .tag-green {
+      background: rgba(22, 163, 74, 0.12);
+      border-color: rgba(22, 163, 74, 0.45);
+      color: #15803d;
+    }
+    .tag-gold {
+      background: rgba(217, 119, 6, 0.14);
+      border-color: rgba(217, 119, 6, 0.5);
+      color: #b45309;
+    }
+    .tag-red {
+      background: rgba(220, 38, 38, 0.12);
+      border-color: rgba(220, 38, 38, 0.5);
+      color: #dc2626;
+    }
+    .dark .tag-blue { color: #60a5fa; }
+    .dark .tag-green { color: #4ade80; }
+    .dark .tag-gold { color: #fbbf24; }
+    .dark .tag-red { color: #f87171; }
+
+    .node-blue { border-left: 4px solid #2563eb; }
+    .node-green { border-left: 4px solid #16a34a; }
+    .node-gold { border-left: 4px solid #d97706; }
+    .node-red { border-left: 4px solid #dc2626; }
+
+    .node-pulse {
+      animation: pulseRing 1.4s ease-out 2;
+    }
+    @keyframes pulseRing {
+      0% { box-shadow: 0 0 0 0 rgba(217, 119, 6, 0.7); }
+      70% { box-shadow: 0 0 0 10px rgba(217, 119, 6, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(217, 119, 6, 0); }
+    }
+
+    .zoom-stage {
+      transform-origin: top left;
+      transition: transform 0.18s ease;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+  <div class="max-w-7xl mx-auto px-3 sm:px-5 py-3 sm:py-4 space-y-3">
+
+    <!-- Top Compact Header -->
+    <header class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 sm:p-4 space-y-3">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-2.5">
+        <div class="min-w-0">
+          <div class="flex flex-wrap items-center gap-1.5 mb-1">
+            <span class="text-xs font-semibold px-2 py-0.5 rounded-full border tag-green">TNPSC Civil Judge (TN) · Prelims &amp; Mains</span>
+            <span class="text-xs font-semibold px-2 py-0.5 rounded-full border tag-blue">AIBE High-Yield</span>
+          </div>
+          <h1 class="text-lg sm:text-2xl font-bold tracking-tight leading-snug">
+            Family Law in India – Personal Laws, Rights &amp; Remedies
+          </h1>
+          <p class="text-xs text-[var(--muted-foreground)] mt-0.5">
+            7 Primary Branches · Bidirectional Cross-Subject Links · 4 Process Flowcharts · 14 SC Cases · 15-Min Revision Path
+          </p>
+        </div>
+
+        <!-- Zoom & Quick Controls -->
+        <div class="flex flex-wrap items-center gap-1.5 shrink-0">
+          <div class="inline-flex items-center rounded-lg border border-[var(--border)] bg-[var(--background)] p-0.5 text-xs">
+            <button id="zoomOut" type="button" class="px-2 py-1 rounded hover:bg-[var(--card)] font-mono" title="Zoom Out">−</button>
+            <span id="zoomLabel" class="px-2 py-1 font-mono tabular-nums text-[var(--muted-foreground)]">100%</span>
+            <button id="zoomIn" type="button" class="px-2 py-1 rounded hover:bg-[var(--card)] font-mono" title="Zoom In">+</button>
+            <button id="zoomReset" type="button" class="px-2 py-1 rounded hover:bg-[var(--card)] text-[var(--muted-foreground)] border-l border-[var(--border)] ml-0.5">Reset</button>
+          </div>
+          <button id="expandAllBtn" type="button" class="px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--card)] text-xs font-medium">
+            Expand All
+          </button>
+          <button id="collapseAllBtn" type="button" class="px-2.5 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--background)] hover:bg-[var(--card)] text-xs font-medium">
+            Collapse All
+          </button>
+        </div>
+      </div>
+
+      <!-- Color Legend + Search Row -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pt-2 border-t border-[var(--card-border)]">
+        <div class="flex flex-wrap items-center gap-1.5 text-xs">
+          <button type="button" data-filter="all" class="filter-pill px-2.5 py-1 rounded-full border border-[var(--border)] font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]">All</button>
+          <button type="button" data-filter="green" class="filter-pill px-2.5 py-1 rounded-full border tag-green font-semibold">■ Substantive Rights</button>
+          <button type="button" data-filter="blue" class="filter-pill px-2.5 py-1 rounded-full border tag-blue font-semibold">■ Procedural / CPC</button>
+          <button type="button" data-filter="gold" class="filter-pill px-2.5 py-1 rounded-full border tag-gold font-semibold">■ Landmark Cases</button>
+          <button type="button" data-filter="red" class="filter-pill px-2.5 py-1 rounded-full border tag-red font-semibold">■ Exam Traps (−0.25)</button>
+        </div>
+
+        <div class="relative w-full sm:w-64">
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Search section, case, trap, CPC..."
+            class="w-full px-3 py-1.5 text-xs rounded-lg border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:ring-2 focus:ring-[var(--primary)]"
+          />
+        </div>
+      </div>
+
+      <!-- Primary View Tabs -->
+      <nav class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pt-1" role="tablist">
+        <button type="button" data-tab="mindmap" class="tab-btn whitespace-nowrap px-3 py-1.5 rounded-lg text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]">
+          1. 7-Branch Mindmap &amp; Cross-Links
+        </button>
+        <button type="button" data-tab="flowcharts" class="tab-btn whitespace-nowrap px-3 py-1.5 rounded-lg text-xs font-semibold border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]">
+          2. 4 Process Flowcharts
+        </button>
+        <button type="button" data-tab="cases" class="tab-btn whitespace-nowrap px-3 py-1.5 rounded-lg text-xs font-semibold border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]">
+          3. 14 Landmark SC Cases
+        </button>
+        <button type="button" data-tab="revision" class="tab-btn whitespace-nowrap px-3 py-1.5 rounded-lg text-xs font-semibold border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]">
+          4. 15-Min Revision &amp; Hot Points
+        </button>
+      </nav>
+    </header>
+
+    <!-- Zoomable Content Viewport -->
+    <div class="overflow-x-auto pb-4">
+      <div id="zoomStage" class="zoom-stage space-y-4">
+
+        <!-- TAB 1: MINDMAP & BIDIRECTIONAL CONNECTIVITY -->
+        <section id="tab-mindmap" class="tab-panel space-y-4">
+
+          <!-- Central Hub + Bidirectional Cross-Subject Connectivity Diagram (SVG) -->
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 sm:p-4 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h2 class="text-sm font-bold">Central Hub &amp; Bidirectional Cross-Subject Connectivity Map</h2>
+              <span class="text-xs text-[var(--muted-foreground)]">Click any satellite subject or branch below to inspect links</span>
+            </div>
+
+            <div class="w-full overflow-x-auto">
+              <svg id="connectivitySvg" viewBox="0 0 980 280" class="w-full min-w-[740px] h-auto" role="img" aria-label="Bidirectional connectivity between Family Law and Constitution, CPC, Evidence/BSA, DV Act, and Juvenile Justice Act">
+                <defs>
+                  <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb" />
+                  </marker>
+                  <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a" />
+                  </marker>
+                  <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706" />
+                  </marker>
+                  <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+                  </marker>
+                </defs>
+
+                <!-- Bidirectional Arrows with Explicit Labels -->
+                <!-- Center (490, 140) <-> Constitution (155, 52) -->
+                <path d="M 355 112 L 250 72" stroke="#d97706" stroke-width="2" fill="none" marker-start="url(#arrowGold)" marker-end="url(#arrowGold)" />
+                <text x="295" y="79" text-anchor="middle" font-size="12" font-weight="600" fill="#d97706">Art. 14/15/21/25/44 ↔ Equality &amp; UCC</text>
+
+                <!-- Center <-> CPC (825, 52) -->
+                <path d="M 625 112 L 730 72" stroke="#2563eb" stroke-width="2" fill="none" marker-start="url(#arrowBlue)" marker-end="url(#arrowBlue)" />
+                <text x="688" y="79" text-anchor="middle" font-size="12" font-weight="600" fill="#2563eb">O.32 / O.39 / Sec. 60 ↔ Suits &amp; Execution</text>
+
+                <!-- Center <-> Evidence / BSA (155, 228) -->
+                <path d="M 355 168 L 250 208" stroke="#2563eb" stroke-width="2" fill="none" marker-start="url(#arrowBlue)" marker-end="url(#arrowBlue)" />
+                <text x="292" y="218" text-anchor="middle" font-size="12" font-weight="600" fill="#2563eb">Sec. 50/112 IEA ↔ Marriage &amp; Legitimacy</text>
+
+                <!-- Center <-> DV Act 2005 (825, 228) -->
+                <path d="M 625 168 L 730 208" stroke="#16a34a" stroke-width="2" fill="none" marker-start="url(#arrowGreen)" marker-end="url(#arrowGreen)" />
+                <text x="692" y="218" text-anchor="middle" font-size="12" font-weight="600" fill="#16a34a">Sec. 12–23 PWDVA ↔ Residence &amp; Relief</text>
+
+                <!-- Center <-> JJ Act 2015 (490, 248) -->
+                <path d="M 490 182 L 490 222" stroke="#dc2626" stroke-width="2" fill="none" marker-start="url(#arrowRed)" marker-end="url(#arrowRed)" />
+                <text x="605" y="206" text-anchor="middle" font-size="12" font-weight="600" fill="#dc2626">Sec. 56–63 JJ Act ↔ Secular Adoption</text>
+
+                <!-- Central Node -->
+                <g class="cursor-pointer" onclick="openNodeModal('central-hub')">
+                  <rect x="345" y="96" width="290" height="84" rx="14" fill="rgba(22,163,74,0.14)" stroke="#16a34a" stroke-width="2.5" />
+                  <text x="490" y="128" text-anchor="middle" font-size="14" font-weight="700" fill="currentColor">FAMILY LAW IN INDIA</text>
+                  <text x="490" y="148" text-anchor="middle" font-size="12" fill="currentColor">Personal Laws, Rights &amp; Remedies</text>
+                  <text x="490" y="167" text-anchor="middle" font-size="12" font-weight="600" fill="#16a34a">7 Branches · Click for Master Map</text>
+                </g>
+
+                <!-- Satellite 1: Constitution -->
+                <g class="cursor-pointer" onclick="openNodeModal('cross-constitution')">
+                  <rect x="16" y="20" width="234" height="62" rx="10" fill="rgba(217,119,6,0.12)" stroke="#d97706" stroke-width="1.8" />
+                  <text x="133" y="44" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">Constitution of India</text>
+                  <text x="133" y="64" text-anchor="middle" font-size="12" fill="#d97706">Arts. 14, 15, 21, 25, 44 (UCC)</text>
+                </g>
+
+                <!-- Satellite 2: CPC -->
+                <g class="cursor-pointer" onclick="openNodeModal('cross-cpc')">
+                  <rect x="730" y="20" width="234" height="62" rx="10" fill="rgba(37,99,235,0.12)" stroke="#2563eb" stroke-width="1.8" />
+                  <text x="847" y="44" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">CPC 1908 &amp; Family Courts</text>
+                  <text x="847" y="64" text-anchor="middle" font-size="12" fill="#2563eb">O.32, O.32A, O.39, Execution</text>
+                </g>
+
+                <!-- Satellite 3: Evidence / BSA -->
+                <g class="cursor-pointer" onclick="openNodeModal('cross-evidence')">
+                  <rect x="16" y="198" width="234" height="62" rx="10" fill="rgba(37,99,235,0.12)" stroke="#2563eb" stroke-width="1.8" />
+                  <text x="133" y="222" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">Evidence Act / BSA 2023</text>
+                  <text x="133" y="242" text-anchor="middle" font-size="12" fill="#2563eb">Sec. 50, 112 IEA / 44, 116 BSA</text>
+                </g>
+
+                <!-- Satellite 4: DV Act 2005 -->
+                <g class="cursor-pointer" onclick="openNodeModal('cross-dv')">
+                  <rect x="730" y="198" width="234" height="62" rx="10" fill="rgba(22,163,74,0.12)" stroke="#16a34a" stroke-width="1.8" />
+                  <text x="847" y="222" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">DV Act 2005 (PWDVA)</text>
+                  <text x="847" y="242" text-anchor="middle" font-size="12" fill="#16a34a">Shared Household · Sec. 17–23</text>
+                </g>
+
+                <!-- Satellite 5: JJ Act 2015 -->
+                <g class="cursor-pointer" onclick="openNodeModal('cross-jj')">
+                  <rect x="355" y="222" width="270" height="48" rx="10" fill="rgba(220,38,38,0.10)" stroke="#dc2626" stroke-width="1.8" />
+                  <text x="490" y="243" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">Juvenile Justice Act 2015</text>
+                  <text x="490" y="261" text-anchor="middle" font-size="12" fill="#dc2626">Secular Adoption (CARA) · All Religions</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <!-- 7 Primary Collapsible Branches Grid -->
+          <div id="branchesContainer" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+        </section>
+
+        <!-- TAB 2: 4 EMBEDDED PROCESS FLOWCHARTS -->
+        <section id="tab-flowcharts" class="tab-panel hidden space-y-4">
+          <div class="flex flex-wrap items-center gap-1.5">
+            <button type="button" data-flow="hindu-divorce" class="flow-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]">
+              (a) Hindu Divorce Timeline
+            </button>
+            <button type="button" data-flow="muslim-divorce" class="flow-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-[var(--border)] text-[var(--muted-foreground)]">
+              (b) Muslim Divorce Types &amp; Consequences
+            </button>
+            <button type="button" data-flow="maintenance-path" class="flow-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-[var(--border)] text-[var(--muted-foreground)]">
+              (c) Maintenance Claim Pathway
+            </button>
+            <button type="button" data-flow="custody-flow" class="flow-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-[var(--border)] text-[var(--muted-foreground)]">
+              (d) Custody Determination Flowchart
+            </button>
+          </div>
+          <div id="flowchartStage" class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-4"></div>
+        </section>
+
+        <!-- TAB 3: 14 LANDMARK SUPREME COURT CASES -->
+        <section id="tab-cases" class="tab-panel hidden space-y-3">
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 class="text-sm font-bold">14 High-Frequency Landmark Supreme Court Cases</h2>
+              <p class="text-xs text-[var(--muted-foreground)]">Ultra-short ratio on every node · Click any case card for full exam note &amp; bidirectional statute links</p>
+            </div>
+            <span class="text-xs font-semibold px-2.5 py-1 rounded-full border tag-gold">Gold = Landmark Precedent</span>
+          </div>
+          <div id="casesGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+        </section>
+
+        <!-- TAB 4: 15-MINUTE REVISION PATH & HOT POINTS -->
+        <section id="tab-revision" class="tab-panel hidden space-y-4">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            <!-- 15-Minute Revision Path -->
+            <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+              <div class="flex items-center justify-between border-b border-[var(--card-border)] pb-2">
+                <div>
+                  <h2 class="text-sm font-bold">15-Minute Revision Path (Minute-by-Minute)</h2>
+                  <p class="text-xs text-[var(--muted-foreground)]">Click any step to jump straight to that concept node</p>
+                </div>
+                <span class="text-xs font-semibold px-2 py-0.5 rounded-full border tag-green">Pre-Exam Sprint</span>
+              </div>
+              <div id="revisionList" class="space-y-2"></div>
+            </div>
+
+            <!-- Hot Points & Negative Marking Traps -->
+            <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+              <div class="flex items-center justify-between border-b border-[var(--card-border)] pb-2">
+                <div>
+                  <h2 class="text-sm font-bold">TN Civil Judge &amp; AIBE Hot Points + −0.25 Traps</h2>
+                  <p class="text-xs text-[var(--muted-foreground)]">Most repeated exam distinctions &amp; negative-marking pitfalls</p>
+                </div>
+                <span class="text-xs font-semibold px-2 py-0.5 rounded-full border tag-red">High-Yield Traps</span>
+              </div>
+              <div id="hotPointsList" class="space-y-2"></div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Node Detail Inspector Modal -->
+  <div id="nodeModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/55 p-3 sm:p-5" role="dialog" aria-modal="true">
+    <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl max-w-2xl w-full max-h-[88vh] overflow-y-auto shadow-2xl">
+      <div class="sticky top-0 bg-[var(--card)] border-b border-[var(--card-border)] px-4 py-3 flex items-start justify-between gap-3">
+        <div class="min-w-0">
+          <div id="modalBadges" class="flex flex-wrap items-center gap-1.5 mb-1"></div>
+          <h3 id="modalTitle" class="text-base sm:text-lg font-bold leading-snug"></h3>
+        </div>
+        <button id="closeModalBtn" type="button" class="px-2.5 py-1 rounded-lg border border-[var(--border)] text-xs font-semibold hover:bg-[var(--background)] shrink-0">✕ Close</button>
+      </div>
+      <div id="modalBody" class="p-4 space-y-3 text-xs sm:text-sm leading-relaxed"></div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // DATA MODEL: 7 BRANCHES, CROSS-SUBJECT NODES, 14 CASES, 4 FLOWCHARTS,
+    // 15-MIN REVISION PATH & HOT POINTS
+    // =========================================================================
+    const NODES_INDEX = {};
+
+    const CROSS_SUBJECT_NODES = [
+      {
+        id: 'central-hub',
+        color: 'green',
+        tag: 'Master Hub',
+        title: 'Family Law in India – Personal Laws, Rights & Remedies',
+        provision: '7 Primary Branches + 5 Cross-Subject Bridges',
+        summary: 'Indian Family Law operates through religion-based personal laws (Hindu, Muslim, Christian, Parsi) alongside secular statutory overrides (Special Marriage Act 1954, CrPC 125 / BNSS 144, PWDVA 2005, JJ Act 2015) — all tested on the anvil of Constitution Arts. 14, 15, 21, 25 & 44.',
+        trap: 'Never assume personal law blocks secular remedies: CrPC 125 / BNSS 144 maintenance, DV Act residence/monetary relief, and JJ Act adoption apply across ALL religions.',
+        links: [
+          { target: 'b1-conditions', label: '↔ Hindu Marriage Validity (HMA)' },
+          { target: 'b3-talaq', label: '↔ Muslim Divorce & Triple Talaq Ban' },
+          { target: 'b5-sma', label: '↔ Secular Inter-Faith Marriage (SMA)' },
+          { target: 'b6-crpc125', label: '↔ Secular Maintenance (125 CrPC / 144 BNSS)' },
+          { target: 'b7-welfare', label: '↔ Paramount Welfare in Custody' }
+        ]
+      },
+      {
+        id: 'cross-constitution',
+        color: 'gold',
+        tag: 'Constitution Bridge',
+        title: 'Constitution of India ↔ Family Law',
+        provision: 'Arts. 14, 15, 21, 25, 44',
+        summary: 'Personal laws and statutory family codes interact directly with Fundamental Rights: Art. 14 (non-arbitrariness — Shayara Bano), Art. 15(3) (special laws for women/children — DV Act, 125 CrPC), Art. 21 (dignity & autonomy — Joseph Shine, Shafin Jahan), Art. 25 (freedom of religion subject to public order/morality/FRs), and Art. 44 (Uniform Civil Code directive — Shah Bano, Sarla Mudgal).',
+        trap: 'Art. 44 (UCC) is a Directive Principle (Part IV) — non-enforceable by writ, though courts repeatedly urge Parliament to enact it.',
+        links: [
+          { target: 'case-shayara', label: '↔ Art. 14 Manifest Arbitrariness (Shayara Bano)' },
+          { target: 'case-joseph', label: '↔ Art. 14 & 21 Autonomy (Joseph Shine)' },
+          { target: 'case-sarla', label: '↔ Art. 44 UCC & Bigamy (Sarla Mudgal)' },
+          { target: 'b5-sma', label: '↔ Secularism & Inter-Faith Choice (Art. 21)' }
+        ]
+      },
+      {
+        id: 'cross-cpc',
+        color: 'blue',
+        tag: 'CPC / Procedural Bridge',
+        title: 'CPC 1908 & Family Courts Act 1984 ↔ Matrimonial Procedure',
+        provision: 'Sec. 21 HMA · O.32 · O.32A · O.39 · Sec. 60 CPC · Sec. 7 & 19 FCA',
+        summary: 'CPC governs matrimonial suits subject to HMA/SMA & Family Courts Act: Order 32 (suits by/against minors & persons of unsound mind — next friend/guardian ad litem), Order 32A (suits relating to family matters — in-camera hearing & mandatory reconciliation duty), Order 39 (temporary injunctions restraining alienation of marital property/remarriage), and Sec. 51/60/O.21 (execution of maintenance decrees — up to 2/3rd salary attachable for maintenance vs 1/3rd for ordinary debt!).',
+        trap: 'CPC Sec. 60(1)(i) vs (ia): For maintenance decrees, 2/3rd of salary is attachable (only 1/3rd exempt) — classic TN Civil Judge Prelims trap! Family Court appeal u/s 19 FCA lies to High Court Division Bench within 30 days (not 90 days u/s 28 HMA).',
+        links: [
+          { target: 'b1-procedure', label: '↔ HMA Sec. 19–28 Jurisdiction & Appeals' },
+          { target: 'b6-execution', label: '↔ Execution of Maintenance Decrees' },
+          { target: 'b7-forum', label: '↔ Order 32 Minor Representation' }
+        ]
+      },
+      {
+        id: 'cross-evidence',
+        color: 'blue',
+        tag: 'Evidence / BSA Bridge',
+        title: 'Evidence Act 1872 / BSA 2023 ↔ Proof of Marriage, Custom & Legitimacy',
+        provision: 'Sec. 13, 32(5), 50, 112 IEA ↔ Sec. 11, 26(e), 44, 116 BSA 2023',
+        summary: 'Family disputes hinge on evidentiary presumptions: Sec. 50 IEA / 44 BSA (opinion on relationship expressed by conduct — proves marriage/cohabitation, EXCEPT insufficient alone for criminal bigamy u/s 494 IPC / 82 BNS); Sec. 112 IEA / 116 BSA (conclusive proof of legitimacy if born during valid marriage or within 280 days of dissolution unless non-access proved); Sec. 13 IEA / 11 BSA (proof of custom); Sec. 14 Family Courts Act relaxes strict Evidence Act rules.',
+        trap: 'Sec. 112 IEA / 116 BSA: DNA test CANNOT be ordered routinely to bastardize a child unless strong prima facie case of "non-access" is shown (Goutam Kundu; Aparna Ajinkya Firodia 2023).',
+        links: [
+          { target: 'b1-void', label: '↔ Sec. 16 HMA Legitimacy vs Sec. 112 IEA' },
+          { target: 'b1-conditions', label: '↔ Proof of Saptapadi & Custom (Sec. 7 HMA)' },
+          { target: 'b3-nikah', label: '↔ Proof of Nikah & Mahr' }
+        ]
+      },
+      {
+        id: 'cross-dv',
+        color: 'green',
+        tag: 'DV Act 2005 Bridge',
+        title: 'Protection of Women from Domestic Violence Act, 2005',
+        provision: 'Sec. 2(f), 2(s), 12, 17, 18–23, 26 PWDVA',
+        summary: 'Civil-remedy statute protecting "aggrieved person" (including wife, sister, mother, or woman in a "relationship in the nature of marriage" — D. Velusamy). Grants: Right to reside in Shared Household (Sec. 17 — even if owned by in-laws: Satish Chander Ahuja 2020 overruling S.R. Batra), Protection Order (18), Residence Order (19), Monetary Relief (20), Temporary Custody (21), Compensation (22), Ex-parte Interim Relief (23). Reliefs can also be sought in pending Civil/Family/Criminal proceedings (Sec. 26).',
+        trap: 'PWDVA is primarily CIVIL in nature; criminal penalty (Sec. 31) triggers ONLY on breach of a Protection Order! Also, woman can be a respondent after Hiral P. Harsora (2016) struck down "adult male" from Sec. 2(q).',
+        links: [
+          { target: 'b6-dv', label: '↔ Overlapping Maintenance (Rajnesh v. Neha)' },
+          { target: 'b7-welfare', label: '↔ Sec. 21 Temporary Custody Order' }
+        ]
+      },
+      {
+        id: 'cross-jj',
+        color: 'red',
+        tag: 'JJ Act 2015 Bridge',
+        title: 'Juvenile Justice (Care & Protection of Children) Act, 2015',
+        provision: 'Sec. 56–63 JJ Act (2021 Amendment: DM instead of Court)',
+        summary: 'Secular, religion-neutral adoption code enabling ANY prospective parent (Hindu, Muslim, Christian, Parsi — Shabnam Hashmi v. UOI 2014) to adopt an orphan/abandoned/surrendered child via CARA. Gives adopted child full severance from biological family and equal inheritance rights. Note: 2021 Amendment transferred adoption order authority from Civil Court to District Magistrate (DM).',
+        trap: 'Unlike HAMA 1956 (Hindus only, no same-sex child restriction bypass), JJ Act 2015 allows Muslims/Christians/Parsis to adopt with full inheritance rights, overriding personal law silence on adoption.',
+        links: [
+          { target: 'b2-adoption', label: '↔ Compare HAMA 1956 vs JJ Act Adoption' },
+          { target: 'b4-guardianship', label: '↔ Muslim Law No Adoption vs JJ Act Override' }
+        ]
+      }
+    ];
+
+    const BRANCHES = [
+      {
+        id: 'branch-1',
+        num: '01',
+        title: 'Hindu Marriage & Divorce (HMA 1955 + Amendments)',
+        subtitle: 'Sacrament + Contract · Sec. 5, 7, 9–13B, 16, 19–28',
+        color: 'green',
+        nodes: [
+          {
+            id: 'b1-conditions',
+            color: 'green',
+            badge: 'Sec. 5 & 7 HMA',
+            title: 'Conditions & Ceremonies of Valid Marriage',
+            short: 'Monogamy, mental capacity, age (21M/18F), non-prohibited, non-Sapinda + Saptapadi.',
+            summary: 'Sec. 5 mandates: (i) neither party has living spouse; (ii) sound mind & capacity to consent; (iii) groom 21, bride 18; (iv) not within prohibited degrees unless custom allows; (v) not Sapindas (3 gen mother / 5 gen father) unless custom allows. Sec. 7: customary rites; where Saptapadi is included, marriage is complete on 7th step. Sec. 7A (TN Amendment): Suyamariyathai / Seerthiruththa marriages valid in Tamil Nadu!',
+            trap: 'TN Civil Judge Favorite: Child marriage violating Sec. 5(iii) (age) is NEITHER void u/s 11 NOR voidable u/s 12 HMA (punishable u/s 18 HMA & voidable under PCM Act 2006)! Also remember Sec. 7A TN Self-Respect Marriage Amendment.',
+            links: [
+              { target: 'cross-evidence', label: '↔ Sec. 50 IEA / 44 BSA Proof of Marriage' },
+              { target: 'case-sarla', label: '↔ Bigamy & Conversion Trap (Sarla Mudgal)' }
+            ]
+          },
+          {
+            id: 'b1-void',
+            color: 'red',
+            badge: 'Sec. 11, 12, 16 HMA',
+            title: 'Void, Voidable Marriages & Legitimacy of Children',
+            short: 'Sec. 11 = Bigamy/Prohibited/Sapinda · Sec. 12 = Impotency/Fraud · Sec. 16 = Children Legitimate.',
+            summary: 'Void (Sec. 11): contravenes Sec. 5(i), (iv), (v) — nullity ab initio. Voidable (Sec. 12): impotency, unsoundness u/s 5(ii), force/fraud (1 yr limit), pre-marriage pregnancy by another (1 yr limit). Sec. 16 confers statutory legitimacy on children of void/voidable marriages.',
+            trap: 'Revanasiddappa v. Mallikarjun (2023, 3-Judge SC): Sec. 16(3) children inherit parents’ self-acquired AND notional share in ancestral/coparcenary property, NOT direct coparcenary right in other coparceners’ shares.',
+            links: [
+              { target: 'case-revana', label: '↔ Revanasiddappa (2023) Coparcenary Share' },
+              { target: 'b2-coparcenary', label: '↔ Sec. 6 HSA Notional Partition Link' }
+            ]
+          },
+          {
+            id: 'b1-remedies',
+            color: 'green',
+            badge: 'Sec. 9, 10, 13, 13B HMA',
+            title: 'RCR, Judicial Separation, Fault & Mutual Divorce',
+            short: 'RCR (9) · JS (10) · Fault Grounds (13) · Wife Special (13(2)) · Mutual Consent (13B).',
+            summary: 'Sec. 9 (RCR): withdrawal without reasonable excuse (burden on withdrawing spouse; upheld in Saroj Rani). Sec. 10 (Judicial Separation): marriage subsists, cohabitation suspended. Sec. 13(1): Adultery, Cruelty, Desertion (2 yrs), Conversion, Unsound mind, Venereal disease, Renunciation, 7-yr presumption of death. Sec. 13(1A): non-resumption for 1 yr after RCR/JS decree. Sec. 13(2): Wife’s 4 special grounds (bigamy pre-1955, rape/sodomy/bestiality, 1-yr maintenance decree non-cohabitation, Option of Puberty before 18). Sec. 13B: 1 yr separation + 6-18m cooling-off (waivable).',
+            trap: 'Sec. 14 HMA: No divorce petition within 1 year of marriage except "exceptional hardship/depravity". Sec. 13B 6-month waiting period is DIRECTORY, not mandatory (Amardeep Singh 2017). Irretrievable Breakdown of Marriage is NOT a statutory ground in HMA — only Supreme Court can grant it under Art. 142 (Shilpa Sailesh 2023)!',
+            links: [
+              { target: 'case-amardeep', label: '↔ 6-Month Cooling-Off Waiver (Amardeep Singh)' },
+              { target: 'case-joseph', label: '↔ Adultery Civil Ground Only (Joseph Shine)' }
+            ]
+          },
+          {
+            id: 'b1-procedure',
+            color: 'blue',
+            badge: 'Sec. 19–28 HMA · CPC',
+            title: 'Jurisdiction, In-Camera Trial, Bar on Remarriage & Appeals',
+            short: 'District/Family Court (19) · CPC applies (21) · Reconciliation (23) · Appeal 90d HMA / 30d FCA.',
+            summary: 'Sec. 19: Petition filed where marriage solemnized, respondent resides, parties last resided together, OR where wife resides on filing date (2003 amendment). Sec. 21: CPC governs procedure. Sec. 23(2): Mandatory court duty to attempt reconciliation. Sec. 15: Remarriage lawful only after appeal period expires or appeal dismissed.',
+            trap: 'Appeal period mismatch trap: Sec. 28(4) HMA prescribes 90 days, BUT if decree is passed by a Family Court, Sec. 19(3) Family Courts Act prescribes 30 days (overriding HMA — Savitri Pandey / SC rulings)!',
+            links: [
+              { target: 'cross-cpc', label: '↔ CPC Order 32A & Family Courts Act' },
+              { target: 'b6-hma', label: '↔ Sec. 24 Interim & Sec. 25 Permanent Alimony' }
+            ]
+          }
+        ]
+      },
+      {
+        id: 'branch-2',
+        num: '02',
+        title: 'Hindu Succession, Adoption & Guardianship',
+        subtitle: 'HSA 1956 (2005 Amend.) · HAMA 1956 · HMGA 1956',
+        color: 'green',
+        nodes: [
+          {
+            id: 'b2-coparcenary',
+            color: 'green',
+            badge: 'Sec. 6 HSA (2005)',
+            title: 'Mitakshara Coparcenary & Daughter’s Equal Birthright',
+            short: 'Daughter is coparcener by birth (equal rights & liabilities) · Survivorship abolished.',
+            summary: 'Post-2005 Sec. 6 HSA: Daughter of a coparcener becomes coparcener by birth in same manner as son, with same rights/liabilities. Devolution on death of coparcener is by testamentary/intestate succession (notional partition), NOT survivorship. Exception: partitions effected before 20 Dec 2004 via registered deed or court decree remain unaffected.',
+            trap: 'Vineeta Sharma v. Rakesh Sharma (2020, 3-Judge SC): Living father on 09.09.2005 is NOT required! Daughter has coparcenary right by birth even if father died before 2005 (overruled Prakash v. Phulavati).',
+            links: [
+              { target: 'case-vineeta', label: '↔ Vineeta Sharma (2020) Retroactive Birthright' },
+              { target: 'b1-void', label: '↔ Sec. 16 HMA Children Share' }
+            ]
+          },
+          {
+            id: 'b2-intestate',
+            color: 'green',
+            badge: 'Sec. 8–16 HSA',
+            title: 'Intestate Succession (Male vs Female) & Absolute Estate',
+            short: 'Male: Class I → Class II → Agnates → Cognates · Female: Sec. 14 Absolute Owner + Sec. 15.',
+            summary: 'Male dying intestate (Sec. 8): Class I heirs take simultaneously to exclusion of all others (Mother, Widow, Son, Daughter, heirs of predeceased son/daughter — 16 heirs). Father is in Class II (Entry I)! Female property (Sec. 14): Any property possessed by Hindu female is her ABSOLUTE estate (V. Tulasamma). Female intestate (Sec. 15): (a) sons/daughters/husband; (b) heirs of husband; (c) mother/father. Exception Sec. 15(2): property inherited from parents reverts to father’s heirs if she dies issueless; from husband/father-in-law reverts to husband’s heirs.',
+            trap: 'Classic AIBE/CJ Trap: Mother is Class I heir, but FATHER is Class II heir! Also, Murderer is disqualified (Sec. 25) and Convert’s descendants are disqualified (Sec. 26), NOT the convert’s own prior vested rights.',
+            links: [
+              { target: 'cross-constitution', label: '↔ Art. 14/15 Gender Equality Challenges to Sec. 15' }
+            ]
+          },
+          {
+            id: 'b2-adoption',
+            color: 'red',
+            badge: 'Sec. 6–12 HAMA 1956',
+            title: 'Hindu Adoption Conditions & Irrevocability',
+            short: 'No living same-sex child · 21-yr age gap (opp. sex) · Wife consent · Cannot cancel (Sec. 15).',
+            summary: 'Sec. 7/8: Sound-mind major Hindu male/female may adopt; married person MUST get spouse’s consent (unless spouse renounced/converted/unsound mind). Sec. 10: Child must be Hindu, unmarried, under 15 (unless custom allows), not already adopted. Sec. 11: Must NOT have living son/grandson (to adopt boy) or living daughter/son’s daughter (to adopt girl); minimum 21 years older if adopting opposite sex; actual giving & taking mandatory (Datta Homam optional). Sec. 12: Severs ties with birth family; Sec. 15: Valid adoption CANNOT be cancelled.',
+            trap: '21-year age gap under Sec. 11(iii)-(iv) applies ONLY when adopter and adoptee are of OPPOSITE sex! And Sec. 12(c): Adopted child CANNOT divest any estate already vested in anyone before adoption.',
+            links: [
+              { target: 'cross-jj', label: '↔ Compare Secular JJ Act 2015 Adoption' }
+            ]
+          },
+          {
+            id: 'b2-hmga',
+            color: 'gold',
+            badge: 'Sec. 6, 8, 13 HMGA 1956',
+            title: 'Hindu Minority & Guardianship + Alienation Bar',
+            short: 'Natural Guardian: Father & "After" him Mother (Githa Hariharan) · Sec. 8 Court Permission.',
+            summary: 'Sec. 6: Natural guardian of boy/unmarried girl is father and "after" him mother (custody of child <5 yrs ordinarily with mother); for illegitimate child, mother first; for married minor girl, husband. Sec. 8: Natural guardian CANNOT sell/mortgage/lease (>5 yrs or >1 yr beyond majority) minor’s immovable property without Court permission (voidable at minor’s instance u/s 8(3)). Sec. 13: Welfare of minor is paramount.',
+            trap: 'Githa Hariharan v. RBI (1999): "After" in Sec. 6(a) does NOT mean "after death of father" — it means "in the absence of" (indifference, living apart, disability). Also, Sec. 8 court permission is NOT required for Karta alienating minor’s UNDIVIDED interest in joint family property (Sec. 12 HMGA)!',
+            links: [
+              { target: 'case-githa', label: '↔ Githa Hariharan (1999) Mother as Guardian' },
+              { target: 'b7-welfare', label: '↔ Sec. 13 Paramount Welfare Principle' }
+            ]
+          }
+        ]
+      },
+      {
+        id: 'branch-3',
+        num: '03',
+        title: 'Muslim Marriage, Divorce & Maintenance',
+        subtitle: 'Nikah · Mahr · Iddat · Talaq · Khula · DMMA 1939 · MWPRD 1986',
+        color: 'green',
+        nodes: [
+          {
+            id: 'b3-nikah',
+            color: 'green',
+            badge: 'Nikah · Mahr · Iddat',
+            title: 'Nikah (Civil Contract), Sahih/Batil/Fasid & Mahr',
+            short: 'Offer + Acceptance in one sitting · Sunni needs 2 witnesses · Mahr = Wife’s absolute right.',
+            summary: 'Nikah is a civil contract (Abdul Kadir v. Salima). Sunni law requires 2 male (or 1M+2F) witnesses; Shia law does NOT require witnesses at Nikah (but requires 2 male witnesses at Talaq!). Classification (Sunni): Sahih (valid), Batil (void — consanguinity/affinity/fosterage), Fasid (irregular — absence of witnesses, 5th wife, unlawful conjunction, during Iddat — children legitimate!). Mahr (Dower): Prompt (payable on demand) vs Deferred (on death/divorce); wife has Right of Retention if in lawful possession. Iddat: 3 lunar months/courses (divorce) or 4m 10d (widowhood).',
+            trap: 'Sunni vs Shia Witness Flip Trap: Sunni needs witnesses for MARRIAGE (not Talaq); Shia needs witnesses for TALAQ (not Marriage)! Also Muta (temporary marriage) is recognized ONLY in Ithna Ashari Shia law, NOT Sunni law.',
+            links: [
+              { target: 'cross-evidence', label: '↔ Proof of Nikah & Mahr Debt' },
+              { target: 'b4-inheritance', label: '↔ Unpaid Mahr = Unsecured Debt on Estate' }
+            ]
+          },
+          {
+            id: 'b3-talaq',
+            color: 'red',
+            badge: 'Talaq · 2019 Act · DMMA 1939',
+            title: 'Talaq-ul-Sunnat, Triple Talaq Ban & Wife’s Divorce Rights',
+            short: 'Ahsan (best) · Hasan · Talaq-e-Biddat VOID & Crime (2019 Act) · Khula / Mubarat / DMMA.',
+            summary: 'Talaq-ul-Sunnat: Ahsan (1 pronouncement during tuhr + 3-month iddat abstinence — revocable) & Hasan (3 pronouncements in 3 successive tuhrs). Talaq-e-Biddat (Instant Triple Talaq): declared unconstitutional (Shayara Bano 2017) and criminalized under Muslim Women (Protection of Rights on Marriage) Act 2019 (Sec. 3 void; Sec. 4 up to 3 yrs jail + fine; cognizable & non-bailable with magistrate bail hearing). Wife’s rights: Talaq-e-Tafweez (delegated), Khula (wife-initiated with return of mahr), Mubarat (mutual), Lian (false adultery charge), and judicial divorce under DMMA 1939 (Sec. 2: 9 grounds incl. 4-yr missing husband, 2-yr non-maintenance, 7-yr jail, cruelty, Option of Puberty).',
+            trap: 'Shamima Ara v. State of U.P. (2002): Even valid Talaq MUST be for a reasonable cause and preceded by reconciliation attempts — mere pleading of past talaq in written statement is NOT valid talaq!',
+            links: [
+              { target: 'case-shayara', label: '↔ Shayara Bano (2017) Triple Talaq Struck Down' },
+              { target: 'case-shamima', label: '↔ Shamima Ara (2002) Talaq Proof Rule' }
+            ]
+          },
+          {
+            id: 'b3-maint',
+            color: 'gold',
+            badge: 'MWPRD 1986 · CrPC 125',
+            title: 'Divorced Muslim Woman’s Maintenance (Shah Bano → Danial Latifi)',
+            short: 'Fair & reasonable provision paid within Iddat covering ENTIRE future life until remarriage.',
+            summary: 'Shah Bano (1985) held CrPC 125 overrides personal law. Parliament passed MWPRD Act 1986 (Sec. 3). In Danial Latifi (2001), SC upheld 1986 Act by reading "reasonable and fair provision and maintenance to be made and paid within iddat period" to mean lump-sum provision for the wife’s ENTIRE future life beyond iddat until remarriage! In Mohd. Abdul Samad v. State of Telangana (2024), SC reaffirmed a divorced Muslim woman can STILL invoke Sec. 125 CrPC / 144 BNSS independently.',
+            trap: 'Classic Prelims Pitfall: MWPRD Act 1986 does NOT bar a divorced Muslim woman from filing under Sec. 125 CrPC / 144 BNSS (reaffirmed 2024 in Mohd. Abdul Samad)!',
+            links: [
+              { target: 'case-shahbano', label: '↔ Shah Bano (1985) Secular 125 Override' },
+              { target: 'case-danial', label: '↔ Danial Latifi (2001) Lifetime Provision' },
+              { target: 'b6-crpc125', label: '↔ Concurrent Remedy u/s 125 CrPC / 144 BNSS' }
+            ]
+          }
+        ]
+      },
+      {
+        id: 'branch-4',
+        num: '04',
+        title: 'Muslim Inheritance & Guardianship',
+        subtitle: 'No Birthright · Sharers/Residuaries · 1/3rd Will · Hiba · Hizanat',
+        color: 'green',
+        nodes: [
+          {
+            id: 'b4-inheritance',
+            color: 'green',
+            badge: 'Hanafi / Shia Succession',
+            title: 'Core Rules of Inheritance, Sharers, Aul & Radd',
+            short: 'No birthright (Spes Successionis) · 12 Quranic Sharers → Residuaries → Distant Kindred.',
+            summary: 'No distinction between ancestral and self-acquired property; no joint family/coparcenary; heir’s right arises ONLY on death (Nemo est haeres viventis). Estate pays funeral expenses → debts (incl. unpaid Mahr) → legacies (max 1/3rd) → heirs. Sunni (Hanafi) order: (1) Sharers (12 fixed Quranic fractions: e.g., Husband 1/4 or 1/2, Wife 1/8 or 1/4, Daughter 1/2 or 2/3, Father/Mother 1/6), (2) Residuaries (Asaba), (3) Distant Kindred. Doctrine of Aul (Increase): if sum of shares > 1, reduce proportionately. Doctrine of Radd (Return): if sum < 1 and no residuary, surplus returns to sharers (except spouse if other sharers exist).',
+            trap: 'No Principle of Representation in Sunni Law: A predeceased son’s son is EXCLUDED by a living son! Also remember Son takes DOUBLE the share of a Daughter (2:1).',
+            links: [
+              { target: 'b3-nikah', label: '↔ Unpaid Mahr Paid Before Distribution' },
+              { target: 'b2-coparcenary', label: '↔ Contrast: Hindu Birthright vs Muslim Death-Vesting' }
+            ]
+          },
+          {
+            id: 'b4-will-hiba',
+            color: 'red',
+            badge: 'Wasiyat (1/3rd) · Hiba',
+            title: 'Will (Wasiyat) Limits & Gift (Hiba) Essentials',
+            short: 'Will ≤ 1/3rd + Not to Heir (without consent) · Hiba = Declaration + Acceptance + Delivery.',
+            summary: 'Wasiyat (Will): Max 1/3rd of net estate can be bequeathed without heirs’ consent after death; Sunni law bars bequest to an heir unless other heirs consent after testator’s death. Hiba (Gift): Requires 3 essentials — (1) Declaration (Ijab), (2) Acceptance (Qubul), (3) Delivery of Possession (Qabza). Oral Hiba of immovable property is VALID without registration (Sec. 129 TPA saves Muslim Hiba from Sec. 123 TPA — Hafeeza Bibi 2011).',
+            trap: 'Exam Favorite: Sec. 123 TPA (mandatory registered gift deed) does NOT apply to Muslim Hiba (exempted by Sec. 129 TPA)! Also Marz-ul-Maut (death-illness gift) is restricted to 1/3rd like a Will.',
+            links: [
+              { target: 'cross-evidence', label: '↔ Oral Hiba Proof & Delivery of Possession' }
+            ]
+          },
+          {
+            id: 'b4-guardianship',
+            color: 'blue',
+            badge: 'Hizanat vs Wilayat',
+            title: 'Guardianship of Person (Hizanat), Property & No Adoption',
+            short: 'Mother has Hizanat (Boy till 7 / Girl till puberty in Hanafi) · Father = Property Guardian.',
+            summary: 'Hizanat (Custody): In Hanafi law, mother has preferential custody of son up to 7 years and daughter until puberty; in Shia law, boy till 2 years & girl till 7 years. Wilayat (Legal Guardianship of Property): Father → Father’s executor → Paternal grandfather → Court. Mother is NOT a legal guardian of minor’s property (de facto guardian’s alienation of immovable property is VOID ab initio — Imambandi v. Mutsaddi!). Adoption: Classical Muslim law does not recognize adoption (Kafala only), EXCEPT secular adoption under JJ Act 2015 (Shabnam Hashmi 2014).',
+            trap: 'Imambandi v. Mutsaddi (1918 PC): Alienation of a Muslim minor’s immovable property by mother (de facto guardian) is VOID ab initio, unlike Hindu law where unauthorized alienation by natural guardian is voidable!',
+            links: [
+              { target: 'cross-jj', label: '↔ JJ Act 2015 Secular Adoption Override' },
+              { target: 'b7-welfare', label: '↔ Hizanat Subject to Paramount Welfare' }
+            ]
+          }
+        ]
+      },
+      {
+        id: 'branch-5',
+        num: '05',
+        title: 'Special Marriage Act 1954 + Inter-Faith Issues',
+        subtitle: 'Secular Civil Marriage · 30-Day Notice · ISA 1925 · Conversion Bigamy',
+        color: 'blue',
+        nodes: [
+          {
+            id: 'b5-sma',
+            color: 'blue',
+            badge: 'Sec. 4–15 SMA 1954',
+            title: 'Secular Civil Marriage, 30-Day Notice & Registration',
+            short: 'Any 2 citizens regardless of religion · 30-day notice (Sec. 5) · 3 witnesses · Sec. 15 registration.',
+            summary: 'Sec. 4: Any two persons (same or different religion) may marry without converting — monogamy, sound mind, 21M/18F, non-prohibited degrees. Sec. 5–7: 30-day prior notice to Marriage Officer + objections. Sec. 12: Solemnized before Marriage Officer + 3 witnesses. Sec. 15: Pre-existing religious marriages can also be registered under SMA. Sec. 27/28: Divorce & mutual consent grounds mirror HMA.',
+            trap: 'Succession Consequence Trap (Sec. 19–21A SMA): Marriage under SMA severs member from Hindu Joint Family and shifts succession to Indian Succession Act 1925 — EXCEPT u/s 21A (1976 amendment), if BOTH parties are Hindu/Buddhist/Sikh/Jain, HSA 1956 continues to apply!',
+            links: [
+              { target: 'cross-constitution', label: '↔ Art. 21 Right to Marry Choice (Shafin Jahan / Lata Singh)' },
+              { target: 'b1-remedies', label: '↔ Sec. 27/28 SMA Parallel to Sec. 13/13B HMA' }
+            ]
+          },
+          {
+            id: 'b5-conversion',
+            color: 'red',
+            badge: 'Sec. 494 IPC / 82 BNS',
+            title: 'Inter-Faith Conversion & Sham Bigamy Trap',
+            short: 'Converting to Islam to take 2nd wife WITHOUT dissolving 1st Hindu marriage = VOID + Bigamy Crime.',
+            summary: 'Conversion of a spouse does NOT automatically dissolve a prior Hindu marriage (it is only a ground for the non-converting spouse to seek divorce u/s 13(1)(ii) HMA). If a Hindu husband converts to Islam and marries a second woman while his first Hindu marriage subsists, the second marriage is VOID u/s 11/17 HMA and punishable as Bigamy u/s 494 IPC / Sec. 82 BNS.',
+            trap: 'Sarla Mudgal (1995) & Lily Thomas (2000): Even genuine conversion to Islam does not dissolve a subsisting Hindu marriage; second marriage is void & prosecutable under Sec. 494 IPC / 82 BNS!',
+            links: [
+              { target: 'case-sarla', label: '↔ Sarla Mudgal (1995) Void 2nd Marriage' },
+              { target: 'case-lily', label: '↔ Lily Thomas (2000) Review Dismissed' }
+            ]
+          }
+        ]
+      },
+      {
+        id: 'branch-6',
+        num: '06',
+        title: 'Maintenance Across Laws (CrPC 125 / BNSS + DV Act)',
+        subtitle: 'Sec. 125 CrPC / 144 BNSS · HMA 24/25 · HAMA 18 · PWDVA 20 · Rajnesh v. Neha',
+        color: 'gold',
+        nodes: [
+          {
+            id: 'b6-crpc125',
+            color: 'green',
+            badge: 'Sec. 125 CrPC / 144 BNSS',
+            title: 'Secular Summary Maintenance (Wife, Children, Parents)',
+            short: 'Applies to ALL religions · Includes divorced wife & married daughter’s duty to parents · No ceiling.',
+            summary: 'Sec. 125 CrPC / Sec. 144 BNSS 2023 provides speedy, secular maintenance to: (a) wife (including divorced unremarried wife), (b) legitimate/illegitimate minor children, (c) adult disabled child (except married daughter), (d) father/mother unable to maintain themselves (Vijaya Manohar Arbat: married daughter also liable!). Bar u/s 125(4): wife living in adultery, refusing to live with husband without sufficient reason, or living separately by mutual consent. Interim maintenance & 60-day disposal target.',
+            trap: 'Ceiling of ₹500 was abolished in 2001 — NO upper monetary limit! Also, a wife living separately by mutual consent AFTER a valid divorce is STILL entitled to 125 maintenance (Sec. 125(4) applies only to subsisting marriage, NOT divorced wife — Rohtash Singh).',
+            links: [
+              { target: 'case-shahbano', label: '↔ Shah Bano (1985) Secular Override' },
+              { target: 'b3-maint', label: '↔ Divorced Muslim Wife Still Covered (2024 SC)' }
+            ]
+          },
+          {
+            id: 'b6-hma',
+            color: 'green',
+            badge: 'HMA 24/25 · HAMA 18–20',
+            title: 'Personal Law Maintenance (Gender-Neutral HMA vs HAMA)',
+            short: 'Sec. 24 HMA (Interim, Either Spouse) · Sec. 25 (Permanent) · Sec. 18 HAMA (Wife Living Apart).',
+            summary: 'HMA Sec. 24 (Maintenance Pendente Lite & Litigation Expenses) and Sec. 25 (Permanent Alimony) are GENDER-NEUTRAL — even an indigent husband can claim from an earning wife! HAMA Sec. 18 allows a Hindu wife to live separately without forfeiting maintenance (desertion, cruelty, another living wife, concubine, conversion) WITHOUT filing for divorce. HAMA Sec. 19 covers widowed daughter-in-law from father-in-law (out of coparcenary property).',
+            trap: 'Gender-Neutrality Trap: Sec. 24 & 25 HMA allow HUSBAND or WIFE to claim maintenance; Sec. 125 CrPC / 144 BNSS, Sec. 18 HAMA, and Sec. 20 DV Act are exclusively for WIFE/aggrieved woman (not husband).',
+            links: [
+              { target: 'b1-procedure', label: '↔ Ancillary to Pending HMA Suit (Sec. 24)' }
+            ]
+          },
+          {
+            id: 'b6-dv',
+            color: 'gold',
+            badge: 'Rajnesh v. Neha (2020)',
+            title: 'Overlapping Maintenance Claims & Disclosure Affidavit',
+            short: 'Multiple statutes allowed, but MUST disclose prior orders + Set-off/Adjustment + From Filing Date.',
+            summary: 'Rajnesh v. Neha (2020) laid down binding nationwide guidelines across CrPC 125, HMA 24/25, HAMA 18 & DV Act Sec. 20: (1) Mandatory Affidavit of Disclosure of Assets & Liabilities by both parties; (2) No bar on filing under multiple statutes, but subsequent court MUST adjust/set off prior award; (3) Maintenance payable from DATE OF APPLICATION (not date of order) uniformly.',
+            trap: 'Date of Payment Trap: Post-Rajnesh v. Neha, maintenance is awarded from the DATE OF FILING APPLICATION as a uniform rule across all courts.',
+            links: [
+              { target: 'case-rajnesh', label: '↔ Rajnesh v. Neha (2020) Master Code' },
+              { target: 'cross-dv', label: '↔ Sec. 20 & 26 DV Act Monetary Relief' }
+            ]
+          },
+          {
+            id: 'b6-execution',
+            color: 'blue',
+            badge: 'Sec. 125(3)/128 CrPC · CPC O.21',
+            title: 'Execution & Enforcement of Maintenance Orders',
+            short: 'Warrant for levy of fine · 1-month jail per default (1-yr limit) · CPC Sec. 60(1)(ia) 2/3rd salary.',
+            summary: 'Under CrPC Sec. 125(3) / BNSS 144(3): Arrears recoverable as fine (distress warrant) or up to 1 month imprisonment per month’s default — application must be filed within 1 YEAR from date arrears became due! Under CPC Order 21 + Sec. 60(1)(ia): Maintenance decrees can attach up to 2/3rd of judgment-debtor’s salary (Rajnesh v. Neha allows striking off defence for wilful default).',
+            trap: '1-Year Limitation Trap u/s 125(3) CrPC / 144(3) BNSS: Warrant cannot be issued for arrears older than 1 year from filing execution (unless stayed by court).',
+            links: [
+              { target: 'cross-cpc', label: '↔ CPC Sec. 60(1)(ia) 2/3rd Salary Attachment' }
+            ]
+          }
+        ]
+      },
+      {
+        id: 'branch-7',
+        num: '07',
+        title: 'Custody, Guardianship & Child Welfare (Cross-Cutting)',
+        subtitle: 'GWA 1890 · HMGA Sec. 13 · Tender Years · Unwed Mother · Parens Patriae',
+        color: 'gold',
+        nodes: [
+          {
+            id: 'b7-welfare',
+            color: 'gold',
+            badge: 'Sec. 7 & 17 GWA · Sec. 13 HMGA',
+            title: 'Paramount Welfare of Child (Parens Patriae Doctrine)',
+            short: 'Child’s moral, emotional & physical welfare overrides strict statutory/parental rights.',
+            summary: 'Across ALL personal laws (GWA 1890 Sec. 17, HMGA 1956 Sec. 13, HMA Sec. 26, DV Act Sec. 21), the court acts as Parens Patriae. Statutory preference of father or superior financial wealth is subordinate to the child’s holistic welfare. Child’s intelligent preference (Sec. 17(3) GWA) is considered if old enough (usually ~9+ yrs). Custody orders are NEVER final/res judicata — always modifiable on changed circumstances (Rosy Jacob v. Jacob Chakramakkal).',
+            trap: 'Custody vs Guardianship Trap: Guardianship = legal authority over person/property; Custody = physical day-to-day care. Mother can hold custody while father remains natural guardian, and custody orders NEVER attract strict Res Judicata (CPC Sec. 11)!',
+            links: [
+              { target: 'case-roxann', label: '↔ Roxann Sharma (2015) Tender Years <5' },
+              { target: 'case-abc', label: '↔ ABC v. State (2015) Unwed Mother Sole Guardian' }
+            ]
+          },
+          {
+            id: 'b7-forum',
+            color: 'blue',
+            badge: 'Sec. 9 GWA · O.32 CPC · Art. 226',
+            title: 'Territorial Jurisdiction, Habeas Corpus & Visitation Rights',
+            short: 'Court where minor "ordinarily resides" (Sec. 9 GWA) · Art. 226 Habeas Corpus for illegal detention.',
+            summary: 'Sec. 9 GWA: Guardianship/custody petition lies in District/Family Court where minor "ordinarily resides" (not temporary/forced removal place). High Court/SC can entertain Writ of Habeas Corpus (Art. 226/32) in child custody if detention is unlawful or child is removed abroad (Tejaswini Gaud 2019; Lahari Sakhamuri). Non-custodial parent gets structured visitation/shared parenting unless harmful to child.',
+            trap: 'Sec. 9 GWA Jurisdiction Trap: "Ordinarily resides" is a mixed question of fact and intention — a parent who clandestinely shifts a child to a new city cannot create jurisdiction there!',
+            links: [
+              { target: 'cross-cpc', label: '↔ CPC Order 32 & Family Courts Sec. 7(1)(g)' },
+              { target: 'cross-dv', label: '↔ Sec. 21 DV Act Temporary Custody' }
+            ]
+          }
+        ]
+      }
+    ];
+
+    const LANDMARK_CASES = [
+      {
+        id: 'case-shahbano',
+        year: 1985,
+        name: 'Mohd. Ahmed Khan v. Shah Bano Begum',
+        statute: 'Sec. 125 CrPC · Art. 44',
+        ratio: 'Sec. 125 CrPC is secular & overrides personal law; divorced Muslim wife entitled to maintenance beyond Iddat; urged UCC.',
+        summary: '5-Judge Constitution Bench held CrPC Sec. 125 applies to all citizens irrespective of religion to prevent vagrancy. Mahr is not a sum payable "on divorce" u/s 127(3)(b). Triggered enactment of MWPRD Act 1986.',
+        links: [{ target: 'b3-maint', label: '↔ Muslim Maintenance' }, { target: 'b6-crpc125', label: '↔ Sec. 125 CrPC / 144 BNSS' }]
+      },
+      {
+        id: 'case-danial',
+        year: 2001,
+        name: 'Danial Latifi v. Union of India',
+        statute: 'Sec. 3 MWPRD Act 1986 · Art. 14 & 21',
+        ratio: 'Upheld 1986 Act by reading "fair & reasonable provision" within Iddat as lump-sum covering wife’s ENTIRE future life.',
+        summary: '5-Judge Constitution Bench harmonized MWPRD Act 1986 with Arts. 14 & 21: liability of Muslim husband is NOT confined to iddat period — he must make reasonable & fair provision during iddat for her whole future until remarriage.',
+        links: [{ target: 'b3-maint', label: '↔ MWPRD 1986 Interpretation' }, { target: 'cross-constitution', label: '↔ Art. 14 & 21 Reading Down' }]
+      },
+      {
+        id: 'case-sarla',
+        year: 1995,
+        name: 'Sarla Mudgal v. Union of India',
+        statute: 'Sec. 494 IPC / 82 BNS · Art. 44',
+        ratio: 'Conversion to Islam does NOT dissolve prior Hindu marriage; 2nd marriage is VOID & punishable as bigamy.',
+        summary: 'Held that a Hindu marriage can only be dissolved under HMA 1955. Apostasy/conversion to Islam does not auto-dissolve it; contracting a second marriage violates justice, equity, good conscience & Sec. 494 IPC. Strongly recommended Art. 44 UCC.',
+        links: [{ target: 'b5-conversion', label: '↔ Inter-Faith Bigamy Trap' }, { target: 'cross-constitution', label: '↔ Art. 44 UCC Directive' }]
+      },
+      {
+        id: 'case-lily',
+        year: 2000,
+        name: 'Lily Thomas v. Union of India',
+        statute: 'Sec. 494 IPC · Art. 25',
+        ratio: 'Reaffirmed Sarla Mudgal: Feigned conversion to Islam for 2nd marriage is fraud on law & not protected by Art. 25.',
+        summary: 'Dismissed review petitions against Sarla Mudgal. Clarified Art. 25 religious freedom does not guarantee right to infringe another’s rights via bigamy; prosecuting bigamy under Sec. 494 IPC does not violate Art. 21 or 25.',
+        links: [{ target: 'b5-conversion', label: '↔ Conversion Bigamy' }, { target: 'case-sarla', label: '↔ Affirms Sarla Mudgal' }]
+      },
+      {
+        id: 'case-shayara',
+        year: 2017,
+        name: 'Shayara Bano v. Union of India',
+        statute: 'Art. 14 & 25 · Sec. 2 Shariat Act 1937',
+        ratio: 'Instant Triple Talaq (Talaq-e-Biddat) struck down (3:2) as manifestly arbitrary & not an essential religious practice.',
+        summary: '5-Judge Bench invalidated instant irrevocable triple talaq. Justice Nariman/Lalit held it manifestly arbitrary under Art. 14; Justice Kurian Joseph held it un-Islamic & against Quranic mandate. Led to the 2019 Act.',
+        links: [{ target: 'b3-talaq', label: '↔ Talaq-e-Biddat Ban' }, { target: 'cross-constitution', label: '↔ Art. 14 Manifest Arbitrariness' }]
+      },
+      {
+        id: 'case-joseph',
+        year: 2018,
+        name: 'Joseph Shine v. Union of India',
+        statute: 'Sec. 497 IPC · Art. 14, 15, 21',
+        ratio: 'Struck down criminal adultery (Sec. 497 IPC) as patriarchal; adultery remains a valid CIVIL ground for divorce.',
+        summary: '5-Judge Bench unanimously struck down Sec. 497 IPC & Sec. 198(2) CrPC for treating wife as husband’s chattel, violating Arts. 14, 15 & 21. Clarified adultery continues as a civil wrong & divorce ground (Sec. 13(1)(i) HMA).',
+        links: [{ target: 'b1-remedies', label: '↔ Sec. 13(1)(i) Civil Divorce Ground' }, { target: 'cross-constitution', label: '↔ Art. 14/21 Sexual Autonomy' }]
+      },
+      {
+        id: 'case-githa',
+        year: 1999,
+        name: 'Githa Hariharan v. Reserve Bank of India',
+        statute: 'Sec. 6(a) HMGA 1956 · Art. 14 & 15',
+        ratio: '"After" father in Sec. 6(a) HMGA means "in the absence of", not "after death"; mother can be natural guardian during father’s lifetime.',
+        summary: 'Read down Sec. 6(a) HMGA & Sec. 19(b) GWA to avoid gender-discrimination invalidity under Arts. 14 & 15. Where father is indifferent, living separately, or unable to act, mother is natural guardian.',
+        links: [{ target: 'b2-hmga', label: '↔ Sec. 6 HMGA Natural Guardian' }, { target: 'b7-welfare', label: '↔ Gender-Equal Guardianship' }]
+      },
+      {
+        id: 'case-abc',
+        year: 2015,
+        name: 'ABC v. State (NCT of Delhi)',
+        statute: 'Sec. 7 & 11 GWA 1890 · Art. 21',
+        ratio: 'Unwed mother can be appointed sole guardian WITHOUT mandatory notice to or disclosing identity of biological father.',
+        summary: 'Protecting child’s welfare and unwed mother’s privacy (Art. 21), SC held Sec. 11 GWA notice is not mandatory where father has shown no interest; birth certificate must be issued on mother’s sole affidavit.',
+        links: [{ target: 'b7-welfare', label: '↔ Unwed Mother Sole Guardianship' }, { target: 'cross-constitution', label: '↔ Art. 21 Privacy & Dignity' }]
+      },
+      {
+        id: 'case-vineeta',
+        year: 2020,
+        name: 'Vineeta Sharma v. Rakesh Sharma',
+        statute: 'Sec. 6 HSA 1956 (2005 Amend.)',
+        ratio: 'Daughter is coparcener by birth regardless of whether father was alive on 09.09.2005 (overruled Prakash v. Phulavati).',
+        summary: '3-Judge Bench settled conflicting precedents: coparcenary right is by birth, retroactive in effect. Oral partition claims post-2004 rejected unless backed by unimpeachable public documentary proof.',
+        links: [{ target: 'b2-coparcenary', label: '↔ Sec. 6 HSA Equal Birthright' }]
+      },
+      {
+        id: 'case-amardeep',
+        year: 2017,
+        name: 'Amardeep Singh v. Harveen Kaur',
+        statute: 'Sec. 13B(2) HMA 1955',
+        ratio: '6-month cooling-off period in mutual consent divorce is DIRECTORY, not mandatory — trial court can waive it.',
+        summary: 'Cooling-off period may be waived if statutory 1-year separation + 6-month period already elapsed, mediation failed, alimony/custody settled, and waiting only prolongs agony.',
+        links: [{ target: 'b1-remedies', label: '↔ Sec. 13B Mutual Consent Divorce' }]
+      },
+      {
+        id: 'case-rajnesh',
+        year: 2020,
+        name: 'Rajnesh v. Neha',
+        statute: 'CrPC 125 · HMA 24/25 · DV Act 20',
+        ratio: 'Master maintenance code: mandatory asset affidavit, set-off across statutes, payable from DATE OF APPLICATION.',
+        summary: 'Comprehensive guidelines resolving overlapping maintenance claims across HMA, HAMA, CrPC 125 & PWDVA. Mandated Enclosure I/II/III disclosure affidavits and strict execution remedies.',
+        links: [{ target: 'b6-dv', label: '↔ Overlapping Maintenance Rule' }, { target: 'b6-execution', label: '↔ Execution & Arrears' }]
+      },
+      {
+        id: 'case-revana',
+        year: 2023,
+        name: 'Revanasiddappa v. Mallikarjun',
+        statute: 'Sec. 16(3) HMA · Sec. 6 HSA',
+        ratio: 'Children of void/voidable Hindu marriages inherit parents’ self-acquired AND notional coparcenary share (not direct coparceners).',
+        summary: '3-Judge Bench harmonized Sec. 16(3) HMA with Sec. 6 HSA: first ascertain parent’s notional share in Mitakshara coparcenary on death, then Sec. 16 child inherits that share equally with other Class I heirs.',
+        links: [{ target: 'b1-void', label: '↔ Sec. 16 HMA Legitimacy' }, { target: 'b2-coparcenary', label: '↔ Sec. 6 HSA Notional Partition' }]
+      },
+      {
+        id: 'case-roxann',
+        year: 2015,
+        name: 'Roxann Sharma v. Arun Sharma',
+        statute: 'Sec. 6(a) Proviso HMGA 1956',
+        ratio: 'Custody of child below 5 years MUST ordinarily remain with mother unless proven unsuitable (Tender Years Rule).',
+        summary: 'Clarified "ordinarily" in Sec. 6(a) proviso creates a strong presumption in favour of mother for children under 5; father bears heavy onus to prove mother is unfit.',
+        links: [{ target: 'b7-welfare', label: '↔ Tender Years Custody (<5 yrs)' }, { target: 'b2-hmga', label: '↔ Sec. 6(a) Proviso HMGA' }]
+      },
+      {
+        id: 'case-shamima',
+        year: 2002,
+        name: 'Shamima Ara v. State of U.P.',
+        statute: 'Muslim Talaq · Sec. 125 CrPC',
+        ratio: 'Talaq must be proved with reasonable cause & prior reconciliation; mere mention in written statement does not divorce wife.',
+        summary: 'Curbed arbitrary unilateral Muslim divorce long before Shayara Bano: husband claiming past talaq to defeat Sec. 125 CrPC maintenance must prove valid pronouncement after reconciliation attempts.',
+        links: [{ target: 'b3-talaq', label: '↔ Valid Talaq Requirements' }, { target: 'cross-evidence', label: '↔ Burden of Proof on Husband' }]
+      }
+    ];
+
+    const FLOWCHARTS = {
+      'hindu-divorce': {
+        title: '(a) Hindu Divorce Timeline Flowchart (HMA 1955 + Family Courts Act)',
+        subtitle: 'Petition Filing → 1-Yr Bar Check → Reconciliation → Grounds/Trial → Decree → Appeal & Remarriage',
+        steps: [
+          { num: '01', color: 'blue', title: 'Territorial Jurisdiction & Filing', ref: 'Sec. 19 HMA · Sec. 7 FCA', arrow: 'Check 1-yr marriage bar (Sec. 14)', desc: 'File in Family/District Court where marriage solemnized, respondent resides, last resided together, OR where wife resides.' },
+          { num: '02', color: 'red', title: '1-Year Bar & Interim Reliefs', ref: 'Sec. 14, 24, 26 HMA · O.39 CPC', arrow: 'Mandatory mediation / reconciliation', desc: 'No divorce petition within 1 year of marriage except exceptional hardship/depravity. Court may grant Sec. 24 interim alimony & Sec. 26 interim custody.' },
+          { num: '03', color: 'blue', title: 'Reconciliation & In-Camera Hearing', ref: 'Sec. 22, 23(2) HMA · O.32A CPC', arrow: 'If settlement fails → Fault vs Mutual track', desc: 'Court MUST attempt reconciliation first (Sec. 23(2) HMA / Sec. 9 FCA). Proceedings held in-camera on request or court order.' },
+          { num: '04', color: 'green', title: 'Track A: Fault Divorce (Sec. 13) OR Track B: Mutual Consent (Sec. 13B)', ref: 'Sec. 13, 13(1A), 13(2), 13B HMA', arrow: 'Prove ground / 2nd motion (6-18m or waived)', desc: 'Fault: Prove Cruelty, Desertion (2 yrs), Adultery, Conversion, etc. without Sec. 23 bars (condonation/collusion). Mutual: 1 yr living apart + 1st & 2nd motion (6m waivable — Amardeep Singh).' },
+          { num: '05', color: 'gold', title: 'Decree, Permanent Alimony & Appeal', ref: 'Sec. 15, 25, 28 HMA · Sec. 19 FCA', arrow: 'Remarriage lawful ONLY after appeal window ends', desc: 'Decree of divorce + Sec. 25 permanent alimony + Sec. 27 joint property disposal. Appeal: 30 days (Family Court u/s 19 FCA) / 90 days (District Court u/s 28 HMA).', trap: 'Remarrying before appeal period expires or while appeal is pending violates Sec. 15 HMA!' }
+        ]
+      },
+      'muslim-divorce': {
+        title: '(b) Muslim Divorce Types & Legal Consequences Flowchart',
+        subtitle: 'Husband-Initiated vs Wife-Initiated vs Mutual vs Judicial → Validity & Post-Divorce Effects',
+        steps: [
+          { num: '01', color: 'green', title: 'Mode 1: Talaq-ul-Sunnat (Approved — Husband)', ref: 'Ahsan & Hasan Talaq', arrow: 'Revocable during Iddat → Irrevocable after', desc: 'Ahsan (best): 1 pronouncement in tuhr + abstinence for 3 lunar months. Hasan: 3 pronouncements in 3 successive tuhrs. Must have reasonable cause & reconciliation (Shamima Ara).' },
+          { num: '02', color: 'red', title: 'Mode 2: Talaq-e-Biddat (Instant Triple Talaq) — BANNED', ref: 'Shayara Bano (2017) · 2019 Act', arrow: 'VOID AB INITIO + Criminal Offence', desc: 'Instant triple talaq (oral, written, WhatsApp/SMS) is VOID u/s 3 and punishable up to 3 years jail u/s 4 of Muslim Women (Protection of Rights on Marriage) Act 2019.', trap: 'Marriage DOES NOT dissolve; wife retains right to subsistence allowance & custody u/s 5–6 of 2019 Act.' },
+          { num: '03', color: 'green', title: 'Mode 3: Wife-Initiated & Mutual Divorce', ref: 'Tafweez · Khula · Mubarat · DMMA 1939', arrow: 'Irrevocable dissolution on completion', desc: 'Talaq-e-Tafweez (delegated power), Khula (wife initiates returning Mahr), Mubarat (mutual aversion), or Court Decree u/s 2 DMMA 1939 (9 grounds: 4-yr missing, 2-yr non-maintenance, cruelty, etc.).' },
+          { num: '04', color: 'gold', title: 'Post-Divorce Consequences (Iddat, Mahr & Maintenance)', ref: 'MWPRD 1986 · CrPC 125 / BNSS 144', arrow: 'Full financial protection + Hizanat custody', desc: 'Iddat (3 lunar months/courses) mandatory before remarriage; Deferred Mahr becomes immediately payable; Fair & reasonable lifetime provision within Iddat (Danial Latifi) + concurrent Sec. 125 CrPC / 144 BNSS right (2024 SC).' }
+        ]
+      },
+      'maintenance-path': {
+        title: '(c) Multi-Statute Maintenance Claim Pathway (Rajnesh v. Neha Code)',
+        subtitle: 'Forum Selection → Disclosure Affidavit → Interim Order → Set-Off → Execution',
+        steps: [
+          { num: '01', color: 'green', title: 'Choose Statutory Forum (Concurrent Remedies Allowed)', ref: '125 CrPC/144 BNSS · HMA 24/25 · HAMA 18 · DV 20', arrow: 'Mandatory Disclosure Affidavit (Rajnesh v. Neha)', desc: 'Claimant may invoke secular CrPC 125/BNSS 144 (JMFC/Family Court), HMA 24/25 (either spouse), HAMA 18 (Hindu wife living apart), or DV Act Sec. 20 (Magistrate).' },
+          { num: '02', color: 'blue', title: 'Affidavit of Assets, Income & Liabilities', ref: 'Rajnesh v. Neha (2020) Enclosures I–III', arrow: 'Check prior orders for adjustment/set-off', desc: 'Both parties MUST file sworn income/asset disclosure + prior maintenance orders. Concealment invites perjury action (Sec. 340 CrPC / 379 BNSS).' },
+          { num: '03', color: 'gold', title: 'Quantum & Effective Date', ref: 'Payable from DATE OF APPLICATION', arrow: 'Check disentitlement bars (Sec. 125(4))', desc: 'Quantum based on status, reasonable needs, earning capacity & dependents. Awarded uniformly from DATE OF FILING APPLICATION. Prior awards are set off/adjusted (no double recovery).', trap: 'Wife’s mere "capability" to earn is NOT ground to deny maintenance; actual independent income is tested.' },
+          { num: '04', color: 'blue', title: 'Execution & Default Remedies', ref: 'Sec. 125(3) CrPC · Sec. 60(1)(ia) CPC', arrow: '1-yr limit u/s 125(3) · 2/3rd salary u/s 60 CPC', desc: 'Enforce via distress warrant, 1-month jail per default (within 1-yr limitation u/s 125(3)), CPC Order 21 salary attachment (up to 2/3rd salary!), or striking off defence for wilful default.' }
+        ]
+      },
+      'custody-flow': {
+        title: '(d) Child Custody Determination Flowchart (Cross-Cutting)',
+        subtitle: 'Jurisdiction → Age/Tender Years Check → Parental Fitness → Child’s Preference → Paramount Welfare',
+        steps: [
+          { num: '01', color: 'blue', title: 'Jurisdiction & Forum Check', ref: 'Sec. 9 GWA · Sec. 7(1)(g) FCA · Art. 226', arrow: 'Assess child’s age & immediate safety', desc: 'File where minor "ordinarily resides" (Sec. 9 GWA / Family Court), or Sec. 26 HMA (pending matrimonial suit), or Sec. 21 DV Act (temporary custody), or Art. 226 Habeas Corpus (unlawful detention).' },
+          { num: '02', color: 'gold', title: 'Tender Years & Personal Law Starting Point', ref: 'Sec. 6(a) HMGA · Hanafi Hizanat · Roxann Sharma', arrow: 'Test against Parens Patriae Welfare', desc: 'Hindu child <5 yrs: ordinarily with mother (Roxann Sharma). Muslim Hanafi Hizanat: mother till 7 (boy) / puberty (girl). Unwed mother: sole guardian without father’s notice (ABC v. State 2015).' },
+          { num: '03', color: 'green', title: 'Holistic Welfare Matrix & Child’s Intelligent Preference', ref: 'Sec. 17 GWA · Sec. 13 HMGA', arrow: 'Grant Custody + Structured Visitation', desc: 'Court evaluates emotional bond, stability, education, ethical environment, and interviews child if capable of forming intelligent preference (Sec. 17(3) GWA). Superior wealth alone does NOT decide custody.' },
+          { num: '04', color: 'red', title: 'Modifiable Order (No Strict Res Judicata)', ref: 'Rosy Jacob · Shared Parenting / Visitation', arrow: 'Always open to modification on changed facts', desc: 'Custody orders are interlocutory in nature and NEVER permanently barred by Res Judicata (Sec. 11 CPC). Non-custodial parent gets visitation/overnight access unless detrimental to child.', trap: 'Never treat a custody decree as final/immutable in Mains or Prelims MCQs!' }
+        ]
+      }
+    };
+
+    const REVISION_PATH = [
+      { min: 'Min 01–02', title: 'HMA Valid/Void/Voidable + TN Sec. 7A + Child Marriage Trap', target: 'b1-conditions', color: 'green' },
+      { min: 'Min 03–04', title: 'Divorce Grounds (13/13B) + 6m Waiver (Amardeep) + 30d vs 90d Appeal', target: 'b1-remedies', color: 'blue' },
+      { min: 'Min 05–06', title: 'Sec. 6 HSA Coparcenary (Vineeta Sharma) + Mother Class I vs Father Class II', target: 'b2-coparcenary', color: 'green' },
+      { min: 'Min 07–08', title: 'HAMA Adoption (21-yr Opp-Sex Gap) + HMGA Sec. 6 (Githa Hariharan)', target: 'b2-adoption', color: 'red' },
+      { min: 'Min 09–10', title: 'Muslim Nikah Witness Flip + Triple Talaq Ban (Shayara Bano / 2019 Act)', target: 'b3-talaq', color: 'red' },
+      { min: 'Min 11–12', title: 'Muslim Inheritance (No Representation, 1/3rd Will, Oral Hiba u/s 129 TPA)', target: 'b4-will-hiba', color: 'green' },
+      { min: 'Min 13', title: 'SMA 1954 (Sec. 21A Hindu Exception) + Conversion Bigamy (Sarla Mudgal)', target: 'b5-conversion', color: 'red' },
+      { min: 'Min 14', title: 'Maintenance Code: 125 CrPC/144 BNSS + Rajnesh v. Neha + CPC 2/3rd Salary', target: 'b6-dv', color: 'gold' },
+      { min: 'Min 15', title: 'Custody Welfare (Roxann Sharma, ABC v. State) + JJ Act Secular Adoption', target: 'b7-welfare', color: 'gold' }
+    ];
+
+    const HOT_POINTS = [
+      { tag: 'TN CJ Trap', color: 'red', title: 'Appeal Period Mismatch: 30 Days vs 90 Days', text: 'Sec. 28(4) HMA = 90 days, BUT Family Court decree appeal u/s 19(3) FCA = 30 days (overrides HMA!).', target: 'b1-procedure' },
+      { tag: 'CPC Bridge', color: 'blue', title: 'Salary Attachment for Maintenance = 2/3rd', text: 'CPC Sec. 60(1)(ia) allows attaching 2/3rd of salary for maintenance decrees (vs 1/3rd for ordinary debts).', target: 'cross-cpc' },
+      { tag: 'AIBE Favorite', color: 'red', title: 'Child Marriage under HMA is Neither Void nor Voidable', text: 'Violating Sec. 5(iii) age is NOT u/s 11 or 12 HMA; it is punishable u/s 18 HMA & voidable under PCM Act 2006.', target: 'b1-conditions' },
+      { tag: 'HSA Classic', color: 'green', title: 'Mother = Class I Heir; Father = Class II Heir', text: 'Under Sec. 8 HSA, Mother shares equally with Widow/Children; Father inherits only if NO Class I heir exists.', target: 'b2-intestate' },
+      { tag: 'Muslim Flip', color: 'red', title: 'Sunni vs Shia Witness Requirement Flip', text: 'Sunni: 2 witnesses for Nikah (not Talaq). Shia: 2 male witnesses for Talaq (not Nikah).', target: 'b3-nikah' },
+      { tag: 'TPA Bridge', color: 'gold', title: 'Oral Muslim Hiba Exempt from Registration', text: 'Sec. 129 TPA exempts Muslim Hiba from Sec. 123 TPA — oral gift + possession delivery is valid (Hafeeza Bibi).', target: 'b4-will-hiba' },
+      { tag: 'Gender Rule', color: 'green', title: 'Only HMA Sec. 24 & 25 are Gender-Neutral', text: 'Husband can claim alimony under HMA 24/25, NOT under Sec. 125 CrPC/144 BNSS, HAMA 18, or DV Act 20.', target: 'b6-hma' },
+      { tag: 'Evidence Trap', color: 'blue', title: 'Sec. 112 IEA / 116 BSA Legitimacy & DNA Tests', text: 'Conclusive presumption if born during valid marriage or within 280 days; no routine DNA test without non-access proof.', target: 'cross-evidence' }
+    ];
+
+    // Build flat lookup index
+    CROSS_SUBJECT_NODES.forEach(n => { NODES_INDEX[n.id] = n; });
+    BRANCHES.forEach(b => b.nodes.forEach(n => { NODES_INDEX[n.id] = { ...n, branchTitle: b.title }; }));
+    LANDMARK_CASES.forEach(c => {
+      NODES_INDEX[c.id] = {
+        id: c.id,
+        color: 'gold',
+        tag: `SC ${c.year}`,
+        title: `${c.name} (${c.year})`,
+        provision: c.statute,
+        summary: `${c.ratio} — ${c.summary}`,
+        links: c.links
+      };
+    });
+
+    // =========================================================================
+    // STATE & RENDERERS
+    // =========================================================================
+    let activeFilter = 'all';
+    let searchQuery = '';
+    let activeFlow = 'hindu-divorce';
+    let zoomLevel = 1;
+
+    function colorBadgeClass(color) {
+      return color === 'blue' ? 'tag-blue' : color === 'gold' ? 'tag-gold' : color === 'red' ? 'tag-red' : 'tag-green';
+    }
+    function nodeBorderClass(color) {
+      return color === 'blue' ? 'node-blue' : color === 'gold' ? 'node-gold' : color === 'red' ? 'node-red' : 'node-green';
+    }
+
+    function matchesSearchAndFilter(item) {
+      const filterOk = activeFilter === 'all' || item.color === activeFilter;
+      if (!filterOk) return false;
+      if (!searchQuery) return true;
+      const hay = JSON.stringify(item).toLowerCase();
+      return hay.includes(searchQuery);
+    }
+
+    function renderBranches() {
+      const container = document.getElementById('branchesContainer');
+      container.innerHTML = '';
+
+      BRANCHES.forEach(branch => {
+        const visibleNodes = branch.nodes.filter(matchesSearchAndFilter);
+        if (visibleNodes.length === 0 && (activeFilter !== 'all' || searchQuery)) return;
+
+        const details = document.createElement('details');
+        details.open = true;
+        details.className = 'branch-card bg-[var(--card)] border border-[var(--border)] rounded-xl overflow-hidden';
+
+        const summary = document.createElement('summary');
+        summary.className = 'cursor-pointer select-none px-3.5 py-2.5 flex items-center justify-between gap-2 border-b border-[var(--card-border)] hover:bg-[var(--background)]';
+        summary.innerHTML = `
+          <div class="min-w-0">
+            <div class="flex items-center gap-2">
+              <span class="text-xs font-mono font-bold px-1.5 py-0.5 rounded border ${colorBadgeClass(branch.color)}">${branch.num}</span>
+              <h3 class="text-sm font-bold truncate">${branch.title}</h3>
+            </div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-0.5 truncate">${branch.subtitle}</p>
+          </div>
+          <span class="text-xs font-mono text-[var(--muted-foreground)] shrink-0">${visibleNodes.length} nodes ▾</span>
+        `;
+
+        const list = document.createElement('div');
+        list.className = 'p-2.5 space-y-2';
+
+        visibleNodes.forEach(node => {
+          const btn = document.createElement('div');
+          btn.id = `card-${node.id}`;
+          btn.className = `rounded-lg border border-[var(--border)] bg-[var(--background)] p-2.5 cursor-pointer hover:border-[var(--primary)] transition-all ${nodeBorderClass(node.color)}`;
+          btn.onclick = () => openNodeModal(node.id);
+
+          const linkChips = (node.links || []).map(l => `
+            <button type="button" onclick="event.stopPropagation(); jumpToNode('${l.target}')" class="text-xs px-2 py-0.5 rounded-full border border-[var(--border)] bg-[var(--card)] hover:border-[var(--primary)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition-colors">
+              ${l.label}
+            </button>
+          `).join('');
+
+          btn.innerHTML = `
+            <div class="flex items-start justify-between gap-2">
+              <div class="font-semibold text-xs sm:text-sm leading-snug">${node.title}</div>
+              <span class="text-xs font-mono px-1.5 py-0.5 rounded border shrink-0 ${colorBadgeClass(node.color)}">${node.badge}</span>
+            </div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1 leading-relaxed">${node.short}</p>
+            ${node.trap ? `<div class="mt-1.5 text-xs px-2 py-1 rounded border tag-red"><strong>Trap:</strong> ${node.trap.slice(0, 115)}${node.trap.length > 115 ? '…' : ''}</div>` : ''}
+            ${linkChips ? `<div class="mt-2 flex flex-wrap gap-1">${linkChips}</div>` : ''}
+          `;
+          list.appendChild(btn);
+        });
+
+        details.appendChild(summary);
+        details.appendChild(list);
+        container.appendChild(details);
+      });
+
+      if (!container.children.length) {
+        container.innerHTML = `<div class="col-span-full text-center py-8 text-xs text-[var(--muted-foreground)] bg-[var(--card)] border border-[var(--border)] rounded-xl">No nodes match current filter/search. Click "All" or clear search.</div>`;
+      }
+    }
+
+    function renderFlowchart(flowKey) {
+      activeFlow = flowKey;
+      const flow = FLOWCHARTS[flowKey];
+      const stage = document.getElementById('flowchartStage');
+
+      document.querySelectorAll('.flow-btn').forEach(b => {
+        const isActive = b.dataset.flow === flowKey;
+        b.className = isActive
+          ? 'flow-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]'
+          : 'flow-btn px-3 py-1.5 rounded-lg text-xs font-semibold border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]';
+      });
+
+      stage.innerHTML = `
+        <div class="border-b border-[var(--card-border)] pb-2.5">
+          <h2 class="text-sm sm:text-base font-bold">${flow.title}</h2>
+          <p class="text-xs text-[var(--muted-foreground)] mt-0.5">${flow.subtitle}</p>
+        </div>
+        <div class="space-y-2">
+          ${flow.steps.map((s, idx) => `
+            <div class="rounded-xl border border-[var(--border)] bg-[var(--background)] p-3 ${nodeBorderClass(s.color)}">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="text-xs font-mono font-bold px-2 py-0.5 rounded-full border ${colorBadgeClass(s.color)}">Step ${s.num}</span>
+                  <h3 class="text-xs sm:text-sm font-bold">${s.title}</h3>
+                </div>
+                <span class="text-xs font-mono text-[var(--muted-foreground)]">${s.ref}</span>
+              </div>
+              <p class="text-xs text-[var(--muted-foreground)] mt-1.5 leading-relaxed">${s.desc}</p>
+              ${s.trap ? `<div class="mt-2 text-xs px-2.5 py-1 rounded border tag-red"><strong>Exam Pitfall:</strong> ${s.trap}</div>` : ''}
+            </div>
+            ${idx < flow.steps.length - 1 ? `
+              <div class="flex items-center justify-center gap-2 py-0.5 text-xs font-semibold text-[var(--muted-foreground)]">
+                <span>↓</span>
+                <span class="px-2.5 py-0.5 rounded-full border border-[var(--border)] bg-[var(--card)]">${s.arrow}</span>
+                <span>↓</span>
+              </div>
+            ` : ''}
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function renderCases() {
+      const grid = document.getElementById('casesGrid');
+      const filtered = LANDMARK_CASES.filter(c => {
+        if (!searchQuery) return true;
+        return JSON.stringify(c).toLowerCase().includes(searchQuery);
+      });
+
+      grid.innerHTML = filtered.map(c => `
+        <div onclick="openNodeModal('${c.id}')" class="rounded-xl border border-[var(--border)] bg-[var(--card)] p-3 cursor-pointer hover:border-[var(--primary)] transition-all node-gold flex flex-col justify-between gap-2">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-xs font-mono font-bold px-2 py-0.5 rounded border tag-gold">${c.year}</span>
+              <span class="text-xs font-mono text-[var(--muted-foreground)] truncate">${c.statute}</span>
+            </div>
+            <h3 class="text-sm font-bold mt-1.5 leading-snug">${c.name}</h3>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1 leading-relaxed">${c.ratio}</p>
+          </div>
+          <div class="flex flex-wrap gap-1 pt-2 border-t border-[var(--card-border)]">
+            ${c.links.map(l => `
+              <button type="button" onclick="event.stopPropagation(); jumpToNode('${l.target}')" class="text-xs px-2 py-0.5 rounded-full border border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)] text-[var(--muted-foreground)]">
+                ${l.label}
+              </button>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderRevisionAndHotPoints() {
+      document.getElementById('revisionList').innerHTML = REVISION_PATH.map((r, i) => `
+        <button type="button" onclick="jumpToNode('${r.target}')" class="w-full text-left rounded-lg border border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)] p-2.5 flex items-center justify-between gap-2 transition-all ${nodeBorderClass(r.color)}">
+          <div class="min-w-0">
+            <span class="text-xs font-mono font-bold ${colorBadgeClass(r.color)} px-1.5 py-0.5 rounded border">${r.min}</span>
+            <span class="text-xs sm:text-sm font-semibold ml-1.5">${r.title}</span>
+          </div>
+          <span class="text-xs font-mono text-[var(--muted-foreground)] shrink-0">→</span>
+        </button>
+      `).join('');
+
+      document.getElementById('hotPointsList').innerHTML = HOT_POINTS.map(h => `
+        <div onclick="jumpToNode('${h.target}')" class="rounded-lg border border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)] p-2.5 cursor-pointer transition-all ${nodeBorderClass(h.color)}">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-bold">${h.title}</span>
+            <span class="text-xs font-mono px-1.5 py-0.5 rounded border shrink-0 ${colorBadgeClass(h.color)}">${h.tag}</span>
+          </div>
+          <p class="text-xs text-[var(--muted-foreground)] mt-1 leading-relaxed">${h.text}</p>
+        </div>
+      `).join('');
+    }
+
+    // =========================================================================
+    // MODAL & BIDIRECTIONAL NAVIGATION
+    // =========================================================================
+    window.openNodeModal = function(nodeId) {
+      const node = NODES_INDEX[nodeId];
+      if (!node) return;
+      const modal = document.getElementById('nodeModal');
+      document.getElementById('modalTitle').textContent = node.title;
+      document.getElementById('modalBadges').innerHTML = `
+        <span class="text-xs font-mono font-bold px-2 py-0.5 rounded border ${colorBadgeClass(node.color)}">${node.badge || node.tag || 'Concept'}</span>
+        ${node.provision ? `<span class="text-xs font-mono px-2 py-0.5 rounded border border-[var(--border)] text-[var(--muted-foreground)]">${node.provision}</span>` : ''}
+        ${node.branchTitle ? `<span class="text-xs text-[var(--muted-foreground)]">${node.branchTitle}</span>` : ''}
+      `;
+
+      const linksHtml = (node.links && node.links.length)
+        ? `
+          <div class="pt-2 border-t border-[var(--card-border)] space-y-1.5">
+            <div class="text-xs font-bold uppercase tracking-wider text-[var(--muted-foreground)]">Bidirectional Connected Concepts &amp; Statutes</div>
+            <div class="flex flex-wrap gap-1.5">
+              ${node.links.map(l => `
+                <button type="button" onclick="openNodeModal('${l.target}')" class="text-xs px-2.5 py-1 rounded-lg border border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)] font-medium">
+                  ${l.label}
+                </button>
+              `).join('')}
+            </div>
+          </div>
+        ` : '';
+
+      document.getElementById('modalBody').innerHTML = `
+        <p class="leading-relaxed">${node.summary}</p>
+        ${node.trap ? `<div class="p-3 rounded-xl border tag-red text-xs leading-relaxed"><strong>Exam Trap / Negative-Marking Pitfall:</strong> ${node.trap}</div>` : ''}
+        ${linksHtml}
+      `;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    };
+
+    window.jumpToNode = function(nodeId) {
+      const targetEl = document.getElementById(`card-${nodeId}`);
+      if (targetEl) {
+        switchTab('mindmap');
+        const details = targetEl.closest('details');
+        if (details) details.open = true;
+        targetEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        targetEl.classList.add('node-pulse');
+        setTimeout(() => targetEl.classList.remove('node-pulse'), 2800);
+      } else {
+        openNodeModal(nodeId);
+      }
+    };
+
+    function closeModal() {
+      const modal = document.getElementById('nodeModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function switchTab(tabName) {
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById(`tab-${tabName}`).classList.remove('hidden');
+      document.querySelectorAll('.tab-btn').forEach(b => {
+        const isActive = b.dataset.tab === tabName;
+        b.className = isActive
+          ? 'tab-btn whitespace-nowrap px-3 py-1.5 rounded-lg text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]'
+          : 'tab-btn whitespace-nowrap px-3 py-1.5 rounded-lg text-xs font-semibold border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]';
+      });
+    }
+
+    // Event Listeners
+    document.querySelectorAll('.tab-btn').forEach(b => {
+      b.addEventListener('click', () => switchTab(b.dataset.tab));
+    });
+    document.querySelectorAll('.flow-btn').forEach(b => {
+      b.addEventListener('click', () => renderFlowchart(b.dataset.flow));
+    });
+    document.querySelectorAll('.filter-pill').forEach(pill => {
+      pill.addEventListener('click', () => {
+        activeFilter = pill.dataset.filter;
+        document.querySelectorAll('.filter-pill').forEach(p => p.classList.remove('ring-2', 'ring-[var(--primary)]'));
+        pill.classList.add('ring-2', 'ring-[var(--primary)]');
+        renderBranches();
+      });
+    });
+    document.getElementById('searchInput').addEventListener('input', e => {
+      searchQuery = e.target.value.trim().toLowerCase();
+      renderBranches();
+      renderCases();
+    });
+    document.getElementById('expandAllBtn').addEventListener('click', () => {
+      document.querySelectorAll('details.branch-card').forEach(d => { d.open = true; });
+    });
+    document.getElementById('collapseAllBtn').addEventListener('click', () => {
+      document.querySelectorAll('details.branch-card').forEach(d => { d.open = false; });
+    });
+    document.getElementById('closeModalBtn').addEventListener('click', closeModal);
+    document.getElementById('nodeModal').addEventListener('click', e => {
+      if (e.target.id === 'nodeModal') closeModal();
+    });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+    // Zoom controls
+    function applyZoom() {
+      const stage = document.getElementById('zoomStage');
+      stage.style.transform = `scale(${zoomLevel})`;
+      stage.style.width = `${(100 / zoomLevel).toFixed(1)}%`;
+      document.getElementById('zoomLabel').textContent = `${Math.round(zoomLevel * 100)}%`;
+    }
+    document.getElementById('zoomIn').addEventListener('click', () => { zoomLevel = Math.min(1.4, +(zoomLevel + 0.1).toFixed(2)); applyZoom(); });
+    document.getElementById('zoomOut').addEventListener('click', () => { zoomLevel = Math.max(0.7, +(zoomLevel - 0.1).toFixed(2)); applyZoom(); });
+    document.getElementById('zoomReset').addEventListener('click', () => { zoomLevel = 1; applyZoom(); });
+
+    // Initial Render
+    renderBranches();
+    renderFlowchart(activeFlow);
+    renderCases();
+    renderRevisionAndHotPoints();
+  </script>
+</body>
+</html>
