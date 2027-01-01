@@ -6,12 +6,23 @@ import {
 } from '../src/data/visual-learning';
 import { ExamEngine } from '../src/services/examEngine';
 import { TN_CJ_QUESTIONS } from '../src/data/tnpsc-civil-judge-pyq';
+import fs from 'node:fs';
+import path from 'node:path';
 import {
   DISCOVERY_INVENTORY,
   LEGAL_LIBRARY_EXPLAINERS,
   REFERENCE_INVENTORY_SUBJECTS,
   TORTS_PRACTICE_QUESTIONS
 } from '../src/data/learning-library';
+import {
+  CPC_EXPLAINERS,
+  CPC_BARE_ACT_PROVISIONS,
+  CPC_CASE_LAWS,
+  CPC_MIND_MAPS,
+  CPC_PRACTICE_MODULES,
+  CPC_ORIGINAL_ANCHOR_MCQS,
+  getQuestionsForCpcModule
+} from '../src/data/cpc-learning-centre';
 import { computeLimitation } from '../src/utils/limitationCalc';
 import type { VisualMindNode } from '../src/types/visualLearning';
 
@@ -354,6 +365,51 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
       expect(['A', 'B', 'C', 'D']).toContain(q.correctAnswer);
       expect(q.provenance.authoredIndependently).toBe(true);
       expect(q.verificationStatus).toBe('Verified against primary source');
+    }
+  });
+
+  it('verifies Subject 01 CPC Learning Centre (35 explainers, 29 Bare Act provisions, 30 practice modules, 17 mind maps, 16 SC cases & ZERO external student links)', () => {
+    expect(CPC_EXPLAINERS.length).toBe(35);
+    expect(CPC_EXPLAINERS.filter(e => e.kind === 'statutory').length).toBe(10);
+    expect(CPC_EXPLAINERS.filter(e => e.kind === 'concept').length).toBe(25);
+    const expIds = new Set(CPC_EXPLAINERS.map(e => e.id));
+    expect(expIds.size).toBe(35);
+    for (const e of CPC_EXPLAINERS) {
+      expect(e.verificationStatus).toBe('Verified Against Primary Source');
+      expect(e.essentialIngredients.length).toBeGreaterThanOrEqual(2);
+      expect(e.relevantCaseLaw.length).toBeGreaterThanOrEqual(1);
+      expect(e.provenance.contentAuthorship).toContain('Independently Authored');
+    }
+
+    expect(CPC_BARE_ACT_PROVISIONS.length).toBeGreaterThanOrEqual(25);
+    expect(CPC_PRACTICE_MODULES.length).toBe(30);
+    expect(CPC_ORIGINAL_ANCHOR_MCQS.length).toBe(30);
+    expect(CPC_MIND_MAPS.length).toBe(17);
+    expect(CPC_CASE_LAWS.length).toBeGreaterThanOrEqual(16);
+    expect(CPC_CASE_LAWS.some(c => c.caseName.includes('Alka Gupta'))).toBe(true);
+    expect(CPC_CASE_LAWS.some(c => c.caseName.includes('Sucha Singh Sodhi'))).toBe(true);
+
+    // Every one of the 30 practice modules returns 20 unique, valid 4-option CPC questions
+    for (const mod of CPC_PRACTICE_MODULES) {
+      const qs = getQuestionsForCpcModule(mod.id, 20);
+      expect(qs.length).toBe(20);
+      expect(new Set(qs.map(q => q.id)).size).toBe(20);
+      for (const q of qs) {
+        const opts = Object.values(q.options).map(o => o.trim().toLowerCase()).filter(Boolean);
+        expect(new Set(opts).size).toBe(4);
+      }
+    }
+
+    // Strict zero student-facing external link guard across CPC & Learning Library views
+    const uiFiles = [
+      'src/components/cpc-learning-centre/CpcLearningCentreView.tsx',
+      'src/components/cpc-learning-centre/CpcModals.tsx',
+      'src/components/learning-library/LegalLearningLibraryView.tsx'
+    ];
+    for (const rel of uiFiles) {
+      const src = fs.readFileSync(path.resolve(process.cwd(), rel), 'utf-8');
+      expect(src.includes('target="_blank"')).toBe(false);
+      expect(src.includes('href="https://www.legalrepublic.in')).toBe(false);
     }
   });
 });

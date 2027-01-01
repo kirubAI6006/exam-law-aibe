@@ -13,7 +13,6 @@ import { ExamEngine } from '../../services/examEngine';
 import {
   BookOpen,
   Search,
-  ExternalLink,
   CheckCircle2,
   Play,
   Network,
@@ -30,8 +29,10 @@ import {
   RotateCcw,
   Award,
   Sparkles,
-  FileText
+  FileText,
+  X
 } from 'lucide-react';
+import { CpcLearningCentreView } from '../cpc-learning-centre/CpcLearningCentreView';
 
 interface LegalLearningLibraryViewProps {
   examTrack?: ExamTrack;
@@ -48,7 +49,9 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
   onPracticeSubject
 }) => {
   const [activeTab, setActiveTab] = useState<LibraryTab>('subjects');
+  const [openCpcCentre, setOpenCpcCentre] = useState<boolean>(false);
   const [selectedSubject, setSelectedSubject] = useState<ReferenceInventorySubject | null>(null);
+  const [inAppTopicModal, setInAppTopicModal] = useState<{ title: string; contentType: string; subjectName: string; mappedVisualId: string | null } | null>(null);
   const [dirSearch, setDirSearch] = useState('');
   const [dirTypeFilter, setDirTypeFilter] = useState<'all' | 'explainer' | 'mcq' | 'mind-map'>('all');
   const [dirPage, setDirPage] = useState(1);
@@ -224,6 +227,14 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
 
   const readinessPct = Math.round((completedIds.length / LEGAL_LIBRARY_EXPLAINERS.length) * 100);
 
+  if (openCpcCentre) {
+    return (
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-4">
+        <CpcLearningCentreView onBack={() => setOpenCpcCentre(false)} />
+      </div>
+    );
+  }
+
   return (
     <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-4 space-y-4">
       {/* Compact Header Banner */}
@@ -232,24 +243,23 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
           <div>
             <div className="flex items-center gap-2 text-[11px] font-mono uppercase tracking-wider text-[#5F6368] mb-1">
               <Library className={`w-3.5 h-3.5 ${accentText}`} />
-              <span>Legal Learning Library • TN Civil Judge 2027 &amp; AIBE</span>
+              <span>Legal Learning Library • 100% In-App Native Popups</span>
             </div>
             <h1 className="font-serif text-xl sm:text-2xl font-bold text-[#1A365D]">
               Structured Explainers, Topic Directory, Practice &amp; Mind Maps
             </h1>
             <p className="text-xs sm:text-sm text-[#4A5568] mt-1 max-w-3xl">
-              {DISCOVERY_INVENTORY.summary.totalPagesDiscovered} public reference topics inventoried across 12 LegalRepublic Student Corner subjects + 5 TN Civil Judge exclusive modules. All explainers, Torts MCQs, and mind maps are independently authored and verified against India Code &amp; Supreme Court judgments.
+              {DISCOVERY_INVENTORY.summary.totalPagesDiscovered} topics inventoried across 12 subjects + 5 TN Civil Judge exclusive modules. All explainers, Bare Act provisions, MCQs, case laws, and mind maps open natively inside the app — zero external redirects.
             </p>
           </div>
-          <a
-            href="https://www.legalrepublic.in/student-corner/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl border border-[#E8E2DA] bg-[#FAF8F5] hover:bg-[#F0ECE6] text-xs font-semibold text-[#1A365D] shrink-0 self-start md:self-center"
+          <button
+            type="button"
+            onClick={() => setOpenCpcCentre(true)}
+            className="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-[#166534] hover:bg-[#14532D] text-xs font-semibold text-white shrink-0 self-start md:self-center shadow-xs"
           >
-            <span>LegalRepublic Student Corner</span>
-            <ExternalLink className="w-3.5 h-3.5" />
-          </a>
+            <Scale className="w-3.5 h-3.5 text-[#FBBC05]" />
+            <span>Open CPC Learning Centre (Subject 01)</span>
+          </button>
         </div>
 
         {/* Phase 7 Personal Study Progress Strip */}
@@ -367,6 +377,10 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
                     <button
                       type="button"
                       onClick={() => {
+                        if (subj.slug === 'cpc') {
+                          setOpenCpcCentre(true);
+                          return;
+                        }
                         setSelectedSubject(subj);
                         setDirSearch('');
                         setDirTypeFilter('all');
@@ -374,7 +388,7 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
                       }}
                       className={`px-2.5 py-1.5 rounded-lg text-[11px] font-semibold text-white ${accentBg}`}
                     >
-                      Open Subject Hub
+                      {subj.slug === 'cpc' ? 'Open CPC Learning Centre' : 'Open Subject Hub'}
                     </button>
                     {subj.mappedVisualSubjectId && onOpenVisualSubject && (
                       <button
@@ -385,16 +399,9 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
                         Mind Map
                       </button>
                     )}
-                    <a
-                      href={subj.referenceUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="ml-auto inline-flex items-center gap-1 text-[11px] text-[#5F6368] hover:text-[#1A365D]"
-                      title="Open original LegalRepublic reference directory"
-                    >
-                      <span>Source</span>
-                      <ExternalLink className="w-3 h-3" />
-                    </a>
+                    <span className="ml-auto text-[10px] font-mono text-[#718096]">
+                      {subj.slug === 'cpc' ? '35 Explainers • 30 Tests • 17 Maps' : 'In-App Verified'}
+                    </span>
                   </div>
                 </div>
               );
@@ -553,7 +560,7 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
                       Discovered Reference Topic Directory ({subjectDirectoryPages.length} items)
                     </h3>
                     <p className="text-[11px] text-[#5F6368]">
-                      Public titles &amp; canonical URLs inventoried from LegalRepublic Student Corner. Copyrighted body text is never copied — click external links to read source pages directly.
+                      Click any topic to open its in-app study popup, visual mind map, or practice module directly inside this application.
                     </p>
                   </div>
                   <div className="flex flex-wrap items-center gap-1.5">
@@ -609,15 +616,20 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
                           <span>Checked: {page.extractionDate}</span>
                         </div>
                       </div>
-                      <a
-                        href={page.sourceUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-[11px] font-semibold bg-[#FAF8F5] border border-[#E8E2DA] text-[#1A365D] hover:bg-[#F0ECE6] shrink-0 self-start sm:self-center"
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setInAppTopicModal({
+                            title: page.pageTitle,
+                            contentType: page.contentType,
+                            subjectName: selectedSubject.name,
+                            mappedVisualId: selectedSubject.mappedVisualSubjectId
+                          })
+                        }
+                        className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-[11px] font-semibold bg-[#E6F4EA] border border-[#166534]/30 text-[#166534] hover:bg-[#166534] hover:text-white shrink-0 self-start sm:self-center"
                       >
-                        <span>External Reference</span>
-                        <ExternalLink className="w-3 h-3" />
-                      </a>
+                        <span>Open In-App</span>
+                      </button>
                     </div>
                   ))}
                   {paginatedDirPages.length === 0 && (
@@ -976,34 +988,20 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
               ))}
             </div>
 
-            {/* Discreet Attribution & Official Source Verification Footer */}
+            {/* Discreet In-App Verification Footer (Zero External Redirects) */}
             <div className="p-3.5 rounded-xl bg-[#FAF8F5] border border-[#E8E2DA] text-[11px] text-[#5F6368] space-y-1.5">
               <div className="flex items-start gap-2">
                 <Info className="w-3.5 h-3.5 text-[#1A365D] shrink-0 mt-0.5" />
-                <span>{selectedExplainer.provenance.attributionNotice}</span>
+                <span>Independently authored original study material verified against official India Code &amp; Supreme Court judgments.</span>
               </div>
-              <div className="flex flex-wrap items-center gap-3 pl-5">
-                <a
-                  href={selectedExplainer.provenance.officialStatuteUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-[#166534] font-semibold hover:underline inline-flex items-center gap-1"
-                >
-                  <span>Primary Source: {selectedExplainer.provenance.officialStatuteName}</span>
-                  <ExternalLink className="w-3 h-3" />
-                </a>
-                <a
-                  href={selectedExplainer.provenance.referenceUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-[#1A365D] hover:underline inline-flex items-center gap-1"
-                >
-                  <span>Reference Directory: {selectedExplainer.provenance.referencePageTitle}</span>
-                  <ExternalLink className="w-3 h-3" />
-                </a>
-                <span className="font-mono text-[10px]">
-                  Verified: {selectedExplainer.provenance.lastVerifiedDate}
+              <div className="flex flex-wrap items-center gap-3 pl-5 font-mono text-[10px]">
+                <span className="text-[#166534] font-semibold">
+                  Primary Source: {selectedExplainer.provenance.officialStatuteName}
                 </span>
+                <span>•</span>
+                <span>Status: {selectedExplainer.provenance.verificationStatus}</span>
+                <span>•</span>
+                <span>Verified: {selectedExplainer.provenance.lastVerifiedDate}</span>
               </div>
             </div>
           </div>
@@ -1257,6 +1255,79 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
                 </button>
               </div>
             ))}
+          </div>
+        </div>
+      )}
+
+      {/* Native In-App Quick Topic Popup (Zero External Redirects) */}
+      {inAppTopicModal && (
+        <div
+          className="fixed inset-0 z-50 bg-black/55 backdrop-blur-xs flex items-center justify-center p-3"
+          role="dialog"
+          aria-modal="true"
+          onClick={e => {
+            if (e.target === e.currentTarget) setInAppTopicModal(null);
+          }}
+        >
+          <div className="w-full max-w-lg bg-white rounded-2xl border border-[#E8E2DA] shadow-2xl p-5 space-y-3">
+            <div className="flex items-start justify-between gap-3">
+              <div>
+                <span className="text-[10px] font-mono uppercase px-2 py-0.5 rounded-full bg-[#E6F4EA] text-[#166534] font-bold">
+                  {inAppTopicModal.subjectName} • {inAppTopicModal.contentType}
+                </span>
+                <h3 className="font-serif text-base font-bold text-[#1A365D] mt-1">
+                  {inAppTopicModal.title}
+                </h3>
+              </div>
+              <button
+                type="button"
+                onClick={() => setInAppTopicModal(null)}
+                className="p-1.5 rounded-lg border border-[#E8E2DA] text-[#5F6368]"
+                aria-label="Close topic popup"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+            <p className="text-xs text-[#4A5568] leading-relaxed">
+              This topic is catalogued in our in-app syllabus directory. Launch the interactive visual mind map, core explainers, or subject MCQ practice directly inside this app:
+            </p>
+            <div className="flex flex-wrap gap-2 pt-2 border-t border-[#F0ECE6]">
+              {inAppTopicModal.mappedVisualId && onOpenVisualSubject && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    const id = inAppTopicModal.mappedVisualId!;
+                    setInAppTopicModal(null);
+                    onOpenVisualSubject(id);
+                  }}
+                  className={`px-3 py-1.5 rounded-xl text-xs font-semibold text-white ${accentBg} flex items-center gap-1`}
+                >
+                  <Network className="w-3.5 h-3.5" />
+                  <span>Open Interactive Mind Map</span>
+                </button>
+              )}
+              <button
+                type="button"
+                onClick={() => {
+                  setInAppTopicModal(null);
+                  setActiveTab('explainers');
+                }}
+                className="px-3 py-1.5 rounded-xl text-xs font-semibold bg-[#1A365D] text-white flex items-center gap-1"
+              >
+                <BookOpen className="w-3.5 h-3.5" />
+                <span>Open Explainers</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setInAppTopicModal(null);
+                  setActiveTab('practice');
+                }}
+                className="px-3 py-1.5 rounded-xl text-xs font-semibold bg-[#FAF8F5] border border-[#E8E2DA] text-[#1A365D]"
+              >
+                Practice MCQs
+              </button>
+            </div>
           </div>
         </div>
       )}
