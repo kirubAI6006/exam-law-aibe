@@ -33,7 +33,10 @@ import {
   X
 } from 'lucide-react';
 import { CpcLearningCentreView } from '../cpc-learning-centre/CpcLearningCentreView';
-import { ConstitutionLearningCentreView } from '../cpc-learning-centre/SubjectLearningCentreView';
+import {
+  ConstitutionLearningCentreView,
+  EvidenceLearningCentreView
+} from '../cpc-learning-centre/SubjectLearningCentreView';
 
 interface LegalLearningLibraryViewProps {
   examTrack?: ExamTrack;
@@ -50,7 +53,7 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
   onPracticeSubject
 }) => {
   const [activeTab, setActiveTab] = useState<LibraryTab>('subjects');
-  const [activeCentre, setActiveCentre] = useState<'none' | 'cpc' | 'constitution'>('none');
+  const [activeCentre, setActiveCentre] = useState<'none' | 'cpc' | 'constitution' | 'evidence'>('none');
   const [selectedSubject, setSelectedSubject] = useState<ReferenceInventorySubject | null>(null);
   const [inAppTopicModal, setInAppTopicModal] = useState<{ title: string; contentType: string; subjectName: string; mappedVisualId: string | null } | null>(null);
   const [dirSearch, setDirSearch] = useState('');
@@ -244,6 +247,14 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
     );
   }
 
+  if (activeCentre === 'evidence') {
+    return (
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-4">
+        <EvidenceLearningCentreView onBack={() => setActiveCentre('none')} />
+      </div>
+    );
+  }
+
   return (
     <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-4 space-y-4">
       {/* Compact Header Banner */}
@@ -276,7 +287,15 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
               className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[#1A365D] hover:bg-[#2A4A7F] text-xs font-semibold text-white shadow-xs"
             >
               <BookOpen className="w-3.5 h-3.5 text-[#FBBC05]" />
-              <span>Constitution Centre (02)</span>
+              <span>Constitution (02)</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => setActiveCentre('evidence')}
+              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[#92400E] hover:bg-[#78350F] text-xs font-semibold text-white shadow-xs"
+            >
+              <FileText className="w-3.5 h-3.5 text-[#FBBC05]" />
+              <span>Evidence / BSA (03)</span>
             </button>
           </div>
         </div>
@@ -404,6 +423,10 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
                           setActiveCentre('constitution');
                           return;
                         }
+                        if (subj.slug === 'bsa') {
+                          setActiveCentre('evidence');
+                          return;
+                        }
                         setSelectedSubject(subj);
                         setDirSearch('');
                         setDirTypeFilter('all');
@@ -415,6 +438,8 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
                         ? 'Open CPC Centre'
                         : subj.slug === 'constitution'
                         ? 'Open Constitution Centre'
+                        : subj.slug === 'bsa'
+                        ? 'Open Evidence / BSA Centre'
                         : 'Open Subject Hub'}
                     </button>
                     {subj.mappedVisualSubjectId && onOpenVisualSubject && (
@@ -431,6 +456,8 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
                         ? '35 Explainers • 30 Tests • 17 Maps'
                         : subj.slug === 'constitution'
                         ? '49 Explainers • 43 Tests • 39 Maps • 26 Parts'
+                        : subj.slug === 'bsa'
+                        ? '34 Explainers • 20 Tests • 20 Maps • BSA/IEA'
                         : 'In-App Verified'}
                     </span>
                   </div>

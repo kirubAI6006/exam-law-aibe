@@ -42,6 +42,24 @@ import {
   getQuestionsForConstitutionModule,
   type ConstitutionPartEntry
 } from '../../data/constitution-learning-centre';
+import {
+  EVIDENCE_EXPLAINERS,
+  EVIDENCE_BARE_ACT_PROVISIONS,
+  EVIDENCE_CASE_LAWS,
+  EVIDENCE_MIND_MAPS,
+  EVIDENCE_PRACTICE_MODULES,
+  EVIDENCE_MAINS_QUESTIONS,
+  EVIDENCE_REVISION_CHEATSHEET,
+  getQuestionsForEvidenceModule
+} from '../../data/evidence-learning-centre';
+
+export interface StatuteApplicabilityMode {
+  id: string;
+  label: string;
+  badge: string;
+  guidance: string;
+  example: string;
+}
 
 export interface SubjectLearningCentreConfig {
   storageKey: string;
@@ -53,6 +71,7 @@ export interface SubjectLearningCentreConfig {
   revisionLeftTitle: string;
   revisionRightTitle: string;
   parts?: ConstitutionPartEntry[];
+  applicabilityModes?: StatuteApplicabilityMode[];
   explainers: CpcExplainer[];
   bareActProvisions: CpcBareActProvision[];
   caseLaws: CpcCaseLaw[];
@@ -106,6 +125,9 @@ export const SubjectLearningCentreView: React.FC<{
   onBack?: () => void;
 }> = ({ config, onBack }) => {
   const [activeSection, setActiveSection] = useState<SectionId>('concept-library');
+  const [activeApplicabilityId, setActiveApplicabilityId] = useState<string>(
+    config.applicabilityModes?.[0]?.id || ''
+  );
   const [search, setSearch] = useState('');
   const [explainerKind, setExplainerKind] = useState<'all' | 'statutory' | 'concept'>('all');
   const [progress, setProgress] = useState<ProgressState>(() => loadProgress(config.storageKey));
@@ -310,6 +332,45 @@ export const SubjectLearningCentreView: React.FC<{
           </div>
         </div>
 
+        {/* Optional Legal Applicability Selector (e.g., BSA 2023 vs IEA 1872 vs Sec. 170 Transitional) */}
+        {config.applicabilityModes && config.applicabilityModes.length > 0 && (() => {
+          const activeMode =
+            config.applicabilityModes.find(m => m.id === activeApplicabilityId) ||
+            config.applicabilityModes[0];
+          return (
+            <div className="p-3 rounded-xl bg-[#FAF8F5] border border-[#E8E2DA] space-y-2">
+              <div className="flex flex-wrap items-center gap-1.5">
+                <span className="text-[10px] font-mono font-bold uppercase text-[#1A365D] mr-1">
+                  Statute Applicability Selector:
+                </span>
+                {config.applicabilityModes.map(m => (
+                  <button
+                    key={m.id}
+                    type="button"
+                    onClick={() => setActiveApplicabilityId(m.id)}
+                    className={`px-2.5 py-1 rounded-lg text-[11px] font-semibold transition-colors ${
+                      activeMode.id === m.id
+                        ? 'bg-[#1A365D] text-white'
+                        : 'bg-white border border-[#E8E2DA] text-[#1A365D] hover:bg-[#F0ECE6]'
+                    }`}
+                  >
+                    {m.label}
+                  </button>
+                ))}
+              </div>
+              <div className="text-xs text-[#2D3748] leading-relaxed">
+                <span className="inline-block text-[10px] font-mono px-2 py-0.5 rounded bg-[#E6F4EA] text-[#166534] font-bold mr-2">
+                  {activeMode.badge}
+                </span>
+                {activeMode.guidance}
+                <div className="text-[11px] text-[#5F6368] mt-1">
+                  <strong>Example:</strong> {activeMode.example}
+                </div>
+              </div>
+            </div>
+          );
+        })()}
+
         <div className="flex flex-wrap gap-1.5 pt-2 border-t border-[#F0ECE6]">
           {(
             [
@@ -446,7 +507,46 @@ export const SubjectLearningCentreView: React.FC<{
                   <h3 className="font-serif font-bold text-sm text-[#1A365D] mt-1">{p.title}</h3>
                   <p className="text-xs text-[#4A5568] mt-1 leading-relaxed">{p.summary}</p>
                 </div>
-                <div className="flex flex-wrap gap-1.5 pt-2 border-t border-[#F0ECE6]">
+                {/* Optional Legal Applicability Selector (e.g., BSA 2023 vs IEA 1872 vs Sec. 170 Transitional) */}
+        {config.applicabilityModes && config.applicabilityModes.length > 0 && (() => {
+          const activeMode =
+            config.applicabilityModes.find(m => m.id === activeApplicabilityId) ||
+            config.applicabilityModes[0];
+          return (
+            <div className="p-3 rounded-xl bg-[#FAF8F5] border border-[#E8E2DA] space-y-2">
+              <div className="flex flex-wrap items-center gap-1.5">
+                <span className="text-[10px] font-mono font-bold uppercase text-[#1A365D] mr-1">
+                  Statute Applicability Selector:
+                </span>
+                {config.applicabilityModes.map(m => (
+                  <button
+                    key={m.id}
+                    type="button"
+                    onClick={() => setActiveApplicabilityId(m.id)}
+                    className={`px-2.5 py-1 rounded-lg text-[11px] font-semibold transition-colors ${
+                      activeMode.id === m.id
+                        ? 'bg-[#1A365D] text-white'
+                        : 'bg-white border border-[#E8E2DA] text-[#1A365D] hover:bg-[#F0ECE6]'
+                    }`}
+                  >
+                    {m.label}
+                  </button>
+                ))}
+              </div>
+              <div className="text-xs text-[#2D3748] leading-relaxed">
+                <span className="inline-block text-[10px] font-mono px-2 py-0.5 rounded bg-[#E6F4EA] text-[#166534] font-bold mr-2">
+                  {activeMode.badge}
+                </span>
+                {activeMode.guidance}
+                <div className="text-[11px] text-[#5F6368] mt-1">
+                  <strong>Example:</strong> {activeMode.example}
+                </div>
+              </div>
+            </div>
+          );
+        })()}
+
+        <div className="flex flex-wrap gap-1.5 pt-2 border-t border-[#F0ECE6]">
                   {p.relatedBareActIds.slice(0, 2).map(bid => (
                     <button
                       key={bid}
@@ -715,4 +815,50 @@ const CONSTITUTION_CONFIG: SubjectLearningCentreConfig = {
 
 export const ConstitutionLearningCentreView: React.FC<{ onBack?: () => void }> = ({ onBack }) => (
   <SubjectLearningCentreView config={CONSTITUTION_CONFIG} onBack={onBack} />
+);
+
+const EVIDENCE_CONFIG: SubjectLearningCentreConfig = {
+  storageKey: 'evidence_learning_progress_v1',
+  breadcrumb: 'Evidence Law › Indian Evidence Act, 1872 & Bharatiya Sakshya Adhiniyam, 2023 (Subject 03)',
+  title: 'Evidence Law Learning Centre — BSA 2023 & IEA 1872 (100% In-App)',
+  shortLabel: 'Evidence (BSA/IEA)',
+  bareActLabel: 'BSA / IEA Provisions',
+  statutoryLabel: 'Statutory',
+  revisionLeftTitle: 'Evidence Law Key Timelines & Cut-Offs',
+  revisionRightTitle: 'IEA 1872 → BSA 2023 Master Section Mapping',
+  applicabilityModes: [
+    {
+      id: 'bsa-current',
+      label: 'Current: BSA 2023 (w.e.f. 1 July 2024)',
+      badge: 'Current Law',
+      guidance: 'Applies to fresh trials, inquiries, investigations, and proceedings instituted on or after 1 July 2024, introducing digital primary evidence (Sec. 57 Expls. 4–7), Hash Value Schedule Certificates (Sec. 63), and consolidated confessions (Secs. 22–24).',
+      example: 'A civil recovery suit or FIR-based criminal trial instituted on 15 August 2024 must admit WhatsApp/CCTV secondary outputs under BSA Sec. 63(4) Schedule.'
+    },
+    {
+      id: 'iea-historical',
+      label: 'Historical: IEA 1872',
+      badge: 'Historical Law',
+      guidance: 'Governs pre-1 July 2024 trials, inquiries, investigations, and appeals — essential for older pending dockets and comparative PYQ questions citing IEA Secs. 24–27, 32, 65B, 101–116.',
+      example: 'An appeal arising from a 2022 sessions trial continues to evaluate Sec. 65B IEA certificates and Sec. 27 IEA discovery statements under IEA 1872.'
+    },
+    {
+      id: 'bsa-sec170-transitional',
+      label: 'Transitional: Sec. 170 BSA Savings',
+      badge: 'Transitional Rule',
+      guidance: 'Under Section 170(2) BSA, notwithstanding repeal of IEA 1872, ANY application, trial, inquiry, investigation, proceeding, or appeal PENDING immediately before 1 July 2024 continues to be governed by IEA 1872.',
+      example: 'If an FIR/suit was pending on 30 June 2024 and witness examination occurs in October 2024, Section 170(2) BSA mandates applying IEA 1872, NOT BSA 2023.'
+    }
+  ],
+  explainers: EVIDENCE_EXPLAINERS,
+  bareActProvisions: EVIDENCE_BARE_ACT_PROVISIONS,
+  caseLaws: EVIDENCE_CASE_LAWS,
+  mindMaps: EVIDENCE_MIND_MAPS,
+  practiceModules: EVIDENCE_PRACTICE_MODULES,
+  mainsQuestions: EVIDENCE_MAINS_QUESTIONS,
+  revisionCheatsheet: EVIDENCE_REVISION_CHEATSHEET,
+  getQuestionsForModule: getQuestionsForEvidenceModule
+};
+
+export const EvidenceLearningCentreView: React.FC<{ onBack?: () => void }> = ({ onBack }) => (
+  <SubjectLearningCentreView config={EVIDENCE_CONFIG} onBack={onBack} />
 );

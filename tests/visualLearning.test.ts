@@ -33,6 +33,15 @@ import {
   CONSTITUTION_ORIGINAL_ANCHOR_MCQS,
   getQuestionsForConstitutionModule
 } from '../src/data/constitution-learning-centre';
+import {
+  EVIDENCE_EXPLAINERS,
+  EVIDENCE_BARE_ACT_PROVISIONS,
+  EVIDENCE_CASE_LAWS,
+  EVIDENCE_MIND_MAPS,
+  EVIDENCE_PRACTICE_MODULES,
+  EVIDENCE_ORIGINAL_ANCHOR_MCQS,
+  getQuestionsForEvidenceModule
+} from '../src/data/evidence-learning-centre';
 import { computeLimitation } from '../src/utils/limitationCalc';
 import type { VisualMindNode } from '../src/types/visualLearning';
 
@@ -444,6 +453,36 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
 
     for (const mod of CONSTITUTION_PRACTICE_MODULES) {
       const qs = getQuestionsForConstitutionModule(mod.id, 20);
+      expect(qs.length).toBe(20);
+      expect(new Set(qs.map(q => q.id)).size).toBe(20);
+      for (const q of qs) {
+        const opts = Object.values(q.options).map(o => o.trim().toLowerCase()).filter(Boolean);
+        expect(new Set(opts).size).toBe(4);
+      }
+    }
+  });
+
+  it('verifies Subject 03 Evidence Law (BSA 2023 & IEA 1872) Learning Centre (32+ explainers, 32 paired provisions incl. Sec. 170, 20 practice modules, 20 mind maps & 16 SC cases)', () => {
+    expect(EVIDENCE_EXPLAINERS.length).toBeGreaterThanOrEqual(32);
+    expect(new Set(EVIDENCE_EXPLAINERS.map(e => e.id)).size).toBe(EVIDENCE_EXPLAINERS.length);
+    for (const e of EVIDENCE_EXPLAINERS) {
+      expect(e.verificationStatus).toBe('Verified Against Primary Source');
+      expect(e.relevantProvision).toContain('BSA 2023');
+      expect(e.relevantProvision).toContain('IEA 1872');
+      expect(e.essentialIngredients.length).toBeGreaterThanOrEqual(2);
+      expect(e.relevantCaseLaw.length).toBeGreaterThanOrEqual(1);
+    }
+    expect(EVIDENCE_BARE_ACT_PROVISIONS.length).toBeGreaterThanOrEqual(30);
+    expect(EVIDENCE_BARE_ACT_PROVISIONS.some(p => p.number.includes('170'))).toBe(true);
+    expect(EVIDENCE_PRACTICE_MODULES.length).toBe(20);
+    expect(EVIDENCE_ORIGINAL_ANCHOR_MCQS.length).toBe(20);
+    expect(EVIDENCE_MIND_MAPS.length).toBe(20);
+    expect(EVIDENCE_CASE_LAWS.length).toBe(16);
+    expect(EVIDENCE_CASE_LAWS.some(c => c.caseName.includes('Anvar P.V.'))).toBe(true);
+    expect(EVIDENCE_CASE_LAWS.some(c => c.caseName.includes('Arjun Panditrao'))).toBe(true);
+
+    for (const mod of EVIDENCE_PRACTICE_MODULES) {
+      const qs = getQuestionsForEvidenceModule(mod.id, 20);
       expect(qs.length).toBe(20);
       expect(new Set(qs.map(q => q.id)).size).toBe(20);
       for (const q of qs) {
