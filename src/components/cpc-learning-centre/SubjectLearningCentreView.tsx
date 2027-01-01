@@ -96,7 +96,19 @@ import {
   LIMITATION_REVISION_CHEATSHEET,
   getQuestionsForLimitationModule
 } from '../../data/limitation-learning-centre';
+import {
+  NI_EXPLAINERS,
+  NI_CHAPTERS,
+  NI_BARE_ACT_PROVISIONS,
+  NI_CASE_LAWS,
+  NI_MIND_MAPS,
+  NI_PRACTICE_MODULES,
+  NI_MAINS_QUESTIONS,
+  NI_REVISION_CHEATSHEET,
+  getQuestionsForNiModule
+} from '../../data/ni-learning-centre';
 import { SCHEDULE_PRESETS, computeLimitation } from '../../utils/limitationCalc';
+import { computeNi138Timeline } from '../../utils/ni138TimelineCalc';
 
 export interface StatuteApplicabilityMode {
   id: string;
@@ -1169,5 +1181,131 @@ export const LimitationLearningCentreView: React.FC<{ onBack?: () => void }> = (
   <div className="space-y-4">
     <SubjectLearningCentreView config={LIMITATION_CONFIG} onBack={onBack} />
     <LimitationCalcLabPanel />
+  </div>
+);
+
+const NI_CONFIG: SubjectLearningCentreConfig = {
+  storageKey: 'ni_act_learning_progress_v1',
+  breadcrumb: 'Commercial & Criminal Law › Negotiable Instruments Act, 1881 (Subject 08)',
+  title: 'Negotiable Instruments Act, 1881 Learning Centre — Chapters I–XVII & Sec. 138 Lab (100% In-App)',
+  shortLabel: 'NI Act 1881',
+  bareActLabel: 'Bare Act Sections',
+  statutoryLabel: 'Sections',
+  revisionLeftTitle: 'Section 138 Timelines, Interest (18%) & Key Thresholds',
+  revisionRightTitle: 'Master Conceptual Comparisons (Pronote/Bill/Cheque, HDC, 143A vs 148)',
+  partsTabLabel: 'Chapters I–XVII',
+  parts: NI_CHAPTERS,
+  explainers: NI_EXPLAINERS,
+  bareActProvisions: NI_BARE_ACT_PROVISIONS,
+  caseLaws: NI_CASE_LAWS,
+  mindMaps: NI_MIND_MAPS,
+  practiceModules: NI_PRACTICE_MODULES,
+  mainsQuestions: NI_MAINS_QUESTIONS,
+  revisionCheatsheet: NI_REVISION_CHEATSHEET,
+  getQuestionsForModule: getQuestionsForNiModule
+};
+
+const Ni138TimelineLabPanel: React.FC = () => {
+  const [open, setOpen] = useState(false);
+  const [chequeDate, setChequeDate] = useState('2025-01-01');
+  const [presentationDate, setPresentationDate] = useState('2025-02-10');
+  const [bankMemoReceiptDate, setBankMemoReceiptDate] = useState('2025-02-12');
+  const [demandNoticeDate, setDemandNoticeDate] = useState('2025-03-01');
+  const [noticeServiceDate, setNoticeServiceDate] = useState('2025-03-05');
+  const [complaintFilingDate, setComplaintFilingDate] = useState('2025-04-01');
+
+  const res = useMemo(
+    () =>
+      computeNi138Timeline({
+        chequeDate,
+        presentationDate,
+        bankMemoReceiptDate,
+        demandNoticeDate,
+        noticeServiceDate,
+        complaintFilingDate
+      }),
+    [chequeDate, presentationDate, bankMemoReceiptDate, demandNoticeDate, noticeServiceDate, complaintFilingDate]
+  );
+
+  return (
+    <div className="bg-white border border-[#E8E2DA] rounded-2xl p-4 space-y-3">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <div className="text-[11px] font-mono font-bold uppercase text-[#166534]">
+            Interactive Section 138 Statutory Timeline Calculator (3m → 30d → 15d → 1m)
+          </div>
+          <p className="text-xs text-[#5F6368]">
+            Verify cheque validity (RBI 3m), non-condonable 30-day demand notice, 15-day drawer window, Day 16 cause of action (Econ Antri), and 1-month complaint deadline.
+          </p>
+        </div>
+        <button
+          type="button"
+          onClick={() => setOpen(v => !v)}
+          className="px-3 py-1.5 rounded-xl bg-[#1A365D] hover:bg-[#2A4A7F] text-white text-xs font-semibold"
+        >
+          {open ? 'Hide Sec. 138 Lab' : 'Open Sec. 138 Timeline Lab'}
+        </button>
+      </div>
+
+      {open && (
+        <div className="pt-3 border-t border-[#F0ECE6] space-y-3">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 text-xs">
+            <label className="space-y-1">
+              <span className="font-semibold text-[#1A365D]">1. Date on Cheque</span>
+              <input type="date" value={chequeDate} onChange={e => setChequeDate(e.target.value)} className="w-full px-2.5 py-1.5 rounded-lg border border-[#E8E2DA]" />
+            </label>
+            <label className="space-y-1">
+              <span className="font-semibold text-[#1A365D]">2. Presentation Date</span>
+              <input type="date" value={presentationDate} onChange={e => setPresentationDate(e.target.value)} className="w-full px-2.5 py-1.5 rounded-lg border border-[#E8E2DA]" />
+            </label>
+            <label className="space-y-1">
+              <span className="font-semibold text-[#1A365D]">3. Bank Return Memo Receipt</span>
+              <input type="date" value={bankMemoReceiptDate} onChange={e => setBankMemoReceiptDate(e.target.value)} className="w-full px-2.5 py-1.5 rounded-lg border border-[#E8E2DA]" />
+            </label>
+            <label className="space-y-1">
+              <span className="font-semibold text-[#1A365D]">4. Demand Notice Dispatch</span>
+              <input type="date" value={demandNoticeDate} onChange={e => setDemandNoticeDate(e.target.value)} className="w-full px-2.5 py-1.5 rounded-lg border border-[#E8E2DA]" />
+            </label>
+            <label className="space-y-1">
+              <span className="font-semibold text-[#1A365D]">5. Notice Service / Deemed Service</span>
+              <input type="date" value={noticeServiceDate} onChange={e => setNoticeServiceDate(e.target.value)} className="w-full px-2.5 py-1.5 rounded-lg border border-[#E8E2DA]" />
+            </label>
+            <label className="space-y-1">
+              <span className="font-semibold text-[#1A365D]">6. Complaint Filing Date</span>
+              <input type="date" value={complaintFilingDate} onChange={e => setComplaintFilingDate(e.target.value)} className="w-full px-2.5 py-1.5 rounded-lg border border-[#E8E2DA]" />
+            </label>
+          </div>
+
+          {res.valid ? (
+            <div className="p-3 rounded-xl bg-[#FAF8F5] border border-[#E8E2DA] space-y-1.5 text-xs">
+              <div className="flex flex-wrap gap-2 font-mono text-[11px]">
+                <span className={`px-2 py-0.5 rounded font-bold ${res.presentedWithinValidity ? 'bg-[#E6F4EA] text-[#166534]' : 'bg-[#FCE8E6] text-[#C5221F]'}`}>
+                  3m Validity Ends: {res.chequeExpiryIso}
+                </span>
+                <span className={`px-2 py-0.5 rounded font-bold ${res.noticeSentInTime ? 'bg-[#E6F4EA] text-[#166534]' : 'bg-[#FCE8E6] text-[#C5221F]'}`}>
+                  30d Notice By: {res.noticeDeadlineIso}
+                </span>
+                <span className="px-2 py-0.5 rounded bg-white border border-[#E8E2DA] text-[#1A365D]">
+                  15d Ends: {res.paymentPeriodEndIso} → COA: {res.causeOfActionIso}
+                </span>
+                <span className={`px-2 py-0.5 rounded font-bold ${res.complaintStatus === 'within-time' ? 'bg-[#E6F4EA] text-[#166534]' : 'bg-[#FEF7E0] text-[#92400E]'}`}>
+                  1m Filing By: {res.complaintDeadlineIso}
+                </span>
+              </div>
+              <div className="text-[#2D3748] font-medium">{res.summary}</div>
+            </div>
+          ) : (
+            <div className="text-xs text-[#C5221F]">{res.error}</div>
+          )}
+        </div>
+      )}
+    </div>
+  );
+};
+
+export const NiActLearningCentreView: React.FC<{ onBack?: () => void }> = ({ onBack }) => (
+  <div className="space-y-4">
+    <SubjectLearningCentreView config={NI_CONFIG} onBack={onBack} />
+    <Ni138TimelineLabPanel />
   </div>
 );

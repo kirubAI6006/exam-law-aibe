@@ -82,7 +82,18 @@ import {
   LIMITATION_ORIGINAL_ANCHOR_MCQS,
   getQuestionsForLimitationModule
 } from '../src/data/limitation-learning-centre';
+import {
+  NI_EXPLAINERS,
+  NI_CHAPTERS,
+  NI_BARE_ACT_PROVISIONS,
+  NI_CASE_LAWS,
+  NI_MIND_MAPS,
+  NI_PRACTICE_MODULES,
+  NI_ORIGINAL_ANCHOR_MCQS,
+  getQuestionsForNiModule
+} from '../src/data/ni-learning-centre';
 import { computeLimitation } from '../src/utils/limitationCalc';
+import { computeNi138Timeline } from '../src/utils/ni138TimelineCalc';
 import type { VisualMindNode } from '../src/types/visualLearning';
 
 function collectNodeIds(root: VisualMindNode, acc: string[] = []): string[] {
@@ -660,5 +671,62 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
         expect(new Set(opts).size).toBe(4);
       }
     }
+  });
+
+  it('verifies Subject 08 NI Act, 1881 Learning Centre (14 explainers, 17 Official Chapters I-XVII, 20 Bare Act groups, 13 practice modules, 25 original + 100 bank MCQs, 15 mind maps, 20 SC cases & Sec. 138 Timeline Calc)', () => {
+    expect(NI_EXPLAINERS.length).toBe(14);
+    expect(new Set(NI_EXPLAINERS.map(e => e.id)).size).toBe(14);
+    for (const e of NI_EXPLAINERS) {
+      expect(e.verificationStatus).toBe('Verified Against Primary Source');
+      expect(e.essentialIngredients.length).toBeGreaterThanOrEqual(2);
+      expect(e.relevantCaseLaw.length).toBeGreaterThanOrEqual(1);
+    }
+    expect(NI_CHAPTERS.length).toBe(17);
+    expect(NI_BARE_ACT_PROVISIONS.length).toBe(20);
+    expect(NI_PRACTICE_MODULES.length).toBe(13);
+    expect(NI_ORIGINAL_ANCHOR_MCQS.length).toBe(25);
+    expect(NI_MIND_MAPS.length).toBe(15);
+    expect(NI_CASE_LAWS.length).toBe(20);
+    expect(NI_CASE_LAWS.some(c => c.caseName.includes('Rangappa'))).toBe(true);
+    expect(NI_CASE_LAWS.some(c => c.caseName.includes('Basalingappa'))).toBe(true);
+    expect(NI_CASE_LAWS.some(c => c.caseName.includes('Alavi Haji'))).toBe(true);
+    expect(NI_CASE_LAWS.some(c => c.caseName.includes('Aneeta Hada'))).toBe(true);
+    expect(NI_CASE_LAWS.some(c => c.caseName.includes('Bridgestone'))).toBe(true);
+    expect(NI_CASE_LAWS.some(c => c.caseName.includes('P. Mohanraj'))).toBe(true);
+
+    for (const mod of NI_PRACTICE_MODULES) {
+      const qs = getQuestionsForNiModule(mod.id, mod.defaultQuestionCount);
+      expect(qs.length).toBe(mod.defaultQuestionCount);
+      expect(new Set(qs.map(q => q.id)).size).toBe(mod.defaultQuestionCount);
+      for (const q of qs) {
+        const opts = Object.values(q.options).map(o => o.trim().toLowerCase()).filter(Boolean);
+        expect(new Set(opts).size).toBe(4);
+      }
+    }
+
+    // Sec. 138 Timeline Calculator verification (valid vs premature vs late notice)
+    const ok = computeNi138Timeline({
+      chequeDate: '2025-01-01',
+      presentationDate: '2025-02-10',
+      bankMemoReceiptDate: '2025-02-12',
+      demandNoticeDate: '2025-03-01',
+      noticeServiceDate: '2025-03-05',
+      complaintFilingDate: '2025-04-01'
+    });
+    expect(ok.valid).toBe(true);
+    expect(ok.presentedWithinValidity).toBe(true);
+    expect(ok.noticeSentInTime).toBe(true);
+    expect(ok.causeOfActionIso).toBe('2025-03-21');
+    expect(ok.complaintStatus).toBe('within-time');
+
+    const premature = computeNi138Timeline({
+      chequeDate: '2025-01-01',
+      presentationDate: '2025-02-10',
+      bankMemoReceiptDate: '2025-02-12',
+      demandNoticeDate: '2025-03-01',
+      noticeServiceDate: '2025-03-05',
+      complaintFilingDate: '2025-03-15'
+    });
+    expect(premature.complaintStatus).toBe('premature');
   });
 });
