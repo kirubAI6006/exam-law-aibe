@@ -63,6 +63,17 @@ import {
   CONTRACT_REVISION_CHEATSHEET,
   getQuestionsForContractModule
 } from '../../data/contract-learning-centre';
+import {
+  TPA_EXPLAINERS,
+  TPA_CHAPTERS,
+  TPA_BARE_ACT_PROVISIONS,
+  TPA_CASE_LAWS,
+  TPA_MIND_MAPS,
+  TPA_PRACTICE_MODULES,
+  TPA_MAINS_QUESTIONS,
+  TPA_REVISION_CHEATSHEET,
+  getQuestionsForTpaModule
+} from '../../data/tpa-learning-centre';
 
 export interface StatuteApplicabilityMode {
   id: string;
@@ -898,4 +909,29 @@ const CONTRACT_CONFIG: SubjectLearningCentreConfig = {
 
 export const ContractLearningCentreView: React.FC<{ onBack?: () => void }> = ({ onBack }) => (
   <SubjectLearningCentreView config={CONTRACT_CONFIG} onBack={onBack} />
+);
+
+const TPA_CONFIG: SubjectLearningCentreConfig = {
+  storageKey: 'tpa_learning_progress_v1',
+  breadcrumb: 'Civil Law › Transfer of Property Act, 1882 (Subject 05)',
+  title: 'Transfer of Property Act, 1882 Learning Centre (100% In-App Native Popups)',
+  shortLabel: 'TPA 1882',
+  bareActLabel: 'Bare Act Sections',
+  statutoryLabel: 'Sections',
+  revisionLeftTitle: 'TPA Registration Thresholds, Notice & Limitation Cheat Sheet',
+  revisionRightTitle: 'Six Types of Mortgage (Sec. 58 TPA) Comparison Matrix',
+  partsTabLabel: 'Chapters I–VIII',
+  parts: TPA_CHAPTERS,
+  explainers: TPA_EXPLAINERS,
+  bareActProvisions: TPA_BARE_ACT_PROVISIONS,
+  caseLaws: TPA_CASE_LAWS,
+  mindMaps: TPA_MIND_MAPS,
+  practiceModules: TPA_PRACTICE_MODULES,
+  mainsQuestions: TPA_MAINS_QUESTIONS,
+  revisionCheatsheet: TPA_REVISION_CHEATSHEET,
+  getQuestionsForModule: getQuestionsForTpaModule
+};
+
+export const TpaLearningCentreView: React.FC<{ onBack?: () => void }> = ({ onBack }) => (
+  <SubjectLearningCentreView config={TPA_CONFIG} onBack={onBack} />
 );

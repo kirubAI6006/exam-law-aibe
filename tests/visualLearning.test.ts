@@ -52,6 +52,16 @@ import {
   CONTRACT_ORIGINAL_ANCHOR_MCQS,
   getQuestionsForContractModule
 } from '../src/data/contract-learning-centre';
+import {
+  TPA_EXPLAINERS,
+  TPA_CHAPTERS,
+  TPA_BARE_ACT_PROVISIONS,
+  TPA_CASE_LAWS,
+  TPA_MIND_MAPS,
+  TPA_PRACTICE_MODULES,
+  TPA_ORIGINAL_ANCHOR_MCQS,
+  getQuestionsForTpaModule
+} from '../src/data/tpa-learning-centre';
 import { computeLimitation } from '../src/utils/limitationCalc';
 import type { VisualMindNode } from '../src/types/visualLearning';
 
@@ -526,6 +536,37 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
 
     for (const mod of CONTRACT_PRACTICE_MODULES) {
       const qs = getQuestionsForContractModule(mod.id, 20);
+      expect(qs.length).toBe(20);
+      expect(new Set(qs.map(q => q.id)).size).toBe(20);
+      for (const q of qs) {
+        const opts = Object.values(q.options).map(o => o.trim().toLowerCase()).filter(Boolean);
+        expect(new Set(opts).size).toBe(4);
+      }
+    }
+  });
+
+  it('verifies Subject 05 Transfer of Property Act, 1882 Learning Centre (27 explainers, 8 Chapters, 23 Bare Act groups, 31 practice modules, 26 mind maps & 15 landmark cases)', () => {
+    expect(TPA_EXPLAINERS.length).toBe(27);
+    expect(new Set(TPA_EXPLAINERS.map(e => e.id)).size).toBe(27);
+    for (const e of TPA_EXPLAINERS) {
+      expect(e.verificationStatus).toBe('Verified Against Primary Source');
+      expect(e.essentialIngredients.length).toBeGreaterThanOrEqual(2);
+      expect(e.relevantCaseLaw.length).toBeGreaterThanOrEqual(1);
+    }
+    expect(TPA_CHAPTERS.length).toBe(8);
+    expect(TPA_BARE_ACT_PROVISIONS.length).toBe(23);
+    expect(TPA_PRACTICE_MODULES.length).toBe(31);
+    expect(TPA_ORIGINAL_ANCHOR_MCQS.length).toBe(20);
+    expect(TPA_MIND_MAPS.length).toBe(26);
+    expect(TPA_CASE_LAWS.length).toBe(15);
+    expect(TPA_CASE_LAWS.some(c => c.caseName.includes('Jumma Masjid'))).toBe(true);
+    expect(TPA_CASE_LAWS.some(c => c.caseName.includes('Suraj Lamp'))).toBe(true);
+    expect(TPA_CASE_LAWS.some(c => c.caseName.includes('Suryavanshi'))).toBe(true);
+    expect(TPA_CASE_LAWS.some(c => c.caseName.includes('Renikuntla Rajamma'))).toBe(true);
+    expect(TPA_CASE_LAWS.some(c => c.caseName.includes('Associated Hotels'))).toBe(true);
+
+    for (const mod of TPA_PRACTICE_MODULES) {
+      const qs = getQuestionsForTpaModule(mod.id, 20);
       expect(qs.length).toBe(20);
       expect(new Set(qs.map(q => q.id)).size).toBe(20);
       for (const q of qs) {
