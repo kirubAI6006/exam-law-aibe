@@ -7,8 +7,10 @@ import {
 import { ExamEngine } from '../src/services/examEngine';
 import { TN_CJ_QUESTIONS } from '../src/data/tnpsc-civil-judge-pyq';
 import {
+  DISCOVERY_INVENTORY,
   LEGAL_LIBRARY_EXPLAINERS,
-  REFERENCE_INVENTORY_SUBJECTS
+  REFERENCE_INVENTORY_SUBJECTS,
+  TORTS_PRACTICE_QUESTIONS
 } from '../src/data/learning-library';
 import { computeLimitation } from '../src/utils/limitationCalc';
 import type { VisualMindNode } from '../src/types/visualLearning';
@@ -303,7 +305,7 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
     expect(cpc!.landmarkCases?.length).toBe(16);
   });
 
-  it('verifies Legal Learning Library reference inventory, independent provenance, and Law of Torts gap-bridge', () => {
+  it('verifies Legal Learning Library reference inventory, independent provenance, discovery deduplication, and original Law of Torts MCQs', () => {
     expect(REFERENCE_INVENTORY_SUBJECTS.length).toBe(12);
     expect(LEGAL_LIBRARY_EXPLAINERS.length).toBe(12);
     const torts = LEGAL_LIBRARY_EXPLAINERS.filter(e => e.subjectId === 'torts');
@@ -312,11 +314,46 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
       expect(exp.provenance.authoredIndependently).toBe(true);
       expect(exp.provenance.attributionNotice.toLowerCase()).toContain('legalrepublic');
       expect(exp.provenance.officialStatuteUrl).toMatch(/^https:\/\//);
+      expect(exp.provenance.verificationStatus).toBe('Verified against primary source');
       expect(exp.shortDefinition.length).toBeGreaterThan(20);
       expect(exp.statutoryProvisions.length).toBeGreaterThanOrEqual(1);
       expect(exp.essentialIngredients.length).toBeGreaterThanOrEqual(2);
       expect(exp.landmarkJudgments.length).toBeGreaterThanOrEqual(1);
       expect(exp.commonExamMistakes.length).toBeGreaterThanOrEqual(1);
+    }
+
+    // Phase 2 & 8 Discovery Inventory checks (canonical URL uniqueness & valid statuses)
+    const validStatuses = new Set([
+      'Discovered',
+      'Accessible',
+      'Extracted for metadata',
+      'Content reviewed',
+      'Inaccessible',
+      'Requires manual review',
+      'Permission required'
+    ]);
+    expect(DISCOVERY_INVENTORY.sourceWebsite.robotsAllowsCrawl).toBe(true);
+    expect(DISCOVERY_INVENTORY.pages.length).toBe(DISCOVERY_INVENTORY.summary.totalPagesDiscovered);
+    expect(DISCOVERY_INVENTORY.pages.length).toBeGreaterThanOrEqual(700);
+    const urls = DISCOVERY_INVENTORY.pages.map(p => p.sourceUrl);
+    expect(new Set(urls).size).toBe(urls.length);
+    for (const p of DISCOVERY_INVENTORY.pages) {
+      expect(validStatuses.has(p.extractionStatus)).toBe(true);
+      expect(p.sourceUrl).toMatch(/^https:\/\/www\.legalrepublic\.in\/student-corner\//);
+    }
+
+    // Phase 4C Original Law of Torts MCQs
+    expect(TORTS_PRACTICE_QUESTIONS.length).toBe(10);
+    const tortsIds = new Set<string>();
+    for (const q of TORTS_PRACTICE_QUESTIONS) {
+      expect(tortsIds.has(q.id)).toBe(false);
+      tortsIds.add(q.id);
+      const opts = Object.values(q.options).map(o => o.trim().toLowerCase()).filter(Boolean);
+      expect(opts.length).toBe(4);
+      expect(new Set(opts).size).toBe(4);
+      expect(['A', 'B', 'C', 'D']).toContain(q.correctAnswer);
+      expect(q.provenance.authoredIndependently).toBe(true);
+      expect(q.verificationStatus).toBe('Verified against primary source');
     }
   });
 });

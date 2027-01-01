@@ -1,3 +1,58 @@
+import discoveryInventoryRaw from './discoveryInventory.json';
+import type { LibraryVerificationStatus } from './tortsQuestions';
+export { TORTS_PRACTICE_QUESTIONS, type LibraryPracticeQuestion, type LibraryVerificationStatus } from './tortsQuestions';
+
+export type ExtractionStatus =
+  | 'Discovered'
+  | 'Accessible'
+  | 'Extracted for metadata'
+  | 'Content reviewed'
+  | 'Inaccessible'
+  | 'Requires manual review'
+  | 'Permission required';
+
+export interface SourcePageRecord {
+  sourceUrl: string;
+  pageTitle: string;
+  subjectSlug: string;
+  subjectName: string;
+  topic: string;
+  contentType: string;
+  parentPage: string | null;
+  childCount?: number;
+  pdfAvailable: boolean;
+  extractionDate: string;
+  extractionStatus: ExtractionStatus;
+  accessibilityStatus: string;
+  copyrightStatus: string;
+  sourceAttribution: string;
+}
+
+export interface DiscoveryInventory {
+  sourceWebsite: {
+    name: string;
+    baseUrl: string;
+    robotsUrl: string;
+    robotsStatus: number;
+    robotsAllowsCrawl: boolean;
+    crawledDate: string;
+    policyNote: string;
+  };
+  summary: {
+    totalPagesDiscovered: number;
+    pagesFetchedForMetadata: number;
+    pagesDiscoveredNested: number;
+    pagesInaccessible: number;
+    byStatus: Record<string, number>;
+    byContentType: Record<string, number>;
+    bySubject: Record<string, { total: number; explainer: number; mcq: number; 'mind-map': number; other: number }>;
+  };
+  inaccessiblePages: { url: string; httpStatus: number; parent: string | null }[];
+  pages: SourcePageRecord[];
+}
+
+export const DISCOVERY_INVENTORY: DiscoveryInventory = discoveryInventoryRaw as DiscoveryInventory;
+
 export interface ReferenceSourceMeta {
   referencePageTitle: string;
   referenceUrl: string;
@@ -5,7 +60,7 @@ export interface ReferenceSourceMeta {
   officialStatuteUrl: string;
   officialStatuteName: string;
   lastVerifiedDate: string;
-  verificationStatus: 'Verified' | 'Editorial review required';
+  verificationStatus: LibraryVerificationStatus;
   authoredIndependently: true;
 }
 
@@ -95,7 +150,7 @@ export const LEGAL_LIBRARY_EXPLAINERS: LegalExplainer[] = [
       officialStatuteUrl: 'https://www.sci.gov.in',
       officialStatuteName: 'Supreme Court of India (Oleum Gas Leak CB 1987)',
       lastVerifiedDate: '2026-12-31',
-      verificationStatus: 'Verified',
+      verificationStatus: 'Verified against primary source',
       authoredIndependently: true
     }
   },
@@ -126,7 +181,7 @@ export const LEGAL_LIBRARY_EXPLAINERS: LegalExplainer[] = [
       officialStatuteUrl: 'https://www.indiacode.nic.in',
       officialStatuteName: 'Constitution of India Art. 300 & SC Precedents',
       lastVerifiedDate: '2026-12-31',
-      verificationStatus: 'Verified',
+      verificationStatus: 'Verified against primary source',
       authoredIndependently: true
     }
   },
@@ -157,7 +212,7 @@ export const LEGAL_LIBRARY_EXPLAINERS: LegalExplainer[] = [
       officialStatuteUrl: 'https://www.indiacode.nic.in/handle/123456789/2191',
       officialStatuteName: 'Code of Civil Procedure, 1908',
       lastVerifiedDate: '2026-12-31',
-      verificationStatus: 'Verified',
+      verificationStatus: 'Verified against primary source',
       authoredIndependently: true
     }
   },
@@ -188,7 +243,7 @@ export const LEGAL_LIBRARY_EXPLAINERS: LegalExplainer[] = [
       officialStatuteUrl: 'https://www.indiacode.nic.in/handle/123456789/20062',
       officialStatuteName: 'Bharatiya Nyaya Sanhita, 2023',
       lastVerifiedDate: '2026-12-31',
-      verificationStatus: 'Verified',
+      verificationStatus: 'Verified against primary source',
       authoredIndependently: true
     }
   },
@@ -219,7 +274,7 @@ export const LEGAL_LIBRARY_EXPLAINERS: LegalExplainer[] = [
       officialStatuteUrl: 'https://www.indiacode.nic.in/handle/123456789/20099',
       officialStatuteName: 'Bharatiya Nagarik Suraksha Sanhita, 2023',
       lastVerifiedDate: '2026-12-31',
-      verificationStatus: 'Verified',
+      verificationStatus: 'Verified against primary source',
       authoredIndependently: true
     }
   },
@@ -250,7 +305,7 @@ export const LEGAL_LIBRARY_EXPLAINERS: LegalExplainer[] = [
       officialStatuteUrl: 'https://www.indiacode.nic.in/handle/123456789/20063',
       officialStatuteName: 'Bharatiya Sakshya Adhiniyam, 2023',
       lastVerifiedDate: '2026-12-31',
-      verificationStatus: 'Verified',
+      verificationStatus: 'Verified against primary source',
       authoredIndependently: true
     }
   },
@@ -281,7 +336,7 @@ export const LEGAL_LIBRARY_EXPLAINERS: LegalExplainer[] = [
       officialStatuteUrl: 'https://www.indiacode.nic.in',
       officialStatuteName: 'Constitution of India Art. 368',
       lastVerifiedDate: '2026-12-31',
-      verificationStatus: 'Verified',
+      verificationStatus: 'Verified against primary source',
       authoredIndependently: true
     }
   },
@@ -312,7 +367,7 @@ export const LEGAL_LIBRARY_EXPLAINERS: LegalExplainer[] = [
       officialStatuteUrl: 'https://www.indiacode.nic.in/handle/123456789/1565',
       officialStatuteName: 'Limitation Act, 1963 Sec. 5',
       lastVerifiedDate: '2026-12-31',
-      verificationStatus: 'Verified',
+      verificationStatus: 'Verified against primary source',
       authoredIndependently: true
     }
   },
@@ -343,7 +398,7 @@ export const LEGAL_LIBRARY_EXPLAINERS: LegalExplainer[] = [
       officialStatuteUrl: 'https://www.indiacode.nic.in/handle/123456789/2338',
       officialStatuteName: 'Transfer of Property Act, 1882 Sec. 60',
       lastVerifiedDate: '2026-12-31',
-      verificationStatus: 'Verified',
+      verificationStatus: 'Verified against primary source',
       authoredIndependently: true
     }
   },
@@ -374,7 +429,7 @@ export const LEGAL_LIBRARY_EXPLAINERS: LegalExplainer[] = [
       officialStatuteUrl: 'https://www.indiacode.nic.in/handle/123456789/1583',
       officialStatuteName: 'Specific Relief Act, 1963 Secs. 38 & 41',
       lastVerifiedDate: '2026-12-31',
-      verificationStatus: 'Verified',
+      verificationStatus: 'Verified against primary source',
       authoredIndependently: true
     }
   },
@@ -405,7 +460,7 @@ export const LEGAL_LIBRARY_EXPLAINERS: LegalExplainer[] = [
       officialStatuteUrl: 'https://www.indiacode.nic.in/handle/123456789/2187',
       officialStatuteName: 'Indian Contract Act, 1872 Secs. 73–75',
       lastVerifiedDate: '2026-12-31',
-      verificationStatus: 'Verified',
+      verificationStatus: 'Verified against primary source',
       authoredIndependently: true
     }
   },
@@ -436,7 +491,7 @@ export const LEGAL_LIBRARY_EXPLAINERS: LegalExplainer[] = [
       officialStatuteUrl: 'https://www.indiacode.nic.in/handle/123456789/1713',
       officialStatuteName: 'Hindu Succession Act, 1956 & Shariat Act, 1937',
       lastVerifiedDate: '2026-12-31',
-      verificationStatus: 'Verified',
+      verificationStatus: 'Verified against primary source',
       authoredIndependently: true
     }
   }
