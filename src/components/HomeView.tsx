@@ -12,7 +12,8 @@ import {
   List,
   Compass,
   Brain,
-  GitBranch
+  GitBranch,
+  Network
 } from 'lucide-react';
 
 interface HomeViewProps {
@@ -186,6 +187,55 @@ export const HomeView: React.FC<HomeViewProps> = ({
                   );
                 })}
               </div>
+            </div>
+          </div>
+
+          {/* Section C: Interactive Legal Visual Learning & Radial Mindmaps */}
+          <div className="space-y-2 p-3 rounded-xl bg-[#FCE8EF]/40 border border-[#C70234]/20">
+            <div className="flex items-center justify-between gap-2">
+              <span className="text-[11px] font-mono font-bold text-[#C70234] uppercase tracking-wider flex items-center gap-1.5">
+                <Network className="w-3.5 h-3.5 text-[#C70234]" />
+                <span>Visual Learning, Radial Mind Maps &amp; Flowcharts:</span>
+              </span>
+              <button
+                onClick={() => onNavigate('visual-learning')}
+                className="text-[11px] font-semibold text-[#C70234] hover:underline flex items-center gap-1 font-mono shrink-0"
+              >
+                <span>Visual Hub</span>
+                <ArrowRight className="w-3 h-3" />
+              </button>
+            </div>
+            <div className="flex flex-wrap items-center gap-1.5">
+              <button
+                onClick={() => onNavigate('visual-learning', 'constitution')}
+                className="px-2.5 py-1 rounded-md font-mono text-[11px] transition-all border bg-[#C70234] text-white font-bold border-[#C70234] hover:bg-[#B6263A]"
+              >
+                Constitution Full Map
+              </button>
+              <button
+                onClick={() => onNavigate('visual-learning', 'cpc')}
+                className="px-2.5 py-1 rounded-md font-mono text-[11px] transition-all border bg-[#1A73E8] text-white font-bold border-[#1A73E8] hover:bg-[#1557B0]"
+              >
+                CPC Mindmap
+              </button>
+              <button
+                onClick={() => onNavigate('visual-learning', 'evidence-bsa')}
+                className="px-2.5 py-1 rounded-md font-mono text-[11px] transition-all border bg-[#1A73E8] text-white font-bold border-[#1A73E8] hover:bg-[#1557B0]"
+              >
+                Evidence / BSA Map
+              </button>
+              <button
+                onClick={() => onNavigate('visual-learning', 'ipc-bns')}
+                className="px-2.5 py-1 rounded-md font-mono text-[11px] transition-all border bg-[#FBBC05] text-[#202124] font-bold border-[#D97706] hover:bg-[#F59E0B]"
+              >
+                BNS 2023 Radial Map
+              </button>
+              <button
+                onClick={() => onNavigate('visual-learning', 'family-law')}
+                className="px-2.5 py-1 rounded-md font-mono text-[11px] transition-all border bg-[#FBBC05] text-[#202124] font-bold border-[#D97706] hover:bg-[#F59E0B]"
+              >
+                Family Law Radial Map
+              </button>
             </div>
           </div>
         </div>

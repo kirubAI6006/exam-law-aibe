@@ -72,4 +72,15 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
       expect(row.currentAct).toContain('BSA');
     }
   });
+
+  it('verifies Subject 2 Constitution complete deliverables (19-part map, FR/Authorities maps, 16 doctrines, 8 flowcharts, 14 SC cases, 4 decision trees)', () => {
+    const c = getVisualSubjectById('constitution');
+    expect(c).toBeDefined();
+    expect(c!.overviewMindMap?.children?.length).toBe(19);
+    expect(c!.topicMindMaps?.length).toBe(2);
+    expect(c!.doctrines?.length).toBe(16);
+    expect(c!.flowcharts?.length).toBe(8);
+    expect(c!.landmarkCases?.length).toBe(14);
+    expect(c!.decisionTrees?.length).toBe(4);
+  });
 });

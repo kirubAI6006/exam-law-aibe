@@ -266,6 +266,68 @@ export const CivilJudgeHomeView: React.FC<CivilJudgeHomeViewProps> = ({
               </div>
             </div>
           </div>
+
+          {/* Section C: Visual Learning, Mindmaps & Memory Tools Quick Strip (Same Compact Pill Style as Mocks) */}
+          <div className="space-y-2 p-3 rounded-xl bg-[#E6F4EA]/40 border border-[#166534]/25">
+            <div className="flex items-center justify-between gap-2">
+              <span className="text-[11px] font-mono font-bold text-[#166534] uppercase tracking-wider flex items-center gap-1.5">
+                <Network className="w-3.5 h-3.5 text-[#166534]" />
+                <span>Visual Learning, Mind Maps &amp; Flowcharts:</span>
+              </span>
+              <button
+                onClick={() => onNavigate('visual-learning')}
+                className="text-[11px] font-semibold text-[#166534] hover:underline flex items-center gap-1 font-mono shrink-0"
+              >
+                <span>Open Visual Hub</span>
+                <ArrowRight className="w-3 h-3" />
+              </button>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-1.5">
+              <button
+                onClick={() => onNavigate('visual-learning', 'constitution')}
+                className="px-2.5 py-1 rounded-md font-mono text-[11px] transition-all border bg-[#166534] text-white font-bold border-[#166534] hover:bg-[#14532D]"
+              >
+                Constitution Full Map (19 Parts)
+              </button>
+              <button
+                onClick={() => onNavigate('visual-learning', 'cpc')}
+                className="px-2.5 py-1 rounded-md font-mono text-[11px] transition-all border bg-[#166534] text-white font-bold border-[#166534] hover:bg-[#14532D]"
+              >
+                CPC Mindmap &amp; Flow
+              </button>
+              <button
+                onClick={() => onNavigate('visual-learning', 'evidence-bsa')}
+                className="px-2.5 py-1 rounded-md font-mono text-[11px] transition-all border bg-[#166534] text-white font-bold border-[#166534] hover:bg-[#14532D]"
+              >
+                Evidence / BSA Map
+              </button>
+              <button
+                onClick={() => onNavigate('visual-learning', 'ipc-bns')}
+                className="px-2.5 py-1 rounded-md font-mono text-[11px] transition-all border bg-[#FBBC05] text-[#202124] font-bold border-[#D97706] hover:bg-[#F59E0B]"
+              >
+                BNS 2023 Radial Map
+              </button>
+              <button
+                onClick={() => onNavigate('visual-learning', 'family-law')}
+                className="px-2.5 py-1 rounded-md font-mono text-[11px] transition-all border bg-[#FBBC05] text-[#202124] font-bold border-[#D97706] hover:bg-[#F59E0B]"
+              >
+                Family Law Radial Map
+              </button>
+              <button
+                onClick={() => onNavigate('memory-tips')}
+                className="px-2.5 py-1 rounded-md font-mono text-[11px] transition-all border bg-white hover:bg-[#E6F4EA] text-[#166534] font-semibold border-[#166534]/30"
+              >
+                Memory Tips (17)
+              </button>
+              <button
+                onClick={() => onNavigate('mindmaps')}
+                className="px-2.5 py-1 rounded-md font-mono text-[11px] transition-all border bg-white hover:bg-[#FEF7E0] text-[#92400E] font-semibold border-[#F59E0B]/40"
+              >
+                12 Flowcharts &amp; 6 Chains
+              </button>
+            </div>
+          </div>
         </div>
 
         {/* Live Data Derived Counter Bar (Compact 4-Card Row) */}

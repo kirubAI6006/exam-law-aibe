@@ -26,7 +26,9 @@ import {
   CheckCircle2,
   Clock,
   Play,
-  ExternalLink
+  ExternalLink,
+  BookOpen,
+  Award
 } from 'lucide-react';
 
 interface SubjectVisualDashboardProps {
@@ -36,7 +38,7 @@ interface SubjectVisualDashboardProps {
   onNavigate?: (tab: string) => void;
 }
 
-type VisualTab = 'mindmap' | 'flowcharts' | 'connectivity' | 'decision-trees' | 'comparison';
+type VisualTab = 'mindmap' | 'flowcharts' | 'doctrines' | 'cases' | 'connectivity' | 'decision-trees' | 'comparison';
 
 function findNodeById(root: VisualMindNode | undefined, id: string): VisualMindNode | null {
   if (!root) return null;
@@ -58,6 +60,7 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
     initialSubjectId && getVisualSubjectById(initialSubjectId) ? initialSubjectId : 'cpc'
   );
   const [activeTab, setActiveTab] = useState<VisualTab>('mindmap');
+  const [selectedMapIndex, setSelectedMapIndex] = useState<number>(0);
   const [selectedNode, setSelectedNode] = useState<VisualMindNode | null>(
     getVisualSubjectById(selectedSubjectId)?.overviewMindMap || null
   );
@@ -113,13 +116,24 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
 
   const handleSelectSubject = (subj: VisualSubjectPackage, targetNodeId?: string) => {
     setSelectedSubjectId(subj.id);
+    setSelectedMapIndex(0);
     if (targetNodeId && subj.overviewMindMap) {
       setSelectedNode(findNodeById(subj.overviewMindMap, targetNodeId) || subj.overviewMindMap);
       setActiveTab('mindmap');
     } else {
       setSelectedNode(subj.overviewMindMap || null);
+      if (subj.status === 'complete') setActiveTab('mindmap');
     }
   };
+
+  const allSubjectMaps = useMemo(() => {
+    const list: VisualMindNode[] = [];
+    if (activeSubject.overviewMindMap) list.push(activeSubject.overviewMindMap);
+    if (activeSubject.topicMindMaps) list.push(...activeSubject.topicMindMaps);
+    return list;
+  }, [activeSubject]);
+
+  const currentMindMap = allSubjectMaps[selectedMapIndex] || activeSubject.overviewMindMap;
 
   return (
     <div
@@ -266,8 +280,14 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
         {activeSubject.status === 'complete' && (
           <div className="flex items-center gap-1.5 overflow-x-auto pb-1 border-t border-[#F0ECE6] pt-2.5 print:hidden">
             {[
-              { id: 'mindmap' as VisualTab, label: 'Mind Map', icon: Network },
+              { id: 'mindmap' as VisualTab, label: `Mind Maps (${allSubjectMaps.length})`, icon: Network },
               { id: 'flowcharts' as VisualTab, label: `Flowcharts (${activeSubject.flowcharts?.length || 0})`, icon: GitBranch },
+              ...(activeSubject.doctrines?.length
+                ? [{ id: 'doctrines' as VisualTab, label: `Doctrines (${activeSubject.doctrines.length})`, icon: BookOpen }]
+                : []),
+              ...(activeSubject.landmarkCases?.length
+                ? [{ id: 'cases' as VisualTab, label: `Cases (${activeSubject.landmarkCases.length})`, icon: Award }]
+                : []),
               { id: 'connectivity' as VisualTab, label: `Connectivity (${subjectEdges.length})`, icon: Link2 },
               { id: 'decision-trees' as VisualTab, label: `Decision Trees (${activeSubject.decisionTrees?.length || 0})`, icon: Gavel },
               ...(activeSubject.actComparisons?.length
@@ -369,33 +389,110 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
             </div>
           )}
 
-          {activeTab === 'mindmap' && activeSubject.overviewMindMap && (
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
-              <div className="lg:col-span-7 xl:col-span-8 bg-white rounded-xl border border-[#DADCE0] p-3.5 sm:p-4">
-                <MindMapViewer
-                  rootNode={activeSubject.overviewMindMap}
-                  selectedNodeId={selectedNode?.id || null}
-                  onSelectNode={setSelectedNode}
-                  revisionMode={revisionMode}
-                />
+          {activeTab === 'mindmap' && currentMindMap && (
+            <div className="space-y-3">
+              {allSubjectMaps.length > 1 && (
+                <div className="flex flex-wrap items-center gap-1.5 print:hidden">
+                  {allSubjectMaps.map((m, idx) => (
+                    <button
+                      key={m.id}
+                      type="button"
+                      onClick={() => {
+                        setSelectedMapIndex(idx);
+                        setSelectedNode(m);
+                      }}
+                      className={`px-2.5 py-1 rounded-lg text-xs font-semibold border transition-colors ${
+                        selectedMapIndex === idx
+                          ? `${accentBg} text-white border-transparent`
+                          : 'bg-white text-[#4A5568] border-[#DADCE0] hover:border-[#166534]'
+                      }`}
+                    >
+                      {idx === 0 ? 'Overview Map' : m.title.replace(/ Map.*$/, '')}
+                    </button>
+                  ))}
+                </div>
+              )}
+
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+                <div className="lg:col-span-7 xl:col-span-8 bg-white rounded-xl border border-[#DADCE0] p-3.5 sm:p-4">
+                  <MindMapViewer
+                    rootNode={currentMindMap}
+                    selectedNodeId={selectedNode?.id || null}
+                    onSelectNode={setSelectedNode}
+                    revisionMode={revisionMode}
+                  />
+                </div>
+                <div className="lg:col-span-5 xl:col-span-4 lg:sticky lg:top-16">
+                  <LegalNodeDetailsPanel
+                    node={selectedNode}
+                    connectedEdges={nodeEdges}
+                    relatedMcqCount={relatedMcqCount}
+                    onPracticeTopic={
+                      linkedAppSubjectId && onPracticeSubject
+                        ? () => onPracticeSubject(linkedAppSubjectId, Math.min(15, relatedMcqCount))
+                        : undefined
+                    }
+                    onNavigateSubjectNode={(targetSubjId, targetNodeId) => {
+                      const targetSubj = getVisualSubjectById(targetSubjId);
+                      if (targetSubj) handleSelectSubject(targetSubj, targetNodeId);
+                    }}
+                    onOpenNotesTab={tab => onNavigate?.(tab)}
+                  />
+                </div>
               </div>
-              <div className="lg:col-span-5 xl:col-span-4 lg:sticky lg:top-16">
-                <LegalNodeDetailsPanel
-                  node={selectedNode}
-                  connectedEdges={nodeEdges}
-                  relatedMcqCount={relatedMcqCount}
-                  onPracticeTopic={
-                    linkedAppSubjectId && onPracticeSubject
-                      ? () => onPracticeSubject(linkedAppSubjectId, Math.min(15, relatedMcqCount))
-                      : undefined
-                  }
-                  onNavigateSubjectNode={(targetSubjId, targetNodeId) => {
-                    const targetSubj = getVisualSubjectById(targetSubjId);
-                    if (targetSubj) handleSelectSubject(targetSubj, targetNodeId);
-                  }}
-                  onOpenNotesTab={tab => onNavigate?.(tab)}
-                />
-              </div>
+            </div>
+          )}
+
+          {activeTab === 'doctrines' && activeSubject.doctrines && (
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+              {activeSubject.doctrines.map(doc => (
+                <div key={doc.id} className="bg-white rounded-xl border border-[#DADCE0] border-l-4 border-l-[#166534] p-3.5 space-y-2 text-xs">
+                  <div className="flex items-start justify-between gap-2">
+                    <h3 className="font-serif font-bold text-sm text-[#202124]">{doc.name}</h3>
+                    <span className="font-mono text-[10px] px-1.5 py-0.5 rounded bg-[#E6F4EA] text-[#166534] font-bold shrink-0">
+                      {doc.constitutionalBasis}
+                    </span>
+                  </div>
+                  <p className="text-[#2D3748] leading-relaxed">{doc.meaning}</p>
+                  <div className="p-2 rounded-lg bg-[#F8F9FA] border border-[#E8E2DA] space-y-1">
+                    <div><strong className="text-[#166534]">Legal Test:</strong> {doc.legalTest}</div>
+                    <div><strong className="text-[#92400E]">Hypothetical:</strong> {doc.hypotheticalExample}</div>
+                  </div>
+                  <div className="flex flex-wrap gap-1 pt-1">
+                    {doc.keyCases.map((c, i) => (
+                      <span key={i} className="px-2 py-0.5 rounded-full bg-[#FEF7E0] text-[#92400E] border border-[#F59E0B]/40 text-[10px] font-semibold">
+                        {c}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
+
+          {activeTab === 'cases' && activeSubject.landmarkCases && (
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+              {activeSubject.landmarkCases.map(c => (
+                <div key={c.id} className="bg-white rounded-xl border border-[#DADCE0] border-l-4 border-l-[#D97706] p-3.5 space-y-1.5 text-xs">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="font-mono text-[10px] font-bold px-2 py-0.5 rounded bg-[#FEF7E0] text-[#92400E] border border-[#F59E0B]/40">
+                      SC {c.year}
+                    </span>
+                    <span className="font-mono text-[10px] text-[#166534] font-bold">{c.articles}</span>
+                  </div>
+                  <h3 className="font-serif font-bold text-sm text-[#202124]">{c.name}</h3>
+                  <p className="text-[#5F6368]"><strong>Facts:</strong> {c.factsBrief}</p>
+                  <p className="text-[#202124]"><strong>Principle:</strong> {c.principle}</p>
+                  <p className="text-[#166534]"><strong>Significance:</strong> {c.significance}</p>
+                  <div className="flex flex-wrap gap-1 pt-1">
+                    {c.connectedDoctrines.map((d, i) => (
+                      <span key={i} className="px-2 py-0.5 rounded bg-[#E6F4EA] text-[#166534] text-[10px] font-mono font-semibold">
+                        {d}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              ))}
             </div>
           )}
 

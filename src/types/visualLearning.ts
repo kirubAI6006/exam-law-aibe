@@ -17,7 +17,13 @@ export type LegalRelationType =
   | 'evidence_for'
   | 'interpreted_by'
   | 'compared_with'
-  | 'cross_reference';
+  | 'cross_reference'
+  | 'constitutional_basis'
+  | 'limited_by'
+  | 'connected_to'
+  | 'applied_in'
+  | 'distinguished_from'
+  | 'amended_by';
 
 export interface StatutoryMeta {
   actName: string;
@@ -131,6 +137,34 @@ export interface ActComparisonRow {
   verificationStatus: VerificationStatus;
 }
 
+export interface VisualDoctrineNode {
+  id: string;
+  name: string;
+  constitutionalBasis: string;
+  meaning: string;
+  whenApplies: string;
+  legalTest: string;
+  keyCases: string[];
+  hypotheticalExample: string;
+  relatedProvisions: string[];
+  verificationStatus: VerificationStatus;
+  sourceUrl: string;
+}
+
+export interface VisualCaseNode {
+  id: string;
+  name: string;
+  year: number;
+  articles: string;
+  factsBrief: string;
+  constitutionalIssue: string;
+  principle: string;
+  significance: string;
+  connectedDoctrines: string[];
+  verificationStatus: VerificationStatus;
+  sourceUrl: string;
+}
+
 export interface VisualSubjectPackage {
   id: string; // Visual module slug, e.g., 'cpc', 'constitution', 'evidence-bsa'
   name: string;
@@ -145,6 +179,8 @@ export interface VisualSubjectPackage {
   topicMindMaps?: VisualMindNode[];
   flowcharts?: VisualFlowchart[];
   decisionTrees?: JudicialDecisionTree[];
+  doctrines?: VisualDoctrineNode[];
+  landmarkCases?: VisualCaseNode[];
   actComparisons?: ActComparisonRow[];
   quickRevisionPoints?: string[];
   interactiveMapPath?: string;
