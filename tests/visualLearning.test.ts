@@ -17,10 +17,10 @@ function collectNodeIds(root: VisualMindNode, acc: string[] = []): string[] {
 }
 
 describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
-  it('registers all 15 subjects with CPC, Constitution, Evidence/BSA, TPA, SRA, and Limitation complete', () => {
+  it('registers all 15 subjects with CPC, Constitution, Evidence/BSA, TPA, SRA, Limitation, and NI Act complete', () => {
     expect(VISUAL_SUBJECT_PACKAGES.length).toBe(15);
     const completeIds = VISUAL_SUBJECT_PACKAGES.filter(s => s.status === 'complete').map(s => s.id);
-    expect(completeIds).toEqual(['cpc', 'constitution', 'evidence-bsa', 'tpa', 'sra', 'limitation']);
+    expect(completeIds).toEqual(['cpc', 'constitution', 'evidence-bsa', 'tpa', 'sra', 'limitation', 'ni-act']);
   });
 
   it('ensures every completed subject has unique node IDs, verified statutory metadata, flowcharts & decision trees', () => {
@@ -162,5 +162,16 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
     });
     expect(sec4.baseExpiryIso).toBe('2025-04-01');
     expect(sec4.status).toBe('sec4-saved');
+  });
+
+  it('verifies Negotiable Instruments Act complete deliverables (7-branch map, 2 topic maps, 4 flowcharts, 4 judge trees, 18 SC cases & 100 live MCQs)', () => {
+    const ni = getVisualSubjectById('ni-act');
+    expect(ni).toBeDefined();
+    expect(ni!.overviewMindMap?.children?.length).toBe(7);
+    expect(ni!.topicMindMaps?.length).toBe(2);
+    expect(ni!.flowcharts?.length).toBe(4);
+    expect(ni!.decisionTrees?.length).toBe(4);
+    expect(ni!.landmarkCases?.length).toBe(18);
+    expect(ExamEngine.getQuestionsBySubject('tn-cj-ni-act').length).toBe(100);
   });
 });

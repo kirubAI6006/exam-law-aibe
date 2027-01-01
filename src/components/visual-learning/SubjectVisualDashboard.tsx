@@ -13,6 +13,7 @@ import { LegalConnectivityGraph } from './LegalConnectivityGraph';
 import { JudicialDecisionTree } from './JudicialDecisionTree';
 import { LegalNodeDetailsPanel } from './LegalNodeDetailsPanel';
 import { LimitationCalculator } from './LimitationCalculator';
+import { Sec138Timeline } from './Sec138Timeline';
 import {
   Network,
   GitBranch,
@@ -40,7 +41,7 @@ interface SubjectVisualDashboardProps {
   onNavigate?: (tab: string) => void;
 }
 
-type VisualTab = 'mindmap' | 'flowcharts' | 'calculator' | 'doctrines' | 'cases' | 'connectivity' | 'decision-trees' | 'comparison';
+type VisualTab = 'mindmap' | 'flowcharts' | 'calculator' | 'sec138-timeline' | 'doctrines' | 'cases' | 'connectivity' | 'decision-trees' | 'comparison';
 
 function findNodeById(root: VisualMindNode | undefined, id: string): VisualMindNode | null {
   if (!root) return null;
@@ -287,6 +288,9 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
               ...(activeSubject.id === 'limitation'
                 ? [{ id: 'calculator' as VisualTab, label: 'Date Calculator', icon: Calculator }]
                 : []),
+              ...(activeSubject.id === 'ni-act'
+                ? [{ id: 'sec138-timeline' as VisualTab, label: 'Sec. 138 Clock', icon: Clock }]
+                : []),
               ...(activeSubject.doctrines?.length
                 ? [{ id: 'doctrines' as VisualTab, label: `Doctrines (${activeSubject.doctrines.length})`, icon: BookOpen }]
                 : []),
@@ -507,6 +511,10 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
 
           {activeTab === 'calculator' && activeSubject.id === 'limitation' && (
             <LimitationCalculator />
+          )}
+
+          {activeTab === 'sec138-timeline' && activeSubject.id === 'ni-act' && (
+            <Sec138Timeline />
           )}
 
           {activeTab === 'connectivity' && (
