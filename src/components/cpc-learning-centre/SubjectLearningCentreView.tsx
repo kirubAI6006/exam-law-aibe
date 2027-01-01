@@ -129,6 +129,17 @@ import {
   BNSS_REVISION_CHEATSHEET,
   getQuestionsForBnssModule
 } from '../../data/bnss-learning-centre';
+import {
+  CMA_EXPLAINERS,
+  CMA_STATUTE_CHAPTERS,
+  CMA_BARE_ACT_PROVISIONS,
+  CMA_CASE_LAWS,
+  CMA_MIND_MAPS,
+  CMA_PRACTICE_MODULES,
+  CMA_MAINS_QUESTIONS,
+  CMA_REVISION_CHEATSHEET,
+  getQuestionsForCmaModule
+} from '../../data/cma-learning-centre';
 import { SCHEDULE_PRESETS, computeLimitation } from '../../utils/limitationCalc';
 import { computeNi138Timeline } from '../../utils/ni138TimelineCalc';
 
@@ -1426,4 +1437,52 @@ const BNSS_CONFIG: SubjectLearningCentreConfig = {
 
 export const BnssLearningCentreView: React.FC<{ onBack?: () => void }> = ({ onBack }) => (
   <SubjectLearningCentreView config={BNSS_CONFIG} onBack={onBack} />
+);
+
+const CMA_CONFIG: SubjectLearningCentreConfig = {
+  storageKey: 'cma_learning_progress_v1',
+  breadcrumb: 'Criminal Special & Local Laws › Criminal Minor Acts (Subject 11)',
+  title: 'Criminal Minor Acts Learning Centre — 16 Central & Tamil Nadu Statutes, 21 Cases & 205 MCQs (100% In-App)',
+  shortLabel: 'Criminal Minor Acts',
+  bareActLabel: 'Special Act Provisions',
+  statutoryLabel: 'Minor Acts',
+  revisionLeftTitle: 'Special Statute Timelines, Remand & Appeal Limits',
+  revisionRightTitle: 'Special Bail Bars, IO Ranks, Sanctions & Overruled Traps',
+  partsTabLabel: '16 Minor Acts',
+  parts: CMA_STATUTE_CHAPTERS,
+  applicabilityModes: [
+    {
+      id: 'cma-core-critical',
+      label: 'Core Critical TN CJ Acts (10 Statutes)',
+      badge: 'Core Syllabus',
+      guidance: 'Highest Tamil Nadu Civil Judge Prelims & Mains priority: PCA 1988 (2018), POCSO 2012 (2019), SC/ST Act 1989, IT Act 2000 (Sec. 66A VOID), Dowry Prohibition 1961, PWDVA 2005 (Civil reliefs + Sec. 31 criminal), JJ Act 2015 (2021), Probation of Offenders 1958, TN Prohibition Act 1937 (2024), and TN Gaming Act 1930.',
+      example: 'In SC/ST Act bail matters, appeal lies ONLY u/s 14A to the High Court (90d/180d) after victim notice u/s 15A — never general BNSS Sec. 483.'
+    },
+    {
+      id: 'cma-high-medium',
+      label: 'High & Medium Central Acts (6 Statutes)',
+      badge: 'Special Central',
+      guidance: 'UAPA 1967 (30d PC, 180d default bail, Sec. 43D(5) vs K.A. Najeeb Art. 21 override), PMLA 2002 (Sec. 19 written arrest grounds — Pankaj Bansal; Sec. 45 upheld — Vijay Madanlal), ITP Act 1956 (Inspector+ & ≥1 woman witness), PCMA 2006 (voidable vs void), Arms Act 1959 (Sec. 39 DM sanction), Explosive Substances Act 1908 (Sec. 7 DM consent).',
+      example: 'If an accused is acquitted in the predicate Scheduled offence, the PMLA prosecution u/s 3 cannot continue (Vijay Madanlal Choudhary, 2022).'
+    },
+    {
+      id: 'cma-tn-state',
+      label: 'Tamil Nadu State Acts (2 Statutes)',
+      badge: 'TN State Law',
+      guidance: 'Tamil Nadu Prohibition Act, 1937 (amended by TN Act 27 of 2024: Sec. 4(1-A) spurious liquor death → up to LIFE + ₹10L fine; Sec. 14(4) vehicle confiscation w/ 1-month Sessions appeal) & Tamil Nadu Gaming Act, 1930 + 2022 Online Gambling Act (Madras HC Nov 2023: online chance banned; online Rummy & Poker protected as games of skill u/s 11).',
+      example: 'A vehicle owner aggrieved by an Authorised Officer’s confiscation order u/s 14(4) TNPA appeals to the Court of Session within 1 month u/s 14(5).'
+    }
+  ],
+  explainers: CMA_EXPLAINERS,
+  bareActProvisions: CMA_BARE_ACT_PROVISIONS,
+  caseLaws: CMA_CASE_LAWS,
+  mindMaps: CMA_MIND_MAPS,
+  practiceModules: CMA_PRACTICE_MODULES,
+  mainsQuestions: CMA_MAINS_QUESTIONS,
+  revisionCheatsheet: CMA_REVISION_CHEATSHEET,
+  getQuestionsForModule: getQuestionsForCmaModule
+};
+
+export const CmaLearningCentreView: React.FC<{ onBack?: () => void }> = ({ onBack }) => (
+  <SubjectLearningCentreView config={CMA_CONFIG} onBack={onBack} />
 );

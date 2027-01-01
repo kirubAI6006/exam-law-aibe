@@ -114,6 +114,17 @@ import {
   BNSS_PRACTICE_QUESTIONS,
   getQuestionsForBnssModule
 } from '../src/data/bnss-learning-centre';
+import {
+  CMA_EXPLAINERS,
+  CMA_STATUTE_CHAPTERS,
+  CMA_BARE_ACT_PROVISIONS,
+  CMA_CASE_LAWS,
+  CMA_MIND_MAPS,
+  CMA_PRACTICE_MODULES,
+  CMA_ORIGINAL_ANCHOR_MCQS,
+  CMA_PRACTICE_QUESTIONS,
+  getQuestionsForCmaModule
+} from '../src/data/cma-learning-centre';
 import { computeLimitation } from '../src/utils/limitationCalc';
 import { computeNi138Timeline } from '../src/utils/ni138TimelineCalc';
 import type { VisualMindNode } from '../src/types/visualLearning';
@@ -812,6 +823,44 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
 
     for (const mod of BNSS_PRACTICE_MODULES) {
       const qs = getQuestionsForBnssModule(mod.id, mod.defaultQuestionCount);
+      expect(qs.length).toBe(mod.defaultQuestionCount);
+      expect(new Set(qs.map(q => q.id)).size).toBe(mod.defaultQuestionCount);
+      for (const q of qs) {
+        const opts = Object.values(q.options).map(o => o.trim().toLowerCase()).filter(Boolean);
+        expect(new Set(opts).size).toBe(4);
+      }
+    }
+  });
+
+  it('verifies Subject 11 Criminal Minor Acts Learning Centre (18 explainers, 16 Central & TN Acts, 20 Bare Act groups incl. IT 66A void & TNPA 2024, 14 practice modules, 200+ verified MCQs, 20 mind maps & 21 SC cases)', () => {
+    expect(CMA_EXPLAINERS.length).toBe(18);
+    expect(new Set(CMA_EXPLAINERS.map(e => e.id)).size).toBe(18);
+    for (const e of CMA_EXPLAINERS) {
+      expect(e.verificationStatus).toBe('Verified Against Primary Source');
+      expect(e.essentialIngredients.length).toBeGreaterThanOrEqual(2);
+      expect(e.relevantCaseLaw.length).toBeGreaterThanOrEqual(1);
+    }
+    expect(CMA_STATUTE_CHAPTERS.length).toBe(16);
+    expect(CMA_STATUTE_CHAPTERS.filter(s => s.part.includes('Tamil Nadu')).length).toBe(2);
+    expect(CMA_BARE_ACT_PROVISIONS.length).toBe(20);
+    expect(CMA_BARE_ACT_PROVISIONS.some(p => p.statutoryText.includes('66A') && p.statutoryText.includes('STRUCK DOWN'))).toBe(true);
+    expect(CMA_BARE_ACT_PROVISIONS.some(p => p.statutoryText.includes('TN Act 27 of 2024'))).toBe(true);
+    expect(CMA_PRACTICE_MODULES.length).toBe(14);
+    expect(CMA_ORIGINAL_ANCHOR_MCQS.length).toBe(105);
+    expect(CMA_PRACTICE_QUESTIONS.length).toBeGreaterThanOrEqual(200);
+    expect(CMA_MIND_MAPS.length).toBe(20);
+    expect(CMA_CASE_LAWS.length).toBe(21);
+    expect(CMA_CASE_LAWS.some(c => c.caseName.includes('Neeraj Dutta'))).toBe(true);
+    expect(CMA_CASE_LAWS.some(c => c.caseName.includes('S. Harish'))).toBe(true);
+    expect(CMA_CASE_LAWS.some(c => c.caseName.includes('Prathvi Raj Chauhan'))).toBe(true);
+    expect(CMA_CASE_LAWS.some(c => c.caseName.includes('Shreya Singhal'))).toBe(true);
+    expect(CMA_CASE_LAWS.some(c => c.caseName.includes('Satish Chander Ahuja'))).toBe(true);
+    expect(CMA_CASE_LAWS.some(c => c.caseName.includes('Shilpa Mittal'))).toBe(true);
+    expect(CMA_CASE_LAWS.some(c => c.caseName.includes('Vijay Madanlal Choudhary'))).toBe(true);
+    expect(CMA_CASE_LAWS.some(c => c.caseName.includes('Pankaj Bansal'))).toBe(true);
+
+    for (const mod of CMA_PRACTICE_MODULES) {
+      const qs = getQuestionsForCmaModule(mod.id, mod.defaultQuestionCount);
       expect(qs.length).toBe(mod.defaultQuestionCount);
       expect(new Set(qs.map(q => q.id)).size).toBe(mod.defaultQuestionCount);
       for (const q of qs) {

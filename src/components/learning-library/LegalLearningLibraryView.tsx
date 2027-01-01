@@ -42,7 +42,8 @@ import {
   LimitationLearningCentreView,
   NiActLearningCentreView,
   BnsLearningCentreView,
-  BnssLearningCentreView
+  BnssLearningCentreView,
+  CmaLearningCentreView
 } from '../cpc-learning-centre/SubjectLearningCentreView';
 
 interface LegalLearningLibraryViewProps {
@@ -60,7 +61,7 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
   onPracticeSubject
 }) => {
   const [activeTab, setActiveTab] = useState<LibraryTab>('subjects');
-  const [activeCentre, setActiveCentre] = useState<'none' | 'cpc' | 'constitution' | 'evidence' | 'contract' | 'tpa' | 'sra' | 'limitation' | 'ni-act' | 'bns' | 'bnss'>('none');
+  const [activeCentre, setActiveCentre] = useState<'none' | 'cpc' | 'constitution' | 'evidence' | 'contract' | 'tpa' | 'sra' | 'limitation' | 'ni-act' | 'bns' | 'bnss' | 'cma'>('none');
   const [selectedSubject, setSelectedSubject] = useState<ReferenceInventorySubject | null>(null);
   const [inAppTopicModal, setInAppTopicModal] = useState<{ title: string; contentType: string; subjectName: string; mappedVisualId: string | null } | null>(null);
   const [dirSearch, setDirSearch] = useState('');
@@ -318,6 +319,14 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
     );
   }
 
+  if (activeCentre === 'cma') {
+    return (
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-4">
+        <CmaLearningCentreView onBack={() => setActiveCentre('none')} />
+      </div>
+    );
+  }
+
   return (
     <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-4 space-y-4">
       {/* Compact Header Banner */}
@@ -415,6 +424,14 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
             >
               <Scale className="w-3.5 h-3.5 text-[#FBBC05]" />
               <span>CrPC / BNSS (10)</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => setActiveCentre('cma')}
+              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[#4338CA] hover:bg-[#3730A3] text-xs font-semibold text-white shadow-xs"
+            >
+              <Layers className="w-3.5 h-3.5 text-[#FBBC05]" />
+              <span>Minor Acts (11)</span>
             </button>
           </div>
         </div>
@@ -643,8 +660,8 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
             </p>
             <div className="flex flex-wrap gap-2">
               {[
-                { id: 'ni-act', label: 'Negotiable Instruments Act (100 MCQs)' },
-                { id: 'criminal-minor', label: 'Criminal Minor Acts (100 MCQs)' },
+                { id: 'ni-act', label: 'Negotiable Instruments Act (125 MCQs)' },
+                { id: 'criminal-minor', label: 'Criminal Minor Acts (16 Acts • 205 MCQs)' },
                 { id: 'tn-tenancy', label: 'TN Tenancy Laws 2017 (100 MCQs)' },
                 { id: 'gk', label: 'General Knowledge & Current Affairs (100 MCQs)' },
                 { id: 'reasoning', label: 'Reasoning & Mental Ability (100 MCQs)' }
@@ -652,7 +669,13 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
                 <button
                   key={m.id}
                   type="button"
-                  onClick={() => (m.id === 'ni-act' ? setActiveCentre('ni-act') : onOpenVisualSubject?.(m.id))}
+                  onClick={() =>
+                    m.id === 'ni-act'
+                      ? setActiveCentre('ni-act')
+                      : m.id === 'criminal-minor'
+                      ? setActiveCentre('cma')
+                      : onOpenVisualSubject?.(m.id)
+                  }
                   className="px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#E6F4EA] text-[#166534] hover:bg-[#166534] hover:text-white transition-colors"
                 >
                   {m.label}
