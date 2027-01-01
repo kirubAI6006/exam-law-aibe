@@ -35,7 +35,8 @@ import {
 import { CpcLearningCentreView } from '../cpc-learning-centre/CpcLearningCentreView';
 import {
   ConstitutionLearningCentreView,
-  EvidenceLearningCentreView
+  EvidenceLearningCentreView,
+  ContractLearningCentreView
 } from '../cpc-learning-centre/SubjectLearningCentreView';
 
 interface LegalLearningLibraryViewProps {
@@ -53,7 +54,7 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
   onPracticeSubject
 }) => {
   const [activeTab, setActiveTab] = useState<LibraryTab>('subjects');
-  const [activeCentre, setActiveCentre] = useState<'none' | 'cpc' | 'constitution' | 'evidence'>('none');
+  const [activeCentre, setActiveCentre] = useState<'none' | 'cpc' | 'constitution' | 'evidence' | 'contract'>('none');
   const [selectedSubject, setSelectedSubject] = useState<ReferenceInventorySubject | null>(null);
   const [inAppTopicModal, setInAppTopicModal] = useState<{ title: string; contentType: string; subjectName: string; mappedVisualId: string | null } | null>(null);
   const [dirSearch, setDirSearch] = useState('');
@@ -255,6 +256,14 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
     );
   }
 
+  if (activeCentre === 'contract') {
+    return (
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-4">
+        <ContractLearningCentreView onBack={() => setActiveCentre('none')} />
+      </div>
+    );
+  }
+
   return (
     <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-4 space-y-4">
       {/* Compact Header Banner */}
@@ -296,6 +305,14 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
             >
               <FileText className="w-3.5 h-3.5 text-[#FBBC05]" />
               <span>Evidence / BSA (03)</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => setActiveCentre('contract')}
+              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[#0F766E] hover:bg-[#115E59] text-xs font-semibold text-white shadow-xs"
+            >
+              <Scale className="w-3.5 h-3.5 text-[#FBBC05]" />
+              <span>Contract Act (04)</span>
             </button>
           </div>
         </div>
@@ -427,6 +444,10 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
                           setActiveCentre('evidence');
                           return;
                         }
+                        if (subj.slug === 'contract') {
+                          setActiveCentre('contract');
+                          return;
+                        }
                         setSelectedSubject(subj);
                         setDirSearch('');
                         setDirTypeFilter('all');
@@ -440,6 +461,8 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
                         ? 'Open Constitution Centre'
                         : subj.slug === 'bsa'
                         ? 'Open Evidence / BSA Centre'
+                        : subj.slug === 'contract'
+                        ? 'Open Contract Centre'
                         : 'Open Subject Hub'}
                     </button>
                     {subj.mappedVisualSubjectId && onOpenVisualSubject && (
@@ -458,6 +481,8 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
                         ? '49 Explainers • 43 Tests • 39 Maps • 26 Parts'
                         : subj.slug === 'bsa'
                         ? '34 Explainers • 20 Tests • 20 Maps • BSA/IEA'
+                        : subj.slug === 'contract'
+                        ? '30 Explainers • 26 Tests • 22 Maps • 11 Chs'
                         : 'In-App Verified'}
                     </span>
                   </div>

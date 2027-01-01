@@ -52,6 +52,17 @@ import {
   EVIDENCE_REVISION_CHEATSHEET,
   getQuestionsForEvidenceModule
 } from '../../data/evidence-learning-centre';
+import {
+  CONTRACT_EXPLAINERS,
+  CONTRACT_CHAPTERS,
+  CONTRACT_BARE_ACT_PROVISIONS,
+  CONTRACT_CASE_LAWS,
+  CONTRACT_MIND_MAPS,
+  CONTRACT_PRACTICE_MODULES,
+  CONTRACT_MAINS_QUESTIONS,
+  CONTRACT_REVISION_CHEATSHEET,
+  getQuestionsForContractModule
+} from '../../data/contract-learning-centre';
 
 export interface StatuteApplicabilityMode {
   id: string;
@@ -70,6 +81,7 @@ export interface SubjectLearningCentreConfig {
   statutoryLabel: string;
   revisionLeftTitle: string;
   revisionRightTitle: string;
+  partsTabLabel?: string;
   parts?: ConstitutionPartEntry[];
   applicabilityModes?: StatuteApplicabilityMode[];
   explainers: CpcExplainer[];
@@ -375,7 +387,7 @@ export const SubjectLearningCentreView: React.FC<{
           {(
             [
               { id: 'concept-library', label: `Concept Library (${config.explainers.length})`, icon: Layers },
-              ...(config.parts ? [{ id: 'parts' as const, label: `Parts I–XXII (${config.parts.length})`, icon: BookOpen }] : []),
+              ...(config.parts ? [{ id: 'parts' as const, label: `${config.partsTabLabel || 'Parts I–XXII'} (${config.parts.length})`, icon: BookOpen }] : []),
               { id: 'bare-act', label: `${config.bareActLabel} (${config.bareActProvisions.length})`, icon: Scale },
               { id: 'explainers', label: 'Explainer Centre', icon: BookOpen },
               { id: 'practice', label: `Practice Centre (${config.practiceModules.length})`, icon: Play },
@@ -861,4 +873,29 @@ const EVIDENCE_CONFIG: SubjectLearningCentreConfig = {
 
 export const EvidenceLearningCentreView: React.FC<{ onBack?: () => void }> = ({ onBack }) => (
   <SubjectLearningCentreView config={EVIDENCE_CONFIG} onBack={onBack} />
+);
+
+const CONTRACT_CONFIG: SubjectLearningCentreConfig = {
+  storageKey: 'contract_learning_progress_v1',
+  breadcrumb: 'Civil Law › Indian Contract Act, 1872 (Subject 04)',
+  title: 'Indian Contract Act, 1872 Learning Centre (100% In-App Native Popups)',
+  shortLabel: 'Contract Act',
+  bareActLabel: 'Bare Act Sections',
+  statutoryLabel: 'Sections',
+  revisionLeftTitle: 'Contract Act Key Rules & Thresholds',
+  revisionRightTitle: 'Landmark Contract Case Matrix (Secs. 2–238)',
+  partsTabLabel: 'Chapters I–XI',
+  parts: CONTRACT_CHAPTERS,
+  explainers: CONTRACT_EXPLAINERS,
+  bareActProvisions: CONTRACT_BARE_ACT_PROVISIONS,
+  caseLaws: CONTRACT_CASE_LAWS,
+  mindMaps: CONTRACT_MIND_MAPS,
+  practiceModules: CONTRACT_PRACTICE_MODULES,
+  mainsQuestions: CONTRACT_MAINS_QUESTIONS,
+  revisionCheatsheet: CONTRACT_REVISION_CHEATSHEET,
+  getQuestionsForModule: getQuestionsForContractModule
+};
+
+export const ContractLearningCentreView: React.FC<{ onBack?: () => void }> = ({ onBack }) => (
+  <SubjectLearningCentreView config={CONTRACT_CONFIG} onBack={onBack} />
 );

@@ -42,6 +42,16 @@ import {
   EVIDENCE_ORIGINAL_ANCHOR_MCQS,
   getQuestionsForEvidenceModule
 } from '../src/data/evidence-learning-centre';
+import {
+  CONTRACT_EXPLAINERS,
+  CONTRACT_CHAPTERS,
+  CONTRACT_BARE_ACT_PROVISIONS,
+  CONTRACT_CASE_LAWS,
+  CONTRACT_MIND_MAPS,
+  CONTRACT_PRACTICE_MODULES,
+  CONTRACT_ORIGINAL_ANCHOR_MCQS,
+  getQuestionsForContractModule
+} from '../src/data/contract-learning-centre';
 import { computeLimitation } from '../src/utils/limitationCalc';
 import type { VisualMindNode } from '../src/types/visualLearning';
 
@@ -483,6 +493,39 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
 
     for (const mod of EVIDENCE_PRACTICE_MODULES) {
       const qs = getQuestionsForEvidenceModule(mod.id, 20);
+      expect(qs.length).toBe(20);
+      expect(new Set(qs.map(q => q.id)).size).toBe(20);
+      for (const q of qs) {
+        const opts = Object.values(q.options).map(o => o.trim().toLowerCase()).filter(Boolean);
+        expect(new Set(opts).size).toBe(4);
+      }
+    }
+  });
+
+  it('verifies Subject 04 Indian Contract Act, 1872 Learning Centre (30 explainers, 11 Chapters incl. Repealed VII & XI, 17 Bare Act groups, 26 practice modules, 22 mind maps & 14 landmark cases)', () => {
+    expect(CONTRACT_EXPLAINERS.length).toBe(30);
+    expect(new Set(CONTRACT_EXPLAINERS.map(e => e.id)).size).toBe(30);
+    for (const e of CONTRACT_EXPLAINERS) {
+      expect(e.verificationStatus).toBe('Verified Against Primary Source');
+      expect(e.essentialIngredients.length).toBeGreaterThanOrEqual(2);
+      expect(e.relevantCaseLaw.length).toBeGreaterThanOrEqual(1);
+    }
+    expect(CONTRACT_CHAPTERS.length).toBe(11);
+    expect(CONTRACT_CHAPTERS.some(c => c.part === 'Chapter VII' && c.status === 'Repealed')).toBe(true);
+    expect(CONTRACT_CHAPTERS.some(c => c.part === 'Chapter XI' && c.status === 'Repealed')).toBe(true);
+    expect(CONTRACT_BARE_ACT_PROVISIONS.length).toBe(17);
+    expect(CONTRACT_PRACTICE_MODULES.length).toBe(26);
+    expect(CONTRACT_ORIGINAL_ANCHOR_MCQS.length).toBe(20);
+    expect(CONTRACT_MIND_MAPS.length).toBe(22);
+    expect(CONTRACT_CASE_LAWS.length).toBe(14);
+    expect(CONTRACT_CASE_LAWS.some(c => c.caseName.includes('Mohori Bibee'))).toBe(true);
+    expect(CONTRACT_CASE_LAWS.some(c => c.caseName.includes('Carlill'))).toBe(true);
+    expect(CONTRACT_CASE_LAWS.some(c => c.caseName.includes('Kailash Nath'))).toBe(true);
+    expect(CONTRACT_CASE_LAWS.some(c => c.caseName.includes('Chinnaya'))).toBe(true);
+    expect(CONTRACT_CASE_LAWS.some(c => c.caseName.includes('Satyabrata Ghose'))).toBe(true);
+
+    for (const mod of CONTRACT_PRACTICE_MODULES) {
+      const qs = getQuestionsForContractModule(mod.id, 20);
       expect(qs.length).toBe(20);
       expect(new Set(qs.map(q => q.id)).size).toBe(20);
       for (const q of qs) {
