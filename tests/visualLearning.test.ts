@@ -23,6 +23,15 @@ import {
   CPC_ORIGINAL_ANCHOR_MCQS,
   getQuestionsForCpcModule
 } from '../src/data/cpc-learning-centre';
+import {
+  CONSTITUTION_EXPLAINERS,
+  CONSTITUTION_BARE_ACT_PROVISIONS,
+  CONSTITUTION_CASE_LAWS,
+  CONSTITUTION_MIND_MAPS,
+  CONSTITUTION_PRACTICE_MODULES,
+  CONSTITUTION_ORIGINAL_ANCHOR_MCQS,
+  getQuestionsForConstitutionModule
+} from '../src/data/constitution-learning-centre';
 import { computeLimitation } from '../src/utils/limitationCalc';
 import type { VisualMindNode } from '../src/types/visualLearning';
 
@@ -403,6 +412,7 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
     // Strict zero student-facing external link guard across CPC & Learning Library views
     const uiFiles = [
       'src/components/cpc-learning-centre/CpcLearningCentreView.tsx',
+      'src/components/cpc-learning-centre/SubjectLearningCentreView.tsx',
       'src/components/cpc-learning-centre/CpcModals.tsx',
       'src/components/learning-library/LegalLearningLibraryView.tsx'
     ];
@@ -410,6 +420,33 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
       const src = fs.readFileSync(path.resolve(process.cwd(), rel), 'utf-8');
       expect(src.includes('target="_blank"')).toBe(false);
       expect(src.includes('href="https://www.legalrepublic.in')).toBe(false);
+    }
+  });
+
+  it('verifies Subject 02 Constitution Learning Centre (34 explainers, 27 Articles/Schedules, 33 practice modules, 21 mind maps & 18 SC cases)', () => {
+    expect(CONSTITUTION_EXPLAINERS.length).toBe(34);
+    expect(new Set(CONSTITUTION_EXPLAINERS.map(e => e.id)).size).toBe(34);
+    for (const e of CONSTITUTION_EXPLAINERS) {
+      expect(e.verificationStatus).toBe('Verified Against Primary Source');
+      expect(e.essentialIngredients.length).toBeGreaterThanOrEqual(2);
+      expect(e.relevantCaseLaw.length).toBeGreaterThanOrEqual(1);
+    }
+    expect(CONSTITUTION_BARE_ACT_PROVISIONS.length).toBe(27);
+    expect(CONSTITUTION_PRACTICE_MODULES.length).toBe(33);
+    expect(CONSTITUTION_ORIGINAL_ANCHOR_MCQS.length).toBe(20);
+    expect(CONSTITUTION_MIND_MAPS.length).toBeGreaterThanOrEqual(20);
+    expect(CONSTITUTION_CASE_LAWS.length).toBe(18);
+    expect(CONSTITUTION_CASE_LAWS.some(c => c.caseName.includes('Kesavananda'))).toBe(true);
+    expect(CONSTITUTION_CASE_LAWS.some(c => c.caseName.includes('Article 370'))).toBe(true);
+
+    for (const mod of CONSTITUTION_PRACTICE_MODULES) {
+      const qs = getQuestionsForConstitutionModule(mod.id, 20);
+      expect(qs.length).toBe(20);
+      expect(new Set(qs.map(q => q.id)).size).toBe(20);
+      for (const q of qs) {
+        const opts = Object.values(q.options).map(o => o.trim().toLowerCase()).filter(Boolean);
+        expect(new Set(opts).size).toBe(4);
+      }
     }
   });
 });

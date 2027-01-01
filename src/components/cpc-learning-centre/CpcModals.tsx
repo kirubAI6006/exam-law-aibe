@@ -434,6 +434,8 @@ export const BareActPopupModal: React.FC<BareActModalProps> = ({
 /* ==================== 3. MCQ PRACTICE TEST POPUP MODAL ==================== */
 interface McqModalProps {
   module: CpcPracticeModule;
+  subjectLabel?: string;
+  getQuestions?: (moduleId: string, count: number) => CpcPracticeQuestion[];
   onCompleteAttempt: (moduleId: string, correct: number, total: number, netScore: number) => void;
   onOpenExplainerById: (id: string) => void;
   onClose: () => void;
@@ -441,6 +443,8 @@ interface McqModalProps {
 
 export const McqTestPopupModal: React.FC<McqModalProps> = ({
   module,
+  subjectLabel = 'CPC',
+  getQuestions = getQuestionsForCpcModule,
   onCompleteAttempt,
   onOpenExplainerById,
   onClose
@@ -454,8 +458,8 @@ export const McqTestPopupModal: React.FC<McqModalProps> = ({
   const [submitted, setSubmitted] = useState(false);
 
   const questions: CpcPracticeQuestion[] = useMemo(
-    () => getQuestionsForCpcModule(module.id, questionCount),
-    [module.id, questionCount]
+    () => getQuestions(module.id, questionCount),
+    [getQuestions, module.id, questionCount]
   );
 
   useEffect(() => {
@@ -504,7 +508,7 @@ export const McqTestPopupModal: React.FC<McqModalProps> = ({
 
   return (
     <ModalShell
-      title={`CPC Practice Test: ${module.title}`}
+      title={`${subjectLabel} Practice Test: ${module.title}`}
       subtitle={`${module.cpcProvisions} • Configurable Format (+1 / ${negativeMarking ? '-0.25' : '0'} / 0)`}
       badge="In-App Timed Practice Test"
       onClose={onClose}
@@ -725,6 +729,7 @@ export const McqTestPopupModal: React.FC<McqModalProps> = ({
 /* ==================== 4. MIND MAP POPUP MODAL ==================== */
 interface MindMapModalProps {
   mindMap: CpcMindMapEntry;
+  subjectLabel?: string;
   onOpenExplainerById: (id: string) => void;
   onOpenPracticeById: (id: string) => void;
   onClose: () => void;
@@ -732,6 +737,7 @@ interface MindMapModalProps {
 
 export const MindMapPopupModal: React.FC<MindMapModalProps> = ({
   mindMap,
+  subjectLabel = 'CPC',
   onOpenExplainerById,
   onOpenPracticeById,
   onClose
@@ -740,7 +746,7 @@ export const MindMapPopupModal: React.FC<MindMapModalProps> = ({
 
   return (
     <ModalShell
-      title={`CPC Mind Map: ${mindMap.title}`}
+      title={`${subjectLabel} Mind Map: ${mindMap.title}`}
       subtitle={mindMap.cpcProvisions}
       badge="Interactive In-App Mind Map"
       onClose={onClose}

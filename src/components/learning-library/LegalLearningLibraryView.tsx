@@ -33,6 +33,7 @@ import {
   X
 } from 'lucide-react';
 import { CpcLearningCentreView } from '../cpc-learning-centre/CpcLearningCentreView';
+import { ConstitutionLearningCentreView } from '../cpc-learning-centre/SubjectLearningCentreView';
 
 interface LegalLearningLibraryViewProps {
   examTrack?: ExamTrack;
@@ -49,7 +50,7 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
   onPracticeSubject
 }) => {
   const [activeTab, setActiveTab] = useState<LibraryTab>('subjects');
-  const [openCpcCentre, setOpenCpcCentre] = useState<boolean>(false);
+  const [activeCentre, setActiveCentre] = useState<'none' | 'cpc' | 'constitution'>('none');
   const [selectedSubject, setSelectedSubject] = useState<ReferenceInventorySubject | null>(null);
   const [inAppTopicModal, setInAppTopicModal] = useState<{ title: string; contentType: string; subjectName: string; mappedVisualId: string | null } | null>(null);
   const [dirSearch, setDirSearch] = useState('');
@@ -227,10 +228,18 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
 
   const readinessPct = Math.round((completedIds.length / LEGAL_LIBRARY_EXPLAINERS.length) * 100);
 
-  if (openCpcCentre) {
+  if (activeCentre === 'cpc') {
     return (
       <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-4">
-        <CpcLearningCentreView onBack={() => setOpenCpcCentre(false)} />
+        <CpcLearningCentreView onBack={() => setActiveCentre('none')} />
+      </div>
+    );
+  }
+
+  if (activeCentre === 'constitution') {
+    return (
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-4">
+        <ConstitutionLearningCentreView onBack={() => setActiveCentre('none')} />
       </div>
     );
   }
@@ -252,14 +261,24 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
               {DISCOVERY_INVENTORY.summary.totalPagesDiscovered} topics inventoried across 12 subjects + 5 TN Civil Judge exclusive modules. All explainers, Bare Act provisions, MCQs, case laws, and mind maps open natively inside the app — zero external redirects.
             </p>
           </div>
-          <button
-            type="button"
-            onClick={() => setOpenCpcCentre(true)}
-            className="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-[#166534] hover:bg-[#14532D] text-xs font-semibold text-white shrink-0 self-start md:self-center shadow-xs"
-          >
-            <Scale className="w-3.5 h-3.5 text-[#FBBC05]" />
-            <span>Open CPC Learning Centre (Subject 01)</span>
-          </button>
+          <div className="flex flex-wrap items-center gap-2 shrink-0 self-start md:self-center">
+            <button
+              type="button"
+              onClick={() => setActiveCentre('cpc')}
+              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[#166534] hover:bg-[#14532D] text-xs font-semibold text-white shadow-xs"
+            >
+              <Scale className="w-3.5 h-3.5 text-[#FBBC05]" />
+              <span>CPC Centre (01)</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => setActiveCentre('constitution')}
+              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[#1A365D] hover:bg-[#2A4A7F] text-xs font-semibold text-white shadow-xs"
+            >
+              <BookOpen className="w-3.5 h-3.5 text-[#FBBC05]" />
+              <span>Constitution Centre (02)</span>
+            </button>
+          </div>
         </div>
 
         {/* Phase 7 Personal Study Progress Strip */}
@@ -378,7 +397,11 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
                       type="button"
                       onClick={() => {
                         if (subj.slug === 'cpc') {
-                          setOpenCpcCentre(true);
+                          setActiveCentre('cpc');
+                          return;
+                        }
+                        if (subj.slug === 'constitution') {
+                          setActiveCentre('constitution');
                           return;
                         }
                         setSelectedSubject(subj);
@@ -388,7 +411,11 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
                       }}
                       className={`px-2.5 py-1.5 rounded-lg text-[11px] font-semibold text-white ${accentBg}`}
                     >
-                      {subj.slug === 'cpc' ? 'Open CPC Learning Centre' : 'Open Subject Hub'}
+                      {subj.slug === 'cpc'
+                        ? 'Open CPC Centre'
+                        : subj.slug === 'constitution'
+                        ? 'Open Constitution Centre'
+                        : 'Open Subject Hub'}
                     </button>
                     {subj.mappedVisualSubjectId && onOpenVisualSubject && (
                       <button
@@ -400,7 +427,11 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
                       </button>
                     )}
                     <span className="ml-auto text-[10px] font-mono text-[#718096]">
-                      {subj.slug === 'cpc' ? '35 Explainers • 30 Tests • 17 Maps' : 'In-App Verified'}
+                      {subj.slug === 'cpc'
+                        ? '35 Explainers • 30 Tests • 17 Maps'
+                        : subj.slug === 'constitution'
+                        ? '34 Explainers • 33 Tests • 21 Maps'
+                        : 'In-App Verified'}
                     </span>
                   </div>
                 </div>

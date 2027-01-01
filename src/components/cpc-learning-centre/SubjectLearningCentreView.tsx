@@ -1,0 +1,654 @@
+import React, { useState, useMemo } from 'react';
+import {
+  BookOpen,
+  Scale,
+  Play,
+  Network,
+  Gavel,
+  PenTool,
+  RotateCcw,
+  Layers,
+  Search,
+  CheckCircle2,
+  Bookmark,
+  Award,
+  ArrowLeft
+} from 'lucide-react';
+import type {
+  CpcExplainer,
+  CpcBareActProvision,
+  CpcCaseLaw,
+  CpcMindMapEntry,
+  CpcPracticeModule,
+  CpcPracticeQuestion,
+  CpcMainsQuestion
+} from '../../data/cpc-learning-centre/types';
+import {
+  ExplainerPopupModal,
+  BareActPopupModal,
+  McqTestPopupModal,
+  MindMapPopupModal,
+  CaseLawPopupModal
+} from './CpcModals';
+import {
+  CONSTITUTION_EXPLAINERS,
+  CONSTITUTION_BARE_ACT_PROVISIONS,
+  CONSTITUTION_CASE_LAWS,
+  CONSTITUTION_MIND_MAPS,
+  CONSTITUTION_PRACTICE_MODULES,
+  CONSTITUTION_MAINS_QUESTIONS,
+  CONSTITUTION_REVISION_CHEATSHEET,
+  getQuestionsForConstitutionModule
+} from '../../data/constitution-learning-centre';
+
+export interface SubjectLearningCentreConfig {
+  storageKey: string;
+  breadcrumb: string;
+  title: string;
+  shortLabel: string;
+  bareActLabel: string;
+  statutoryLabel: string;
+  revisionLeftTitle: string;
+  revisionRightTitle: string;
+  explainers: CpcExplainer[];
+  bareActProvisions: CpcBareActProvision[];
+  caseLaws: CpcCaseLaw[];
+  mindMaps: CpcMindMapEntry[];
+  practiceModules: CpcPracticeModule[];
+  mainsQuestions: CpcMainsQuestion[];
+  revisionCheatsheet: {
+    timelines: { item: string; limit: string }[];
+    pecuniaryCaps: { provision: string; amount: string }[];
+  };
+  getQuestionsForModule: (moduleId: string, limit?: number) => CpcPracticeQuestion[];
+}
+
+interface ProgressState {
+  completedTopicIds: string[];
+  bookmarkedTopicIds: string[];
+  bookmarkedProvisionIds: string[];
+  recentActivity: { label: string; kind: string; id: string }[];
+  attempts: Record<string, { correct: number; total: number; netScore: number }>;
+}
+
+function loadProgress(key: string): ProgressState {
+  try {
+    const raw = localStorage.getItem(key);
+    if (raw) return JSON.parse(raw) as ProgressState;
+  } catch {
+    // ignore
+  }
+  return {
+    completedTopicIds: [],
+    bookmarkedTopicIds: [],
+    bookmarkedProvisionIds: [],
+    recentActivity: [],
+    attempts: {}
+  };
+}
+
+type SectionId =
+  | 'concept-library'
+  | 'bare-act'
+  | 'explainers'
+  | 'practice'
+  | 'mind-maps'
+  | 'case-laws'
+  | 'mains'
+  | 'revision';
+
+export const SubjectLearningCentreView: React.FC<{
+  config: SubjectLearningCentreConfig;
+  onBack?: () => void;
+}> = ({ config, onBack }) => {
+  const [activeSection, setActiveSection] = useState<SectionId>('concept-library');
+  const [search, setSearch] = useState('');
+  const [explainerKind, setExplainerKind] = useState<'all' | 'statutory' | 'concept'>('all');
+  const [progress, setProgress] = useState<ProgressState>(() => loadProgress(config.storageKey));
+
+  const [activeExplainerId, setActiveExplainerId] = useState<string | null>(null);
+  const [activeBareActId, setActiveBareActId] = useState<string | null>(null);
+  const [activePracticeId, setActivePracticeId] = useState<string | null>(null);
+  const [activeMindMapId, setActiveMindMapId] = useState<string | null>(null);
+  const [activeCaseId, setActiveCaseId] = useState<string | null>(null);
+
+  const saveProgress = (updater: (prev: ProgressState) => ProgressState) => {
+    setProgress(prev => {
+      const next = updater(prev);
+      try {
+        localStorage.setItem(config.storageKey, JSON.stringify(next));
+      } catch {
+        // ignore
+      }
+      return next;
+    });
+  };
+
+  const recordActivity = (label: string, kind: string, id: string) => {
+    saveProgress(prev => ({
+      ...prev,
+      recentActivity: [{ label, kind, id }, ...prev.recentActivity.filter(x => x.id !== id)].slice(0, 6)
+    }));
+  };
+
+  const closeAll = () => {
+    setActiveExplainerId(null);
+    setActiveBareActId(null);
+    setActivePracticeId(null);
+    setActiveMindMapId(null);
+    setActiveCaseId(null);
+  };
+
+  const openExplainer = (id: string) => {
+    const found = config.explainers.find(e => e.id === id);
+    if (!found) return;
+    closeAll();
+    setActiveExplainerId(found.id);
+    recordActivity(found.title, 'explainer', found.id);
+  };
+
+  const openBareAct = (id: string) => {
+    const found = config.bareActProvisions.find(b => b.id === id);
+    if (!found) return;
+    closeAll();
+    setActiveBareActId(found.id);
+    recordActivity(`${found.number}: ${found.heading}`, 'bare-act', found.id);
+  };
+
+  const openPractice = (id: string) => {
+    const found = config.practiceModules.find(m => m.id === id);
+    if (!found) return;
+    closeAll();
+    setActivePracticeId(found.id);
+    recordActivity(found.title, 'practice', found.id);
+  };
+
+  const openMindMap = (id: string) => {
+    const found = config.mindMaps.find(m => m.id === id);
+    if (!found) return;
+    closeAll();
+    setActiveMindMapId(found.id);
+    recordActivity(found.title, 'mind-map', found.id);
+  };
+
+  const openCase = (id: string) => {
+    const found = config.caseLaws.find(c => c.id === id);
+    if (!found) return;
+    closeAll();
+    setActiveCaseId(found.id);
+    recordActivity(found.caseName, 'case-law', found.id);
+  };
+
+  const stats = useMemo(() => {
+    const totalTopics = config.explainers.length;
+    const completed = progress.completedTopicIds.length;
+    const attemptValues = Object.values(progress.attempts);
+    const totalMcqsAttempted = attemptValues.reduce((acc, a) => acc + a.total, 0);
+    const totalMcqsCorrect = attemptValues.reduce((acc, a) => acc + a.correct, 0);
+    const accuracy = totalMcqsAttempted > 0 ? Math.round((totalMcqsCorrect / totalMcqsAttempted) * 100) : 0;
+    const avgScore =
+      attemptValues.length > 0
+        ? (attemptValues.reduce((acc, a) => acc + a.netScore, 0) / attemptValues.length).toFixed(1)
+        : '0.0';
+    return {
+      totalTopics,
+      completed,
+      pending: totalTopics - completed,
+      totalMcqsAttempted,
+      accuracy,
+      avgScore,
+      bookmarkedCount: progress.bookmarkedTopicIds.length + progress.bookmarkedProvisionIds.length
+    };
+  }, [config.explainers.length, progress]);
+
+  const q = search.trim().toLowerCase();
+  const statutoryCount = config.explainers.filter(e => e.kind === 'statutory').length;
+  const conceptCount = config.explainers.filter(e => e.kind === 'concept').length;
+
+  const filteredExplainers = useMemo(
+    () =>
+      config.explainers.filter(e => {
+        if (explainerKind !== 'all' && e.kind !== explainerKind) return false;
+        if (!q) return true;
+        return (
+          e.title.toLowerCase().includes(q) ||
+          e.relevantProvision.toLowerCase().includes(q) ||
+          e.shortDefinition.toLowerCase().includes(q)
+        );
+      }),
+    [config.explainers, explainerKind, q]
+  );
+
+  const filteredBareAct = useMemo(
+    () =>
+      config.bareActProvisions.filter(
+        b => !q || b.number.toLowerCase().includes(q) || b.heading.toLowerCase().includes(q) || b.statutoryText.toLowerCase().includes(q)
+      ),
+    [config.bareActProvisions, q]
+  );
+
+  const filteredPractice = useMemo(
+    () => config.practiceModules.filter(m => !q || m.title.toLowerCase().includes(q) || m.cpcProvisions.toLowerCase().includes(q)),
+    [config.practiceModules, q]
+  );
+
+  const filteredMindMaps = useMemo(
+    () => config.mindMaps.filter(m => !q || m.title.toLowerCase().includes(q) || m.cpcProvisions.toLowerCase().includes(q)),
+    [config.mindMaps, q]
+  );
+
+  const filteredCases = useMemo(
+    () =>
+      config.caseLaws.filter(
+        c =>
+          !q ||
+          c.caseName.toLowerCase().includes(q) ||
+          c.citation.toLowerCase().includes(q) ||
+          c.cpcProvisions.some(p => p.toLowerCase().includes(q)) ||
+          c.ratioDecidendi.toLowerCase().includes(q)
+      ),
+    [config.caseLaws, q]
+  );
+
+  const activeExplainer = activeExplainerId ? config.explainers.find(e => e.id === activeExplainerId) || null : null;
+  const activeBareAct = activeBareActId ? config.bareActProvisions.find(b => b.id === activeBareActId) || null : null;
+  const activePractice = activePracticeId ? config.practiceModules.find(m => m.id === activePracticeId) || null : null;
+  const activeMindMap = activeMindMapId ? config.mindMaps.find(m => m.id === activeMindMapId) || null : null;
+  const activeCase = activeCaseId ? config.caseLaws.find(c => c.id === activeCaseId) || null : null;
+
+  return (
+    <div className="space-y-4">
+      <div className="bg-white border border-[#E8E2DA] border-t-4 border-t-[#166534] rounded-2xl p-4 sm:p-5 space-y-4">
+        <div className="flex flex-wrap items-start justify-between gap-3">
+          <div>
+            <div className="text-[11px] font-mono uppercase text-[#166534] font-bold">{config.breadcrumb}</div>
+            <h1 className="font-serif text-xl sm:text-2xl font-bold text-[#1A365D] mt-0.5">{config.title}</h1>
+            <p className="text-xs text-[#5F6368] mt-1">
+              {config.explainers.length} Original Explainers • {config.bareActProvisions.length} Verified {config.bareActLabel} • {config.practiceModules.length} Timed Practice Modules • {config.mindMaps.length} Interactive Mind Maps • {config.caseLaws.length} SC Judgments • Zero external redirects.
+            </p>
+          </div>
+          {onBack && (
+            <button
+              type="button"
+              onClick={onBack}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#FAF8F5] border border-[#E8E2DA] text-xs font-semibold text-[#1A365D] hover:bg-[#F0ECE6]"
+            >
+              <ArrowLeft className="w-3.5 h-3.5" />
+              <span>All Library Subjects</span>
+            </button>
+          )}
+        </div>
+
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 text-center">
+          <div className="p-2.5 rounded-xl bg-[#E6F4EA]/70 border border-[#166534]/20">
+            <div className="text-sm font-mono font-bold text-[#166534]">{stats.completed}/{stats.totalTopics}</div>
+            <div className="text-[10px] font-mono uppercase text-[#5F6368]">Topics Done</div>
+          </div>
+          <div className="p-2.5 rounded-xl bg-[#FAF8F5] border border-[#E8E2DA]">
+            <div className="text-sm font-mono font-bold text-[#1A365D]">{stats.pending}</div>
+            <div className="text-[10px] font-mono uppercase text-[#5F6368]">Pending</div>
+          </div>
+          <div className="p-2.5 rounded-xl bg-[#FAF8F5] border border-[#E8E2DA]">
+            <div className="text-sm font-mono font-bold text-[#1A365D]">{stats.totalMcqsAttempted}</div>
+            <div className="text-[10px] font-mono uppercase text-[#5F6368]">MCQs Tried</div>
+          </div>
+          <div className="p-2.5 rounded-xl bg-[#FAF8F5] border border-[#E8E2DA]">
+            <div className="text-sm font-mono font-bold text-[#166534]">{stats.accuracy}%</div>
+            <div className="text-[10px] font-mono uppercase text-[#5F6368]">Accuracy</div>
+          </div>
+          <div className="p-2.5 rounded-xl bg-[#FAF8F5] border border-[#E8E2DA]">
+            <div className="text-sm font-mono font-bold text-[#1A365D]">{stats.avgScore}</div>
+            <div className="text-[10px] font-mono uppercase text-[#5F6368]">Avg Score</div>
+          </div>
+          <div className="p-2.5 rounded-xl bg-[#FEF7E0]/70 border border-[#F59E0B]/30">
+            <div className="text-sm font-mono font-bold text-[#92400E]">{stats.bookmarkedCount}</div>
+            <div className="text-[10px] font-mono uppercase text-[#5F6368]">Bookmarked</div>
+          </div>
+        </div>
+
+        <div className="flex flex-wrap gap-1.5 pt-2 border-t border-[#F0ECE6]">
+          {(
+            [
+              { id: 'concept-library', label: `Concept Library (${config.explainers.length})`, icon: Layers },
+              { id: 'bare-act', label: `${config.bareActLabel} (${config.bareActProvisions.length})`, icon: Scale },
+              { id: 'explainers', label: 'Explainer Centre', icon: BookOpen },
+              { id: 'practice', label: `Practice Centre (${config.practiceModules.length})`, icon: Play },
+              { id: 'mind-maps', label: `Mind Maps (${config.mindMaps.length})`, icon: Network },
+              { id: 'case-laws', label: `Case Laws (${config.caseLaws.length})`, icon: Gavel },
+              { id: 'mains', label: `Mains Prep (${config.mainsQuestions.length})`, icon: PenTool },
+              { id: 'revision', label: 'Revision Centre', icon: RotateCcw }
+            ] as const
+          ).map(tab => {
+            const Icon = tab.icon;
+            const active = activeSection === tab.id;
+            return (
+              <button
+                key={tab.id}
+                type="button"
+                onClick={() => {
+                  setActiveSection(tab.id);
+                  setSearch('');
+                }}
+                className={`px-3 py-1.5 rounded-xl text-xs font-semibold flex items-center gap-1.5 transition-colors ${
+                  active ? 'bg-[#166534] text-white' : 'bg-[#FAF8F5] text-[#1A365D] border border-[#E8E2DA] hover:bg-[#F0ECE6]'
+                }`}
+              >
+                <Icon className="w-3.5 h-3.5" />
+                <span>{tab.label}</span>
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
+      {activeSection !== 'mains' && activeSection !== 'revision' && (
+        <div className="bg-white border border-[#E8E2DA] rounded-xl p-3 flex flex-wrap items-center gap-2">
+          <div className="relative flex-1 min-w-[200px]">
+            <Search className="w-3.5 h-3.5 text-[#718096] absolute left-3 top-1/2 -translate-y-1/2" />
+            <input
+              type="text"
+              value={search}
+              onChange={e => setSearch(e.target.value)}
+              placeholder={`Search ${config.shortLabel} articles, doctrines, topics, or cases...`}
+              className="w-full pl-8 pr-3 py-1.5 text-xs rounded-lg border border-[#E8E2DA] focus:outline-none focus:border-[#166534]"
+            />
+          </div>
+          {(activeSection === 'concept-library' || activeSection === 'explainers') && (
+            <div className="flex items-center gap-1">
+              {(['all', 'statutory', 'concept'] as const).map(k => (
+                <button
+                  key={k}
+                  type="button"
+                  onClick={() => setExplainerKind(k)}
+                  className={`px-2.5 py-1.5 rounded-lg text-xs font-semibold ${
+                    explainerKind === k ? 'bg-[#166534] text-white' : 'bg-[#FAF8F5] border border-[#E8E2DA] text-[#4A5568]'
+                  }`}
+                >
+                  {k === 'all' ? `All (${config.explainers.length})` : k === 'statutory' ? `${config.statutoryLabel} (${statutoryCount})` : `Doctrines (${conceptCount})`}
+                </button>
+              ))}
+            </div>
+          )}
+        </div>
+      )}
+
+      {(activeSection === 'concept-library' || activeSection === 'explainers') && (
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          {filteredExplainers.map(exp => (
+            <div key={exp.id} className="bg-white border border-[#E8E2DA] rounded-xl p-4 flex flex-col justify-between gap-2.5 hover:border-[#166534]/60">
+              <div>
+                <div className="flex items-center justify-between gap-2 mb-1">
+                  <span className="text-[10px] font-mono uppercase px-2 py-0.5 rounded-full bg-[#E6F4EA] text-[#166534] font-bold">
+                    {exp.kind === 'statutory' ? config.statutoryLabel : 'Doctrine'}
+                  </span>
+                  <div className="flex items-center gap-1">
+                    {progress.completedTopicIds.includes(exp.id) && <CheckCircle2 className="w-3.5 h-3.5 text-[#166534]" />}
+                    {progress.bookmarkedTopicIds.includes(exp.id) && <Bookmark className="w-3.5 h-3.5 text-[#C05621] fill-[#C05621]" />}
+                  </div>
+                </div>
+                <h3 className="font-serif font-bold text-sm text-[#1A365D]">{exp.title}</h3>
+                <div className="text-[10px] font-mono text-[#5F6368] mt-0.5">{exp.relevantProvision}</div>
+                <p className="text-xs text-[#4A5568] mt-1.5 line-clamp-2">{exp.shortDefinition}</p>
+              </div>
+              <div className="flex flex-wrap items-center gap-1.5 pt-2 border-t border-[#F0ECE6]">
+                <button type="button" onClick={() => openExplainer(exp.id)} className="px-2.5 py-1.5 rounded-lg text-[11px] font-semibold bg-[#166534] text-white">
+                  Open Explainer
+                </button>
+                {exp.relatedPracticeTopicId && (
+                  <button type="button" onClick={() => openPractice(exp.relatedPracticeTopicId!)} className="px-2.5 py-1.5 rounded-lg text-[11px] font-semibold bg-[#FAF8F5] border border-[#E8E2DA] text-[#1A365D]">
+                    MCQs
+                  </button>
+                )}
+                {exp.relatedMindMapId && (
+                  <button type="button" onClick={() => openMindMap(exp.relatedMindMapId!)} className="px-2.5 py-1.5 rounded-lg text-[11px] font-semibold bg-[#FAF8F5] border border-[#E8E2DA] text-[#1A365D]">
+                    Mind Map
+                  </button>
+                )}
+              </div>
+            </div>
+          ))}
+        </div>
+      )}
+
+      {activeSection === 'bare-act' && (
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          {filteredBareAct.map(prov => (
+            <button key={prov.id} type="button" onClick={() => openBareAct(prov.id)} className="text-left bg-white border border-[#E8E2DA] rounded-xl p-4 hover:border-[#166534] space-y-1.5">
+              <div className="flex items-center justify-between gap-2">
+                <span className="text-xs font-mono font-bold text-[#166534]">{prov.number}</span>
+                {progress.bookmarkedProvisionIds.includes(prov.id) && <Bookmark className="w-3.5 h-3.5 text-[#C05621] fill-[#C05621]" />}
+              </div>
+              <div className="font-serif font-bold text-sm text-[#1A365D]">{prov.heading}</div>
+              <p className="text-xs text-[#4A5568] line-clamp-2">{prov.statutoryText}</p>
+            </button>
+          ))}
+        </div>
+      )}
+
+      {activeSection === 'practice' && (
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          {filteredPractice.map((mod, idx) => {
+            const last = progress.attempts[mod.id];
+            return (
+              <div key={mod.id} className="bg-white border border-[#E8E2DA] rounded-xl p-4 flex flex-col justify-between gap-2.5">
+                <div>
+                  <div className="flex items-center justify-between text-[10px] font-mono text-[#5F6368]">
+                    <span>Module #{idx + 1} • 20 Qs • 20 min</span>
+                    {last && <span className="text-[#166534] font-bold">Last: {last.netScore}/{last.total}</span>}
+                  </div>
+                  <h3 className="font-serif font-bold text-sm text-[#1A365D] mt-1">{mod.title}</h3>
+                  <div className="text-[11px] font-mono text-[#5F6368] mt-0.5">{mod.cpcProvisions}</div>
+                </div>
+                <div className="flex items-center gap-1.5 pt-2 border-t border-[#F0ECE6]">
+                  <button type="button" onClick={() => openPractice(mod.id)} className="flex-1 py-1.5 rounded-lg text-xs font-semibold bg-[#166534] text-white flex items-center justify-center gap-1">
+                    <Play className="w-3.5 h-3.5" />
+                    <span>Start In-App Test</span>
+                  </button>
+                  <button type="button" onClick={() => openExplainer(mod.relatedExplainerId)} className="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-[#FAF8F5] border border-[#E8E2DA] text-[#1A365D]">
+                    Notes
+                  </button>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      )}
+
+      {activeSection === 'mind-maps' && (
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          {filteredMindMaps.map((mm, idx) => (
+            <div key={mm.id} className="bg-white border border-[#E8E2DA] rounded-xl p-4 flex flex-col justify-between gap-2.5">
+              <div>
+                <span className="text-[10px] font-mono uppercase text-[#166534] font-bold">Mind Map #{idx + 1}</span>
+                <h3 className="font-serif font-bold text-sm text-[#1A365D] mt-0.5">{mm.title}</h3>
+                <div className="text-[11px] font-mono text-[#5F6368] mt-0.5">{mm.cpcProvisions}</div>
+                <p className="text-xs text-[#4A5568] mt-1.5 line-clamp-2">{mm.revisionNotes[0]}</p>
+              </div>
+              <button type="button" onClick={() => openMindMap(mm.id)} className="w-full py-2 rounded-lg text-xs font-semibold bg-[#166534] text-white flex items-center justify-center gap-1.5">
+                <Network className="w-3.5 h-3.5" />
+                <span>Open Interactive Map</span>
+              </button>
+            </div>
+          ))}
+        </div>
+      )}
+
+      {activeSection === 'case-laws' && (
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          {filteredCases.map(c => (
+            <button key={c.id} type="button" onClick={() => openCase(c.id)} className="text-left bg-white border border-[#E8E2DA] rounded-xl p-4 hover:border-[#166534] space-y-1.5">
+              <div className="flex items-center justify-between gap-2">
+                <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-[#E6F4EA] text-[#166534] font-bold">{c.citation}</span>
+                <span className="text-[10px] font-mono text-[#718096]">{c.judgmentDate}</span>
+              </div>
+              <h3 className="font-serif font-bold text-sm text-[#1A365D]">{c.caseName}</h3>
+              <p className="text-xs text-[#4A5568] line-clamp-2">{c.ratioDecidendi}</p>
+            </button>
+          ))}
+        </div>
+      )}
+
+      {activeSection === 'mains' && (
+        <div className="space-y-3">
+          {config.mainsQuestions.map((mq, idx) => (
+            <div key={mq.id} className="bg-white border border-[#E8E2DA] rounded-xl p-4 space-y-2.5">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <span className="text-xs font-mono font-bold text-[#166534]">Mains Problem #{idx + 1} • {mq.marks} Marks</span>
+                <button type="button" onClick={() => openExplainer(mq.relatedExplainerId)} className="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-[#E6F4EA] text-[#166534]">
+                  Open Related Explainer
+                </button>
+              </div>
+              <h3 className="font-serif font-bold text-sm text-[#1A365D]">{mq.title}</h3>
+              <p className="text-xs sm:text-sm text-[#2D3748] bg-[#FAF8F5] p-3 rounded-lg border border-[#E8E2DA]">{mq.question}</p>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
+                <div>
+                  <span className="font-mono font-bold uppercase text-[#1A365D] block mb-1">Issue Framing</span>
+                  <ul className="list-disc pl-4 space-y-0.5 text-[#4A5568]">
+                    {mq.issueFraming.map((iss, i) => <li key={i}>{iss}</li>)}
+                  </ul>
+                </div>
+                <div>
+                  <span className="font-mono font-bold uppercase text-[#166534] block mb-1">Model Answer Points</span>
+                  <ul className="list-disc pl-4 space-y-0.5 text-[#2D3748]">
+                    {mq.modelPoints.map((pt, i) => <li key={i}>{pt}</li>)}
+                  </ul>
+                </div>
+              </div>
+              <div className="text-[11px] font-mono text-[#5F6368] pt-1 border-t border-[#F0ECE6]">Cases: {mq.leadingCases.join(' • ')}</div>
+            </div>
+          ))}
+        </div>
+      )}
+
+      {activeSection === 'revision' && (
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <div className="bg-white border border-[#E8E2DA] rounded-xl p-4 space-y-2">
+            <h3 className="font-serif font-bold text-sm text-[#1A365D] flex items-center gap-1.5">
+              <Award className="w-4 h-4 text-[#166534]" />
+              <span>{config.revisionLeftTitle}</span>
+            </h3>
+            <div className="divide-y divide-[#F0ECE6] text-xs">
+              {config.revisionCheatsheet.timelines.map((t, i) => (
+                <div key={i} className="py-2 flex items-center justify-between gap-3">
+                  <span className="font-medium text-[#1A365D]">{t.item}</span>
+                  <span className="font-mono text-[#166534] font-semibold text-right">{t.limit}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+          <div className="bg-white border border-[#E8E2DA] rounded-xl p-4 space-y-2">
+            <h3 className="font-serif font-bold text-sm text-[#1A365D]">{config.revisionRightTitle}</h3>
+            <div className="divide-y divide-[#F0ECE6] text-xs">
+              {config.revisionCheatsheet.pecuniaryCaps.map((p, i) => (
+                <div key={i} className="py-2 flex items-center justify-between gap-3">
+                  <span className="font-medium text-[#1A365D]">{p.provision}</span>
+                  <span className="font-mono text-[#92400E] font-semibold text-right">{p.amount}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      )}
+
+      {activeExplainer && (
+        <ExplainerPopupModal
+          explainer={activeExplainer}
+          isBookmarked={progress.bookmarkedTopicIds.includes(activeExplainer.id)}
+          isCompleted={progress.completedTopicIds.includes(activeExplainer.id)}
+          onToggleBookmark={() =>
+            saveProgress(prev => ({
+              ...prev,
+              bookmarkedTopicIds: prev.bookmarkedTopicIds.includes(activeExplainer.id)
+                ? prev.bookmarkedTopicIds.filter(x => x !== activeExplainer.id)
+                : [...prev.bookmarkedTopicIds, activeExplainer.id]
+            }))
+          }
+          onToggleComplete={() =>
+            saveProgress(prev => ({
+              ...prev,
+              completedTopicIds: prev.completedTopicIds.includes(activeExplainer.id)
+                ? prev.completedTopicIds.filter(x => x !== activeExplainer.id)
+                : [...prev.completedTopicIds, activeExplainer.id]
+            }))
+          }
+          onOpenExplainerById={openExplainer}
+          onOpenBareActById={openBareAct}
+          onOpenCaseById={openCase}
+          onOpenMindMapById={openMindMap}
+          onOpenPracticeById={openPractice}
+          onClose={closeAll}
+        />
+      )}
+
+      {activeBareAct && (
+        <BareActPopupModal
+          provision={activeBareAct}
+          isBookmarked={progress.bookmarkedProvisionIds.includes(activeBareAct.id)}
+          onToggleBookmark={() =>
+            saveProgress(prev => ({
+              ...prev,
+              bookmarkedProvisionIds: prev.bookmarkedProvisionIds.includes(activeBareAct.id)
+                ? prev.bookmarkedProvisionIds.filter(x => x !== activeBareAct.id)
+                : [...prev.bookmarkedProvisionIds, activeBareAct.id]
+            }))
+          }
+          onOpenExplainerById={openExplainer}
+          onOpenCaseById={openCase}
+          onOpenPracticeById={openPractice}
+          onClose={closeAll}
+        />
+      )}
+
+      {activePractice && (
+        <McqTestPopupModal
+          module={activePractice}
+          subjectLabel={config.shortLabel}
+          getQuestions={config.getQuestionsForModule}
+          onCompleteAttempt={(modId, correct, total, netScore) =>
+            saveProgress(prev => ({
+              ...prev,
+              attempts: { ...prev.attempts, [modId]: { correct, total, netScore } }
+            }))
+          }
+          onOpenExplainerById={openExplainer}
+          onClose={closeAll}
+        />
+      )}
+
+      {activeMindMap && (
+        <MindMapPopupModal
+          mindMap={activeMindMap}
+          subjectLabel={config.shortLabel}
+          onOpenExplainerById={openExplainer}
+          onOpenPracticeById={openPractice}
+          onClose={closeAll}
+        />
+      )}
+
+      {activeCase && <CaseLawPopupModal caseLaw={activeCase} onClose={closeAll} />}
+    </div>
+  );
+};
+
+const CONSTITUTION_CONFIG: SubjectLearningCentreConfig = {
+  storageKey: 'constitution_learning_progress_v1',
+  breadcrumb: 'Constitutional Law › Constitution of India (Subject 02)',
+  title: 'Constitution of India Learning Centre (100% In-App Native Popups)',
+  shortLabel: 'Constitution',
+  bareActLabel: 'Articles & Schedules',
+  statutoryLabel: 'Articles',
+  revisionLeftTitle: 'Constitutional Timelines & Windows Cheat Sheet',
+  revisionRightTitle: 'Landmark Constitutional Amendments (1st to 106th)',
+  explainers: CONSTITUTION_EXPLAINERS,
+  bareActProvisions: CONSTITUTION_BARE_ACT_PROVISIONS,
+  caseLaws: CONSTITUTION_CASE_LAWS,
+  mindMaps: CONSTITUTION_MIND_MAPS,
+  practiceModules: CONSTITUTION_PRACTICE_MODULES,
+  mainsQuestions: CONSTITUTION_MAINS_QUESTIONS,
+  revisionCheatsheet: CONSTITUTION_REVISION_CHEATSHEET,
+  getQuestionsForModule: getQuestionsForConstitutionModule
+};
+
+export const ConstitutionLearningCentreView: React.FC<{ onBack?: () => void }> = ({ onBack }) => (
+  <SubjectLearningCentreView config={CONSTITUTION_CONFIG} onBack={onBack} />
+);
