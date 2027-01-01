@@ -13,7 +13,8 @@ import {
   Compass,
   Brain,
   GitBranch,
-  Network
+  Network,
+  Library
 } from 'lucide-react';
 
 interface HomeViewProps {
@@ -197,13 +198,22 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 <Network className="w-3.5 h-3.5 text-[#C70234]" />
                 <span>Visual Learning, Radial Mind Maps &amp; Flowcharts:</span>
               </span>
-              <button
-                onClick={() => onNavigate('visual-learning')}
-                className="text-[11px] font-semibold text-[#C70234] hover:underline flex items-center gap-1 font-mono shrink-0"
-              >
-                <span>Visual Hub</span>
-                <ArrowRight className="w-3 h-3" />
-              </button>
+              <div className="flex items-center gap-3 shrink-0">
+                <button
+                  onClick={() => onNavigate('learning-library')}
+                  className="text-[11px] font-semibold text-[#1A365D] hover:text-[#C70234] hover:underline flex items-center gap-1 font-mono"
+                >
+                  <Library className="w-3 h-3" />
+                  <span>Learning Library</span>
+                </button>
+                <button
+                  onClick={() => onNavigate('visual-learning')}
+                  className="text-[11px] font-semibold text-[#C70234] hover:underline flex items-center gap-1 font-mono"
+                >
+                  <span>Visual Hub</span>
+                  <ArrowRight className="w-3 h-3" />
+                </button>
+              </div>
             </div>
             <div className="flex flex-wrap items-center gap-1.5">
               <button

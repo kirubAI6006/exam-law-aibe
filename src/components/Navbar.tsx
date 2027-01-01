@@ -21,7 +21,8 @@ import {
   PenTool,
   Brain,
   GitBranch,
-  Network
+  Network,
+  Library
 } from 'lucide-react';
 
 interface NavCounts {
@@ -108,6 +109,7 @@ export const Navbar: React.FC<NavbarProps> = ({
     currentTab === 'memory-tips' ||
     currentTab === 'mindmaps' ||
     currentTab === 'visual-learning' ||
+    currentTab === 'learning-library' ||
     currentTab === 'help' ||
     currentTab.startsWith('strategy') ||
     currentTab === 'about';
@@ -363,6 +365,17 @@ export const Navbar: React.FC<NavbarProps> = ({
                         </button>
                         <button
                           type="button"
+                          onClick={() => handleTabClick('learning-library')}
+                          className="w-full text-left px-3.5 py-2 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
+                        >
+                          <Library className="w-4 h-4 text-[#166534] shrink-0" />
+                          <div>
+                            <span className="block font-bold">Legal Learning Library</span>
+                            <span className="text-[11px] text-[#5F6368]">16-section explainers, practice &amp; maps</span>
+                          </div>
+                        </button>
+                        <button
+                          type="button"
                           onClick={() => handleTabClick('quick-ref')}
                           className="w-full text-left px-3.5 py-2 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
                         >
@@ -553,6 +566,16 @@ export const Navbar: React.FC<NavbarProps> = ({
             >
               <Network className="w-4 h-4" />
               <span>Legal Visual Learning (15 Subjects)</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => handleTabClick('learning-library')}
+              className={`w-full text-left px-3 py-2.5 rounded-xl text-sm font-medium flex items-center gap-3 ${
+                currentTab === 'learning-library' ? 'bg-[#166534] text-white' : 'text-[#1A365D] hover:bg-[#FAF8F5]'
+              }`}
+            >
+              <Library className="w-4 h-4 text-[#166534]" />
+              <span>Legal Learning Library (Explainers)</span>
             </button>
             <button
               type="button"

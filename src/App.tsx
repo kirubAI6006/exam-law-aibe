@@ -54,6 +54,9 @@ const MindmapsFlowchartsView = lazy(() =>
 const SubjectVisualDashboard = lazy(() =>
   import('./components/visual-learning/SubjectVisualDashboard').then(m => ({ default: m.SubjectVisualDashboard }))
 );
+const LegalLearningLibraryView = lazy(() =>
+  import('./components/learning-library/LegalLearningLibraryView').then(m => ({ default: m.LegalLearningLibraryView }))
+);
 
 const ViewFallback = () => (
   <div className="max-w-5xl mx-auto px-4 py-16 text-center text-xs font-mono text-[#718096]">
@@ -108,6 +111,8 @@ export function App() {
         setCurrentTab('visual-learning');
         const sub = hash.split('/')[1];
         if (sub) setVisualSubjectId(sub);
+      } else if (hash === 'learning-library') {
+        setCurrentTab('learning-library');
       } else if (hash.startsWith('writing')) {
         setCurrentTab('writing');
         const sub = hash.split('/')[1];
@@ -513,6 +518,8 @@ export function App() {
         return [{ label: 'Mindmaps & Flowcharts' }];
       case 'visual-learning':
         return [{ label: 'Legal Visual Learning' }];
+      case 'learning-library':
+        return [{ label: 'Legal Learning Library' }];
       case 'writing': {
         const writingLabels: Record<WritingCategoryType, string> = {
           'judgment-writing': 'Judgment Writing',
@@ -719,6 +726,19 @@ export function App() {
               initialSubjectId={visualSubjectId}
               onPracticeSubject={handleStartSubjectPractice}
               onNavigate={handleSelectTab}
+            />
+          </Suspense>
+        )}
+
+        {currentTab === 'learning-library' && (
+          <Suspense fallback={<ViewFallback />}>
+            <LegalLearningLibraryView
+              examTrack={examTrack}
+              onOpenVisualSubject={(id) => {
+                setVisualSubjectId(id);
+                setCurrentTab('visual-learning');
+              }}
+              onPracticeSubject={handleStartSubjectPractice}
             />
           </Suspense>
         )}

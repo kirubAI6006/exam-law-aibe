@@ -6,6 +6,10 @@ import {
 } from '../src/data/visual-learning';
 import { ExamEngine } from '../src/services/examEngine';
 import { TN_CJ_QUESTIONS } from '../src/data/tnpsc-civil-judge-pyq';
+import {
+  LEGAL_LIBRARY_EXPLAINERS,
+  REFERENCE_INVENTORY_SUBJECTS
+} from '../src/data/learning-library';
 import { computeLimitation } from '../src/utils/limitationCalc';
 import type { VisualMindNode } from '../src/types/visualLearning';
 
@@ -297,5 +301,22 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
     expect(cpc!.flowcharts?.length).toBe(6);
     expect(cpc!.decisionTrees?.length).toBe(5);
     expect(cpc!.landmarkCases?.length).toBe(16);
+  });
+
+  it('verifies Legal Learning Library reference inventory, independent provenance, and Law of Torts gap-bridge', () => {
+    expect(REFERENCE_INVENTORY_SUBJECTS.length).toBe(12);
+    expect(LEGAL_LIBRARY_EXPLAINERS.length).toBe(12);
+    const torts = LEGAL_LIBRARY_EXPLAINERS.filter(e => e.subjectId === 'torts');
+    expect(torts.length).toBeGreaterThanOrEqual(2);
+    for (const exp of LEGAL_LIBRARY_EXPLAINERS) {
+      expect(exp.provenance.authoredIndependently).toBe(true);
+      expect(exp.provenance.attributionNotice.toLowerCase()).toContain('legalrepublic');
+      expect(exp.provenance.officialStatuteUrl).toMatch(/^https:\/\//);
+      expect(exp.shortDefinition.length).toBeGreaterThan(20);
+      expect(exp.statutoryProvisions.length).toBeGreaterThanOrEqual(1);
+      expect(exp.essentialIngredients.length).toBeGreaterThanOrEqual(2);
+      expect(exp.landmarkJudgments.length).toBeGreaterThanOrEqual(1);
+      expect(exp.commonExamMistakes.length).toBeGreaterThanOrEqual(1);
+    }
   });
 });
