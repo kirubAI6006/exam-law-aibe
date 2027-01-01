@@ -69,7 +69,7 @@ export const CivilJudgeHomeView: React.FC<CivilJudgeHomeViewProps> = ({
       <div className="bg-white rounded-xl border border-[#DADCE0] border-t-4 border-t-[#166534] p-4 sm:p-6 shadow-xs relative overflow-hidden">
         <div className="space-y-3.5">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <div className="flex flex-wrap items-center gap-1.5">
+            <div className="flex sm:flex-wrap items-center gap-1.5 overflow-x-auto sm:overflow-visible pb-1.5 sm:pb-0 -mx-1 px-1 [&>button]:shrink-0 [&>button]:whitespace-nowrap">
               <span className="text-[10px] font-mono font-bold uppercase tracking-widest text-[#166534] bg-[#E6F4EA] px-2 py-0.5 rounded border border-[#166534]/20">
                 01 · TNPSC JUDICIARY
               </span>
@@ -283,7 +283,7 @@ export const CivilJudgeHomeView: React.FC<CivilJudgeHomeViewProps> = ({
               </button>
             </div>
 
-            <div className="flex flex-wrap items-center gap-1.5">
+            <div className="flex sm:flex-wrap items-center gap-1.5 overflow-x-auto sm:overflow-visible pb-1.5 sm:pb-0 -mx-1 px-1 [&>button]:shrink-0 [&>button]:whitespace-nowrap">
               <button
                 onClick={() => onNavigate('visual-learning', 'constitution')}
                 className="px-2.5 py-1 rounded-md font-mono text-[11px] transition-all border bg-[#166534] text-white font-bold border-[#166534] hover:bg-[#14532D]"

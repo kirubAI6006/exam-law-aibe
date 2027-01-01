@@ -70,6 +70,7 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
   const [searchQuery, setSearchQuery] = useState('');
   const [revisionMode, setRevisionMode] = useState(false);
   const [fullScreen, setFullScreen] = useState(false);
+  const [mobileDetailOpen, setMobileDetailOpen] = useState(false);
 
   const isCJ = examTrack === 'tn-civil-judge';
   const accentBg = isCJ ? 'bg-[#166534]' : 'bg-[#C70234]';
@@ -120,12 +121,20 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
   const handleSelectSubject = (subj: VisualSubjectPackage, targetNodeId?: string) => {
     setSelectedSubjectId(subj.id);
     setSelectedMapIndex(0);
+    setMobileDetailOpen(false);
     if (targetNodeId && subj.overviewMindMap) {
       setSelectedNode(findNodeById(subj.overviewMindMap, targetNodeId) || subj.overviewMindMap);
       setActiveTab('mindmap');
     } else {
       setSelectedNode(subj.overviewMindMap || null);
       if (subj.status === 'complete') setActiveTab('mindmap');
+    }
+  };
+
+  const handleSelectMindNode = (node: VisualMindNode) => {
+    setSelectedNode(node);
+    if (typeof window !== 'undefined' && window.innerWidth < 1024) {
+      setMobileDetailOpen(true);
     }
   };
 
@@ -154,23 +163,23 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
                 Legal Visual Learning System
               </span>
               <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-[#FEF7E0] text-[#92400E] border border-[#F59E0B]/40">
-                {completedCount} / {VISUAL_SUBJECT_PACKAGES.length} Subjects Complete (Phase 2 Active)
+                {completedCount} / {VISUAL_SUBJECT_PACKAGES.length} Subjects Complete · All Live
               </span>
             </div>
-            <h1 className="font-serif text-xl sm:text-2xl font-bold text-[#202124]">
+            <h1 className="font-serif text-lg sm:text-2xl font-bold text-[#202124] leading-snug">
               Subject Mind Maps, Flowcharts &amp; Judicial Decision Trees
             </h1>
           </div>
 
-          <div className="flex flex-wrap items-center gap-1.5 print:hidden">
-            <div className="relative">
+          <div className="flex flex-wrap items-center gap-1.5 print:hidden w-full lg:w-auto">
+            <div className="relative flex-1 min-w-[160px] sm:flex-initial">
               <Search className="w-3.5 h-3.5 text-[#718096] absolute left-2.5 top-1/2 -translate-y-1/2" />
               <input
                 type="search"
                 value={searchQuery}
                 onChange={e => setSearchQuery(e.target.value)}
                 placeholder="Search subject or topic..."
-                className="pl-8 pr-3 py-1.5 text-xs rounded-lg border border-[#DADCE0] bg-[#FAF8F5] focus:outline-none focus:border-[#166534] w-48 sm:w-56"
+                className="pl-8 pr-3 py-1.5 text-xs rounded-lg border border-[#DADCE0] bg-[#FAF8F5] focus:outline-none focus:border-[#166534] w-full sm:w-56"
               />
             </div>
 
@@ -209,8 +218,8 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
           </div>
         </div>
 
-        {/* 15-Subject Pill Selector */}
-        <div className="flex flex-wrap gap-1.5 pt-2 border-t border-[#F0ECE6] print:hidden">
+        {/* 15-Subject Pill Selector (Horizontal swipe on mobile, wrapped grid on tablet/desktop) */}
+        <div className="flex sm:flex-wrap gap-1.5 pt-2 pb-1 sm:pb-0 border-t border-[#F0ECE6] overflow-x-auto sm:overflow-visible -mx-1 px-1 print:hidden">
           {filteredSubjects.map(subj => {
             const active = subj.id === activeSubject.id;
             const isComplete = subj.status === 'complete';
@@ -220,7 +229,7 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
                 key={subj.id}
                 type="button"
                 onClick={() => handleSelectSubject(subj)}
-                className={`px-2.5 py-1 rounded-lg text-xs font-semibold border transition-all inline-flex items-center gap-1 ${
+                className={`shrink-0 px-2.5 py-1.5 sm:py-1 rounded-lg text-xs font-semibold border transition-all inline-flex items-center gap-1 whitespace-nowrap ${
                   active
                     ? `${accentBg} text-white border-transparent shadow-xs`
                     : isComplete
@@ -281,7 +290,7 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
 
         {/* Sub-module Tabs */}
         {activeSubject.status === 'complete' && (
-          <div className="flex items-center gap-1.5 overflow-x-auto pb-1 border-t border-[#F0ECE6] pt-2.5 print:hidden">
+          <div className="flex items-center gap-1.5 overflow-x-auto pb-1.5 -mx-1 px-1 border-t border-[#F0ECE6] pt-2.5 print:hidden">
             {[
               { id: 'mindmap' as VisualTab, label: `Mind Maps (${allSubjectMaps.length})`, icon: Network },
               ...(activeSubject.interactiveMapPath
@@ -313,7 +322,7 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
                   key={tab.id}
                   type="button"
                   onClick={() => setActiveTab(tab.id)}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-semibold inline-flex items-center gap-1.5 whitespace-nowrap border transition-colors ${
+                  className={`shrink-0 px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold inline-flex items-center gap-1.5 whitespace-nowrap border transition-colors ${
                     active
                       ? `${accentBg} text-white border-transparent`
                       : 'bg-[#F8F9FA] text-[#4A5568] border-[#DADCE0] hover:border-[#166534]'
@@ -426,15 +435,15 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
               )}
 
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
-                <div className="lg:col-span-7 xl:col-span-8 bg-white rounded-xl border border-[#DADCE0] p-3.5 sm:p-4">
+                <div className="lg:col-span-7 xl:col-span-8 bg-white rounded-xl border border-[#DADCE0] p-2.5 sm:p-4 overflow-hidden">
                   <MindMapViewer
                     rootNode={currentMindMap}
                     selectedNodeId={selectedNode?.id || null}
-                    onSelectNode={setSelectedNode}
+                    onSelectNode={handleSelectMindNode}
                     revisionMode={revisionMode}
                   />
                 </div>
-                <div className="lg:col-span-5 xl:col-span-4 lg:sticky lg:top-16">
+                <div className="hidden lg:block lg:col-span-5 xl:col-span-4 lg:sticky lg:top-16">
                   <LegalNodeDetailsPanel
                     node={selectedNode}
                     connectedEdges={nodeEdges}
@@ -452,16 +461,53 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
                   />
                 </div>
               </div>
+
+              {/* Mobile / Tablet Slide-Up Details Sheet */}
+              {mobileDetailOpen && selectedNode && (
+                <div
+                  className="lg:hidden fixed inset-0 z-50 bg-black/45 flex items-end justify-center p-2 sm:p-4"
+                  onClick={() => setMobileDetailOpen(false)}
+                >
+                  <div
+                    className="w-full max-w-xl max-h-[85vh] overflow-y-auto rounded-2xl shadow-xl"
+                    onClick={e => e.stopPropagation()}
+                  >
+                    <LegalNodeDetailsPanel
+                      node={selectedNode}
+                      connectedEdges={nodeEdges}
+                      relatedMcqCount={relatedMcqCount}
+                      onPracticeTopic={
+                        linkedAppSubjectId && onPracticeSubject
+                          ? () => {
+                              setMobileDetailOpen(false);
+                              onPracticeSubject(linkedAppSubjectId, Math.min(15, relatedMcqCount));
+                            }
+                          : undefined
+                      }
+                      onNavigateSubjectNode={(targetSubjId, targetNodeId) => {
+                        setMobileDetailOpen(false);
+                        const targetSubj = getVisualSubjectById(targetSubjId);
+                        if (targetSubj) handleSelectSubject(targetSubj, targetNodeId);
+                      }}
+                      onOpenNotesTab={tab => {
+                        setMobileDetailOpen(false);
+                        onNavigate?.(tab);
+                      }}
+                      onClose={() => setMobileDetailOpen(false)}
+                    />
+                  </div>
+                </div>
+              )}
             </div>
           )}
 
           {activeTab === 'doctrines' && activeSubject.doctrines && (
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
               {activeSubject.doctrines.map(doc => (
-                <div key={doc.id} className="bg-white rounded-xl border border-[#DADCE0] border-l-4 border-l-[#166534] p-3.5 space-y-2 text-xs">
-                  <div className="flex items-start justify-between gap-2">
-                    <h3 className="font-serif font-bold text-sm text-[#202124]">{doc.name}</h3>
-                    <span className="font-mono text-[10px] px-1.5 py-0.5 rounded bg-[#E6F4EA] text-[#166534] font-bold shrink-0">
+                <div key={doc.id} className="bg-white rounded-xl border border-[#DADCE0] border-l-4 border-l-[#166534] p-3.5 space-y-2 text-xs overflow-hidden">
+                  <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-1.5">
+                    <h3 className="font-serif font-bold text-sm text-[#202124] break-words">{doc.name}</h3>
+                    <span className="self-start font-mono text-[10px] px-1.5 py-0.5 rounded bg-[#E6F4EA] text-[#166534] font-bold break-words">
                       {doc.constitutionalBasis}
                     </span>
                   </div>
@@ -485,12 +531,12 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
           {activeTab === 'cases' && activeSubject.landmarkCases && (
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
               {activeSubject.landmarkCases.map(c => (
-                <div key={c.id} className="bg-white rounded-xl border border-[#DADCE0] border-l-4 border-l-[#D97706] p-3.5 space-y-1.5 text-xs">
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="font-mono text-[10px] font-bold px-2 py-0.5 rounded bg-[#FEF7E0] text-[#92400E] border border-[#F59E0B]/40">
+                <div key={c.id} className="bg-white rounded-xl border border-[#DADCE0] border-l-4 border-l-[#D97706] p-3.5 space-y-1.5 text-xs overflow-hidden">
+                  <div className="flex flex-wrap items-center justify-between gap-1.5">
+                    <span className="font-mono text-[10px] font-bold px-2 py-0.5 rounded bg-[#FEF7E0] text-[#92400E] border border-[#F59E0B]/40 shrink-0">
                       SC {c.year}
                     </span>
-                    <span className="font-mono text-[10px] text-[#166534] font-bold">{c.articles}</span>
+                    <span className="font-mono text-[10px] text-[#166534] font-bold break-words">{c.articles}</span>
                   </div>
                   <h3 className="font-serif font-bold text-sm text-[#202124]">{c.name}</h3>
                   <p className="text-[#5F6368]"><strong>Facts:</strong> {c.factsBrief}</p>
@@ -540,7 +586,7 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
               <iframe
                 src={`${import.meta.env.BASE_URL}${activeSubject.interactiveMapPath}`}
                 title={`${activeSubject.name} Radial Mindmap`}
-                className="w-full h-[78vh] min-h-[640px] border-0 bg-[#FAF8F5]"
+                className="w-full h-[72vh] min-h-[460px] sm:min-h-[640px] border-0 bg-[#FAF8F5]"
               />
             </div>
           )}
@@ -560,38 +606,64 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
           )}
 
           {activeTab === 'comparison' && activeSubject.actComparisons && (
-            <div className="bg-white rounded-xl border border-[#DADCE0] overflow-hidden">
-              <div className="overflow-x-auto">
-                <table className="w-full text-left text-xs">
-                  <thead className="bg-[#E6F4EA] text-[#166534] font-mono uppercase text-[10px] border-b border-[#DADCE0]">
-                    <tr>
-                      <th className="px-3 py-2">Topic</th>
-                      <th className="px-3 py-2">Historical Act</th>
-                      <th className="px-3 py-2">Current Act</th>
-                      <th className="px-3 py-2">Key Legislative Change</th>
-                      <th className="px-3 py-2">Status</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-[#F0ECE6]">
-                    {activeSubject.actComparisons.map((row, idx) => (
-                      <tr key={idx} className="hover:bg-[#FAF8F5]">
-                        <td className="px-3 py-2 font-bold text-[#202124]">{row.topic}</td>
-                        <td className="px-3 py-2 font-mono text-[#5F6368]">
-                          {row.historicalAct} {row.historicalSection}
-                        </td>
-                        <td className="px-3 py-2 font-mono font-bold text-[#166534]">
-                          {row.currentAct} {row.currentSection}
-                        </td>
-                        <td className="px-3 py-2 text-[#2D3748]">{row.keyChange}</td>
-                        <td className="px-3 py-2">
-                          <span className="px-1.5 py-0.5 rounded bg-[#E6F4EA] text-[#166534] font-mono text-[10px] font-bold">
-                            {row.verificationStatus}
-                          </span>
-                        </td>
+            <div className="space-y-2.5">
+              {/* Mobile Stacked Cards */}
+              <div className="sm:hidden space-y-2.5">
+                {activeSubject.actComparisons.map((row, idx) => (
+                  <div key={idx} className="bg-white rounded-xl border border-[#DADCE0] p-3 space-y-1.5 text-xs">
+                    <div className="flex items-start justify-between gap-2">
+                      <div className="font-bold text-[#202124]">{row.topic}</div>
+                      <span className="px-1.5 py-0.5 rounded bg-[#E6F4EA] text-[#166534] font-mono text-[10px] font-bold shrink-0">
+                        {row.verificationStatus}
+                      </span>
+                    </div>
+                    <div className="grid grid-cols-1 gap-1 pt-1 border-t border-[#F0ECE6] font-mono text-[11px]">
+                      <div className="text-[#5F6368]">
+                        <span className="font-semibold">Old / Historical:</span> {row.historicalAct} {row.historicalSection}
+                      </div>
+                      <div className="text-[#166534] font-bold">
+                        <span>Current:</span> {row.currentAct} {row.currentSection}
+                      </div>
+                    </div>
+                    <p className="text-[#2D3748] leading-relaxed">{row.keyChange}</p>
+                  </div>
+                ))}
+              </div>
+
+              {/* Tablet / Desktop Table */}
+              <div className="hidden sm:block bg-white rounded-xl border border-[#DADCE0] overflow-hidden">
+                <div className="overflow-x-auto">
+                  <table className="w-full text-left text-xs">
+                    <thead className="bg-[#E6F4EA] text-[#166534] font-mono uppercase text-[10px] border-b border-[#DADCE0]">
+                      <tr>
+                        <th className="px-3 py-2">Topic</th>
+                        <th className="px-3 py-2">Historical Act</th>
+                        <th className="px-3 py-2">Current Act</th>
+                        <th className="px-3 py-2">Key Legislative Change</th>
+                        <th className="px-3 py-2">Status</th>
                       </tr>
-                    ))}
-                  </tbody>
-                </table>
+                    </thead>
+                    <tbody className="divide-y divide-[#F0ECE6]">
+                      {activeSubject.actComparisons.map((row, idx) => (
+                        <tr key={idx} className="hover:bg-[#FAF8F5]">
+                          <td className="px-3 py-2 font-bold text-[#202124]">{row.topic}</td>
+                          <td className="px-3 py-2 font-mono text-[#5F6368]">
+                            {row.historicalAct} {row.historicalSection}
+                          </td>
+                          <td className="px-3 py-2 font-mono font-bold text-[#166534]">
+                            {row.currentAct} {row.currentSection}
+                          </td>
+                          <td className="px-3 py-2 text-[#2D3748]">{row.keyChange}</td>
+                          <td className="px-3 py-2">
+                            <span className="px-1.5 py-0.5 rounded bg-[#E6F4EA] text-[#166534] font-mono text-[10px] font-bold">
+                              {row.verificationStatus}
+                            </span>
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
               </div>
             </div>
           )}

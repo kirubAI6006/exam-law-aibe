@@ -17,7 +17,7 @@ function shapeStyle(shape: FlowchartNodeShape): { wrapper: string; badge: string
   switch (shape) {
     case 'terminator':
       return {
-        wrapper: 'rounded-full bg-[#166534] text-white border-[#166534] px-5 py-3',
+        wrapper: 'rounded-2xl sm:rounded-full bg-[#166534] text-white border-[#166534] px-3.5 sm:px-5 py-3',
         badge: 'bg-white/20 text-white border-white/30',
         label: 'START / TERMINATOR'
       };
@@ -104,15 +104,15 @@ export const FlowchartViewer: React.FC<FlowchartViewerProps> = ({ flowcharts }) 
               const st = shapeStyle(step.shape);
               return (
                 <div key={step.id} className="space-y-2">
-                  <div className={`border ${st.wrapper} space-y-1.5`}>
-                    <div className="flex flex-wrap items-center justify-between gap-2">
-                      <div className="flex flex-wrap items-center gap-1.5">
-                        <span className={`text-[10px] font-mono font-bold px-2 py-0.5 rounded border ${st.badge}`}>
+                  <div className={`border ${st.wrapper} space-y-1.5 overflow-hidden`}>
+                    <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5 sm:gap-2">
+                      <div className="flex flex-wrap items-center gap-1.5 min-w-0">
+                        <span className={`text-[10px] font-mono font-bold px-2 py-0.5 rounded border shrink-0 ${st.badge}`}>
                           {st.label}
                         </span>
-                        <h4 className="font-serif font-bold text-xs sm:text-sm">{step.title}</h4>
+                        <h4 className="font-serif font-bold text-xs sm:text-sm break-words">{step.title}</h4>
                       </div>
-                      <span className={`text-[11px] font-mono ${step.shape === 'terminator' ? 'text-white/90' : 'text-[#5F6368]'}`}>
+                      <span className={`text-[10px] sm:text-[11px] font-mono break-words ${step.shape === 'terminator' ? 'text-white/90' : 'text-[#5F6368]'}`}>
                         {step.statutoryRef}
                       </span>
                     </div>
@@ -144,11 +144,11 @@ export const FlowchartViewer: React.FC<FlowchartViewerProps> = ({ flowcharts }) 
 
                     {/* Explicit Decision Branches */}
                     {step.branches && step.branches.length > 0 && (
-                      <div className="pt-1.5 flex flex-wrap gap-2">
+                      <div className="pt-1.5 flex flex-wrap gap-1.5 sm:gap-2">
                         {step.branches.map((br, bIdx) => (
                           <span
                             key={bIdx}
-                            className={`text-[11px] font-mono font-bold px-2.5 py-1 rounded-lg border ${
+                            className={`text-[10px] sm:text-[11px] font-mono font-bold px-2.5 py-1 rounded-lg border break-words whitespace-normal ${
                               br.tone === 'positive'
                                 ? 'bg-[#E6F4EA] text-[#166534] border-[#166534]/40'
                                 : br.tone === 'negative'

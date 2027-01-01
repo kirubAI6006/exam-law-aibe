@@ -49,7 +49,7 @@ export const MindMapViewer: React.FC<MindMapViewerProps> = ({
         : node.children || [];
 
     return (
-      <div key={node.id} className={depth > 0 ? 'ml-4 sm:ml-6 pl-3 border-l-2 border-[#DADCE0] mt-2' : ''}>
+      <div key={node.id} className={depth > 0 ? 'ml-2.5 sm:ml-6 pl-2 sm:pl-3 border-l-2 border-[#DADCE0] mt-2' : ''}>
         <div
           role="treeitem"
           aria-expanded={hasChildren ? !isCollapsed : undefined}
@@ -61,12 +61,12 @@ export const MindMapViewer: React.FC<MindMapViewerProps> = ({
               onSelectNode(node);
             }
           }}
-          className={`rounded-xl border p-2.5 sm:p-3 cursor-pointer transition-all ${levelStyle} ${
+          className={`rounded-xl border p-2.5 sm:p-3 cursor-pointer transition-all overflow-hidden ${levelStyle} ${
             isSelected ? 'ring-2 ring-[#FBBC05] shadow-sm' : 'hover:border-[#166534]'
           }`}
         >
-          <div className="flex items-start justify-between gap-2">
-            <div className="flex items-start gap-1.5 min-w-0">
+          <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-1.5 sm:gap-2">
+            <div className="flex items-start gap-1.5 min-w-0 flex-1">
               {hasChildren && (
                 <button
                   type="button"
@@ -80,21 +80,21 @@ export const MindMapViewer: React.FC<MindMapViewerProps> = ({
                   {isCollapsed ? <ChevronRight className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
                 </button>
               )}
-              <div className="min-w-0">
-                <div className="font-serif font-bold text-xs sm:text-sm leading-snug">
+              <div className="min-w-0 flex-1">
+                <div className="font-serif font-bold text-xs sm:text-sm leading-snug break-words">
                   {node.title}
                 </div>
                 {!revisionMode && (
-                  <p className={`text-[11px] mt-0.5 leading-snug ${node.level === 'subject' ? 'text-white/90' : 'text-[#4A5568]'}`}>
+                  <p className={`text-[11px] mt-0.5 leading-snug break-words ${node.level === 'subject' ? 'text-white/90' : 'text-[#4A5568]'}`}>
                     {node.shortExplanation}
                   </p>
                 )}
               </div>
             </div>
 
-            <div className="flex items-center gap-1 shrink-0">
+            <div className="flex items-center flex-wrap gap-1 sm:shrink-0 sm:max-w-[42%] sm:justify-end">
               <span
-                className={`text-[10px] font-mono px-1.5 py-0.5 rounded border ${
+                className={`text-[10px] font-mono px-1.5 py-0.5 rounded border break-words leading-tight ${
                   node.level === 'subject'
                     ? 'bg-white/15 border-white/30 text-white'
                     : 'bg-[#FEF7E0] border-[#F59E0B]/40 text-[#92400E]'
@@ -110,7 +110,7 @@ export const MindMapViewer: React.FC<MindMapViewerProps> = ({
                     e.stopPropagation();
                     setFocusBranchId(prev => (prev === node.id ? null : node.id));
                   }}
-                  className={`p-1 rounded border text-[10px] ${
+                  className={`p-1 rounded border text-[10px] shrink-0 ${
                     focusBranchId === node.id
                       ? 'bg-[#166534] text-white border-[#166534]'
                       : 'bg-white text-[#166534] border-[#166534]/30 hover:bg-[#166534] hover:text-white'
@@ -123,10 +123,10 @@ export const MindMapViewer: React.FC<MindMapViewerProps> = ({
           </div>
 
           {!revisionMode && node.statutory.verificationStatus === 'Verified' && node.level !== 'subject' && (
-            <div className="mt-1.5 flex items-center gap-2 text-[10px] font-mono text-[#5F6368]">
+            <div className="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[10px] font-mono text-[#5F6368]">
               <span className="inline-flex items-center gap-0.5 text-[#166534]">
-                <CheckCircle2 className="w-3 h-3" />
-                {node.statutory.lawVersion}
+                <CheckCircle2 className="w-3 h-3 shrink-0" />
+                <span className="break-words">{node.statutory.lawVersion}</span>
               </span>
               <span>· {node.examImportance}</span>
             </div>
@@ -184,16 +184,20 @@ export const MindMapViewer: React.FC<MindMapViewerProps> = ({
       </div>
 
       {/* Scrollable Zoom Stage */}
-      <div className="overflow-x-auto pb-2">
+      <div className="overflow-x-auto pb-2 -mx-1 px-1">
         <div
           role="tree"
           aria-label={rootNode.title}
-          style={{
-            transform: `scale(${zoom})`,
-            transformOrigin: 'top left',
-            width: `${(100 / zoom).toFixed(1)}%`
-          }}
-          className="transition-transform duration-150"
+          style={
+            zoom === 1
+              ? undefined
+              : {
+                  transform: `scale(${zoom})`,
+                  transformOrigin: 'top left',
+                  width: `${(100 / zoom).toFixed(1)}%`
+                }
+          }
+          className="transition-transform duration-150 min-w-0"
         >
           {renderNode(rootNode, 0)}
         </div>
