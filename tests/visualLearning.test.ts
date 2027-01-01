@@ -16,10 +16,10 @@ function collectNodeIds(root: VisualMindNode, acc: string[] = []): string[] {
 }
 
 describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
-  it('registers all 15 subjects with Phase 2 (CPC, Constitution, Evidence/BSA) complete', () => {
+  it('registers all 15 subjects with CPC, Constitution, Evidence/BSA, and TPA complete', () => {
     expect(VISUAL_SUBJECT_PACKAGES.length).toBe(15);
     const completeIds = VISUAL_SUBJECT_PACKAGES.filter(s => s.status === 'complete').map(s => s.id);
-    expect(completeIds).toEqual(['cpc', 'constitution', 'evidence-bsa']);
+    expect(completeIds).toEqual(['cpc', 'constitution', 'evidence-bsa', 'tpa']);
   });
 
   it('ensures every completed subject has unique node IDs, verified statutory metadata, flowcharts & decision trees', () => {
@@ -93,5 +93,17 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
     expect(ev!.decisionTrees?.length).toBe(6);
     expect(ev!.actComparisons?.length).toBe(15);
     expect(ev!.landmarkCases?.length).toBe(11);
+  });
+
+  it('verifies Subject 5 TPA complete deliverables (9-part map, 3 topic maps, 8 doctrines, 6 flowcharts, 5 decision trees, 13 landmark cases)', () => {
+    const tpa = getVisualSubjectById('tpa');
+    expect(tpa).toBeDefined();
+    expect(tpa!.overviewMindMap?.children?.length).toBe(9);
+    expect(tpa!.topicMindMaps?.length).toBe(3);
+    expect(tpa!.doctrines?.length).toBe(8);
+    expect(tpa!.flowcharts?.length).toBe(6);
+    expect(tpa!.decisionTrees?.length).toBe(5);
+    expect(tpa!.landmarkCases?.length).toBe(13);
+    expect(ExamEngine.getQuestionsBySubject('tn-cj-tpa').length).toBeGreaterThan(0);
   });
 });

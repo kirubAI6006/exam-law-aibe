@@ -31,7 +31,14 @@ export type LegalRelationType =
   | 'shifts_burden_to'
   | 'presumed_under'
   | 'governed_by'
-  | 'cross_references';
+  | 'cross_references'
+  | 'transfers_under'
+  | 'secured_by'
+  | 'redeemed_under'
+  | 'determined_under'
+  | 'restricted_by'
+  | 'enforceable_through'
+  | 'governed_also_by';
 
 export interface StatutoryMeta {
   actName: string;
