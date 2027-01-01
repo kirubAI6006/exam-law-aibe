@@ -1,0 +1,75 @@
+import { describe, it, expect } from 'vitest';
+import {
+  VISUAL_SUBJECT_PACKAGES,
+  LEGAL_CONNECTIVITY_EDGES,
+  getVisualSubjectById
+} from '../src/data/visual-learning';
+import { ExamEngine } from '../src/services/examEngine';
+import type { VisualMindNode } from '../src/types/visualLearning';
+
+function collectNodeIds(root: VisualMindNode, acc: string[] = []): string[] {
+  acc.push(root.id);
+  for (const child of root.children || []) {
+    collectNodeIds(child, acc);
+  }
+  return acc;
+}
+
+describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
+  it('registers all 15 subjects with Phase 2 (CPC, Constitution, Evidence/BSA) complete', () => {
+    expect(VISUAL_SUBJECT_PACKAGES.length).toBe(15);
+    const completeIds = VISUAL_SUBJECT_PACKAGES.filter(s => s.status === 'complete').map(s => s.id);
+    expect(completeIds).toEqual(['cpc', 'constitution', 'evidence-bsa']);
+  });
+
+  it('ensures every completed subject has unique node IDs, verified statutory metadata, flowcharts & decision trees', () => {
+    const allNodeIds = new Set<string>();
+    const validStatuses = new Set([
+      'Verified',
+      'Needs legal review',
+      'Historical provision',
+      'Amendment check required'
+    ]);
+
+    for (const pkg of VISUAL_SUBJECT_PACKAGES.filter(s => s.status === 'complete')) {
+      expect(pkg.overviewMindMap).toBeDefined();
+      expect(pkg.flowcharts && pkg.flowcharts.length).toBeGreaterThan(0);
+      expect(pkg.decisionTrees && pkg.decisionTrees.length).toBeGreaterThan(0);
+
+      const ids = collectNodeIds(pkg.overviewMindMap!);
+      for (const id of ids) {
+        expect(allNodeIds.has(id)).toBe(false);
+        allNodeIds.add(id);
+      }
+
+      expect(validStatuses.has(pkg.overviewMindMap!.statutory.verificationStatus)).toBe(true);
+      expect(pkg.overviewMindMap!.statutory.sourceUrl.startsWith('https://')).toBe(true);
+
+      // Verify live MCQ bank linkage
+      if (pkg.tnCjSubjectId) {
+        expect(ExamEngine.getQuestionsBySubject(pkg.tnCjSubjectId).length).toBeGreaterThan(0);
+      }
+    }
+  });
+
+  it('ensures all cross-subject connectivity edges resolve to registered subjects & nodes', () => {
+    expect(LEGAL_CONNECTIVITY_EDGES.length).toBeGreaterThanOrEqual(3);
+    for (const edge of LEGAL_CONNECTIVITY_EDGES) {
+      const fromPkg = getVisualSubjectById(edge.fromSubjectId);
+      const toPkg = getVisualSubjectById(edge.toSubjectId);
+      expect(fromPkg).toBeDefined();
+      expect(toPkg).toBeDefined();
+      expect(edge.legalExplanation.trim().length).toBeGreaterThan(10);
+      expect(edge.sourceReference.trim().length).toBeGreaterThan(5);
+    }
+  });
+
+  it('maintains separate IEA 1872 and BSA 2023 statutory numbering in Evidence comparison map', () => {
+    const ev = getVisualSubjectById('evidence-bsa');
+    expect(ev?.actComparisons && ev.actComparisons.length).toBeGreaterThanOrEqual(6);
+    for (const row of ev!.actComparisons!) {
+      expect(row.historicalAct).toContain('IEA');
+      expect(row.currentAct).toContain('BSA');
+    }
+  });
+});

@@ -15,7 +15,8 @@ import {
   AlertCircle,
   Compass,
   Brain,
-  GitBranch
+  GitBranch,
+  Network
 } from 'lucide-react';
 
 interface CivilJudgeHomeViewProps {
@@ -98,6 +99,13 @@ export const CivilJudgeHomeView: React.FC<CivilJudgeHomeViewProps> = ({
               >
                 <Scale className="w-3 h-3" />
                 <span>933 Cases</span>
+              </button>
+              <button
+                onClick={() => onNavigate('visual-learning')}
+                className="px-3 py-1.5 rounded-lg bg-[#166534] hover:bg-[#14532D] text-white font-semibold text-xs border border-[#166534] transition-colors flex items-center gap-1"
+              >
+                <Network className="w-3 h-3 text-[#FBBC05]" />
+                <span>Visual Learning</span>
               </button>
               <button
                 onClick={() => onNavigate('memory-tips')}

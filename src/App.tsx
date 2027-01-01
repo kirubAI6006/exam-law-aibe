@@ -51,6 +51,9 @@ const MemoryTipsView = lazy(() =>
 const MindmapsFlowchartsView = lazy(() =>
   import('./components/MindmapsFlowchartsView').then(m => ({ default: m.MindmapsFlowchartsView }))
 );
+const SubjectVisualDashboard = lazy(() =>
+  import('./components/visual-learning/SubjectVisualDashboard').then(m => ({ default: m.SubjectVisualDashboard }))
+);
 
 const ViewFallback = () => (
   <div className="max-w-5xl mx-auto px-4 py-16 text-center text-xs font-mono text-[#718096]">
@@ -64,6 +67,7 @@ export function App() {
   const [strategySubTab, setStrategySubTab] = useState<string>('how-to-prepare');
   const [writingCategory, setWritingCategory] = useState<WritingCategoryType>('judgment-writing');
   const [quickRefSubjectId, setQuickRefSubjectId] = useState<string | null>(null);
+  const [visualSubjectId, setVisualSubjectId] = useState<string | null>(null);
   const [activeSession, setActiveSession] = useState<Attempt | null>(null);
   const [completedResult, setCompletedResult] = useState<{
     attempt: Attempt;
@@ -100,6 +104,10 @@ export function App() {
         setCurrentTab('memory-tips');
       } else if (hash === 'mindmaps') {
         setCurrentTab('mindmaps');
+      } else if (hash.startsWith('visual-learning')) {
+        setCurrentTab('visual-learning');
+        const sub = hash.split('/')[1];
+        if (sub) setVisualSubjectId(sub);
       } else if (hash.startsWith('writing')) {
         setCurrentTab('writing');
         const sub = hash.split('/')[1];
@@ -183,6 +191,9 @@ export function App() {
       if (subTab) {
         setQuickRefSubjectId(subTab);
       }
+    } else if (tab === 'visual-learning') {
+      setCurrentTab('visual-learning');
+      if (subTab) setVisualSubjectId(subTab);
     } else if (tab === 'writing') {
       setCurrentTab('writing');
       if (subTab === 'judgment-writing' || subTab === 'english-writing' || subTab === 'essay') {
@@ -500,6 +511,8 @@ export function App() {
         return [{ label: 'Memory Tips & Tricks' }];
       case 'mindmaps':
         return [{ label: 'Mindmaps & Flowcharts' }];
+      case 'visual-learning':
+        return [{ label: 'Legal Visual Learning' }];
       case 'writing': {
         const writingLabels: Record<WritingCategoryType, string> = {
           'judgment-writing': 'Judgment Writing',
@@ -696,6 +709,17 @@ export function App() {
         {currentTab === 'mindmaps' && (
           <Suspense fallback={<ViewFallback />}>
             <MindmapsFlowchartsView examTrack={examTrack} />
+          </Suspense>
+        )}
+
+        {currentTab === 'visual-learning' && (
+          <Suspense fallback={<ViewFallback />}>
+            <SubjectVisualDashboard
+              examTrack={examTrack}
+              initialSubjectId={visualSubjectId}
+              onPracticeSubject={handleStartSubjectPractice}
+              onNavigate={handleSelectTab}
+            />
           </Suspense>
         )}
 

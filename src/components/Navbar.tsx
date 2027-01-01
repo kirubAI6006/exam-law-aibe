@@ -20,7 +20,8 @@ import {
   HelpCircle,
   PenTool,
   Brain,
-  GitBranch
+  GitBranch,
+  Network
 } from 'lucide-react';
 
 interface NavCounts {
@@ -106,6 +107,7 @@ export const Navbar: React.FC<NavbarProps> = ({
     currentTab === 'writing' ||
     currentTab === 'memory-tips' ||
     currentTab === 'mindmaps' ||
+    currentTab === 'visual-learning' ||
     currentTab === 'help' ||
     currentTab.startsWith('strategy') ||
     currentTab === 'about';
@@ -350,6 +352,17 @@ export const Navbar: React.FC<NavbarProps> = ({
                         <div className="border-t border-[#F0ECE6] my-1" />
                         <button
                           type="button"
+                          onClick={() => handleTabClick('visual-learning')}
+                          className="w-full text-left px-3.5 py-2 text-xs text-[#166534] bg-[#E6F4EA]/50 hover:bg-[#E6F4EA] flex items-center gap-2.5"
+                        >
+                          <Network className="w-4 h-4 text-[#166534] shrink-0" />
+                          <div>
+                            <span className="block font-bold">Legal Visual Learning</span>
+                            <span className="text-[11px] text-[#5F6368]">Mind maps, flowcharts &amp; decision trees</span>
+                          </div>
+                        </button>
+                        <button
+                          type="button"
                           onClick={() => handleTabClick('quick-ref')}
                           className="w-full text-left px-3.5 py-2 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
                         >
@@ -530,6 +543,16 @@ export const Navbar: React.FC<NavbarProps> = ({
             >
               <PenTool className="w-4 h-4 text-[#22543D]" />
               <span>Essay Writing (10 Essays)</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => handleTabClick('visual-learning')}
+              className={`w-full text-left px-3 py-2.5 rounded-xl text-sm font-medium flex items-center gap-3 ${
+                currentTab === 'visual-learning' ? 'bg-[#166534] text-white' : 'text-[#166534] bg-[#E6F4EA]/50 hover:bg-[#E6F4EA]'
+              }`}
+            >
+              <Network className="w-4 h-4" />
+              <span>Legal Visual Learning (15 Subjects)</span>
             </button>
             <button
               type="button"
