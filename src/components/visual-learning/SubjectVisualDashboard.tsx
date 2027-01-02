@@ -14,6 +14,8 @@ import { JudicialDecisionTree } from './JudicialDecisionTree';
 import { LegalNodeDetailsPanel } from './LegalNodeDetailsPanel';
 import { LimitationCalculator } from './LimitationCalculator';
 import { Sec138Timeline } from './Sec138Timeline';
+import { StoryAnimationPlayer } from '../story-animations/StoryAnimationPlayer';
+import { getStoriesForSubject } from '../../data/story-animations';
 import { CollapsibleSectionCard } from '../ui/CollapsibleSectionCard';
 import {
   Network,
@@ -33,7 +35,8 @@ import {
   BookOpen,
   Award,
   Calculator,
-  Download
+  Download,
+  Sparkles
 } from 'lucide-react';
 
 interface SubjectVisualDashboardProps {
@@ -43,7 +46,7 @@ interface SubjectVisualDashboardProps {
   onNavigate?: (tab: string) => void;
 }
 
-type VisualTab = 'mindmap' | 'radial-map' | 'flowcharts' | 'calculator' | 'sec138-timeline' | 'doctrines' | 'cases' | 'connectivity' | 'decision-trees' | 'comparison';
+type VisualTab = 'mindmap' | 'stories' | 'radial-map' | 'flowcharts' | 'calculator' | 'sec138-timeline' | 'doctrines' | 'cases' | 'connectivity' | 'decision-trees' | 'comparison';
 
 function findNodeById(root: VisualMindNode | undefined, id: string): VisualMindNode | null {
   if (!root) return null;
@@ -229,6 +232,21 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
 
             <button
               type="button"
+              onClick={() => {
+                const bns = getVisualSubjectById('ipc-bns');
+                if (bns) {
+                  handleSelectSubject(bns);
+                  setActiveTab('stories');
+                }
+              }}
+              className="px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-[#E11D48]/35 bg-[#FFF1F2] text-[#9F1239] hover:bg-[#FFE4E6] inline-flex items-center gap-1 transition-colors"
+            >
+              <Sparkles className="w-3.5 h-3.5 text-[#E11D48]" />
+              <span>BNS Animated Stories</span>
+            </button>
+
+            <button
+              type="button"
               onClick={() => setRevisionMode(r => !r)}
               className={`px-2.5 py-1.5 rounded-lg text-xs font-semibold border inline-flex items-center gap-1 transition-colors ${
                 revisionMode
@@ -343,10 +361,15 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
         </div>
 
         {/* Sub-module Tabs (Wrapped cleanly on mobile, zero horizontal overflow) */}
-        {activeSubject.status === 'complete' && (
+        {activeSubject.status === 'complete' && (() => {
+          const subjectStories = getStoriesForSubject(activeSubject.id);
+          return (
           <div className="flex flex-wrap items-center gap-1.5 border-t border-[#F0ECE6] pt-2.5 print:hidden">
             {[
               { id: 'mindmap' as VisualTab, label: `Mind Maps (${allSubjectMaps.length})`, icon: Network },
+              ...(subjectStories.length > 0
+                ? [{ id: 'stories' as VisualTab, label: `Animated Stories (${subjectStories.length})`, icon: Sparkles }]
+                : []),
               ...(activeSubject.interactiveMapPath
                 ? [{ id: 'radial-map' as VisualTab, label: 'Radial SVG Map', icon: Network }]
                 : []),
@@ -388,7 +411,8 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
               );
             })}
           </div>
-        )}
+          );
+        })()}
       </div>
 
       {/* Main Content Area */}
@@ -615,6 +639,13 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
                 </div>
               ))}
             </div>
+          )}
+
+          {activeTab === 'stories' && getStoriesForSubject(activeSubject.id).length > 0 && (
+            <StoryAnimationPlayer
+              stories={getStoriesForSubject(activeSubject.id)}
+              subjectTitle={activeSubject.name}
+            />
           )}
 
           {activeTab === 'flowcharts' && (
