@@ -22,7 +22,8 @@ import {
   Brain,
   GitBranch,
   Network,
-  Library
+  Library,
+  Clapperboard
 } from 'lucide-react';
 
 interface NavCounts {
@@ -222,6 +223,29 @@ export const Navbar: React.FC<NavbarProps> = ({
                   >
                     <Library className="w-3.5 h-3.5 shrink-0" />
                     <span>Learning Library</span>
+                  </button>
+
+                  {/* Promoted Top-Header Priority Item: Animated Stories (86) */}
+                  <button
+                    type="button"
+                    onClick={() => handleTabClick('animated-stories')}
+                    className={`px-3 py-1.5 rounded-lg text-xs font-bold flex items-center gap-1.5 border transition-colors ${
+                      currentTab === 'animated-stories'
+                        ? 'bg-[#E11D48] text-white border-[#E11D48] shadow-xs'
+                        : 'bg-[#FFF1F2] text-[#BE123C] border-[#E11D48]/30 hover:bg-[#E11D48] hover:text-white'
+                    }`}
+                  >
+                    <Clapperboard className="w-3.5 h-3.5 shrink-0" />
+                    <span>Animated Stories</span>
+                    <span
+                      className={`text-[10px] font-mono px-1.5 py-0.2 rounded-full ${
+                        currentTab === 'animated-stories'
+                          ? 'bg-white/20 text-[#FEF08A]'
+                          : 'bg-[#FEF7E0] text-[#92400E] border border-[#F59E0B]/40'
+                      }`}
+                    >
+                      86
+                    </span>
                   </button>
 
                   {/* Promoted Top-Header Priority Item: Visual Learning */}
@@ -562,6 +586,23 @@ export const Navbar: React.FC<NavbarProps> = ({
             </button>
             <button
               type="button"
+              onClick={() => handleTabClick('animated-stories')}
+              className={`w-full text-left px-3 py-2.5 rounded-xl text-sm font-bold flex items-center justify-between gap-2 ${
+                currentTab === 'animated-stories'
+                  ? 'bg-[#E11D48] text-white'
+                  : 'bg-[#FFF1F2] text-[#BE123C] border border-[#E11D48]/25'
+              }`}
+            >
+              <span className="flex items-center gap-3">
+                <Clapperboard className="w-4 h-4" />
+                <span>Animated Stories (All 15 Subjects)</span>
+              </span>
+              <span className="text-[10px] font-mono px-1.5 py-0.5 rounded-full bg-[#FEF7E0] text-[#92400E]">
+                86
+              </span>
+            </button>
+            <button
+              type="button"
               onClick={() => handleTabClick('master-prep')}
               className={`w-full text-left px-3 py-2.5 rounded-xl text-sm font-semibold flex items-center gap-3 ${
                 currentTab === 'master-prep' ? 'bg-[#1A365D] text-white' : 'text-[#1A365D] hover:bg-[#FAF8F5]'
@@ -706,14 +747,14 @@ export const Navbar: React.FC<NavbarProps> = ({
               ? [
                   { id: 'home', label: 'Home', icon: Home },
                   { id: 'learning-library', label: 'Library', icon: Library },
-                  { id: 'visual-learning', label: 'Visual', icon: Network },
+                  { id: 'animated-stories', label: 'Stories', icon: Clapperboard },
                   { id: 'mock', label: 'MCQs', icon: Sparkles },
                   { id: 'writing', label: 'Writing', icon: PenTool }
                 ]
               : [
                   { id: 'home', label: 'Home', icon: Home },
                   { id: 'learning-library', label: 'Library', icon: Library },
-                  { id: 'papers', label: 'Papers', icon: BookOpen },
+                  { id: 'animated-stories', label: 'Stories', icon: Clapperboard },
                   { id: 'mock', label: 'Mock', icon: Sparkles },
                   { id: 'quick-ref', label: 'Quick Ref', icon: Compass }
                 ]

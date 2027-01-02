@@ -57,6 +57,9 @@ const SubjectVisualDashboard = lazy(() =>
 const LegalLearningLibraryView = lazy(() =>
   import('./components/learning-library/LegalLearningLibraryView').then(m => ({ default: m.LegalLearningLibraryView }))
 );
+const AnimatedStoriesView = lazy(() =>
+  import('./components/story-animations/AnimatedStoriesView').then(m => ({ default: m.AnimatedStoriesView }))
+);
 const MasterExamPrepView = lazy(() =>
   import('./components/master-prep-centre/MasterExamPrepView').then(m => ({ default: m.MasterExamPrepView }))
 );
@@ -116,6 +119,8 @@ export function App() {
         if (sub) setVisualSubjectId(sub);
       } else if (hash === 'learning-library') {
         setCurrentTab('learning-library');
+      } else if (hash === 'animated-stories') {
+        setCurrentTab('animated-stories');
       } else if (hash === 'master-prep') {
         setCurrentTab('master-prep');
       } else if (hash.startsWith('writing')) {
@@ -570,6 +575,8 @@ export function App() {
         ];
       case 'learning-library':
         return [{ label: 'Study Hub' }, { label: 'Legal Learning Library' }];
+      case 'animated-stories':
+        return [{ label: 'Study Hub' }, { label: 'Animated Stories (86 · 15 Subjects)' }];
       case 'master-prep':
         return [{ label: 'Study Hub' }, { label: 'Master Exam Prep Centre (2027)' }];
       case 'writing': {
@@ -794,6 +801,12 @@ export function App() {
               }}
               onPracticeSubject={handleStartSubjectPractice}
             />
+          </Suspense>
+        )}
+
+        {currentTab === 'animated-stories' && (
+          <Suspense fallback={<ViewFallback />}>
+            <AnimatedStoriesView />
           </Suspense>
         )}
 
