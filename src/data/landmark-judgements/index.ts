@@ -15,8 +15,15 @@ import saleOfGoodsCases from './judgements-civil-07-sale-of-goods.json';
 import partnershipCases from './judgements-civil-08-partnership.json';
 import hinduLawCases from './judgements-family-01-hindu-law.json';
 import muslimLawCases from './judgements-family-02-muslim-law.json';
+import {
+  enrichJudgementWithSources,
+  type JudgementSourceLink,
+  type SourceAuthority,
+} from './verifiedCaseSources';
 
-export interface LandmarkJudgement {
+export type { JudgementSourceLink, SourceAuthority };
+
+interface RawLandmarkJudgement {
   id: string;
   caseName: string;
   year?: number;
@@ -26,6 +33,15 @@ export interface LandmarkJudgement {
   topic: string;
   holding: string;
   sourceFile: string;
+}
+
+export interface LandmarkJudgement extends RawLandmarkJudgement {
+  cleanCaseName: string;
+  citation: string;
+  court: string;
+  verified: boolean;
+  verificationLevel: 'verified-citation' | 'verified-portal';
+  sources: JudgementSourceLink[];
 }
 
 export type LandmarkCategoryId =
@@ -86,25 +102,25 @@ const SUBJECT_BUNDLES: {
   shortName: string;
   category: string;
   categoryId: LandmarkCategoryId;
-  cases: LandmarkJudgement[];
+  cases: RawLandmarkJudgement[];
 }[] = [
-  { id: 'constitution', name: 'Constitution of India', shortName: 'Constitution', category: 'Constitutional & Public Law', categoryId: 'constitutional-public', cases: constitutionCases as LandmarkJudgement[] },
-  { id: 'admin-law', name: 'Administrative Law', shortName: 'Admin Law', category: 'Constitutional & Public Law', categoryId: 'constitutional-public', cases: adminLawCases as LandmarkJudgement[] },
-  { id: 'cpc', name: 'Code of Civil Procedure (CPC)', shortName: 'CPC', category: 'Civil Procedure & Evidence', categoryId: 'civil-procedure-evidence', cases: cpcCases as LandmarkJudgement[] },
-  { id: 'evidence', name: 'Indian Evidence Act', shortName: 'Evidence Act', category: 'Civil Procedure & Evidence', categoryId: 'civil-procedure-evidence', cases: evidenceCases as LandmarkJudgement[] },
-  { id: 'limitation', name: 'Limitation Act, 1963', shortName: 'Limitation Act', category: 'Civil Procedure & Evidence', categoryId: 'civil-procedure-evidence', cases: limitationCases as LandmarkJudgement[] },
-  { id: 'crpc', name: 'Code of Criminal Procedure (CrPC)', shortName: 'CrPC', category: 'Criminal Law & Procedure', categoryId: 'criminal-law', cases: crpcCases as LandmarkJudgement[] },
-  { id: 'ipc', name: 'Indian Penal Code (IPC)', shortName: 'IPC', category: 'Criminal Law & Procedure', categoryId: 'criminal-law', cases: ipcCases as LandmarkJudgement[] },
-  { id: 'contract', name: 'Indian Contract Act', shortName: 'Contract Act', category: 'Civil, Property & Commercial', categoryId: 'civil-commercial', cases: contractCases as LandmarkJudgement[] },
-  { id: 'torts', name: 'Law of Torts', shortName: 'Torts', category: 'Civil, Property & Commercial', categoryId: 'civil-commercial', cases: tortsCases as LandmarkJudgement[] },
-  { id: 'tpa', name: 'Transfer of Property Act', shortName: 'TPA', category: 'Civil, Property & Commercial', categoryId: 'civil-commercial', cases: tpaCases as LandmarkJudgement[] },
-  { id: 'sra', name: 'Specific Relief Act', shortName: 'Specific Relief', category: 'Civil, Property & Commercial', categoryId: 'civil-commercial', cases: sraCases as LandmarkJudgement[] },
-  { id: 'ni-act', name: 'Negotiable Instruments Act', shortName: 'NI Act', category: 'Civil, Property & Commercial', categoryId: 'civil-commercial', cases: niActCases as LandmarkJudgement[] },
-  { id: 'arbitration', name: 'Arbitration & Conciliation Act', shortName: 'Arbitration', category: 'Civil, Property & Commercial', categoryId: 'civil-commercial', cases: arbitrationCases as LandmarkJudgement[] },
-  { id: 'sale-of-goods', name: 'Sale of Goods Act', shortName: 'Sale of Goods', category: 'Civil, Property & Commercial', categoryId: 'civil-commercial', cases: saleOfGoodsCases as LandmarkJudgement[] },
-  { id: 'partnership', name: 'Indian Partnership Act', shortName: 'Partnership Act', category: 'Civil, Property & Commercial', categoryId: 'civil-commercial', cases: partnershipCases as LandmarkJudgement[] },
-  { id: 'hindu-law', name: 'Hindu Law', shortName: 'Hindu Law', category: 'Family & Personal Laws', categoryId: 'family-law', cases: hinduLawCases as LandmarkJudgement[] },
-  { id: 'muslim-law', name: 'Muslim Law', shortName: 'Muslim Law', category: 'Family & Personal Laws', categoryId: 'family-law', cases: muslimLawCases as LandmarkJudgement[] },
+  { id: 'constitution', name: 'Constitution of India', shortName: 'Constitution', category: 'Constitutional & Public Law', categoryId: 'constitutional-public', cases: constitutionCases as RawLandmarkJudgement[] },
+  { id: 'admin-law', name: 'Administrative Law', shortName: 'Admin Law', category: 'Constitutional & Public Law', categoryId: 'constitutional-public', cases: adminLawCases as RawLandmarkJudgement[] },
+  { id: 'cpc', name: 'Code of Civil Procedure (CPC)', shortName: 'CPC', category: 'Civil Procedure & Evidence', categoryId: 'civil-procedure-evidence', cases: cpcCases as RawLandmarkJudgement[] },
+  { id: 'evidence', name: 'Indian Evidence Act', shortName: 'Evidence Act', category: 'Civil Procedure & Evidence', categoryId: 'civil-procedure-evidence', cases: evidenceCases as RawLandmarkJudgement[] },
+  { id: 'limitation', name: 'Limitation Act, 1963', shortName: 'Limitation Act', category: 'Civil Procedure & Evidence', categoryId: 'civil-procedure-evidence', cases: limitationCases as RawLandmarkJudgement[] },
+  { id: 'crpc', name: 'Code of Criminal Procedure (CrPC)', shortName: 'CrPC', category: 'Criminal Law & Procedure', categoryId: 'criminal-law', cases: crpcCases as RawLandmarkJudgement[] },
+  { id: 'ipc', name: 'Indian Penal Code (IPC)', shortName: 'IPC', category: 'Criminal Law & Procedure', categoryId: 'criminal-law', cases: ipcCases as RawLandmarkJudgement[] },
+  { id: 'contract', name: 'Indian Contract Act', shortName: 'Contract Act', category: 'Civil, Property & Commercial', categoryId: 'civil-commercial', cases: contractCases as RawLandmarkJudgement[] },
+  { id: 'torts', name: 'Law of Torts', shortName: 'Torts', category: 'Civil, Property & Commercial', categoryId: 'civil-commercial', cases: tortsCases as RawLandmarkJudgement[] },
+  { id: 'tpa', name: 'Transfer of Property Act', shortName: 'TPA', category: 'Civil, Property & Commercial', categoryId: 'civil-commercial', cases: tpaCases as RawLandmarkJudgement[] },
+  { id: 'sra', name: 'Specific Relief Act', shortName: 'Specific Relief', category: 'Civil, Property & Commercial', categoryId: 'civil-commercial', cases: sraCases as RawLandmarkJudgement[] },
+  { id: 'ni-act', name: 'Negotiable Instruments Act', shortName: 'NI Act', category: 'Civil, Property & Commercial', categoryId: 'civil-commercial', cases: niActCases as RawLandmarkJudgement[] },
+  { id: 'arbitration', name: 'Arbitration & Conciliation Act', shortName: 'Arbitration', category: 'Civil, Property & Commercial', categoryId: 'civil-commercial', cases: arbitrationCases as RawLandmarkJudgement[] },
+  { id: 'sale-of-goods', name: 'Sale of Goods Act', shortName: 'Sale of Goods', category: 'Civil, Property & Commercial', categoryId: 'civil-commercial', cases: saleOfGoodsCases as RawLandmarkJudgement[] },
+  { id: 'partnership', name: 'Indian Partnership Act', shortName: 'Partnership Act', category: 'Civil, Property & Commercial', categoryId: 'civil-commercial', cases: partnershipCases as RawLandmarkJudgement[] },
+  { id: 'hindu-law', name: 'Hindu Law', shortName: 'Hindu Law', category: 'Family & Personal Laws', categoryId: 'family-law', cases: hinduLawCases as RawLandmarkJudgement[] },
+  { id: 'muslim-law', name: 'Muslim Law', shortName: 'Muslim Law', category: 'Family & Personal Laws', categoryId: 'family-law', cases: muslimLawCases as RawLandmarkJudgement[] },
 ];
 
 export const LANDMARK_SUBJECTS: LandmarkSubjectSummary[] = SUBJECT_BUNDLES.map(b => ({
@@ -123,5 +139,17 @@ export const LANDMARK_CATEGORIES: LandmarkCategory[] = (Object.keys(CATEGORY_MET
 }));
 
 export const LANDMARK_JUDGEMENTS: LandmarkJudgement[] = SUBJECT_BUNDLES.flatMap(b =>
-  b.cases.map(c => ({ ...c, category: b.category }))
+  b.cases.map(c => {
+    const enriched = enrichJudgementWithSources({
+      id: c.id,
+      caseName: c.caseName,
+      year: c.year,
+      subjectId: b.id,
+    });
+    return {
+      ...c,
+      category: b.category,
+      ...enriched,
+    };
+  })
 );

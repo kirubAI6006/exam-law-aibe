@@ -4,7 +4,8 @@ import {
   LANDMARK_SUBJECTS,
   LANDMARK_CATEGORIES,
   type LandmarkJudgement,
-  type LandmarkCategoryId
+  type LandmarkCategoryId,
+  type JudgementSourceLink
 } from '../data/landmark-judgements';
 import {
   Scale,
@@ -16,10 +17,30 @@ import {
   LayoutGrid,
   List,
   Filter,
-  FileText
+  FileText,
+  BadgeCheck,
+  ExternalLink,
+  Landmark
 } from 'lucide-react';
 
 const PAGE_SIZE = 30;
+
+function getSourceChipStyle(label: JudgementSourceLink['label']): string {
+  switch (label) {
+    case 'IndianKanoon':
+      return 'bg-[#EFF6FF] text-[#1D4ED8] border-[#1D4ED8]/30 hover:bg-[#DBEAFE]';
+    case 'SCI eSCR':
+    case 'eCourts (Govt)':
+    case 'India Code (Govt)':
+      return 'bg-[#FEF7E0] text-[#92400E] border-[#F59E0B]/45 hover:bg-[#FDE68A]/60';
+    case 'SC Observer':
+      return 'bg-[#FFF1F2] text-[#BE123C] border-[#E11D48]/30 hover:bg-[#FFE4E6]';
+    case 'BAILII (UK)':
+      return 'bg-[#EEF2FF] text-[#3730A3] border-[#6366F1]/30 hover:bg-[#E0E7FF]';
+    default:
+      return 'bg-[#FAF8F5] text-[#1E3A8A] border-[#E8E2DA] hover:bg-white';
+  }
+}
 
 export const LandmarkJudgementsView: React.FC = () => {
   const [selectedCategory, setSelectedCategory] = useState<'all' | LandmarkCategoryId>('all');
@@ -62,6 +83,9 @@ export const LandmarkJudgementsView: React.FC = () => {
       if (!q) return true;
       return (
         c.caseName.toLowerCase().includes(q) ||
+        c.cleanCaseName.toLowerCase().includes(q) ||
+        c.citation.toLowerCase().includes(q) ||
+        c.court.toLowerCase().includes(q) ||
         c.holding.toLowerCase().includes(q) ||
         c.topic.toLowerCase().includes(q) ||
         c.subjectName.toLowerCase().includes(q) ||
@@ -104,15 +128,21 @@ export const LandmarkJudgementsView: React.FC = () => {
       <div className="bg-white rounded-2xl border border-[#E8E2DA] border-t-4 border-t-[#E11D48] p-4 sm:p-5 shadow-xs space-y-3">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">
           <div className="space-y-1">
-            <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#FEF7E0] border border-[#F59E0B]/50 text-[#92400E] text-[10px] font-mono font-bold">
-              <Scale className="w-3 h-3 text-[#E11D48]" />
-              <span>Judiciary &amp; AIBE Case Law Library</span>
+            <div className="flex flex-wrap items-center gap-1.5">
+              <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#FEF7E0] border border-[#F59E0B]/50 text-[#92400E] text-[10px] font-mono font-bold">
+                <Scale className="w-3 h-3 text-[#E11D48]" />
+                <span>Judiciary &amp; AIBE Case Law Library</span>
+              </div>
+              <div className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-50 border border-emerald-300 text-emerald-800 text-[10px] font-mono font-bold">
+                <BadgeCheck className="w-3 h-3 text-emerald-600" />
+                <span>Verified Citations · 3 Sources / Case</span>
+              </div>
             </div>
             <h1 className="text-xl sm:text-2xl font-serif font-bold text-[#1E3A8A]">
               Landmark Judgements
             </h1>
             <p className="text-xs text-[#5F6368] font-serif max-w-2xl">
-              {LANDMARK_JUDGEMENTS.length.toLocaleString()} topic-wise cases across {LANDMARK_SUBJECTS.length} laws. Tap any card for full ratio.
+              {LANDMARK_JUDGEMENTS.length.toLocaleString()} topic-wise verified cases across {LANDMARK_SUBJECTS.length} laws with official citations &amp; source links (IndianKanoon, SCI eSCR, SC Observer, India Code). Tap any card for full ratio.
             </p>
           </div>
 
@@ -305,65 +335,135 @@ export const LandmarkJudgementsView: React.FC = () => {
       ) : viewMode === 'card' ? (
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-2.5">
           {visibleCases.map(item => (
-            <button
+            <div
               key={item.id}
-              type="button"
+              role="button"
+              tabIndex={0}
               onClick={() => setActiveCase(item)}
-              className="text-left bg-white rounded-xl border border-[#E8E2DA] hover:border-[#166534]/50 p-3.5 flex flex-col justify-between gap-2 shadow-2xs hover:shadow-sm transition-all group"
+              onKeyDown={e => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                  e.preventDefault();
+                  setActiveCase(item);
+                }
+              }}
+              className="text-left bg-white rounded-xl border border-[#E8E2DA] hover:border-[#1D4ED8]/50 p-3.5 flex flex-col justify-between gap-2.5 shadow-2xs hover:shadow-sm transition-all group cursor-pointer"
             >
               <div className="space-y-2">
-                <div className="flex items-center justify-between gap-2 text-[10px] font-mono">
-                  <span className="px-2 py-0.5 rounded bg-[#FAF8F5] text-[#1A365D] border border-[#E8E2DA] font-semibold truncate">
+                <div className="flex items-center justify-between gap-1.5 text-[10px] font-mono">
+                  <span className="px-2 py-0.5 rounded bg-[#EFF6FF] text-[#1E3A8A] border border-[#1D4ED8]/20 font-semibold truncate">
                     {item.subjectName}
                   </span>
-                  {item.year && (
-                    <span className="px-2 py-0.5 rounded bg-amber-50 text-[#C05621] border border-amber-200 font-bold shrink-0">
-                      {item.year}
-                    </span>
-                  )}
+                  <div className="flex items-center gap-1 shrink-0">
+                    {item.verified && (
+                      <span
+                        title="Verified Citation & Sources"
+                        className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200 font-bold"
+                      >
+                        <BadgeCheck className="w-3 h-3 text-emerald-600" />
+                        <span>Verified</span>
+                      </span>
+                    )}
+                    {item.year && (
+                      <span className="px-1.5 py-0.5 rounded bg-[#FEF7E0] text-[#92400E] border border-[#F59E0B]/40 font-bold">
+                        {item.year}
+                      </span>
+                    )}
+                  </div>
                 </div>
 
-                <h2 className="font-serif font-bold text-sm sm:text-base text-[#1A365D] group-hover:text-[#C05621] transition-colors leading-snug line-clamp-2">
-                  {item.caseName}
+                <h2 className="font-serif font-bold text-sm sm:text-[15px] text-[#1E3A8A] group-hover:text-[#E11D48] transition-colors leading-snug line-clamp-2">
+                  {item.cleanCaseName}
                 </h2>
 
-                <p className="text-xs text-[#4A5568] leading-relaxed line-clamp-4 font-serif">
+                <div className="flex flex-wrap items-center gap-1 text-[10px] font-mono">
+                  <span className="px-1.5 py-0.5 rounded bg-[#FAF8F5] text-[#2D3748] border border-[#E8E2DA] font-semibold truncate max-w-full">
+                    {item.citation}
+                  </span>
+                </div>
+
+                <p className="text-xs text-[#4A5568] leading-relaxed line-clamp-3 font-serif">
                   {item.holding}
                 </p>
               </div>
 
-              <div className="pt-2.5 border-t border-[#F0ECE6] flex items-center justify-between text-[11px] font-mono text-[#718096]">
-                <span className="truncate max-w-[70%]">{item.topic}</span>
-                <span className="text-[#C05621] font-semibold shrink-0">Read Full →</span>
+              <div className="space-y-2 pt-2 border-t border-[#F0ECE6]">
+                <div className="flex flex-wrap items-center gap-1">
+                  {item.sources.map(src => (
+                    <a
+                      key={src.label}
+                      href={src.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={e => e.stopPropagation()}
+                      title={`${src.label} (${src.citationRef || item.citation})`}
+                      className={`inline-flex items-center gap-1 px-1.5 py-0.5 rounded-md border text-[10px] font-mono font-semibold transition-colors ${getSourceChipStyle(src.label)}`}
+                    >
+                      <BadgeCheck className="w-2.5 h-2.5 shrink-0 text-emerald-600" />
+                      <span>{src.label}</span>
+                      <ExternalLink className="w-2.5 h-2.5 shrink-0 opacity-70" />
+                    </a>
+                  ))}
+                </div>
+                <div className="flex items-center justify-between text-[10px] font-mono text-[#718096]">
+                  <span className="truncate max-w-[68%]">{item.topic}</span>
+                  <span className="text-[#E11D48] font-semibold shrink-0">Read Full →</span>
+                </div>
               </div>
-            </button>
+            </div>
           ))}
         </div>
       ) : (
         <div className="bg-white rounded-xl border border-[#E8E2DA] divide-y divide-[#F0ECE6] overflow-hidden">
           {visibleCases.map(item => (
-            <button
+            <div
               key={item.id}
-              type="button"
+              role="button"
+              tabIndex={0}
               onClick={() => setActiveCase(item)}
-              className="w-full text-left p-4 hover:bg-[#FAF8F5] transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-2"
+              onKeyDown={e => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                  e.preventDefault();
+                  setActiveCase(item);
+                }
+              }}
+              className="w-full text-left p-3.5 sm:p-4 hover:bg-[#FAF8F5] transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 cursor-pointer"
             >
-              <div className="space-y-1 min-w-0">
-                <div className="flex flex-wrap items-center gap-2 text-[10px] font-mono">
-                  <span className="font-bold text-[#1A365D]">{item.subjectName}</span>
+              <div className="space-y-1.5 min-w-0 flex-1">
+                <div className="flex flex-wrap items-center gap-1.5 text-[10px] font-mono">
+                  <span className="font-bold text-[#1E3A8A]">{item.subjectName}</span>
                   <span className="text-[#CBD5E1]">•</span>
                   <span className="text-[#718096]">{item.topic}</span>
-                  {item.year && (
-                    <span className="px-1.5 py-0.2 rounded bg-amber-50 text-[#C05621] border border-amber-200 font-bold">
-                      {item.year}
+                  {item.verified && (
+                    <span className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200 font-bold">
+                      <BadgeCheck className="w-2.5 h-2.5 text-emerald-600" />
+                      <span>Verified</span>
                     </span>
                   )}
+                  <span className="px-1.5 py-0.5 rounded bg-[#FAF8F5] text-[#2D3748] border border-[#E8E2DA] font-semibold">
+                    {item.citation}
+                  </span>
                 </div>
-                <p className="font-serif font-bold text-sm text-[#1A365D]">{item.caseName}</p>
+                <p className="font-serif font-bold text-sm text-[#1E3A8A]">{item.cleanCaseName}</p>
                 <p className="text-xs text-[#4A5568] line-clamp-2 font-serif">{item.holding}</p>
+                <div className="flex flex-wrap items-center gap-1.5 pt-0.5">
+                  {item.sources.map(src => (
+                    <a
+                      key={src.label}
+                      href={src.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={e => e.stopPropagation()}
+                      className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-md border text-[10px] font-mono font-semibold transition-colors ${getSourceChipStyle(src.label)}`}
+                    >
+                      <BadgeCheck className="w-2.5 h-2.5 shrink-0 text-emerald-600" />
+                      <span>{src.label}</span>
+                      <ExternalLink className="w-2.5 h-2.5 shrink-0 opacity-70" />
+                    </a>
+                  ))}
+                </div>
               </div>
-              <span className="text-xs font-mono font-semibold text-[#C05621] shrink-0">View →</span>
-            </button>
+              <span className="text-xs font-mono font-semibold text-[#E11D48] shrink-0">View →</span>
+            </div>
           ))}
         </div>
       )}
@@ -395,14 +495,20 @@ export const LandmarkJudgementsView: React.FC = () => {
             onClick={e => e.stopPropagation()}
           >
             {/* Modal Header */}
-            <div className="p-5 border-b border-[#E8E2DA] flex items-start justify-between gap-3 bg-[#FAF8F5]">
+            <div className="p-4 sm:p-5 border-b border-[#E8E2DA] flex items-start justify-between gap-3 bg-[#FAF8F5]">
               <div className="space-y-1.5 min-w-0">
                 <div className="flex flex-wrap items-center gap-1.5 text-[11px] font-mono">
-                  <span className="px-2 py-0.5 rounded bg-[#1A365D] text-white font-semibold">
+                  <span className="px-2 py-0.5 rounded bg-[#1E3A8A] text-white font-semibold">
                     {activeCase.subjectName}
                   </span>
+                  {activeCase.verified && (
+                    <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-emerald-50 border border-emerald-300 text-emerald-800 font-bold">
+                      <BadgeCheck className="w-3.5 h-3.5 text-emerald-600" />
+                      <span>Verified</span>
+                    </span>
+                  )}
                   {activeCase.year && (
-                    <span className="px-2 py-0.5 rounded bg-amber-100 text-[#C05621] font-bold">
+                    <span className="px-2 py-0.5 rounded bg-[#FEF7E0] border border-[#F59E0B]/40 text-[#92400E] font-bold">
                       {activeCase.year}
                     </span>
                   )}
@@ -410,9 +516,19 @@ export const LandmarkJudgementsView: React.FC = () => {
                     {activeCase.topic}
                   </span>
                 </div>
-                <h2 className="font-serif text-lg sm:text-xl font-bold text-[#1A365D] leading-snug">
-                  {activeCase.caseName}
+                <h2 className="font-serif text-lg sm:text-xl font-bold text-[#1E3A8A] leading-snug">
+                  {activeCase.cleanCaseName}
                 </h2>
+                <div className="flex flex-wrap items-center gap-2 text-xs font-mono text-[#4A5568]">
+                  <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-white border border-[#E8E2DA] font-bold text-[#1E3A8A]">
+                    <Scale className="w-3 h-3 text-[#E11D48]" />
+                    <span>Citation: {activeCase.citation}</span>
+                  </span>
+                  <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-[#EFF6FF] border border-[#1D4ED8]/20 text-[#1D4ED8] font-semibold">
+                    <Landmark className="w-3 h-3" />
+                    <span>{activeCase.court}</span>
+                  </span>
+                </div>
               </div>
               <button
                 type="button"
@@ -425,19 +541,50 @@ export const LandmarkJudgementsView: React.FC = () => {
             </div>
 
             {/* Modal Body */}
-            <div className="p-5 sm:p-6 overflow-y-auto space-y-4">
+            <div className="p-4 sm:p-6 overflow-y-auto space-y-4">
               <div className="space-y-1.5">
-                <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-[#C05621]">
-                  Ratio Decidendi & Legal Principle
+                <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-[#E11D48]">
+                  Ratio Decidendi &amp; Legal Principle
                 </span>
                 <p className="text-sm sm:text-base text-[#2D3748] font-serif leading-relaxed whitespace-pre-line">
                   {activeCase.holding}
                 </p>
               </div>
 
-              <div className="pt-3 border-t border-[#F0ECE6] flex items-center gap-2 text-[11px] font-mono text-[#718096]">
+              {/* Verified Official & Legal Research Sources */}
+              <div className="p-3.5 rounded-xl bg-[#FAF8F5] border border-[#E8E2DA] space-y-2.5">
+                <div className="flex items-center justify-between gap-2">
+                  <span className="inline-flex items-center gap-1.5 text-[11px] font-mono font-bold uppercase tracking-wider text-[#1E3A8A]">
+                    <BadgeCheck className="w-4 h-4 text-emerald-600" />
+                    <span>Verified Authoritative Sources ({activeCase.sources.length})</span>
+                  </span>
+                  <span className="text-[10px] font-mono text-emerald-700 font-semibold">
+                    Official &amp; Legal Portals
+                  </span>
+                </div>
+                <div className="flex flex-wrap items-center gap-2">
+                  {activeCase.sources.map(src => (
+                    <a
+                      key={src.label}
+                      href={src.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border text-xs font-mono font-semibold transition-all shadow-2xs ${getSourceChipStyle(src.label)}`}
+                    >
+                      <BadgeCheck className="w-3.5 h-3.5 shrink-0 text-emerald-600" />
+                      <span>{src.label}</span>
+                      <ExternalLink className="w-3 h-3 shrink-0 opacity-75" />
+                    </a>
+                  ))}
+                </div>
+                <p className="text-[11px] font-serif text-[#5F6368]">
+                  Primary Reference: <strong className="font-mono text-[#1E3A8A]">{activeCase.citation}</strong> · {activeCase.court}
+                </p>
+              </div>
+
+              <div className="pt-2 border-t border-[#F0ECE6] flex items-center gap-2 text-[11px] font-mono text-[#718096]">
                 <FileText className="w-3.5 h-3.5 shrink-0" />
-                <span className="truncate">Source PDF: {activeCase.sourceFile}</span>
+                <span className="truncate">Source Compendium: {activeCase.sourceFile}</span>
               </div>
             </div>
 
