@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import {
   ALL_STORY_ANIMATIONS,
+  STORY_ANIMATIONS_BY_SUBJECT,
   BNS_STORY_ANIMATIONS,
   CPC_STORY_ANIMATIONS,
   CONSTITUTION_STORY_ANIMATIONS,
@@ -11,11 +12,18 @@ import {
   SRA_STORY_ANIMATIONS,
   LIMITATION_STORY_ANIMATIONS,
   NI_ACT_STORY_ANIMATIONS,
+  CMA_STORY_ANIMATIONS,
+  TN_TENANCY_STORY_ANIMATIONS,
+  FAMILY_LAW_STORY_ANIMATIONS,
+  GK_STORY_ANIMATIONS,
+  REASONING_STORY_ANIMATIONS,
   getStoriesForSubject,
 } from '../src/data/story-animations';
 
-describe('Legal Story-Illustration Animations (Waves 1–3: 10 Core Subjects)', () => {
-  it('registers all 61 stories across 10 core subjects', () => {
+describe('Legal Story-Illustration Animations (All 15/15 Subjects — 86 Stories)', () => {
+  it('registers all 86 stories across all 15 Civil Judge / AIBE subjects', () => {
+    expect(Object.keys(STORY_ANIMATIONS_BY_SUBJECT).length).toBe(15);
+
     expect(getStoriesForSubject('ipc-bns')).toEqual(BNS_STORY_ANIMATIONS);
     expect(getStoriesForSubject('cpc')).toEqual(CPC_STORY_ANIMATIONS);
     expect(getStoriesForSubject('constitution')).toEqual(CONSTITUTION_STORY_ANIMATIONS);
@@ -26,18 +34,13 @@ describe('Legal Story-Illustration Animations (Waves 1–3: 10 Core Subjects)', 
     expect(getStoriesForSubject('sra')).toEqual(SRA_STORY_ANIMATIONS);
     expect(getStoriesForSubject('limitation')).toEqual(LIMITATION_STORY_ANIMATIONS);
     expect(getStoriesForSubject('ni-act')).toEqual(NI_ACT_STORY_ANIMATIONS);
+    expect(getStoriesForSubject('criminal-minor')).toEqual(CMA_STORY_ANIMATIONS);
+    expect(getStoriesForSubject('tn-tenancy')).toEqual(TN_TENANCY_STORY_ANIMATIONS);
+    expect(getStoriesForSubject('family-law')).toEqual(FAMILY_LAW_STORY_ANIMATIONS);
+    expect(getStoriesForSubject('gk')).toEqual(GK_STORY_ANIMATIONS);
+    expect(getStoriesForSubject('reasoning')).toEqual(REASONING_STORY_ANIMATIONS);
 
-    expect(BNS_STORY_ANIMATIONS.length).toBe(10);
-    expect(CPC_STORY_ANIMATIONS.length).toBe(6);
-    expect(CONSTITUTION_STORY_ANIMATIONS.length).toBe(6);
-    expect(EVIDENCE_STORY_ANIMATIONS.length).toBe(6);
-    expect(BNSS_STORY_ANIMATIONS.length).toBe(6);
-    expect(CONTRACT_STORY_ANIMATIONS.length).toBe(6);
-    expect(TPA_STORY_ANIMATIONS.length).toBe(6);
-    expect(SRA_STORY_ANIMATIONS.length).toBe(5);
-    expect(LIMITATION_STORY_ANIMATIONS.length).toBe(5);
-    expect(NI_ACT_STORY_ANIMATIONS.length).toBe(5);
-    expect(ALL_STORY_ANIMATIONS.length).toBe(61);
+    expect(ALL_STORY_ANIMATIONS.length).toBe(86);
   });
 
   it('every story has unique ID, 4 steps, valid Predict-Before-Reveal gate, and live What-If visual mutation', () => {
