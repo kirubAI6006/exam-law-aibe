@@ -25,6 +25,7 @@ import type {
   CpcPracticeQuestion
 } from '../../data/cpc-learning-centre';
 import { getQuestionsForCpcModule } from '../../data/cpc-learning-centre';
+import { ExamInstructionsGate } from '../ui/ExamInstructionsGate';
 import { MindMapViewer } from '../visual-learning/MindMapViewer';
 import type { VisualMindNode } from '../../types/visualLearning';
 
@@ -449,6 +450,7 @@ export const McqTestPopupModal: React.FC<McqModalProps> = ({
   onOpenExplainerById,
   onClose
 }) => {
+  const [hasStarted, setHasStarted] = useState<boolean>(false);
   const [questionCount, setQuestionCount] = useState<number>(module.defaultQuestionCount);
   const [negativeMarking, setNegativeMarking] = useState<boolean>(true);
   const [currentIdx, setCurrentIdx] = useState(0);
@@ -463,7 +465,7 @@ export const McqTestPopupModal: React.FC<McqModalProps> = ({
   );
 
   useEffect(() => {
-    if (submitted) return;
+    if (!hasStarted || submitted) return;
     const id = window.setInterval(() => {
       setSecondsLeft(prev => {
         if (prev <= 1) {
@@ -514,7 +516,21 @@ export const McqTestPopupModal: React.FC<McqModalProps> = ({
       onClose={onClose}
       maxWidthClass="max-w-5xl"
     >
-      {/* Top Control & Timer Bar */}
+      {!hasStarted ? (
+        <ExamInstructionsGate
+          title={`${subjectLabel}: ${module.title}`}
+          subtitle={module.cpcProvisions}
+          examTrack="tn-civil-judge"
+          totalQuestions={questions.length}
+          durationMinutes={Math.max(1, Math.round(secondsLeft / 60))}
+          negativeMarkPerWrong={negativeMarking ? 0.25 : 0}
+          onBegin={() => setHasStarted(true)}
+          onCancel={onClose}
+          compact
+        />
+      ) : (
+        <>
+          {/* Top Control & Timer Bar */}
       <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-[#F0ECE6] text-xs">
         <div className="flex flex-wrap items-center gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-[#1A365D] text-white font-mono font-bold">
@@ -721,6 +737,8 @@ export const McqTestPopupModal: React.FC<McqModalProps> = ({
             })}
           </div>
         </div>
+      )}
+        </>
       )}
     </ModalShell>
   );

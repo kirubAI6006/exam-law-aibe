@@ -4,7 +4,6 @@ import { TN_CJ_METADATA } from '../data/tnpsc-civil-judge-pyq';
 import { CollapsibleSectionCard } from './ui/CollapsibleSectionCard';
 import {
   Gavel,
-  Scale,
   ArrowRight,
   Sparkles,
   FileText,
@@ -70,14 +69,13 @@ export const CivilJudgeHomeView: React.FC<CivilJudgeHomeViewProps> = ({
     mocks: true,
     visual: true,
     mains: true,
-    syllabus: false,
-    pattern: false
+    syllabus: false
   });
 
   const allExpanded = Object.values(openCards).every(Boolean);
   const toggleAllCards = () => {
     const next = !allExpanded;
-    setOpenCards({ mocks: next, visual: next, mains: next, syllabus: next, pattern: next });
+    setOpenCards({ mocks: next, visual: next, mains: next, syllabus: next });
   };
 
   const setCardOpen = (key: string, val: boolean) =>
@@ -573,55 +571,13 @@ export const CivilJudgeHomeView: React.FC<CivilJudgeHomeViewProps> = ({
         )}
       </CollapsibleSectionCard>
 
-      {/* CARD 5: TNPSC CIVIL JUDGE EXAM PATTERN (COLLAPSIBLE) */}
-      <CollapsibleSectionCard
-        title="Civil Judge (TN) Exam Pattern & Marking Scheme"
-        subtitle="3-stage judicial selection blueprint — Prelims, Mains & Viva Voce"
-        badge="Prelims + Mains"
-        icon={<Scale className="w-4 h-4" />}
-        tone="navy"
-        open={openCards.pattern}
-        onToggle={v => setCardOpen('pattern', v)}
-      >
-        <div className="space-y-3">
-          <div className="grid grid-cols-2 md:grid-cols-5 gap-2.5">
-            <div className="bg-[#FAF8F5] p-3 rounded-xl border border-[#E8E2DA]">
-              <span className="text-[10px] font-mono text-[#718096] uppercase block">Prelims MCQs</span>
-              <span className="text-xl font-serif font-bold text-[#166534] block">100</span>
-              <span className="text-[11px] text-[#4A5568]">1 Mark Each</span>
-            </div>
-            <div className="bg-[#FAF8F5] p-3 rounded-xl border border-[#E8E2DA]">
-              <span className="text-[10px] font-mono text-[#718096] uppercase block">Duration</span>
-              <span className="text-xl font-serif font-bold text-[#166534] block">2–3 Hrs</span>
-              <span className="text-[11px] text-[#4A5568]">Timed Countdown</span>
-            </div>
-            <div className="bg-[#FAF8F5] p-3 rounded-xl border border-[#E8E2DA]">
-              <span className="text-[10px] font-mono text-[#718096] uppercase block">Stages</span>
-              <span className="text-xl font-serif font-bold text-[#166534] block">3 Stages</span>
-              <span className="text-[11px] text-[#4A5568]">Prelims · Mains · Viva</span>
-            </div>
-            <div className="bg-[#FEF7E0]/60 p-3 rounded-xl border border-[#F59E0B]/40">
-              <span className="text-[10px] font-mono text-[#B45309] uppercase block">Negative Mark</span>
-              <span className="text-xl font-serif font-bold text-[#B45309] block">−0.25</span>
-              <span className="text-[11px] text-[#78350F]">Per Wrong Answer</span>
-            </div>
-            <div className="bg-[#FAF8F5] p-3 rounded-xl border border-[#E8E2DA] col-span-2 md:col-span-1">
-              <span className="text-[10px] font-mono text-[#166534] uppercase block">Difficulty Mix</span>
-              <span className="text-sm font-mono font-bold text-[#166534] block pt-1">
-                {difficultyCounts.Easy}E · {difficultyCounts.Moderate}M · {difficultyCounts.Difficult}D
-              </span>
-              <span className="text-[11px] text-[#4A5568]">Filterable in Mocks</span>
-            </div>
-          </div>
-
-          <div className="bg-[#FEF7E0]/70 rounded-xl border border-[#F59E0B]/40 p-3 flex items-start gap-2 text-[11px] text-[#4A5568]">
-            <AlertCircle className="w-4 h-4 text-[#B45309] shrink-0 mt-0.5" />
-            <div>
-              <strong className="text-[#166534]">Editorial Notice:</strong> {TN_CJ_METADATA.totalQuestions} structured MCQs from 14 packs (deduplicated &amp; shuffled). {TN_CJ_METADATA.knownGaps.join(' ')}
-            </div>
-          </div>
+      {/* Editorial Notice (Compact Footer Bar — Exam Pattern & Marking Scheme shown on Pre-Test Instructions screen) */}
+      <div className="bg-[#FEF7E0]/70 rounded-xl border border-[#F59E0B]/40 p-3 flex items-start gap-2 text-[11px] text-[#4A5568]">
+        <AlertCircle className="w-4 h-4 text-[#B45309] shrink-0 mt-0.5" />
+        <div>
+          <strong className="text-[#166534]">Practice Bank Notice:</strong> {TN_CJ_METADATA.totalQuestions} structured MCQs from 14 packs (deduplicated &amp; shuffled). Full exam pattern &amp; marking instructions appear before every mock test begins.
         </div>
-      </CollapsibleSectionCard>
+      </div>
     </div>
   );
 };

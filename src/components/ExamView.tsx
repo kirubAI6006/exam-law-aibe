@@ -1,7 +1,8 @@
 import React, { useState } from 'react';
-import type { Question, Answer, OptionKey } from '../types';
+import type { Question, Answer, OptionKey, ExamTrack } from '../types';
 import { Timer } from './Timer';
 import { QuestionPalette } from './QuestionPalette';
+import { ExamInstructionsGate } from './ui/ExamInstructionsGate';
 import { 
   Flag, 
   ChevronLeft, 
@@ -15,6 +16,7 @@ import {
 interface ExamViewProps {
   title: string;
   questions: Question[];
+  examTrack?: ExamTrack;
   durationMinutes?: number;
   initialAnswers?: Record<string, Answer>;
   initialMarked?: string[];
@@ -27,6 +29,7 @@ interface ExamViewProps {
 export const ExamView: React.FC<ExamViewProps> = ({
   title,
   questions,
+  examTrack = 'tn-civil-judge',
   durationMinutes,
   initialAnswers = {},
   initialMarked = [],
@@ -35,6 +38,7 @@ export const ExamView: React.FC<ExamViewProps> = ({
   onSubmit,
   onExit
 }) => {
+  const [hasStarted, setHasStarted] = useState<boolean>(false);
   const [currentIndex, setCurrentIndex] = useState<number>(0);
   const [answers, setAnswers] = useState<Record<string, Answer>>(initialAnswers);
   const [marked, setMarked] = useState<string[]>(initialMarked);
@@ -52,6 +56,20 @@ export const ExamView: React.FC<ExamViewProps> = ({
           Return Home
         </button>
       </div>
+    );
+  }
+
+  if (!hasStarted) {
+    return (
+      <ExamInstructionsGate
+        title={title}
+        examTrack={examTrack}
+        totalQuestions={questions.length}
+        durationMinutes={durationMinutes}
+        negativeMarkPerWrong={negativeMarkPerWrong}
+        onBegin={() => setHasStarted(true)}
+        onCancel={onExit}
+      />
     );
   }
 

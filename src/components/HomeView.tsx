@@ -468,34 +468,17 @@ export const HomeView: React.FC<HomeViewProps> = ({
         )}
       </CollapsibleSectionCard>
 
-      {/* CARD 5: AIBE EXAM PATTERN & OFFICIAL PASS STATISTICS (COLLAPSIBLE) */}
+      {/* CARD 5: OFFICIAL AIBE PASS STATISTICS (COLLAPSIBLE — Exam Pattern moved to Pre-Test Instructions Gate) */}
       <CollapsibleSectionCard
-        title="AIBE Exam Pattern & Historical Pass Statistics"
-        subtitle="Official BCI structure (100 Qs, 3 hrs, no negative marking) & candidate turnout records"
+        title="Previous AIBE Historical Pass Statistics"
+        subtitle="Official BCI turnout & pass-percentage disclosures (Exam pattern & marking scheme shown before every test)"
         badge="BCI Records"
         icon={<BarChart2 className="w-4 h-4" />}
         tone="amber"
         open={openCards.stats}
         onToggle={v => setCardOpen('stats', v)}
       >
-        <div className="space-y-4">
-          <div className="grid grid-cols-2 md:grid-cols-5 gap-2.5">
-            {[
-              { label: 'Questions', value: '100', sub: '1 Mark Each' },
-              { label: 'Duration', value: '3 Hours', sub: '180 Minutes' },
-              { label: 'Format', value: 'MCQ', sub: 'Offline / OMR' },
-              { label: 'Negative Mark', value: 'None', sub: 'Attempt All 100' },
-              { label: 'Qualifying', value: '45%', sub: '40% for SC/ST' }
-            ].map(item => (
-              <div key={item.label} className="bg-[#FAF8F5] p-3 rounded-xl border border-[#E8E2DA]">
-                <span className="text-[10px] font-mono text-[#718096] uppercase block">{item.label}</span>
-                <span className="text-xl font-serif font-bold text-[#1A365D] block">{item.value}</span>
-                <span className="text-[11px] text-[#4A5568]">{item.sub}</span>
-              </div>
-            ))}
-          </div>
-
-          <div className="overflow-x-auto border border-[#E8E2DA] rounded-xl">
+        <div className="overflow-x-auto border border-[#E8E2DA] rounded-xl">
             <table className="w-full text-left text-xs text-[#4A5568]">
               <thead className="bg-[#FAF8F5] text-[#1A365D] font-mono uppercase text-[10px] border-b border-[#E8E2DA]">
                 <tr>
@@ -531,7 +514,6 @@ export const HomeView: React.FC<HomeViewProps> = ({
               </tbody>
             </table>
           </div>
-        </div>
       </CollapsibleSectionCard>
 
       {/* CARD 6: PREPARATION STRATEGY MODULES (COLLAPSIBLE) */}

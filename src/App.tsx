@@ -411,23 +411,59 @@ export function App() {
     const durationMinutes = activeSession.durationSeconds ? Math.floor(activeSession.durationSeconds / 60) : undefined;
 
     return (
-      <ExamView
-        title={activeSession.title}
-        questions={examQuestions}
-        durationMinutes={durationMinutes}
-        initialAnswers={activeSession.answers}
-        initialMarked={activeSession.markedForReview}
-        optionOrders={activeSession.optionOrders}
-        negativeMarkPerWrong={activeSession.negativeMarkPerWrong}
-        onSubmit={handleSubmitSession}
-        onExit={() => {
-          if (window.confirm("Exit exam session? Current unsaved answers will be discarded.")) {
-            StorageService.saveActiveSession(null);
-            setActiveSession(null);
-            setCurrentTab('home');
-          }
-        }}
-      />
+      <div className="min-h-screen bg-[#FAF8F5] text-[#2D3748] flex flex-col font-sans">
+        <Navbar
+          currentTab=""
+          onSelectTab={handleSelectTab}
+          examTrack={activeSession.examTrack || examTrack}
+          onSelectTrack={handleSelectTrack}
+          activeExamTitle={activeSession.title}
+          counts={navCounts}
+        />
+        <Breadcrumbs
+          examTrack={activeSession.examTrack || examTrack}
+          items={[
+            {
+              label: 'Practice & Mocks',
+              onClick: () => {
+                if (window.confirm('Exit exam session? Current unsaved answers will be discarded.')) {
+                  StorageService.saveActiveSession(null);
+                  setActiveSession(null);
+                  setCurrentTab('mock');
+                }
+              }
+            },
+            { label: activeSession.title }
+          ]}
+          onGoHome={() => {
+            if (window.confirm('Exit exam session? Current unsaved answers will be discarded.')) {
+              StorageService.saveActiveSession(null);
+              setActiveSession(null);
+              setCurrentTab('home');
+            }
+          }}
+        />
+        <main className="flex-1">
+          <ExamView
+            title={activeSession.title}
+            questions={examQuestions}
+            examTrack={activeSession.examTrack || examTrack}
+            durationMinutes={durationMinutes}
+            initialAnswers={activeSession.answers}
+            initialMarked={activeSession.markedForReview}
+            optionOrders={activeSession.optionOrders}
+            negativeMarkPerWrong={activeSession.negativeMarkPerWrong}
+            onSubmit={handleSubmitSession}
+            onExit={() => {
+              if (window.confirm("Exit exam session? Current unsaved answers will be discarded.")) {
+                StorageService.saveActiveSession(null);
+                setActiveSession(null);
+                setCurrentTab('home');
+              }
+            }}
+          />
+        </main>
+      </div>
     );
   }
 
@@ -506,27 +542,36 @@ export function App() {
       case 'home':
         return [];
       case 'papers':
-        return [{ label: examTrack === 'tn-civil-judge' ? 'PYQ & Subject Sets' : 'Previous Year Papers' }];
+        return [
+          { label: 'Practice', onClick: () => handleSelectTab('mock') },
+          { label: examTrack === 'tn-civil-judge' ? 'PYQ & Subject Sets' : 'Previous Year Papers' }
+        ];
       case 'subjects':
-        return [{ label: 'Subject-Wise Practice' }];
+        return [
+          { label: 'Practice', onClick: () => handleSelectTab('mock') },
+          { label: 'Subject-Wise Practice' }
+        ];
       case 'mock':
-        return [{ label: 'Mock Test Builder' }];
+        return [{ label: 'Practice' }, { label: 'Mock Test Engine' }];
       case 'performance':
         return [{ label: 'Progress & Analytics' }];
       case 'search':
-        return [{ label: 'Question Bank Search' }];
+        return [{ label: 'Common Tools' }, { label: 'Question Bank Search' }];
       case 'judgements':
-        return [{ label: 'Landmark Judgements (933)' }];
+        return [{ label: 'Common Tools' }, { label: 'Landmark Judgements (933)' }];
       case 'memory-tips':
-        return [{ label: 'Memory Tips & Tricks' }];
+        return [{ label: 'Visual & Revision' }, { label: 'Memory Tips & Tricks' }];
       case 'mindmaps':
-        return [{ label: 'Mindmaps & Flowcharts' }];
+        return [{ label: 'Visual & Revision' }, { label: 'Mind Maps & Flowcharts' }];
       case 'visual-learning':
-        return [{ label: 'Legal Visual Learning' }];
+        return [
+          { label: 'Visual & Revision', onClick: () => handleSelectTab('mindmaps') },
+          { label: 'Legal Visual Learning (15 Subjects)' }
+        ];
       case 'learning-library':
-        return [{ label: 'Legal Learning Library' }];
+        return [{ label: 'Study Hub' }, { label: 'Legal Learning Library' }];
       case 'master-prep':
-        return [{ label: 'Master Exam Prep Centre (2027)' }];
+        return [{ label: 'Study Hub' }, { label: 'Master Exam Prep Centre (2027)' }];
       case 'writing': {
         const writingLabels: Record<WritingCategoryType, string> = {
           'judgment-writing': 'Judgment Writing',
@@ -577,6 +622,7 @@ export function App() {
       />
       <Breadcrumbs
         examTrack={examTrack}
+        isCommonScreen={['search', 'judgements', 'memory-tips', 'mindmaps', 'help', 'about'].includes(currentTab)}
         items={getBreadcrumbs()}
         onGoHome={() => handleSelectTab('home')}
       />
