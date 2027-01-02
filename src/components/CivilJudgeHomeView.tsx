@@ -79,62 +79,62 @@ export const CivilJudgeHomeView: React.FC<CivilJudgeHomeViewProps> = ({
                 <span>Tamil Nadu Civil Judge • Free & Offline</span>
               </span>
             </div>
-            <div className="flex flex-wrap items-center gap-2">
+            <div className="flex flex-wrap items-center gap-1.5">
               <button
-                onClick={() => onNavigate('mock')}
-                className="px-3.5 py-1.5 rounded-lg bg-[#166534] hover:bg-[#14532D] text-white font-semibold text-xs shadow-xs transition-all flex items-center gap-1.5"
+                onClick={() => onNavigate('learning-library')}
+                className="px-3 py-1.5 rounded-lg bg-[#166534] hover:bg-[#14532D] text-white font-bold text-xs shadow-xs transition-colors flex items-center gap-1.5"
               >
-                <Sparkles className="w-3 h-3 text-[#FBBC05]" />
-                <span>Mock Builder</span>
-              </button>
-              <button
-                onClick={() => onNavigate('writing', 'judgment-writing')}
-                className="px-3.5 py-1.5 rounded-lg bg-[#FBBC05] hover:bg-[#F59E0B] text-[#202124] font-bold text-xs shadow-xs transition-colors flex items-center gap-1.5"
-              >
-                <PenTool className="w-3 h-3" />
-                <span>Writing Hub</span>
-              </button>
-              <button
-                onClick={() => onNavigate('judgements')}
-                className="px-3 py-1.5 rounded-lg bg-white hover:bg-[#E6F4EA] text-[#166534] font-semibold text-xs border border-[#166534]/30 transition-colors flex items-center gap-1"
-              >
-                <Scale className="w-3 h-3" />
-                <span>933 Cases</span>
-              </button>
-              <button
-                onClick={() => onNavigate('visual-learning')}
-                className="px-3 py-1.5 rounded-lg bg-[#166534] hover:bg-[#14532D] text-white font-semibold text-xs border border-[#166534] transition-colors flex items-center gap-1"
-              >
-                <Network className="w-3 h-3 text-[#FBBC05]" />
-                <span>Visual Learning</span>
+                <Library className="w-3.5 h-3.5 text-[#FBBC05]" />
+                <span>Learning Library</span>
               </button>
               <button
                 onClick={() => onNavigate('master-prep')}
-                className="px-3 py-1.5 rounded-lg bg-[#1A365D] hover:bg-[#2A4A7F] text-white font-semibold text-xs border border-[#1A365D] transition-colors flex items-center gap-1 shadow-xs"
+                className="px-3 py-1.5 rounded-lg bg-[#1A365D] hover:bg-[#2A4A7F] text-white font-semibold text-xs shadow-xs transition-colors flex items-center gap-1.5"
               >
                 <Sparkles className="w-3 h-3 text-[#FBBC05]" />
                 <span>Master Prep 2027</span>
               </button>
               <button
-                onClick={() => onNavigate('learning-library')}
-                className="px-3 py-1.5 rounded-lg bg-white hover:bg-[#E6F4EA] text-[#166534] font-semibold text-xs border border-[#166534]/40 transition-colors flex items-center gap-1"
-              >
-                <Library className="w-3 h-3 text-[#166534]" />
-                <span>Learning Library</span>
-              </button>
-              <button
-                onClick={() => onNavigate('memory-tips')}
+                onClick={() => onNavigate('visual-learning')}
                 className="px-3 py-1.5 rounded-lg bg-[#E6F4EA] hover:bg-[#166534] text-[#166534] hover:text-white font-semibold text-xs border border-[#166534]/30 transition-colors flex items-center gap-1"
               >
-                <Brain className="w-3 h-3" />
-                <span>Memory Tips</span>
+                <Network className="w-3 h-3" />
+                <span>Visual Learning</span>
               </button>
               <button
                 onClick={() => onNavigate('mindmaps')}
                 className="px-3 py-1.5 rounded-lg bg-[#FEF7E0] hover:bg-[#FBBC05] text-[#92400E] hover:text-[#202124] font-semibold text-xs border border-[#F59E0B]/40 transition-colors flex items-center gap-1"
               >
                 <GitBranch className="w-3 h-3" />
-                <span>Mindmaps</span>
+                <span>Mind Maps &amp; Flowcharts</span>
+              </button>
+              <button
+                onClick={() => onNavigate('mock')}
+                className="px-3 py-1.5 rounded-lg bg-white hover:bg-[#E6F4EA] text-[#166534] font-semibold text-xs border border-[#166534]/30 transition-colors flex items-center gap-1"
+              >
+                <Sparkles className="w-3 h-3" />
+                <span>Mock Builder</span>
+              </button>
+              <button
+                onClick={() => onNavigate('writing', 'judgment-writing')}
+                className="px-3 py-1.5 rounded-lg bg-[#FBBC05] hover:bg-[#F59E0B] text-[#202124] font-bold text-xs shadow-xs transition-colors flex items-center gap-1"
+              >
+                <PenTool className="w-3 h-3" />
+                <span>Writing Hub</span>
+              </button>
+              <button
+                onClick={() => onNavigate('judgements')}
+                className="px-3 py-1.5 rounded-lg bg-white hover:bg-[#E6F4EA] text-[#166534] font-semibold text-xs border border-[#DADCE0] transition-colors flex items-center gap-1"
+              >
+                <Scale className="w-3 h-3" />
+                <span>933 Cases</span>
+              </button>
+              <button
+                onClick={() => onNavigate('memory-tips')}
+                className="px-3 py-1.5 rounded-lg bg-white hover:bg-[#E6F4EA] text-[#166534] font-semibold text-xs border border-[#DADCE0] transition-colors flex items-center gap-1"
+              >
+                <Brain className="w-3 h-3" />
+                <span>Memory Tips</span>
               </button>
               <button
                 onClick={() => onNavigate('quick-ref')}

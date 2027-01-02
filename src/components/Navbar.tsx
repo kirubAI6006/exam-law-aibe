@@ -108,8 +108,6 @@ export const Navbar: React.FC<NavbarProps> = ({
     currentTab === 'writing' ||
     currentTab === 'memory-tips' ||
     currentTab === 'mindmaps' ||
-    currentTab === 'visual-learning' ||
-    currentTab === 'learning-library' ||
     currentTab === 'master-prep' ||
     currentTab === 'help' ||
     currentTab.startsWith('strategy') ||
@@ -199,13 +197,45 @@ export const Navbar: React.FC<NavbarProps> = ({
                   <button
                     type="button"
                     onClick={() => handleTabClick('home')}
-                    className={`px-3 py-2 rounded-lg text-xs font-semibold transition-colors ${
+                    className={`px-2.5 py-2 rounded-lg text-xs font-semibold transition-colors ${
                       currentTab === 'home'
                         ? 'bg-[#1A365D]/8 text-[#1A365D]'
                         : 'text-[#4A5568] hover:text-[#1A365D] hover:bg-[#FAF8F5]'
                     }`}
                   >
                     Home
+                  </button>
+
+                  {/* Promoted Top-Header Priority Item: Learning Library */}
+                  <button
+                    type="button"
+                    onClick={() => handleTabClick('learning-library')}
+                    className={`px-3 py-1.5 rounded-lg text-xs font-bold flex items-center gap-1.5 transition-colors ${
+                      currentTab === 'learning-library'
+                        ? isCJ
+                          ? 'bg-[#166534] text-white shadow-xs'
+                          : 'bg-[#C70234] text-white shadow-xs'
+                        : isCJ
+                        ? 'bg-[#E6F4EA] text-[#166534] hover:bg-[#166534] hover:text-white'
+                        : 'bg-[#FCE8EF] text-[#C70234] hover:bg-[#C70234] hover:text-white'
+                    }`}
+                  >
+                    <Library className="w-3.5 h-3.5 shrink-0" />
+                    <span>Learning Library</span>
+                  </button>
+
+                  {/* Promoted Top-Header Priority Item: Visual Learning */}
+                  <button
+                    type="button"
+                    onClick={() => handleTabClick('visual-learning')}
+                    className={`px-2.5 py-1.5 rounded-lg text-xs font-semibold flex items-center gap-1.5 transition-colors ${
+                      currentTab === 'visual-learning'
+                        ? 'bg-[#1A365D] text-white shadow-xs'
+                        : 'text-[#1A365D] hover:bg-[#FAF8F5]'
+                    }`}
+                  >
+                    <Network className="w-3.5 h-3.5 text-[#166534] shrink-0" />
+                    <span>Visual Learning</span>
                   </button>
 
                   {/* Practice Dropdown */}
@@ -307,7 +337,59 @@ export const Navbar: React.FC<NavbarProps> = ({
                     </button>
 
                     {openMenu === 'study' && (
-                      <div className="absolute right-0 mt-2 w-64 rounded-xl bg-white border border-[#E8E2DA] shadow-lg py-1.5 z-50">
+                      <div className="absolute right-0 mt-2 w-72 rounded-xl bg-white border border-[#E8E2DA] shadow-lg py-2 z-50">
+                        <div className="px-3.5 pb-1 text-[10px] font-mono font-bold uppercase tracking-wider text-[#718096]">
+                          Master Prep &amp; Visual Revision
+                        </div>
+                        <button
+                          type="button"
+                          onClick={() => handleTabClick('master-prep')}
+                          className="w-full text-left px-3.5 py-2 text-xs text-[#1A365D] bg-[#E6F4EA]/50 hover:bg-[#E6F4EA] flex items-center gap-2.5"
+                        >
+                          <Sparkles className="w-4 h-4 text-[#166534] shrink-0" />
+                          <div>
+                            <span className="block font-bold text-[#166534]">Master Exam Prep Centre (2027)</span>
+                            <span className="text-[11px] text-[#5F6368]">All 15 subjects, Mains Lab &amp; Analytics</span>
+                          </div>
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => handleTabClick('mindmaps')}
+                          className="w-full text-left px-3.5 py-2 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
+                        >
+                          <GitBranch className="w-4 h-4 text-[#B45309] shrink-0" />
+                          <div>
+                            <span className="block font-semibold">Mind Maps &amp; Flowcharts</span>
+                            <span className="text-[11px] text-[#718096]">Subject lifecycles &amp; case chains</span>
+                          </div>
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => handleTabClick('quick-ref')}
+                          className="w-full text-left px-3.5 py-2 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
+                        >
+                          <Compass className="w-4 h-4 text-[#C05621] shrink-0" />
+                          <div>
+                            <span className="block font-semibold">Legal Quick Reference</span>
+                            <span className="text-[11px] text-[#718096]">Rapid briefs &amp; section connectors</span>
+                          </div>
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => handleTabClick('memory-tips')}
+                          className="w-full text-left px-3.5 py-2 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
+                        >
+                          <Brain className="w-4 h-4 text-[#166534] shrink-0" />
+                          <div>
+                            <span className="block font-semibold">Memory Tips &amp; Tricks</span>
+                            <span className="text-[11px] text-[#718096]">Mnemonics, formulas &amp; case hooks</span>
+                          </div>
+                        </button>
+
+                        <div className="border-t border-[#F0ECE6] my-1.5" />
+                        <div className="px-3.5 pb-1 text-[10px] font-mono font-bold uppercase tracking-wider text-[#718096]">
+                          Cases &amp; Mains Writing
+                        </div>
                         <button
                           type="button"
                           onClick={() => handleTabClick('judgements')}
@@ -327,7 +409,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                           <Gavel className="w-4 h-4 text-[#C05621] shrink-0" />
                           <div>
                             <span className="block font-semibold">Judgment Writing</span>
-                            <span className="text-[11px] text-[#718096]">10 Criminal & Civil models</span>
+                            <span className="text-[11px] text-[#718096]">10 Criminal &amp; Civil models</span>
                           </div>
                         </button>
                         <button
@@ -338,7 +420,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                           <BookOpen className="w-4 h-4 text-[#2B6CB0] shrink-0" />
                           <div>
                             <span className="block font-semibold">English Writing</span>
-                            <span className="text-[11px] text-[#718096]">11 grammar & vocab modules</span>
+                            <span className="text-[11px] text-[#718096]">11 grammar &amp; vocab modules</span>
                           </div>
                         </button>
                         <button
@@ -350,73 +432,6 @@ export const Navbar: React.FC<NavbarProps> = ({
                           <div>
                             <span className="block font-semibold">Essay Writing</span>
                             <span className="text-[11px] text-[#718096]">10 judiciary model essays</span>
-                          </div>
-                        </button>
-                        <div className="border-t border-[#F0ECE6] my-1" />
-                        <button
-                          type="button"
-                          onClick={() => handleTabClick('visual-learning')}
-                          className="w-full text-left px-3.5 py-2 text-xs text-[#166534] bg-[#E6F4EA]/50 hover:bg-[#E6F4EA] flex items-center gap-2.5"
-                        >
-                          <Network className="w-4 h-4 text-[#166534] shrink-0" />
-                          <div>
-                            <span className="block font-bold">Legal Visual Learning</span>
-                            <span className="text-[11px] text-[#5F6368]">Mind maps, flowcharts &amp; decision trees</span>
-                          </div>
-                        </button>
-                        <button
-                          type="button"
-                          onClick={() => handleTabClick('master-prep')}
-                          className="w-full text-left px-3.5 py-2 text-xs text-[#1A365D] hover:bg-[#E6F4EA] flex items-center gap-2.5 border-b border-[#E8E2DA]"
-                        >
-                          <Sparkles className="w-4 h-4 text-[#166534] shrink-0" />
-                          <div>
-                            <span className="block font-bold text-[#166534]">Master Exam Prep Centre (2027)</span>
-                            <span className="text-[11px] text-[#5F6368]">All 15 subjects, Mains Lab, PYQ &amp; Analytics</span>
-                          </div>
-                        </button>
-                        <button
-                          type="button"
-                          onClick={() => handleTabClick('learning-library')}
-                          className="w-full text-left px-3.5 py-2 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
-                        >
-                          <Library className="w-4 h-4 text-[#166534] shrink-0" />
-                          <div>
-                            <span className="block font-bold">Legal Learning Library</span>
-                            <span className="text-[11px] text-[#5F6368]">16-section explainers, practice &amp; maps</span>
-                          </div>
-                        </button>
-                        <button
-                          type="button"
-                          onClick={() => handleTabClick('quick-ref')}
-                          className="w-full text-left px-3.5 py-2 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
-                        >
-                          <Compass className="w-4 h-4 text-[#C05621] shrink-0" />
-                          <div>
-                            <span className="block font-semibold">Legal Quick Reference</span>
-                            <span className="text-[11px] text-[#718096]">Mind maps & 5-part briefs</span>
-                          </div>
-                        </button>
-                        <button
-                          type="button"
-                          onClick={() => handleTabClick('memory-tips')}
-                          className="w-full text-left px-3.5 py-2 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
-                        >
-                          <Brain className="w-4 h-4 text-[#166534] shrink-0" />
-                          <div>
-                            <span className="block font-semibold">Memory Tips & Tricks</span>
-                            <span className="text-[11px] text-[#718096]">Mnemonics, formulas & case hooks</span>
-                          </div>
-                        </button>
-                        <button
-                          type="button"
-                          onClick={() => handleTabClick('mindmaps')}
-                          className="w-full text-left px-3.5 py-2 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
-                        >
-                          <GitBranch className="w-4 h-4 text-[#B45309] shrink-0" />
-                          <div>
-                            <span className="block font-semibold">Mindmaps & Flowcharts</span>
-                            <span className="text-[11px] text-[#718096]">Subject lifecycles & case chains</span>
                           </div>
                         </button>
                         <button
@@ -529,11 +544,76 @@ export const Navbar: React.FC<NavbarProps> = ({
           </div>
         </div>
 
-        {/* Clean Mobile Slide-Down Drawer (Secondary & Extra Tools) */}
+        {/* Clean Mobile Slide-Down Drawer (Sectioned for Readability) */}
         {mobileMenuOpen && !activeExamTitle && (
-          <div className="lg:hidden border-t border-[#E8E2DA] bg-white px-4 py-3 space-y-1 shadow-lg">
-            <div className="px-2 pb-1 text-[10px] font-mono uppercase tracking-wider text-[#718096]">
-              Study & Revision Tools
+          <div className="lg:hidden border-t border-[#E8E2DA] bg-white px-4 py-3 space-y-1 shadow-lg max-h-[80vh] overflow-y-auto">
+            <div className="px-2 pb-1 text-[10px] font-mono font-bold uppercase tracking-wider text-[#166534]">
+              Core Learning &amp; Visual Revision
+            </div>
+            <button
+              type="button"
+              onClick={() => handleTabClick('learning-library')}
+              className={`w-full text-left px-3 py-2.5 rounded-xl text-sm font-bold flex items-center gap-3 ${
+                currentTab === 'learning-library' ? 'bg-[#166534] text-white' : 'bg-[#E6F4EA] text-[#166534]'
+              }`}
+            >
+              <Library className="w-4 h-4" />
+              <span>Learning Library (All 15 Subjects)</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => handleTabClick('master-prep')}
+              className={`w-full text-left px-3 py-2.5 rounded-xl text-sm font-semibold flex items-center gap-3 ${
+                currentTab === 'master-prep' ? 'bg-[#1A365D] text-white' : 'text-[#1A365D] hover:bg-[#FAF8F5]'
+              }`}
+            >
+              <Sparkles className="w-4 h-4 text-[#166534]" />
+              <span>Master Exam Prep Centre (2027)</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => handleTabClick('visual-learning')}
+              className={`w-full text-left px-3 py-2.5 rounded-xl text-sm font-medium flex items-center gap-3 ${
+                currentTab === 'visual-learning' ? 'bg-[#166534] text-white' : 'text-[#1A365D] hover:bg-[#FAF8F5]'
+              }`}
+            >
+              <Network className="w-4 h-4 text-[#166534]" />
+              <span>Visual Learning (15 Subjects)</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => handleTabClick('mindmaps')}
+              className={`w-full text-left px-3 py-2.5 rounded-xl text-sm font-medium flex items-center gap-3 ${
+                currentTab === 'mindmaps' ? 'bg-[#166534] text-white' : 'text-[#1A365D] hover:bg-[#FAF8F5]'
+              }`}
+            >
+              <GitBranch className="w-4 h-4 text-[#B45309]" />
+              <span>Mind Maps &amp; Flowcharts</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => handleTabClick('quick-ref')}
+              className={`w-full text-left px-3 py-2.5 rounded-xl text-sm font-medium flex items-center gap-3 ${
+                currentTab === 'quick-ref' ? 'bg-[#1A365D] text-white' : 'text-[#1A365D] hover:bg-[#FAF8F5]'
+              }`}
+            >
+              <Compass className="w-4 h-4 text-[#C05621]" />
+              <span>Legal Quick Reference</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => handleTabClick('memory-tips')}
+              className={`w-full text-left px-3 py-2.5 rounded-xl text-sm font-medium flex items-center gap-3 ${
+                currentTab === 'memory-tips' ? 'bg-[#166534] text-white' : 'text-[#1A365D] hover:bg-[#FAF8F5]'
+              }`}
+            >
+              <Brain className="w-4 h-4 text-[#166534]" />
+              <span>Memory Tips &amp; Tricks</span>
+            </button>
+
+            <div className="border-t border-[#F0ECE6] my-1.5" />
+            <div className="px-2 pb-1 text-[10px] font-mono font-bold uppercase tracking-wider text-[#718096]">
+              Cases &amp; Mains Writing
             </div>
             <button
               type="button"
@@ -559,7 +639,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               className="w-full text-left px-3 py-2.5 rounded-xl text-sm font-medium text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-3"
             >
               <BookOpen className="w-4 h-4 text-[#2B6CB0]" />
-              <span>English Writing & Grammar (11)</span>
+              <span>English Writing &amp; Grammar (11)</span>
             </button>
             <button
               type="button"
@@ -568,66 +648,6 @@ export const Navbar: React.FC<NavbarProps> = ({
             >
               <PenTool className="w-4 h-4 text-[#22543D]" />
               <span>Essay Writing (10 Essays)</span>
-            </button>
-            <button
-              type="button"
-              onClick={() => handleTabClick('visual-learning')}
-              className={`w-full text-left px-3 py-2.5 rounded-xl text-sm font-medium flex items-center gap-3 ${
-                currentTab === 'visual-learning' ? 'bg-[#166534] text-white' : 'text-[#166534] bg-[#E6F4EA]/50 hover:bg-[#E6F4EA]'
-              }`}
-            >
-              <Network className="w-4 h-4" />
-              <span>Legal Visual Learning (15 Subjects)</span>
-            </button>
-            <button
-              type="button"
-              onClick={() => handleTabClick('master-prep')}
-              className={`w-full text-left px-3 py-2.5 rounded-xl text-sm font-semibold flex items-center gap-3 ${
-                currentTab === 'master-prep' ? 'bg-[#166534] text-white' : 'bg-[#E6F4EA] text-[#166534] hover:bg-[#166534] hover:text-white'
-              }`}
-            >
-              <Sparkles className="w-4 h-4" />
-              <span>Master Exam Prep Centre (2027)</span>
-            </button>
-            <button
-              type="button"
-              onClick={() => handleTabClick('learning-library')}
-              className={`w-full text-left px-3 py-2.5 rounded-xl text-sm font-medium flex items-center gap-3 ${
-                currentTab === 'learning-library' ? 'bg-[#166534] text-white' : 'text-[#1A365D] hover:bg-[#FAF8F5]'
-              }`}
-            >
-              <Library className="w-4 h-4 text-[#166534]" />
-              <span>Legal Learning Library (Explainers)</span>
-            </button>
-            <button
-              type="button"
-              onClick={() => handleTabClick('quick-ref')}
-              className={`w-full text-left px-3 py-2.5 rounded-xl text-sm font-medium flex items-center gap-3 ${
-                currentTab === 'quick-ref' ? 'bg-[#1A365D] text-white' : 'text-[#1A365D] hover:bg-[#FAF8F5]'
-              }`}
-            >
-              <Compass className="w-4 h-4 text-[#C05621]" />
-              <span>Legal Quick Reference (Mind Maps)</span>
-            </button>
-            <button
-              type="button"
-              onClick={() => handleTabClick('memory-tips')}
-              className={`w-full text-left px-3 py-2.5 rounded-xl text-sm font-medium flex items-center gap-3 ${
-                currentTab === 'memory-tips' ? 'bg-[#166534] text-white' : 'text-[#1A365D] hover:bg-[#FAF8F5]'
-              }`}
-            >
-              <Brain className="w-4 h-4 text-[#166534]" />
-              <span>Memory Tips & Tricks</span>
-            </button>
-            <button
-              type="button"
-              onClick={() => handleTabClick('mindmaps')}
-              className={`w-full text-left px-3 py-2.5 rounded-xl text-sm font-medium flex items-center gap-3 ${
-                currentTab === 'mindmaps' ? 'bg-[#166534] text-white' : 'text-[#1A365D] hover:bg-[#FAF8F5]'
-              }`}
-            >
-              <GitBranch className="w-4 h-4 text-[#B45309]" />
-              <span>Mindmaps & Flowcharts</span>
             </button>
             <button
               type="button"
@@ -685,15 +705,15 @@ export const Navbar: React.FC<NavbarProps> = ({
             {(isCJ
               ? [
                   { id: 'home', label: 'Home', icon: Home },
+                  { id: 'learning-library', label: 'Library', icon: Library },
+                  { id: 'visual-learning', label: 'Visual', icon: Network },
                   { id: 'mock', label: 'MCQs', icon: Sparkles },
-                  { id: 'subjects', label: 'Subjects', icon: Layers },
-                  { id: 'writing', label: 'Writing', icon: PenTool },
-                  { id: 'judgements', label: 'Cases', icon: Scale }
+                  { id: 'writing', label: 'Writing', icon: PenTool }
                 ]
               : [
                   { id: 'home', label: 'Home', icon: Home },
+                  { id: 'learning-library', label: 'Library', icon: Library },
                   { id: 'papers', label: 'Papers', icon: BookOpen },
-                  { id: 'subjects', label: 'Subjects', icon: Layers },
                   { id: 'mock', label: 'Mock', icon: Sparkles },
                   { id: 'quick-ref', label: 'Quick Ref', icon: Compass }
                 ]
