@@ -476,7 +476,7 @@ export const McqTestPopupModal: React.FC<McqModalProps> = ({
       });
     }, 1000);
     return () => window.clearInterval(id);
-  }, [submitted]);
+  }, [hasStarted, submitted]);
 
   const result = useMemo(() => {
     let correct = 0;
