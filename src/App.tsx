@@ -753,7 +753,7 @@ export function App() {
         {currentTab === 'master-prep' && (
           <Suspense fallback={<ViewFallback />}>
             <MasterExamPrepView
-              onStartMockTest={(count) => handleStartMock(count ?? 100)}
+              onStartMockTest={(count, subjectIds) => handleStartMock(count ?? 100, subjectIds)}
               onStartExam={(examId) => {
                 const ex = ExamEngine.getExamById(examId);
                 if (ex) handleStartExam(ex);

@@ -41,7 +41,7 @@ import {
 } from 'lucide-react';
 
 interface MasterExamPrepViewProps {
-  onStartMockTest: (count?: MockQuestionCount) => void;
+  onStartMockTest: (count?: MockQuestionCount, selectedSubjectIds?: string[]) => void;
   onStartExam: (examId: string) => void;
   onPracticeSubject: (subjectId: string, limit?: number) => void;
   onRetryMistakes: () => void;
@@ -78,6 +78,11 @@ export const MasterExamPrepView: React.FC<MasterExamPrepViewProps> = ({
   const [activeCentre, setActiveCentre] = useState<MasterSubjectMeta['centreKey'] | 'none'>('none');
   const [refreshTick, setRefreshTick] = useState(0);
   const [customCount, setCustomCount] = useState<MockQuestionCount>(25);
+  const [customSubjectIds, setCustomSubjectIds] = useState<string[]>([]);
+
+  const toggleCustomSubject = (id: string) => {
+    setCustomSubjectIds(prev => (prev.includes(id) ? prev.filter(x => x !== id) : [...prev, id]));
+  };
 
   const analytics = useMemo(() => {
     void refreshTick;
@@ -90,6 +95,15 @@ export const MasterExamPrepView: React.FC<MasterExamPrepViewProps> = ({
     void activeTab;
     return getAdminConfig();
   }, [refreshTick, activeTab]);
+
+  const civilSubjectIds = useMemo(
+    () => analytics.subjectRows.filter(r => r.meta.group === 'Civil').map(r => r.meta.subjectId),
+    [analytics.subjectRows]
+  );
+  const criminalSubjectIds = useMemo(
+    () => analytics.subjectRows.filter(r => r.meta.group === 'Criminal').map(r => r.meta.subjectId),
+    [analytics.subjectRows]
+  );
 
   // Embedded native subject centre views (Subjects 01–14) — zero external navigation
   if (activeCentre !== 'none' && activeCentre !== 'visual-reasoning') {
@@ -285,28 +299,67 @@ export const MasterExamPrepView: React.FC<MasterExamPrepViewProps> = ({
             </div>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-3">
             {[
-              { title: 'Full-Length Prelims Mock', desc: `${adminCfg.prelimsQuestions} randomised questions • Timer • Review marking • Subject breakdown.`, count: 100 as MockQuestionCount, badge: 'Full Simulation' },
-              { title: 'Half-Length Mixed Mock', desc: '50 mixed questions across Civil, Criminal & General Aptitude.', count: 50 as MockQuestionCount, badge: 'Mixed Subjects' },
-              { title: 'Rapid Timed Sprint', desc: '25 questions for speed, accuracy & negative-marking discipline.', count: 25 as MockQuestionCount, badge: 'Timed Practice' }
+              { title: 'Full Prelims Mock', desc: `${adminCfg.prelimsQuestions} randomised Qs • Timer • Review marking.`, count: 100 as MockQuestionCount, subjects: undefined, badge: 'Full Simulation' },
+              { title: 'Civil Law Mock', desc: '50 Qs across CPC, Constitution, Contract, TPA, SRA, Limitation, TN Tenancy & Family.', count: 50 as MockQuestionCount, subjects: civilSubjectIds, badge: 'Civil Track' },
+              { title: 'Criminal Law Mock', desc: '50 Qs across Evidence/BSA, NI Act, IPC/BNS, CrPC/BNSS & Minor Acts.', count: 50 as MockQuestionCount, subjects: criminalSubjectIds, badge: 'Criminal Track' },
+              { title: 'Mixed-Subject Mock', desc: '50 mixed Qs across Civil, Criminal & General Aptitude.', count: 50 as MockQuestionCount, subjects: undefined, badge: 'Mixed Subjects' },
+              { title: 'Rapid Timed Sprint', desc: '25 Qs for speed, accuracy & negative-marking discipline.', count: 25 as MockQuestionCount, subjects: undefined, badge: 'Timed Practice' }
             ].map(m => (
-              <div key={m.title} className="bg-white border border-[#E8E2DA] rounded-2xl p-4 flex flex-col justify-between gap-3">
+              <div key={m.title} className="bg-white border border-[#E8E2DA] rounded-2xl p-3.5 flex flex-col justify-between gap-2.5">
                 <div>
                   <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-[#E6F4EA] text-[#166534]">{m.badge}</span>
-                  <h3 className="font-serif text-base font-bold text-[#1A365D] mt-1">{m.title}</h3>
-                  <p className="text-xs text-[#4A5568] mt-1">{m.desc}</p>
+                  <h3 className="font-serif text-sm font-bold text-[#1A365D] mt-1">{m.title}</h3>
+                  <p className="text-[11px] text-[#4A5568] mt-1">{m.desc}</p>
                 </div>
                 <button
                   type="button"
-                  onClick={() => onStartMockTest(m.count)}
-                  className="w-full py-2 rounded-xl bg-[#166534] text-white text-xs font-semibold hover:bg-[#14532D] flex items-center justify-center gap-1.5"
+                  onClick={() => onStartMockTest(m.count, m.subjects)}
+                  className="w-full py-1.5 rounded-xl bg-[#166534] text-white text-xs font-semibold hover:bg-[#14532D] flex items-center justify-center gap-1.5"
                 >
                   <Play className="w-3.5 h-3.5" />
-                  <span>Launch {m.count}-Question Mock</span>
+                  <span>Start ({m.count} Qs)</span>
                 </button>
               </div>
             ))}
+          </div>
+
+          {/* Custom Multi-Subject Examination Builder */}
+          <div className="bg-white border border-[#E8E2DA] rounded-2xl p-4 space-y-2.5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h3 className="font-serif text-sm font-bold text-[#1A365D]">Custom Multi-Subject Mock Builder</h3>
+                <p className="text-[11px] text-[#5F6368]">Pick any combination of the 15 subjects + test size ({customCount} Qs).</p>
+              </div>
+              <button
+                type="button"
+                disabled={customSubjectIds.length === 0}
+                onClick={() => onStartMockTest(customCount, customSubjectIds)}
+                className="px-3 py-1.5 rounded-xl bg-[#1A365D] text-white text-xs font-semibold hover:bg-[#2A4A7F] disabled:opacity-40"
+              >
+                Launch Custom Test ({customSubjectIds.length} Subjects • {customCount} Qs)
+              </button>
+            </div>
+            <div className="flex flex-wrap gap-1.5">
+              {analytics.subjectRows.map(row => {
+                const picked = customSubjectIds.includes(row.meta.subjectId);
+                return (
+                  <button
+                    key={row.meta.subjectId}
+                    type="button"
+                    onClick={() => toggleCustomSubject(row.meta.subjectId)}
+                    className={`px-2.5 py-1 rounded-lg text-[11px] font-semibold border transition-colors ${
+                      picked
+                        ? 'bg-[#166534] text-white border-[#166534]'
+                        : 'bg-[#FAF8F5] text-[#2D3748] border-[#E8E2DA] hover:bg-white'
+                    }`}
+                  >
+                    {row.meta.number}. {row.meta.shortTitle}
+                  </button>
+                );
+              })}
+            </div>
           </div>
 
           <div className="bg-white border border-[#E8E2DA] rounded-2xl p-4 space-y-3">

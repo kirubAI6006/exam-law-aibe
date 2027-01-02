@@ -71,15 +71,16 @@ export const MasterPlannerMistakesAdminTab: React.FC<MasterPlannerMistakesAdminT
   };
 
   const updateMistake = (qId: string, patch: Partial<MistakeMetaRecord>) => {
+    const nowIso = new Date().toISOString();
     const existing = mistakeMeta[qId] || {
       questionId: qId,
       category: 'Conceptual Gap' as const,
       personalNote: '',
       bookmarked: false,
       resolved: false,
-      updatedAt: new Date().toISOString()
+      updatedAt: nowIso
     };
-    const next = saveMistakeMeta({ ...existing, ...patch, updatedAt: new Date().toISOString() });
+    const next = saveMistakeMeta({ ...existing, ...patch, updatedAt: nowIso });
     setMistakeMeta(next);
   };
 
