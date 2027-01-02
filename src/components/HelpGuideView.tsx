@@ -33,17 +33,17 @@ export const HelpGuideView: React.FC<HelpGuideViewProps> = ({
   const isCJ = examTrack === 'tn-civil-judge';
 
   return (
-    <div className="max-w-6xl mx-auto px-3 sm:px-5 lg:px-6 py-3 sm:py-5 space-y-4 font-sans">
-      {/* Header + Inline Exam Track Switcher */}
-      <div className="bg-white rounded-xl border border-[#E8E2DA] p-4 sm:p-5 shadow-xs space-y-3.5">
+    <div className="max-w-7xl mx-auto px-3 sm:px-5 lg:px-8 py-4 sm:py-5 space-y-4 font-sans overflow-x-hidden">
+      {/* Common Screen Header (Yellow + Blue + Rose Theme) + Inline Exam Track Switcher */}
+      <div className="bg-white rounded-2xl border border-[#E8E2DA] border-t-4 border-t-[#E11D48] p-4 sm:p-5 shadow-xs space-y-3.5">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div className="space-y-1.5">
-            <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#FAF8F5] border border-[#E8E2DA] text-[#1A365D] text-[11px] font-mono font-semibold">
-              <HelpCircle className="w-3.5 h-3.5 text-[#C05621]" />
-              <span>Help & Preparation Guide</span>
+            <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#FEF7E0] border border-[#F59E0B]/50 text-[#92400E] text-[11px] font-mono font-bold">
+              <HelpCircle className="w-3.5 h-3.5 text-[#E11D48]" />
+              <span>Help &amp; Preparation Guide</span>
             </div>
-            <h1 className="text-2xl sm:text-3xl font-serif font-bold text-[#1A365D]">
-              How to Study & Use Law Exam Prep
+            <h1 className="text-2xl sm:text-3xl font-serif font-bold text-[#1E3A8A]">
+              How to Study &amp; Use Law Exam Prep
             </h1>
             <p className="text-xs sm:text-sm text-[#5F6368] font-serif max-w-2xl">
               Switch your active exam track below to view tailored preparation rules, scoring strategies, and step-by-step app workflows.

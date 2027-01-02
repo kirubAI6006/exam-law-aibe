@@ -55,6 +55,13 @@
     --md-error-light: var(--google-red-soft);
   }
 
+  html,
+  body,
+  #root {
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
   body {
     background-color: var(--color-bg-main);
     color: var(--md-text-primary);
@@ -67,7 +74,6 @@
       radial-gradient(#DADCE0 0.75px, transparent 0.75px);
     background-size: 24px 24px;
     background-position: 0 0;
-    background-attachment: fixed;
   }
 
   /* Safe-area support for iOS/Android mobile app view */

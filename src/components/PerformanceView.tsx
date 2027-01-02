@@ -1,5 +1,6 @@
 import React from 'react';
-import type { Subject, Question } from '../types';
+import type { Subject, Question, ExamTrack } from '../types';
+import { getTrackTheme } from '../utils/themeTokens';
 import { StorageService } from '../services/storageService';
 import { ExamEngine } from '../services/examEngine';
 import { 
@@ -12,15 +13,18 @@ import {
 interface PerformanceViewProps {
   subjects: Subject[];
   questions: Question[];
+  examTrack?: ExamTrack;
   onPracticeMistakes: (questionIds: string[]) => void;
   onPracticeSubject: (subjectId: string) => void;
 }
 
 export const PerformanceView: React.FC<PerformanceViewProps> = ({
   subjects,
+  examTrack = 'tn-civil-judge',
   onPracticeMistakes,
   onPracticeSubject
 }) => {
+  const theme = getTrackTheme(examTrack);
   const attempts = StorageService.getAttempts();
   const mistakeIds = StorageService.getMistakeQuestionIds();
 
@@ -59,11 +63,11 @@ export const PerformanceView: React.FC<PerformanceViewProps> = ({
   const weakAreas = subjectStats.filter(s => s.hasEnoughData && s.percentage < 60);
 
   return (
-    <div className="max-w-7xl mx-auto px-3 sm:px-5 lg:px-6 py-4 sm:py-5 space-y-4 font-sans">
+    <div className="max-w-7xl mx-auto px-3 sm:px-5 lg:px-8 py-4 sm:py-5 space-y-4 font-sans overflow-x-hidden">
       {/* Header */}
-      <div className="pb-3.5 border-b border-[#E8E2DA]">
-        <h1 className="text-xl sm:text-2xl font-serif font-medium text-[#191919]">
-          My Performance
+      <div className={`bg-white rounded-2xl border border-[#E8E2DA] border-t-4 ${theme.borderTop} p-4 sm:p-5`}>
+        <h1 className={`text-xl sm:text-2xl font-serif font-bold ${theme.primaryText}`}>
+          My Performance &amp; Accuracy Analytics
         </h1>
         <p className="text-xs text-[#5C5852] mt-0.5 font-serif">
           Historical attempts and targeted revision stored privately in your browser.
@@ -116,7 +120,7 @@ export const PerformanceView: React.FC<PerformanceViewProps> = ({
         <button
           onClick={() => onPracticeMistakes(mistakeIds)}
           disabled={mistakeIds.length === 0}
-          className="px-4 py-2 bg-[#CC785C] hover:bg-[#B66347] disabled:bg-[#E8E2DA] disabled:text-[#A8A29E] disabled:cursor-not-allowed text-white text-xs font-medium rounded-lg shadow-xs transition-colors shrink-0 flex items-center gap-1.5"
+          className={`px-4 py-2 ${theme.primaryBg} ${theme.primaryHover} disabled:bg-[#E8E2DA] disabled:text-[#A8A29E] disabled:cursor-not-allowed text-white text-xs font-semibold rounded-lg shadow-xs transition-colors shrink-0 flex items-center gap-1.5`}
         >
           <RotateCcw className="w-3.5 h-3.5" />
           <span>Practice ({mistakeIds.length})</span>

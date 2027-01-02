@@ -21,13 +21,12 @@ export const MindmapsFlowchartsView: React.FC<MindmapsFlowchartsViewProps> = ({
   const [selectedFlowId, setSelectedFlowId] = useState<string>(SUBJECT_FLOWCHARTS[0].id);
   const [selectedChainId, setSelectedChainId] = useState<string>(JUDGEMENT_CHAINS[0].id);
 
-  const isCJ = examTrack === 'tn-civil-judge';
-  const accentBg = isCJ ? 'bg-[#166534]' : 'bg-[#C70234]';
-  const accentText = isCJ ? 'text-[#166534]' : 'text-[#C70234]';
-  const accentSoft = isCJ
-    ? 'bg-[#E6F4EA] text-[#166534] border-[#166534]/20'
-    : 'bg-[#FCE8EF] text-[#C70234] border-[#C70234]/20';
-  const accentBorderTop = isCJ ? 'border-t-[#166534]' : 'border-t-[#C70234]';
+  // Common screen Yellow + Blue + Rose palette
+  void examTrack;
+  const accentBg = 'bg-[#1D4ED8]';
+  const accentText = 'text-[#1E3A8A]';
+  const accentSoft = 'bg-[#FEF7E0] text-[#92400E] border-[#F59E0B]/50';
+  const accentBorderTop = 'border-t-[#E11D48]';
 
   const activeFlow =
     SUBJECT_FLOWCHARTS.find(f => f.id === selectedFlowId) || SUBJECT_FLOWCHARTS[0];
@@ -121,7 +120,7 @@ export const MindmapsFlowchartsView: React.FC<MindmapsFlowchartsViewProps> = ({
           subtitle={activeFlow.subtitle}
           badge={`${activeFlow.nodes.length} Nodes`}
           icon={<GitBranch className="w-4 h-4" />}
-          tone={isCJ ? 'emerald' : 'crimson'}
+          tone="common"
           defaultOpen={true}
         >
           {/* Connected Flowchart / Mindmap Nodes */}
@@ -173,7 +172,7 @@ export const MindmapsFlowchartsView: React.FC<MindmapsFlowchartsViewProps> = ({
           subtitle={activeChain.theme}
           badge={`${activeChain.cases.length} Rulings`}
           icon={<Scale className="w-4 h-4" />}
-          tone={isCJ ? 'emerald' : 'crimson'}
+          tone="common"
           defaultOpen={true}
         >
           <div className="max-w-4xl mx-auto">

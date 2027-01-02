@@ -1,5 +1,6 @@
 import React, { useState, useMemo } from 'react';
 import type { Subject, Question, ExamTrack } from '../types';
+import { getTrackTheme } from '../utils/themeTokens';
 import { ArrowRight, Search, LayoutGrid, List } from 'lucide-react';
 
 interface SubjectsViewProps {
@@ -16,6 +17,7 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
   onStartSubjectPractice
 }) => {
   const isCJ = examTrack === 'tn-civil-judge';
+  const theme = getTrackTheme(examTrack);
   const [viewMode, setViewMode] = useState<'card' | 'list'>('card');
   const [searchQuery, setSearchQuery] = useState('');
 
@@ -37,7 +39,7 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
   }, [subjects, searchQuery]);
 
   return (
-    <div className="max-w-7xl mx-auto px-3 sm:px-5 lg:px-6 py-4 sm:py-5 space-y-4 font-sans">
+    <div className="max-w-7xl mx-auto px-3 sm:px-5 lg:px-8 py-4 sm:py-5 space-y-4 font-sans overflow-x-hidden">
       {/* Header */}
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 pb-3.5 border-b border-[#E8E2DA]">
         <div>
@@ -80,7 +82,7 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
             <button
               onClick={() => setViewMode('card')}
               className={`p-1.5 rounded-md text-xs flex items-center gap-1.5 transition-colors ${viewMode === 'card'
-                  ? 'bg-[#2A2825] text-white shadow-2xs'
+                  ? `${theme.primaryBg} text-white shadow-2xs`
                   : 'text-[#5C5852] hover:text-[#191919]'
                 }`}
               title="Card View"
@@ -92,7 +94,7 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
             <button
               onClick={() => setViewMode('list')}
               className={`p-1.5 rounded-md text-xs flex items-center gap-1.5 transition-colors ${viewMode === 'list'
-                  ? 'bg-[#2A2825] text-white shadow-2xs'
+                  ? `${theme.primaryBg} text-white shadow-2xs`
                   : 'text-[#5C5852] hover:text-[#191919]'
                 }`}
               title="List View"
@@ -119,11 +121,11 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
             return (
               <div
                 key={sub.id}
-                className="bg-white rounded-xl border border-[#E8E2DA] p-5 shadow-[0_1px_4px_rgba(0,0,0,0.02)] hover:border-[#CC785C] transition-all flex flex-col justify-between"
+                className={`bg-white rounded-xl border border-[#E8E2DA] border-t-[3px] ${theme.borderTop} p-4 sm:p-5 shadow-2xs ${theme.cardBorderHover} transition-all flex flex-col justify-between`}
               >
                 <div>
                   <div className="flex items-start justify-between gap-2 mb-2">
-                    <span className="text-[10px] font-mono uppercase tracking-wider text-[#7A5B43] bg-[#F4EFEA] border border-[#E8E2DA] px-2 py-0.5 rounded">
+                    <span className={`text-[10px] font-mono font-bold uppercase tracking-wider px-2 py-0.5 rounded border ${theme.accentBadge}`}>
                       Weightage: {sub.weightageQuestions} Qs
                     </span>
                     <span className="text-xs font-mono text-[#78716C]">
@@ -156,10 +158,10 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                       </button>
                       <button
                         onClick={() => onStartSubjectPractice(sub.id, availableCount)}
-                        className="flex-1 px-3 py-1.5 bg-[#2A2825] hover:bg-black text-[#FAF8F5] rounded-lg text-xs font-medium shadow-xs transition-colors flex items-center justify-center gap-1.5"
+                        className={`flex-1 px-3 py-1.5 ${theme.primaryBg} ${theme.primaryHover} text-white rounded-lg text-xs font-semibold shadow-xs transition-colors flex items-center justify-center gap-1.5`}
                       >
                         <span>Practice All ({availableCount})</span>
-                        <ArrowRight className="w-3 h-3 text-[#CC785C]" />
+                        <ArrowRight className="w-3 h-3 text-[#FBBC05]" />
                       </button>
                     </>
                   ) : (
@@ -218,10 +220,10 @@ export const SubjectsView: React.FC<SubjectsViewProps> = ({
                         <button
                           onClick={() => onStartSubjectPractice(sub.id, availableCount)}
                           disabled={availableCount === 0}
-                          className="px-3 py-1 bg-[#2A2825] hover:bg-black disabled:bg-[#E8E2DA] disabled:text-[#A8A29E] text-white text-xs font-medium rounded-lg inline-flex items-center gap-1 shadow-2xs"
+                          className={`px-3 py-1 ${theme.primaryBg} ${theme.primaryHover} disabled:bg-[#E8E2DA] disabled:text-[#A8A29E] text-white text-xs font-semibold rounded-lg inline-flex items-center gap-1 shadow-2xs`}
                         >
                           <span>All</span>
-                          <ArrowRight className="w-3 h-3 text-[#CC785C]" />
+                          <ArrowRight className="w-3 h-3 text-[#FBBC05]" />
                         </button>
                       </td>
                     </tr>

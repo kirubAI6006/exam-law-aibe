@@ -653,6 +653,7 @@ export function App() {
           <PerformanceView
             subjects={activeSubjects}
             questions={activeQuestions}
+            examTrack={examTrack}
             onPracticeMistakes={handlePracticeMistakes}
             onPracticeSubject={handleStartSubjectPractice}
           />

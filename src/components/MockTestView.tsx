@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import type { Subject, Question, ExamTrack, MockQuestionCount } from '../types';
+import { getTrackTheme } from '../utils/themeTokens';
 import { Sparkles, Play, ShieldAlert, CheckSquare, Square } from 'lucide-react';
 
 interface MockTestViewProps {
@@ -21,6 +22,7 @@ export const MockTestView: React.FC<MockTestViewProps> = ({
   const [difficulty, setDifficulty] = useState<string>("all");
 
   const isCJ = examTrack === 'tn-civil-judge';
+  const theme = getTrackTheme(examTrack);
   const countOptions: MockQuestionCount[] = isCJ ? [10, 20, 25, 50, 100] : [25, 50, 100];
 
   const toggleSubject = (id: string) => {
@@ -44,14 +46,14 @@ export const MockTestView: React.FC<MockTestViewProps> = ({
   }).length;
 
   return (
-    <div className="max-w-4xl mx-auto px-3 sm:px-5 py-4 sm:py-5 space-y-4 font-sans">
+    <div className="max-w-5xl mx-auto px-3 sm:px-5 lg:px-8 py-4 sm:py-5 space-y-4 font-sans overflow-x-hidden">
       {/* Header */}
       <div className="pb-3.5 border-b border-[#E8E2DA]">
-        <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#F4EFEA] border border-[#E8E2DA] text-[#7A5B43] text-[11px] font-mono mb-1.5">
-          <Sparkles className="w-3 h-3 text-[#CC785C]" />
-          <span>{isCJ ? 'TN Civil Judge Preliminary Simulation' : 'Practice Simulation'}</span>
+        <div className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full border text-[11px] font-mono font-bold mb-1.5 ${theme.accentBadge}`}>
+          <Sparkles className="w-3 h-3" />
+          <span>{isCJ ? 'TN Civil Judge Preliminary Simulation' : 'AIBE Practice Simulation'}</span>
         </div>
-        <h1 className="text-xl sm:text-2xl font-serif font-medium text-[#191919] tracking-tight">
+        <h1 className={`text-xl sm:text-2xl font-serif font-bold tracking-tight ${theme.primaryText}`}>
           {isCJ ? 'TN Civil Judge Mock Test Engine' : 'AIBE Practice Mock Test Engine'}
         </h1>
         <p className="text-xs text-[#5C5852] mt-0.5 font-serif leading-relaxed max-w-2xl">
@@ -62,7 +64,7 @@ export const MockTestView: React.FC<MockTestViewProps> = ({
       </div>
 
       {/* Configuration Card */}
-      <div className="bg-white rounded-xl border border-[#E8E2DA] p-4 sm:p-5 space-y-4 shadow-[0_1px_4px_rgba(0,0,0,0.02)]">
+      <div className={`bg-white rounded-2xl border border-[#E8E2DA] border-t-4 ${theme.borderTop} p-4 sm:p-5 space-y-4 shadow-xs`}>
         {/* Step 1: Question Count */}
         <div>
           <label className="block text-[11px] font-mono uppercase tracking-wider text-[#78716C] mb-3">
@@ -76,7 +78,7 @@ export const MockTestView: React.FC<MockTestViewProps> = ({
                 onClick={() => setQuestionCount(count)}
                 className={`py-3 px-3 rounded-xl border text-center transition-all ${
                   questionCount === count
-                    ? 'bg-[#FBF4F0] border-[#CC785C] text-[#191919] font-medium ring-1 ring-[#CC785C]'
+                    ? `${theme.softBg} ${theme.softBorder} ${theme.primaryText} font-bold ring-1`
                     : 'bg-[#FAF8F5] border-[#E8E2DA] text-[#5C5852] hover:bg-white'
                 }`}
               >
@@ -106,9 +108,9 @@ export const MockTestView: React.FC<MockTestViewProps> = ({
                   key={level}
                   type="button"
                   onClick={() => setDifficulty(level)}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-medium border transition-colors ${
+                  className={`px-3 py-1.5 rounded-lg text-xs font-semibold border transition-colors ${
                     difficulty === level
-                      ? 'bg-[#1A365D] text-white border-[#1A365D]'
+                      ? theme.pillActive
                       : 'bg-white border-[#E8E2DA] text-[#5C5852] hover:bg-[#FAF8F5]'
                   }`}
                 >
@@ -131,9 +133,9 @@ export const MockTestView: React.FC<MockTestViewProps> = ({
                 setFilterMode("all");
                 setSelectedSubjectIds([]);
               }}
-              className={`px-3 py-1.5 rounded-lg text-xs font-medium border transition-colors ${
+              className={`px-3 py-1.5 rounded-lg text-xs font-semibold border transition-colors ${
                 filterMode === "all"
-                  ? 'bg-[#2A2825] text-white border-[#2A2825]'
+                  ? theme.pillActive
                   : 'bg-white border-[#E8E2DA] text-[#5C5852] hover:bg-[#FAF8F5]'
               }`}
             >
@@ -146,9 +148,9 @@ export const MockTestView: React.FC<MockTestViewProps> = ({
                   setSelectedSubjectIds([subjects[0].id, subjects[1].id]);
                 }
               }}
-              className={`px-3 py-1.5 rounded-lg text-xs font-medium border transition-colors ${
+              className={`px-3 py-1.5 rounded-lg text-xs font-semibold border transition-colors ${
                 filterMode === "custom"
-                  ? 'bg-[#2A2825] text-white border-[#2A2825]'
+                  ? theme.pillActive
                   : 'bg-white border-[#E8E2DA] text-[#5C5852] hover:bg-[#FAF8F5]'
               }`}
             >
@@ -206,9 +208,9 @@ export const MockTestView: React.FC<MockTestViewProps> = ({
           <button
             onClick={() => onStartMock(questionCount, filterMode === "custom" ? selectedSubjectIds : undefined, isCJ ? difficulty : undefined)}
             disabled={totalEligibleQuestions === 0}
-            className="w-full py-3 bg-[#2A2825] hover:bg-black text-[#FAF8F5] font-medium text-xs rounded-xl shadow-xs transition-colors flex items-center justify-center gap-2 disabled:bg-[#E8E2DA] disabled:text-[#A8A29E] disabled:cursor-not-allowed"
+            className={`w-full py-3 ${theme.primaryBg} ${theme.primaryHover} text-white font-semibold text-xs rounded-xl shadow-xs transition-colors flex items-center justify-center gap-2 disabled:bg-[#E8E2DA] disabled:text-[#A8A29E] disabled:cursor-not-allowed`}
           >
-            <Play className="w-3.5 h-3.5 fill-[#CC785C] text-[#CC785C]" />
+            <Play className="w-3.5 h-3.5 fill-[#FBBC05] text-[#FBBC05]" />
             <span>Generate & Start Mock ({Math.min(questionCount, totalEligibleQuestions)} Questions)</span>
           </button>
         </div>

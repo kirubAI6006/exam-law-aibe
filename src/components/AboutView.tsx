@@ -10,19 +10,19 @@ import {
 
 export const AboutView: React.FC = () => {
   return (
-    <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-16 space-y-10 font-sans">
-      {/* Header */}
-      <div className="bg-white rounded-2xl border border-[#E8E2DA] p-6 sm:p-10 shadow-[0_2px_8px_rgba(0,0,0,0.03)] space-y-4">
-        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1A365D]/5 text-[#1A365D] text-xs font-mono font-medium border border-[#1A365D]/10">
-          <Scale className="w-3.5 h-3.5 text-[#C05621]" />
+    <div className="max-w-6xl mx-auto px-3 sm:px-5 lg:px-8 py-5 sm:py-8 space-y-6 font-sans overflow-x-hidden">
+      {/* Common Screen Header (Yellow + Blue + Rose Theme) */}
+      <div className="bg-gradient-to-r from-[#1E3A8A] via-[#1D4ED8] to-[#BE123C] text-white rounded-2xl border border-[#1E3A8A] p-5 sm:p-8 shadow-sm space-y-3">
+        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FBBC05] text-[#1F2937] text-[11px] font-mono font-bold">
+          <Scale className="w-3.5 h-3.5" />
           <span>Statutory Professional Examination</span>
         </div>
 
-        <h1 className="text-3xl sm:text-4xl font-serif font-bold text-[#1A365D]">
+        <h1 className="text-2xl sm:text-3xl font-serif font-bold text-white">
           About All India Bar Examination (AIBE)
         </h1>
 
-        <p className="text-base text-[#4A5568] font-serif leading-relaxed max-w-3xl">
+        <p className="text-xs sm:text-sm text-white/90 font-serif leading-relaxed max-w-3xl">
           The All India Bar Examination is conducted by the <strong>Bar Council of India (BCI)</strong> to assess an advocate’s capability to practice the profession of law in India. Passing the AIBE awards the advocate a <strong>Certificate of Practice (COP)</strong>, mandatory to practice in Indian Courts of Law.
         </p>
       </div>

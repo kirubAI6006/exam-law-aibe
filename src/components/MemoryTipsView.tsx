@@ -29,11 +29,12 @@ export const MemoryTipsView: React.FC<MemoryTipsViewProps> = ({
   const [recallMode, setRecallMode] = useState(false);
   const [revealedIds, setRevealedIds] = useState<Record<string, boolean>>({});
 
-  const isCJ = examTrack === 'tn-civil-judge';
-  const accentBg = isCJ ? 'bg-[#166534]' : 'bg-[#C70234]';
-  const accentText = isCJ ? 'text-[#166534]' : 'text-[#C70234]';
-  const accentSoft = isCJ ? 'bg-[#E6F4EA] text-[#166534] border-[#166534]/20' : 'bg-[#FCE8EF] text-[#C70234] border-[#C70234]/20';
-  const accentBorderTop = isCJ ? 'border-t-[#166534]' : 'border-t-[#C70234]';
+  // Common screen Yellow + Blue + Rose palette
+  void examTrack;
+  const accentBg = 'bg-[#1D4ED8]';
+  const accentText = 'text-[#1E3A8A]';
+  const accentSoft = 'bg-[#FEF7E0] text-[#92400E] border-[#F59E0B]/50';
+  const accentBorderTop = 'border-t-[#E11D48]';
 
   const filteredSubjects = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
@@ -66,7 +67,7 @@ export const MemoryTipsView: React.FC<MemoryTipsViewProps> = ({
   };
 
   return (
-    <div className="max-w-7xl mx-auto px-3 sm:px-5 lg:px-6 py-3 sm:py-5 space-y-4 font-sans">
+    <div className="max-w-7xl mx-auto px-3 sm:px-5 lg:px-8 py-4 sm:py-5 space-y-4 font-sans overflow-x-hidden">
       {/* Compact Header */}
       <div className={`bg-white rounded-xl border border-[#DADCE0] border-t-4 ${accentBorderTop} p-4 sm:p-5 shadow-xs space-y-3`}>
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">

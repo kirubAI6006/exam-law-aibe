@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { ChevronDown, ChevronUp } from 'lucide-react';
 
-export type CardTone = 'emerald' | 'crimson' | 'navy' | 'amber';
+export type CardTone = 'emerald' | 'crimson' | 'navy' | 'amber' | 'common';
 
 interface CollapsibleSectionCardProps {
   title: string;
@@ -48,6 +48,13 @@ const TONE_MAP: Record<
     titleText: 'text-[#92400E]',
     badgeClass: 'bg-[#FEF7E0] text-[#92400E] border-[#F59E0B]/40',
     iconWrap: 'bg-[#FEF7E0] text-[#B45309]'
+  },
+  common: {
+    borderTop: 'border-t-[#E11D48]',
+    headerBg: 'bg-gradient-to-r from-[#EFF6FF]/70 via-[#FEF7E0]/60 to-[#FFF1F2]/70 hover:from-[#EFF6FF] hover:to-[#FFF1F2]',
+    titleText: 'text-[#1E3A8A]',
+    badgeClass: 'bg-[#FEF7E0] text-[#92400E] border-[#F59E0B]/50',
+    iconWrap: 'bg-[#FFE4E6] text-[#E11D48]'
   }
 };
 

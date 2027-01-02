@@ -49,11 +49,14 @@ export const QuestionBankSearchView: React.FC<QuestionBankSearchViewProps> = ({
   }, [questions, selectedSubject, selectedExam, selectedYear, searchQuery]);
 
   return (
-    <div className="max-w-7xl mx-auto px-3 sm:px-5 py-4 sm:py-5 space-y-4 font-sans">
-      {/* Header */}
-      <div className="pb-3.5 border-b border-[#E8E2DA]">
-        <h1 className="text-xl sm:text-2xl font-serif font-medium text-[#191919]">
-          Question Bank Search & Reference
+    <div className="max-w-7xl mx-auto px-3 sm:px-5 lg:px-8 py-4 sm:py-5 space-y-4 font-sans overflow-x-hidden">
+      {/* Common Screen Header (Yellow + Blue + Rose Theme) */}
+      <div className="bg-white rounded-2xl border border-[#E8E2DA] border-t-4 border-t-[#1D4ED8] p-4 sm:p-5 shadow-xs">
+        <span className="inline-flex items-center px-2.5 py-0.5 rounded-full bg-[#FEF7E0] border border-[#F59E0B]/50 text-[#92400E] text-[10px] font-mono font-bold uppercase mb-1.5">
+          Universal Search · Provisions &amp; Cases
+        </span>
+        <h1 className="text-xl sm:text-2xl font-serif font-bold text-[#1E3A8A]">
+          Question Bank Search &amp; Reference
         </h1>
         <p className="text-xs text-[#5C5852] mt-0.5 font-serif">
           Search questions, statutory sections, and landmark citations across all papers with multi-dimensional filtering.
@@ -81,7 +84,7 @@ export const QuestionBankSearchView: React.FC<QuestionBankSearchViewProps> = ({
               onClick={() => setViewMode('card')}
               className={`p-1.5 rounded-md text-xs flex items-center gap-1.5 transition-colors ${
                 viewMode === 'card'
-                  ? 'bg-[#2A2825] text-white shadow-2xs'
+                  ? 'bg-[#E11D48] text-white shadow-2xs'
                   : 'text-[#5C5852] hover:text-[#191919]'
               }`}
               title="Card View"
@@ -94,7 +97,7 @@ export const QuestionBankSearchView: React.FC<QuestionBankSearchViewProps> = ({
               onClick={() => setViewMode('list')}
               className={`p-1.5 rounded-md text-xs flex items-center gap-1.5 transition-colors ${
                 viewMode === 'list'
-                  ? 'bg-[#2A2825] text-white shadow-2xs'
+                  ? 'bg-[#E11D48] text-white shadow-2xs'
                   : 'text-[#5C5852] hover:text-[#191919]'
               }`}
               title="List View"

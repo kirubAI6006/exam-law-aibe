@@ -1,5 +1,6 @@
 import React, { useState, useMemo } from 'react';
 import type { Exam, Question, ExamTrack } from '../types';
+import { getTrackTheme } from '../utils/themeTokens';
 import { Play, CheckCircle2, LayoutGrid, List, Search, Filter } from 'lucide-react';
 
 interface PreviousPapersViewProps {
@@ -15,6 +16,7 @@ export const PreviousPapersView: React.FC<PreviousPapersViewProps> = ({
   onStartExam
 }) => {
   const isCJ = examTrack === 'tn-civil-judge';
+  const theme = getTrackTheme(examTrack);
   const [viewMode, setViewMode] = useState<'card' | 'list'>('card');
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedYear, setSelectedYear] = useState<string>('all');
@@ -39,7 +41,7 @@ export const PreviousPapersView: React.FC<PreviousPapersViewProps> = ({
   }, [exams, selectedYear, searchQuery]);
 
   return (
-    <div className="max-w-7xl mx-auto px-3 sm:px-5 py-4 sm:py-5 space-y-4 font-sans">
+    <div className="max-w-7xl mx-auto px-3 sm:px-5 lg:px-8 py-4 sm:py-5 space-y-4 font-sans overflow-x-hidden">
       {/* Header */}
       <div className="pb-3.5 border-b border-[#DADCE0]">
         <div className="flex items-center gap-2 mb-1.5">
@@ -104,7 +106,7 @@ export const PreviousPapersView: React.FC<PreviousPapersViewProps> = ({
           <button
             onClick={() => setViewMode('card')}
             className={`p-1.5 rounded-md text-xs flex items-center gap-1.5 transition-colors ${viewMode === 'card'
-                ? 'bg-[#2A2825] text-white shadow-2xs'
+                ? `${theme.primaryBg} text-white shadow-2xs`
                 : 'text-[#5C5852] hover:text-[#191919]'
               }`}
             title="Card View"
@@ -116,7 +118,7 @@ export const PreviousPapersView: React.FC<PreviousPapersViewProps> = ({
           <button
             onClick={() => setViewMode('list')}
             className={`p-1.5 rounded-md text-xs flex items-center gap-1.5 transition-colors ${viewMode === 'list'
-                ? 'bg-[#2A2825] text-white shadow-2xs'
+                ? `${theme.primaryBg} text-white shadow-2xs`
                 : 'text-[#5C5852] hover:text-[#191919]'
               }`}
             title="List View"
@@ -142,11 +144,11 @@ export const PreviousPapersView: React.FC<PreviousPapersViewProps> = ({
             return (
               <div
                 key={exam.id}
-                className="bg-white rounded-2xl border border-[#DADCE0] border-t-4 border-t-[#1A73E8] hover:border-t-[#C70234] p-5 shadow-2xs hover:shadow-md transition-all flex flex-col justify-between space-y-5"
+                className={`bg-white rounded-2xl border border-[#DADCE0] border-t-4 ${theme.borderTop} p-4 sm:p-5 shadow-2xs hover:shadow-md transition-all flex flex-col justify-between space-y-4`}
               >
                 <div>
                   <div className="flex items-center justify-between pb-3 border-b border-[#DADCE0]">
-                    <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-[#1A73E8] bg-[#E8F0FE] border border-[#1A73E8]/20 px-2 py-0.5 rounded-full">
+                    <span className={`text-[10px] font-mono font-bold uppercase tracking-wider px-2 py-0.5 rounded-full border ${theme.accentBadge}`}>
                       {exam.year} Paper
                     </span>
                     <span className="text-xs font-mono text-[#80868B]">
@@ -195,7 +197,7 @@ export const PreviousPapersView: React.FC<PreviousPapersViewProps> = ({
 
                 <button
                   onClick={() => onStartExam(exam)}
-                  className="w-full py-2.5 bg-[#1A73E8] hover:bg-[#1557B0] text-white font-semibold rounded-xl text-xs shadow-xs transition-colors flex items-center justify-center gap-2 cursor-pointer"
+                  className={`w-full py-2.5 ${theme.primaryBg} ${theme.primaryHover} text-white font-semibold rounded-xl text-xs shadow-xs transition-colors flex items-center justify-center gap-2 cursor-pointer`}
                 >
                   <Play className="w-3.5 h-3.5 fill-white text-white" />
                   <span>Start Full Simulation</span>
@@ -246,9 +248,9 @@ export const PreviousPapersView: React.FC<PreviousPapersViewProps> = ({
                     <td className="px-4 py-3.5 text-right">
                       <button
                         onClick={() => onStartExam(exam)}
-                        className="px-3 py-1 bg-[#2A2825] hover:bg-black text-[#FAF8F5] font-medium rounded-lg text-xs shadow-2xs transition-colors inline-flex items-center gap-1.5"
+                        className={`px-3 py-1 ${theme.primaryBg} ${theme.primaryHover} text-white font-medium rounded-lg text-xs shadow-2xs transition-colors inline-flex items-center gap-1.5`}
                       >
-                        <Play className="w-3 h-3 fill-[#CC785C] text-[#CC785C]" />
+                        <Play className="w-3 h-3 fill-[#FBBC05] text-[#FBBC05]" />
                         <span>Start</span>
                       </button>
                     </td>

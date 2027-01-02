@@ -99,16 +99,16 @@ export const LandmarkJudgementsView: React.FC = () => {
   };
 
   return (
-    <div className="max-w-7xl mx-auto px-3 sm:px-5 lg:px-6 py-3 sm:py-5 space-y-3.5 font-sans">
-      {/* Hero Header */}
-      <div className="bg-white rounded-xl border border-[#E8E2DA] p-4 sm:p-5 shadow-xs space-y-3">
+    <div className="max-w-7xl mx-auto px-3 sm:px-5 lg:px-8 py-4 sm:py-5 space-y-4 font-sans overflow-x-hidden">
+      {/* Common Screen Hero Header (Yellow + Blue + Rose Theme) */}
+      <div className="bg-white rounded-2xl border border-[#E8E2DA] border-t-4 border-t-[#E11D48] p-4 sm:p-5 shadow-xs space-y-3">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">
           <div className="space-y-1">
-            <div className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-[#E6F4EA] border border-[#166534]/20 text-[#166534] text-[10px] font-mono font-semibold">
-              <Scale className="w-3 h-3 text-[#166534]" />
-              <span>Judiciary & AIBE Case Law Library</span>
+            <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#FEF7E0] border border-[#F59E0B]/50 text-[#92400E] text-[10px] font-mono font-bold">
+              <Scale className="w-3 h-3 text-[#E11D48]" />
+              <span>Judiciary &amp; AIBE Case Law Library</span>
             </div>
-            <h1 className="text-xl sm:text-2xl font-serif font-bold text-[#202124]">
+            <h1 className="text-xl sm:text-2xl font-serif font-bold text-[#1E3A8A]">
               Landmark Judgements
             </h1>
             <p className="text-xs text-[#5F6368] font-serif max-w-2xl">
@@ -117,19 +117,19 @@ export const LandmarkJudgementsView: React.FC = () => {
           </div>
 
           <div className="grid grid-cols-3 gap-2 shrink-0">
-            <div className="px-2.5 py-1.5 rounded-lg bg-[#FAF8F5] border border-[#E8E2DA] text-center">
-              <span className="block font-serif text-base sm:text-lg font-bold text-[#166534]">
+            <div className="px-2.5 py-1.5 rounded-lg bg-[#EFF6FF] border border-[#1D4ED8]/20 text-center">
+              <span className="block font-serif text-base sm:text-lg font-bold text-[#1D4ED8]">
                 {LANDMARK_JUDGEMENTS.length}
               </span>
-              <span className="text-[10px] font-mono text-[#718096] uppercase">Cases</span>
+              <span className="text-[10px] font-mono text-[#1E3A8A] uppercase">Cases</span>
             </div>
-            <div className="px-2.5 py-1.5 rounded-lg bg-[#FAF8F5] border border-[#E8E2DA] text-center">
-              <span className="block font-serif text-base sm:text-lg font-bold text-[#166534]">
+            <div className="px-2.5 py-1.5 rounded-lg bg-[#FFF1F2] border border-[#E11D48]/20 text-center">
+              <span className="block font-serif text-base sm:text-lg font-bold text-[#E11D48]">
                 {LANDMARK_SUBJECTS.length}
               </span>
-              <span className="text-[10px] font-mono text-[#718096] uppercase">Subjects</span>
+              <span className="text-[10px] font-mono text-[#9F1239] uppercase">Subjects</span>
             </div>
-            <div className="px-2.5 py-1.5 rounded-lg bg-[#FEF7E0] border border-[#F59E0B]/30 text-center">
+            <div className="px-2.5 py-1.5 rounded-lg bg-[#FEF7E0] border border-[#F59E0B]/40 text-center">
               <span className="block font-serif text-base sm:text-lg font-bold text-[#B45309]">
                 {filtered.length}
               </span>
