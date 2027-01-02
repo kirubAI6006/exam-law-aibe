@@ -35,7 +35,7 @@ export const MindmapsFlowchartsView: React.FC<MindmapsFlowchartsViewProps> = ({
     JUDGEMENT_CHAINS.find(c => c.id === selectedChainId) || JUDGEMENT_CHAINS[0];
 
   return (
-    <div className="max-w-7xl mx-auto px-3 sm:px-5 lg:px-6 py-3 sm:py-5 space-y-4 font-sans">
+    <div className="max-w-7xl mx-auto px-3 sm:px-5 lg:px-6 py-3 sm:py-5 space-y-4 font-sans overflow-x-hidden">
       {/* Compact Header */}
       <div className={`bg-white rounded-xl border border-[#DADCE0] border-t-4 ${accentBorderTop} p-4 sm:p-5 shadow-xs space-y-3`}>
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">
@@ -80,15 +80,15 @@ export const MindmapsFlowchartsView: React.FC<MindmapsFlowchartsViewProps> = ({
           </div>
         </div>
 
-        {/* Selector Pills (Swipeable on mobile, wrapped on tablet/desktop) */}
-        <div className="flex sm:flex-wrap items-center gap-1.5 pt-2 pb-1.5 sm:pb-0 border-t border-[#F0ECE6] overflow-x-auto sm:overflow-visible -mx-1 px-1 [&>button]:shrink-0 [&>button]:whitespace-nowrap">
+        {/* Selector Pills (2-Col Grid on Mobile, Wrapped on Tablet/Desktop) */}
+        <div className="grid grid-cols-2 sm:flex sm:flex-wrap items-stretch sm:items-center gap-1.5 pt-2 border-t border-[#F0ECE6]">
           {activeTab === 'subjects'
             ? SUBJECT_FLOWCHARTS.map(f => (
                 <button
                   key={f.id}
                   type="button"
                   onClick={() => setSelectedFlowId(f.id)}
-                  className={`px-2.5 py-1 rounded-lg text-xs font-semibold border transition-colors ${
+                  className={`px-2.5 py-1.5 sm:py-1 rounded-lg text-xs font-semibold border transition-colors text-left leading-tight ${
                     selectedFlowId === f.id
                       ? 'bg-[#FBBC05] text-[#202124] border-[#F59E0B] shadow-2xs'
                       : 'bg-[#F8F9FA] text-[#202124] border-[#DADCE0] hover:bg-white'
@@ -102,7 +102,7 @@ export const MindmapsFlowchartsView: React.FC<MindmapsFlowchartsViewProps> = ({
                   key={c.id}
                   type="button"
                   onClick={() => setSelectedChainId(c.id)}
-                  className={`px-2.5 py-1 rounded-lg text-xs font-semibold border transition-colors ${
+                  className={`px-2.5 py-1.5 sm:py-1 rounded-lg text-xs font-semibold border transition-colors text-left leading-tight ${
                     selectedChainId === c.id
                       ? 'bg-[#FBBC05] text-[#202124] border-[#F59E0B] shadow-2xs'
                       : 'bg-[#F8F9FA] text-[#202124] border-[#DADCE0] hover:bg-white'

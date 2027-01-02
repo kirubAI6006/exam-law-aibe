@@ -282,11 +282,11 @@ export const CivilJudgeHomeView: React.FC<CivilJudgeHomeViewProps> = ({
             </div>
           </div>
 
-          {/* Section C: Visual Learning, Mindmaps & Memory Tools Quick Strip (Same Compact Pill Style as Mocks) */}
-          <div className="space-y-2 p-3 rounded-xl bg-[#E6F4EA]/40 border border-[#166534]/25">
-            <div className="flex items-center justify-between gap-2">
+          {/* Section C: Visual Learning, Mindmaps & Memory Tools Quick Strip (Mobile-Friendly 2-Col Grid) */}
+          <div className="space-y-2 p-3 rounded-xl bg-[#E6F4EA]/40 border border-[#166534]/25 overflow-hidden">
+            <div className="flex flex-wrap items-center justify-between gap-2">
               <span className="text-[11px] font-mono font-bold text-[#166534] uppercase tracking-wider flex items-center gap-1.5">
-                <Network className="w-3.5 h-3.5 text-[#166534]" />
+                <Network className="w-3.5 h-3.5 text-[#166534] shrink-0" />
                 <span>Visual Learning, Mind Maps &amp; Flowcharts:</span>
               </span>
               <button
@@ -298,7 +298,7 @@ export const CivilJudgeHomeView: React.FC<CivilJudgeHomeViewProps> = ({
               </button>
             </div>
 
-            <div className="flex sm:flex-wrap items-center gap-1.5 overflow-x-auto sm:overflow-visible pb-1.5 sm:pb-0 -mx-1 px-1 [&>button]:shrink-0 [&>button]:whitespace-nowrap">
+            <div className="grid grid-cols-2 sm:flex sm:flex-wrap items-stretch sm:items-center gap-1.5 pt-1 [&>button]:text-center [&>button]:sm:text-left [&>button]:leading-tight [&>button]:py-1.5 [&>button]:sm:py-1">
               <button
                 onClick={() => onNavigate('visual-learning', 'constitution')}
                 className="px-2.5 py-1 rounded-md font-mono text-[11px] transition-all border bg-[#166534] text-white font-bold border-[#166534] hover:bg-[#14532D]"

@@ -193,7 +193,7 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
   return (
     <div
       className={`${
-        fullScreen ? 'fixed inset-0 z-50 bg-[#FAF8F5] overflow-y-auto p-3 sm:p-5' : 'max-w-7xl mx-auto px-3 sm:px-5 lg:px-6 py-3 sm:py-5'
+        fullScreen ? 'fixed inset-0 z-50 bg-[#FAF8F5] overflow-y-auto overflow-x-hidden p-3 sm:p-5' : 'max-w-7xl mx-auto px-3 sm:px-5 lg:px-6 py-3 sm:py-5 overflow-x-hidden'
       } space-y-4 font-sans`}
     >
       {/* Top Global Visual Learning Header */}
@@ -271,8 +271,8 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
           </div>
         </div>
 
-        {/* 15-Subject Pill Selector (Horizontal swipe on mobile, wrapped grid on tablet/desktop) */}
-        <div className="flex sm:flex-wrap gap-1.5 pt-2 pb-1 sm:pb-0 border-t border-[#F0ECE6] overflow-x-auto sm:overflow-visible -mx-1 px-1 print:hidden">
+        {/* 15-Subject Pill Selector (Clean 2-Col Grid on Mobile, Wrapped Pills on Tablet/Desktop) */}
+        <div className="grid grid-cols-2 sm:flex sm:flex-wrap gap-1.5 pt-2 border-t border-[#F0ECE6] print:hidden">
           {filteredSubjects.map(subj => {
             const active = subj.id === activeSubject.id;
             const isComplete = subj.status === 'complete';
@@ -282,7 +282,7 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
                 key={subj.id}
                 type="button"
                 onClick={() => handleSelectSubject(subj)}
-                className={`shrink-0 px-2.5 py-1.5 sm:py-1 rounded-lg text-xs font-semibold border transition-all inline-flex items-center gap-1 whitespace-nowrap ${
+                className={`min-w-0 px-2.5 py-1.5 sm:py-1 rounded-lg text-xs font-semibold border transition-all inline-flex items-center gap-1 ${
                   active
                     ? `${accentBg} text-white border-transparent shadow-xs`
                     : isComplete
@@ -299,7 +299,7 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
                 ) : (
                   <Clock className="w-3 h-3 shrink-0 opacity-70" />
                 )}
-                <span>{subj.shortName}</span>
+                <span className="truncate">{subj.shortName}</span>
               </button>
             );
           })}
@@ -341,9 +341,9 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
           )}
         </div>
 
-        {/* Sub-module Tabs */}
+        {/* Sub-module Tabs (Wrapped cleanly on mobile, zero horizontal overflow) */}
         {activeSubject.status === 'complete' && (
-          <div className="flex items-center gap-1.5 overflow-x-auto pb-1.5 -mx-1 px-1 border-t border-[#F0ECE6] pt-2.5 print:hidden">
+          <div className="flex flex-wrap items-center gap-1.5 border-t border-[#F0ECE6] pt-2.5 print:hidden">
             {[
               { id: 'mindmap' as VisualTab, label: `Mind Maps (${allSubjectMaps.length})`, icon: Network },
               ...(activeSubject.interactiveMapPath
