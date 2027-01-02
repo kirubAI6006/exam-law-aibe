@@ -18,6 +18,57 @@ interface MindMapViewerProps {
   bookmarkedNodeIds?: string[];
 }
 
+const BRANCH_PALETTES = [
+  {
+    chapter: 'bg-[#EFF6FF] text-[#1E3A8A] border-[#93C5FD] border-l-4 border-l-[#2563EB]',
+    rail: 'border-l-[#93C5FD]',
+    child: 'bg-white text-[#1E293B] border-[#DBEAFE] hover:border-[#3B82F6]',
+    focusBtn: 'bg-white text-[#1D4ED8] border-[#93C5FD] hover:bg-[#1D4ED8] hover:text-white',
+    focusBtnOn: 'bg-[#1D4ED8] text-white border-[#1D4ED8]',
+  },
+  {
+    chapter: 'bg-[#ECFDF5] text-[#065F46] border-[#6EE7B7] border-l-4 border-l-[#059669]',
+    rail: 'border-l-[#6EE7B7]',
+    child: 'bg-white text-[#1E293B] border-[#D1FAE5] hover:border-[#10B981]',
+    focusBtn: 'bg-white text-[#047857] border-[#6EE7B7] hover:bg-[#059669] hover:text-white',
+    focusBtnOn: 'bg-[#059669] text-white border-[#059669]',
+  },
+  {
+    chapter: 'bg-[#FEF7E0] text-[#92400E] border-[#FCD34D] border-l-4 border-l-[#D97706]',
+    rail: 'border-l-[#FCD34D]',
+    child: 'bg-white text-[#1E293B] border-[#FEF3C7] hover:border-[#F59E0B]',
+    focusBtn: 'bg-white text-[#B45309] border-[#FCD34D] hover:bg-[#D97706] hover:text-white',
+    focusBtnOn: 'bg-[#D97706] text-white border-[#D97706]',
+  },
+  {
+    chapter: 'bg-[#FFF1F2] text-[#9F1239] border-[#FDA4AF] border-l-4 border-l-[#E11D48]',
+    rail: 'border-l-[#FDA4AF]',
+    child: 'bg-white text-[#1E293B] border-[#FFE4E6] hover:border-[#F43F5E]',
+    focusBtn: 'bg-white text-[#BE123C] border-[#FDA4AF] hover:bg-[#E11D48] hover:text-white',
+    focusBtnOn: 'bg-[#E11D48] text-white border-[#E11D48]',
+  },
+  {
+    chapter: 'bg-[#EEF2FF] text-[#3730A3] border-[#A5B4FC] border-l-4 border-l-[#4F46E5]',
+    rail: 'border-l-[#A5B4FC]',
+    child: 'bg-white text-[#1E293B] border-[#E0E7FF] hover:border-[#6366F1]',
+    focusBtn: 'bg-white text-[#4338CA] border-[#A5B4FC] hover:bg-[#4F46E5] hover:text-white',
+    focusBtnOn: 'bg-[#4F46E5] text-white border-[#4F46E5]',
+  },
+  {
+    chapter: 'bg-[#F0FDFA] text-[#115E59] border-[#5EEAD4] border-l-4 border-l-[#0D9488]',
+    rail: 'border-l-[#5EEAD4]',
+    child: 'bg-white text-[#1E293B] border-[#CCFBF1] hover:border-[#14B8A6]',
+    focusBtn: 'bg-white text-[#0F766E] border-[#5EEAD4] hover:bg-[#0D9488] hover:text-white',
+    focusBtnOn: 'bg-[#0D9488] text-white border-[#0D9488]',
+  },
+];
+
+function getImportanceBadge(imp: string): string {
+  if (imp === 'Critical') return 'bg-[#FFF1F2] text-[#BE123C] border-[#FDA4AF]';
+  if (imp === 'High') return 'bg-[#FEF7E0] text-[#92400E] border-[#FCD34D]';
+  return 'bg-[#EFF6FF] text-[#1D4ED8] border-[#BFDBFE]';
+}
+
 export const MindMapViewer: React.FC<MindMapViewerProps> = ({
   rootNode,
   selectedNodeId,
@@ -33,17 +84,18 @@ export const MindMapViewer: React.FC<MindMapViewerProps> = ({
     setCollapsedIds(prev => ({ ...prev, [id]: !prev[id] }));
   };
 
-  const renderNode = (node: VisualMindNode, depth: number) => {
+  const renderNode = (node: VisualMindNode, depth: number, branchIdx = 0) => {
     const isCollapsed = Boolean(collapsedIds[node.id]);
     const isSelected = selectedNodeId === node.id;
     const hasChildren = Boolean(node.children && node.children.length > 0);
+    const palette = BRANCH_PALETTES[branchIdx % BRANCH_PALETTES.length];
 
     const levelStyle =
       node.level === 'subject'
-        ? 'bg-[#166534] text-white border-[#166534]'
+        ? 'bg-gradient-to-r from-[#1E3A8A] via-[#1D4ED8] to-[#0F766E] text-white border-[#1E3A8A] shadow-sm'
         : node.level === 'chapter'
-        ? 'bg-[#E6F4EA] text-[#166534] border-[#166534]/40'
-        : 'bg-white text-[#202124] border-[#DADCE0]';
+        ? palette.chapter
+        : palette.child;
 
     const visibleChildren =
       node.level === 'subject' && focusBranchId
@@ -51,7 +103,10 @@ export const MindMapViewer: React.FC<MindMapViewerProps> = ({
         : node.children || [];
 
     return (
-      <div key={node.id} className={depth > 0 ? 'ml-2.5 sm:ml-6 pl-2 sm:pl-3 border-l-2 border-[#DADCE0] mt-2' : ''}>
+      <div
+        key={node.id}
+        className={depth > 0 ? `ml-2.5 sm:ml-6 pl-2.5 sm:pl-3.5 border-l-2 ${palette.rail} mt-2` : ''}
+      >
         <div
           role="treeitem"
           aria-expanded={hasChildren ? !isCollapsed : undefined}
@@ -69,8 +124,8 @@ export const MindMapViewer: React.FC<MindMapViewerProps> = ({
               toggleCollapse(node.id);
             }
           }}
-          className={`rounded-xl border p-2.5 sm:p-3 cursor-pointer transition-all overflow-hidden ${levelStyle} ${
-            isSelected ? 'ring-2 ring-[#FBBC05] shadow-sm' : 'hover:border-[#166534]'
+          className={`rounded-xl border p-2.5 sm:p-3.5 cursor-pointer transition-all overflow-hidden ${levelStyle} ${
+            isSelected ? 'ring-2 ring-[#F59E0B] shadow-md' : 'shadow-2xs'
           }`}
         >
           <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-1.5 sm:gap-2">
@@ -91,24 +146,24 @@ export const MindMapViewer: React.FC<MindMapViewerProps> = ({
               <div className="min-w-0 flex-1">
                 <div className="font-serif font-bold text-[14px] sm:text-[15px] leading-snug break-words">
                   {bookmarkedNodeIds.includes(node.id) && (
-                    <span className="text-[#D97706] mr-1" aria-label="Bookmarked">★</span>
+                    <span className="text-[#F59E0B] mr-1" aria-label="Bookmarked">★</span>
                   )}
                   {node.title}
                 </div>
                 {!revisionMode && (
-                  <p className={`text-[13px] sm:text-xs mt-1 leading-relaxed break-words ${node.level === 'subject' ? 'text-white/95' : 'text-[#4A5568]'}`}>
+                  <p className={`text-[13px] sm:text-xs mt-1 leading-relaxed break-words ${node.level === 'subject' ? 'text-white/95' : 'text-[#334155]'}`}>
                     {node.shortExplanation}
                   </p>
                 )}
               </div>
             </div>
 
-            <div className="flex items-center flex-wrap gap-1 sm:shrink-0 sm:max-w-[42%] sm:justify-end">
+            <div className="flex items-center flex-wrap gap-1 sm:shrink-0 sm:max-w-[44%] sm:justify-end">
               <span
-                className={`text-[10px] font-mono px-1.5 py-0.5 rounded border break-words leading-tight ${
+                className={`text-[10px] font-mono font-bold px-2 py-0.5 rounded-md border break-words leading-tight ${
                   node.level === 'subject'
-                    ? 'bg-white/15 border-white/30 text-white'
-                    : 'bg-[#FEF7E0] border-[#F59E0B]/40 text-[#92400E]'
+                    ? 'bg-white/20 border-white/30 text-[#FDE047]'
+                    : 'bg-[#FEF7E0] border-[#F59E0B]/50 text-[#92400E]'
                 }`}
               >
                 {node.statutory.provision}
@@ -121,10 +176,8 @@ export const MindMapViewer: React.FC<MindMapViewerProps> = ({
                     e.stopPropagation();
                     setFocusBranchId(prev => (prev === node.id ? null : node.id));
                   }}
-                  className={`p-1 rounded border text-[10px] shrink-0 ${
-                    focusBranchId === node.id
-                      ? 'bg-[#166534] text-white border-[#166534]'
-                      : 'bg-white text-[#166534] border-[#166534]/30 hover:bg-[#166534] hover:text-white'
+                  className={`p-1 rounded-md border text-[10px] shrink-0 transition-colors ${
+                    focusBranchId === node.id ? palette.focusBtnOn : palette.focusBtn
                   }`}
                 >
                   <Focus className="w-3 h-3" />
@@ -134,19 +187,23 @@ export const MindMapViewer: React.FC<MindMapViewerProps> = ({
           </div>
 
           {!revisionMode && node.statutory.verificationStatus === 'Verified' && node.level !== 'subject' && (
-            <div className="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[10px] font-mono text-[#5F6368]">
-              <span className="inline-flex items-center gap-0.5 text-[#166534]">
-                <CheckCircle2 className="w-3 h-3 shrink-0" />
+            <div className="mt-2 flex flex-wrap items-center gap-1.5 text-[10px] font-mono">
+              <span className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-800 border border-emerald-200 font-semibold">
+                <CheckCircle2 className="w-3 h-3 shrink-0 text-emerald-600" />
                 <span className="break-words">{node.statutory.lawVersion}</span>
               </span>
-              <span>· {node.examImportance}</span>
+              <span className={`px-1.5 py-0.5 rounded border font-bold ${getImportanceBadge(node.examImportance)}`}>
+                {node.examImportance}
+              </span>
             </div>
           )}
         </div>
 
         {hasChildren && !isCollapsed && (
           <div role="group">
-            {visibleChildren.map(child => renderNode(child, depth + 1))}
+            {visibleChildren.map((child, idx) =>
+              renderNode(child, depth + 1, depth === 0 ? idx : branchIdx)
+            )}
           </div>
         )}
       </div>

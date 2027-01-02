@@ -17,39 +17,39 @@ function shapeStyle(shape: FlowchartNodeShape): { wrapper: string; badge: string
   switch (shape) {
     case 'terminator':
       return {
-        wrapper: 'rounded-2xl sm:rounded-full bg-[#166534] text-white border-[#166534] px-3.5 sm:px-5 py-3',
-        badge: 'bg-white/20 text-white border-white/30',
+        wrapper: 'rounded-2xl bg-gradient-to-r from-[#1E3A8A] to-[#0F766E] text-white border-[#1E3A8A] px-4 py-3.5 shadow-xs',
+        badge: 'bg-white/20 text-[#FDE047] border-white/30',
         label: 'START / TERMINATOR'
       };
     case 'decision':
       return {
-        wrapper: 'rounded-xl bg-[#FEF7E0] text-[#202124] border-2 border-[#D97706] p-3.5',
-        badge: 'bg-[#FBBC05] text-[#202124] border-[#D97706]',
-        label: '◆ DECISION'
+        wrapper: 'rounded-xl bg-[#FEF7E0] text-[#1E293B] border-2 border-[#D97706] p-3.5 shadow-2xs',
+        badge: 'bg-[#F59E0B] text-white border-[#D97706]',
+        label: '◆ DECISION GATE'
       };
     case 'document':
       return {
-        wrapper: 'rounded-xl rounded-tr-none bg-[#E8F0FE] text-[#202124] border border-[#1A73E8]/50 p-3.5',
-        badge: 'bg-white text-[#1A73E8] border-[#1A73E8]/30',
-        label: 'DOCUMENT'
+        wrapper: 'rounded-xl rounded-tr-none bg-[#EFF6FF] text-[#1E293B] border-2 border-[#3B82F6]/60 p-3.5 shadow-2xs',
+        badge: 'bg-[#1D4ED8] text-white border-[#1D4ED8]',
+        label: 'DOCUMENT / PLEADING'
       };
     case 'exception':
       return {
-        wrapper: 'rounded-xl bg-[#FEF2F2] text-[#7F1D1D] border border-dashed border-[#DC2626] p-3.5',
-        badge: 'bg-white text-[#DC2626] border-[#FCA5A5]',
-        label: 'EXCEPTION BRANCH'
+        wrapper: 'rounded-xl bg-[#FFF1F2] text-[#881337] border-2 border-dashed border-[#E11D48] p-3.5 shadow-2xs',
+        badge: 'bg-[#E11D48] text-white border-[#E11D48]',
+        label: 'EXCEPTION / BAR'
       };
     case 'outcome':
       return {
-        wrapper: 'rounded-2xl bg-[#E6F4EA] text-[#166534] border-2 border-[#166534] p-3.5',
-        badge: 'bg-[#166534] text-white border-[#166534]',
+        wrapper: 'rounded-2xl bg-[#ECFDF5] text-[#065F46] border-2 border-[#059669] p-3.5 shadow-2xs',
+        badge: 'bg-[#059669] text-white border-[#059669]',
         label: 'OUTCOME / REMEDY'
       };
     default:
       return {
-        wrapper: 'rounded-xl bg-white text-[#202124] border border-[#DADCE0] p-3.5',
-        badge: 'bg-[#F1F3F4] text-[#4A5568] border-[#DADCE0]',
-        label: 'PROCESS'
+        wrapper: 'rounded-xl bg-[#F0F9FF] text-[#0F172A] border border-[#7DD3FC] p-3.5 shadow-2xs',
+        badge: 'bg-[#0284C7] text-white border-[#0284C7]',
+        label: 'PROCESS STEP'
       };
   }
 }
