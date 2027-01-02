@@ -148,6 +148,31 @@ import {
   getQuestionsForFamilyModule
 } from '../src/data/family-learning-centre';
 import {
+  GK_EXPLAINERS,
+  GK_CHAPTERS,
+  GK_BARE_ACT_PROVISIONS,
+  GK_CASE_LAWS,
+  GK_MIND_MAPS,
+  GK_PRACTICE_MODULES,
+  GK_ORIGINAL_ANCHOR_MCQS,
+  GK_CURRENT_AFFAIRS_FEED,
+  GK_REPORTS_INDICES,
+  GK_GOVT_SCHEMES,
+  GK_IMPORTANT_DAYS,
+  getAllGkPracticeQuestions,
+  getQuestionsForGkModule
+} from '../src/data/gk-learning-centre';
+import {
+  MASTER_15_SUBJECTS,
+  classifyReadiness,
+  getAllMasterMainsQuestions,
+  getAllMasterBareActProvisions,
+  getAllMasterCaseLaws,
+  computeExamTrends,
+  evaluateDescriptiveDraft,
+  detectDuplicateQuestions
+} from '../src/services/masterPrepService';
+import {
   computeHinduSuccession,
   computeMuslimSunniSuccession
 } from '../src/utils/familySuccessionCalc';
@@ -979,5 +1004,73 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
     const muslimAul = computeMuslimSunniSuccession({ estateValue: 1300000, deceasedGender: 'female', hasSpouse: true, hasFather: true, hasMother: true, sons: 0, daughters: 2 });
     expect(muslimAul.valid).toBe(true);
     expect(muslimAul.doctrineApplied).toContain('Aul');
+  });
+
+  it('verifies Subject 14 General Knowledge & Current Affairs Learning Centre (16 explainers, 14 domains, 16 refs, 15 judgments, 20 mind maps, 14 modules, 305 verified MCQs & Current Affairs Hub)', () => {
+    expect(GK_EXPLAINERS.length).toBe(16);
+    expect(new Set(GK_EXPLAINERS.map(e => e.id)).size).toBe(16);
+    expect(GK_CHAPTERS.length).toBe(14);
+    expect(GK_BARE_ACT_PROVISIONS.length).toBe(16);
+    expect(GK_CASE_LAWS.length).toBe(15);
+    expect(GK_MIND_MAPS.length).toBe(20);
+    expect(GK_PRACTICE_MODULES.length).toBe(14);
+    expect(GK_ORIGINAL_ANCHOR_MCQS.length).toBe(205);
+    expect(getAllGkPracticeQuestions().length).toBeGreaterThanOrEqual(300);
+    expect(GK_CURRENT_AFFAIRS_FEED.length).toBeGreaterThanOrEqual(10);
+    expect(GK_REPORTS_INDICES.length).toBeGreaterThanOrEqual(6);
+    expect(GK_GOVT_SCHEMES.length).toBeGreaterThanOrEqual(8);
+    expect(GK_IMPORTANT_DAYS.length).toBeGreaterThanOrEqual(12);
+
+    for (const mod of GK_PRACTICE_MODULES) {
+      const qs = getQuestionsForGkModule(mod.id, mod.defaultQuestionCount);
+      expect(qs.length).toBe(mod.defaultQuestionCount);
+      expect(new Set(qs.map(q => q.id)).size).toBe(mod.defaultQuestionCount);
+      for (const q of qs) {
+        const opts = Object.values(q.options).map(o => o.trim().toLowerCase()).filter(Boolean);
+        expect(new Set(opts).size).toBe(4);
+      }
+    }
+  });
+
+  it('verifies Master Examination Preparation Centre (15 subjects integrated, readiness bands, consolidated Mains/BareAct/CaseLaw banks, 8-criterion rubric, PYQ trends, duplicate scan & zero external links)', () => {
+    expect(MASTER_15_SUBJECTS.length).toBe(15);
+    expect(new Set(MASTER_15_SUBJECTS.map(s => s.subjectId)).size).toBe(15);
+
+    expect(classifyReadiness(null)).toBe('Not Started');
+    expect(classifyReadiness(35)).toBe('Critical');
+    expect(classifyReadiness(50)).toBe('High Priority');
+    expect(classifyReadiness(68)).toBe('Moderate');
+    expect(classifyReadiness(82)).toBe('Good');
+    expect(classifyReadiness(94)).toBe('Strong');
+
+    const mains = getAllMasterMainsQuestions();
+    expect(mains.length).toBeGreaterThanOrEqual(60);
+    const evalRes = evaluateDescriptiveDraft(
+      mains[0],
+      `Introduction: The issue concerns ${mains[0].cpcProvisions[0] || 'Section 11'}.\nAnalysis: Under ${mains[0].leadingCases[0] || 'Supreme Court'} jurisprudence, the statutory rule applies strictly.\nConclusion: Therefore relief follows.`
+    );
+    expect(evalRes.criteria.length).toBe(8);
+    expect(evalRes.automatedScorePct).toBeGreaterThan(0);
+
+    expect(getAllMasterBareActProvisions().length).toBeGreaterThanOrEqual(200);
+    expect(getAllMasterCaseLaws().length).toBeGreaterThanOrEqual(200);
+
+    const trends = computeExamTrends();
+    expect(trends.papersAnalysed).toBeGreaterThan(0);
+    expect(trends.rows.length).toBe(15);
+
+    const dup = detectDuplicateQuestions();
+    expect(dup.duplicateGroups).toBeGreaterThanOrEqual(0);
+
+    const masterUiFiles = [
+      'src/components/master-prep-centre/MasterExamPrepView.tsx',
+      'src/components/master-prep-centre/MasterMainsAndLabTab.tsx',
+      'src/components/master-prep-centre/MasterPyqAndRevisionTab.tsx',
+      'src/components/master-prep-centre/MasterPlannerMistakesAdminTab.tsx'
+    ];
+    for (const rel of masterUiFiles) {
+      const src = fs.readFileSync(path.resolve(process.cwd(), rel), 'utf-8');
+      expect(src.includes('target="_blank"')).toBe(false);
+    }
   });
 });

@@ -163,6 +163,22 @@ import {
   getQuestionsForFamilyModule
 } from '../../data/family-learning-centre';
 import {
+  GK_EXPLAINERS,
+  GK_CHAPTERS,
+  GK_BARE_ACT_PROVISIONS,
+  GK_CASE_LAWS,
+  GK_MIND_MAPS,
+  GK_PRACTICE_MODULES,
+  GK_MAINS_QUESTIONS,
+  GK_REVISION_CHEATSHEET,
+  GK_CURRENT_AFFAIRS_FEED,
+  GK_REPORTS_INDICES,
+  GK_GOVT_SCHEMES,
+  GK_IMPORTANT_DAYS,
+  getQuestionsForGkModule,
+  type CurrentAffairsCategory
+} from '../../data/gk-learning-centre';
+import {
   computeHinduSuccession,
   computeMuslimSunniSuccession
 } from '../../utils/familySuccessionCalc';
@@ -1755,5 +1771,192 @@ export const FamilyLearningCentreView: React.FC<{ onBack?: () => void }> = ({ on
   <div className="space-y-4">
     <SubjectLearningCentreView config={FAMILY_CONFIG} onBack={onBack} />
     <FamilySuccessionLabPanel />
+  </div>
+);
+
+const GK_CONFIG: SubjectLearningCentreConfig = {
+  storageKey: 'gk_lc_v1',
+  breadcrumb: 'General Knowledge & Current Affairs › Subject 14',
+  title: 'General Knowledge & Current Affairs Learning Centre — History, Polity, Geography, Economy, Science, TN & Current Affairs (100% In-App)',
+  shortLabel: 'GK & Current Affairs',
+  bareActLabel: 'GK Domain Reference',
+  statutoryLabel: 'GK & Current Affairs',
+  revisionLeftTitle: 'Key Dates, Timelines & Constitutional Milestones',
+  revisionRightTitle: 'High-Frequency GK Facts, TN Milestones & Traps',
+  partsTabLabel: '14 GK Domains',
+  explainers: GK_EXPLAINERS,
+  parts: GK_CHAPTERS,
+  bareActProvisions: GK_BARE_ACT_PROVISIONS,
+  caseLaws: GK_CASE_LAWS,
+  mindMaps: GK_MIND_MAPS,
+  practiceModules: GK_PRACTICE_MODULES,
+  mainsQuestions: GK_MAINS_QUESTIONS,
+  revisionCheatsheet: GK_REVISION_CHEATSHEET,
+  getQuestionsForModule: getQuestionsForGkModule
+};
+
+const GkCurrentAffairsHubPanel: React.FC = () => {
+  const [hubTab, setHubTab] = useState<'feed' | 'indices' | 'schemes' | 'days'>('feed');
+  const [catFilter, setCatFilter] = useState<'All' | CurrentAffairsCategory>('All');
+  const [yearFilter, setYearFilter] = useState<'All' | '2025' | '2024' | '2023'>('All');
+  const [query, setQuery] = useState('');
+
+  const filteredFeed = GK_CURRENT_AFFAIRS_FEED.filter(item => {
+    if (catFilter !== 'All' && item.category !== catFilter) return false;
+    if (yearFilter !== 'All' && item.periodTag !== yearFilter) return false;
+    const q = query.trim().toLowerCase();
+    if (!q) return true;
+    return (
+      item.headline.toLowerCase().includes(q) ||
+      item.shortExplanation.toLowerCase().includes(q) ||
+      item.relatedSubject.toLowerCase().includes(q)
+    );
+  });
+
+  const categories: ('All' | CurrentAffairsCategory)[] = [
+    'All',
+    'Legal & Judiciary',
+    'Tamil Nadu',
+    'National',
+    'Economy',
+    'Science & Tech',
+    'Environment',
+    'Schemes & Indices'
+  ];
+
+  return (
+    <div className="bg-white border border-[#E8E2DA] rounded-2xl p-4 shadow-xs space-y-3">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <div className="text-[10px] font-mono uppercase text-[#0E7490] font-bold">
+            Interactive In-App Hub • Verified Dates &amp; Official Sources (Zero External Redirects)
+          </div>
+          <h3 className="font-serif text-base font-bold text-[#1A365D]">
+            Current Affairs Feed, Global Indices, Schemes &amp; Important Days
+          </h3>
+        </div>
+        <div className="flex flex-wrap gap-1.5">
+          {[
+            { id: 'feed', label: `Current Affairs (${GK_CURRENT_AFFAIRS_FEED.length})` },
+            { id: 'indices', label: `Indices (${GK_REPORTS_INDICES.length})` },
+            { id: 'schemes', label: `Schemes (${GK_GOVT_SCHEMES.length})` },
+            { id: 'days', label: `Days (${GK_IMPORTANT_DAYS.length})` }
+          ].map(t => (
+            <button
+              key={t.id}
+              type="button"
+              onClick={() => setHubTab(t.id as 'feed' | 'indices' | 'schemes' | 'days')}
+              className={`px-2.5 py-1 rounded-lg text-xs font-semibold ${
+                hubTab === t.id ? 'bg-[#0E7490] text-white' : 'bg-[#FAF8F5] text-[#2D3748] border border-[#E8E2DA]'
+              }`}
+            >
+              {t.label}
+            </button>
+          ))}
+        </div>
+      </div>
+
+      {hubTab === 'feed' && (
+        <div className="space-y-2.5">
+          <div className="flex flex-wrap items-center gap-2">
+            <input
+              type="text"
+              value={query}
+              onChange={e => setQuery(e.target.value)}
+              placeholder="Search headline, judgment, or topic..."
+              className="flex-1 min-w-[200px] px-3 py-1.5 rounded-lg border border-[#E8E2DA] text-xs"
+            />
+            <select
+              value={catFilter}
+              onChange={e => setCatFilter(e.target.value as 'All' | CurrentAffairsCategory)}
+              className="px-2.5 py-1.5 rounded-lg border border-[#E8E2DA] text-xs bg-white"
+            >
+              {categories.map(c => (
+                <option key={c} value={c}>{c}</option>
+              ))}
+            </select>
+            <select
+              value={yearFilter}
+              onChange={e => setYearFilter(e.target.value as 'All' | '2025' | '2024' | '2023')}
+              className="px-2.5 py-1.5 rounded-lg border border-[#E8E2DA] text-xs bg-white"
+            >
+              <option value="All">All Years</option>
+              <option value="2025">2025</option>
+              <option value="2024">2024</option>
+              <option value="2023">2023</option>
+            </select>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5">
+            {filteredFeed.map(item => (
+              <div key={item.id} className="p-3 rounded-xl border border-[#E8E2DA] bg-[#FAF8F5] space-y-1.5">
+                <div className="flex flex-wrap items-center justify-between gap-1 text-[10px] font-mono">
+                  <span className="px-2 py-0.5 rounded bg-[#E0F2FE] text-[#0369A1] font-bold">{item.category}</span>
+                  <span className="text-[#5F6368]">Event: {item.eventDate} • Checked: {item.lastCheckedDate}</span>
+                </div>
+                <div className="font-serif font-bold text-xs sm:text-sm text-[#1A365D]">{item.headline}</div>
+                <p className="text-xs text-[#2D3748]">{item.shortExplanation}</p>
+                <div className="text-[11px] text-[#166534] bg-[#E6F4EA] rounded-lg px-2 py-1">
+                  <strong>Exam Relevance:</strong> {item.examRelevance}
+                </div>
+                <div className="flex flex-wrap items-center justify-between text-[10px] text-[#5F6368]">
+                  <span>Source: {item.sourceName}</span>
+                  <span className="font-semibold text-[#0E7490]">{item.verificationStatus}</span>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {hubTab === 'indices' && (
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-xs">
+          {GK_REPORTS_INDICES.map(idx => (
+            <div key={idx.name} className="p-3 rounded-xl border border-[#E8E2DA] bg-[#FAF8F5] space-y-1">
+              <div className="font-serif font-bold text-[#1A365D]">{idx.name}</div>
+              <div className="text-[11px] text-[#5F6368]">{idx.publisher} • Edition: <strong>{idx.edition}</strong></div>
+              <div className="text-xs font-semibold text-[#0E7490]">India Position: {idx.indiaRank}</div>
+              <div className="text-[11px] text-[#2D3748]">{idx.tnNote}</div>
+            </div>
+          ))}
+        </div>
+      )}
+
+      {hubTab === 'schemes' && (
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-xs">
+          {GK_GOVT_SCHEMES.map(sc => (
+            <div key={sc.name} className="p-3 rounded-xl border border-[#E8E2DA] bg-[#FAF8F5] space-y-1">
+              <div className="flex items-center justify-between gap-2">
+                <span className="font-serif font-bold text-[#1A365D]">{sc.name}</span>
+                <span className={`px-2 py-0.5 rounded text-[10px] font-bold ${sc.level === 'Tamil Nadu' ? 'bg-[#E6F4EA] text-[#166534]' : 'bg-[#EFF6FF] text-[#1E40AF]'}`}>
+                  {sc.level}
+                </span>
+              </div>
+              <div className="text-[11px] text-[#5F6368]">{sc.ministry} • Launch: {sc.launchYear}</div>
+              <div className="text-xs text-[#2D3748]">{sc.objective}</div>
+              <div className="text-[11px] text-[#0E7490]"><strong>Key Feature:</strong> {sc.keyFeature}</div>
+            </div>
+          ))}
+        </div>
+      )}
+
+      {hubTab === 'days' && (
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 text-xs">
+          {GK_IMPORTANT_DAYS.map(d => (
+            <div key={d.date + d.name} className="p-2.5 rounded-xl border border-[#E8E2DA] bg-[#FAF8F5]">
+              <div className="text-[10px] font-mono font-bold text-[#0E7490]">{d.date} • {d.category}</div>
+              <div className="font-semibold text-[#1A365D] mt-0.5">{d.name}</div>
+              <div className="text-[11px] text-[#4A5568] mt-0.5">{d.significance}</div>
+            </div>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+};
+
+export const GkLearningCentreView: React.FC<{ onBack?: () => void }> = ({ onBack }) => (
+  <div className="space-y-4">
+    <SubjectLearningCentreView config={GK_CONFIG} onBack={onBack} />
+    <GkCurrentAffairsHubPanel />
   </div>
 );

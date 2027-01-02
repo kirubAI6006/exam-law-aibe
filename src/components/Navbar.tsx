@@ -110,6 +110,7 @@ export const Navbar: React.FC<NavbarProps> = ({
     currentTab === 'mindmaps' ||
     currentTab === 'visual-learning' ||
     currentTab === 'learning-library' ||
+    currentTab === 'master-prep' ||
     currentTab === 'help' ||
     currentTab.startsWith('strategy') ||
     currentTab === 'about';
@@ -365,6 +366,17 @@ export const Navbar: React.FC<NavbarProps> = ({
                         </button>
                         <button
                           type="button"
+                          onClick={() => handleTabClick('master-prep')}
+                          className="w-full text-left px-3.5 py-2 text-xs text-[#1A365D] hover:bg-[#E6F4EA] flex items-center gap-2.5 border-b border-[#E8E2DA]"
+                        >
+                          <Sparkles className="w-4 h-4 text-[#166534] shrink-0" />
+                          <div>
+                            <span className="block font-bold text-[#166534]">Master Exam Prep Centre (2027)</span>
+                            <span className="text-[11px] text-[#5F6368]">All 15 subjects, Mains Lab, PYQ &amp; Analytics</span>
+                          </div>
+                        </button>
+                        <button
+                          type="button"
                           onClick={() => handleTabClick('learning-library')}
                           className="w-full text-left px-3.5 py-2 text-xs text-[#1A365D] hover:bg-[#FAF8F5] flex items-center gap-2.5"
                         >
@@ -566,6 +578,16 @@ export const Navbar: React.FC<NavbarProps> = ({
             >
               <Network className="w-4 h-4" />
               <span>Legal Visual Learning (15 Subjects)</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => handleTabClick('master-prep')}
+              className={`w-full text-left px-3 py-2.5 rounded-xl text-sm font-semibold flex items-center gap-3 ${
+                currentTab === 'master-prep' ? 'bg-[#166534] text-white' : 'bg-[#E6F4EA] text-[#166534] hover:bg-[#166534] hover:text-white'
+              }`}
+            >
+              <Sparkles className="w-4 h-4" />
+              <span>Master Exam Prep Centre (2027)</span>
             </button>
             <button
               type="button"

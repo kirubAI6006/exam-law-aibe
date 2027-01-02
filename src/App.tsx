@@ -57,6 +57,9 @@ const SubjectVisualDashboard = lazy(() =>
 const LegalLearningLibraryView = lazy(() =>
   import('./components/learning-library/LegalLearningLibraryView').then(m => ({ default: m.LegalLearningLibraryView }))
 );
+const MasterExamPrepView = lazy(() =>
+  import('./components/master-prep-centre/MasterExamPrepView').then(m => ({ default: m.MasterExamPrepView }))
+);
 
 const ViewFallback = () => (
   <div className="max-w-5xl mx-auto px-4 py-16 text-center text-xs font-mono text-[#718096]">
@@ -113,6 +116,8 @@ export function App() {
         if (sub) setVisualSubjectId(sub);
       } else if (hash === 'learning-library') {
         setCurrentTab('learning-library');
+      } else if (hash === 'master-prep') {
+        setCurrentTab('master-prep');
       } else if (hash.startsWith('writing')) {
         setCurrentTab('writing');
         const sub = hash.split('/')[1];
@@ -520,6 +525,8 @@ export function App() {
         return [{ label: 'Legal Visual Learning' }];
       case 'learning-library':
         return [{ label: 'Legal Learning Library' }];
+      case 'master-prep':
+        return [{ label: 'Master Exam Prep Centre (2027)' }];
       case 'writing': {
         const writingLabels: Record<WritingCategoryType, string> = {
           'judgment-writing': 'Judgment Writing',
@@ -739,6 +746,24 @@ export function App() {
                 setCurrentTab('visual-learning');
               }}
               onPracticeSubject={handleStartSubjectPractice}
+            />
+          </Suspense>
+        )}
+
+        {currentTab === 'master-prep' && (
+          <Suspense fallback={<ViewFallback />}>
+            <MasterExamPrepView
+              onStartMockTest={(count) => handleStartMock(count ?? 100)}
+              onStartExam={(examId) => {
+                const ex = ExamEngine.getExamById(examId);
+                if (ex) handleStartExam(ex);
+              }}
+              onPracticeSubject={handleStartSubjectPractice}
+              onRetryMistakes={() => handlePracticeMistakes()}
+              onOpenVisualSubject={(id) => {
+                setVisualSubjectId(id);
+                setCurrentTab('visual-learning');
+              }}
             />
           </Suspense>
         )}

@@ -109,6 +109,13 @@ export const CivilJudgeHomeView: React.FC<CivilJudgeHomeViewProps> = ({
                 <span>Visual Learning</span>
               </button>
               <button
+                onClick={() => onNavigate('master-prep')}
+                className="px-3 py-1.5 rounded-lg bg-[#1A365D] hover:bg-[#2A4A7F] text-white font-semibold text-xs border border-[#1A365D] transition-colors flex items-center gap-1 shadow-xs"
+              >
+                <Sparkles className="w-3 h-3 text-[#FBBC05]" />
+                <span>Master Prep 2027</span>
+              </button>
+              <button
                 onClick={() => onNavigate('learning-library')}
                 className="px-3 py-1.5 rounded-lg bg-white hover:bg-[#E6F4EA] text-[#166534] font-semibold text-xs border border-[#166534]/40 transition-colors flex items-center gap-1"
               >
