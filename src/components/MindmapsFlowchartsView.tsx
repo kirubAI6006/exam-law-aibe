@@ -1,12 +1,12 @@
 import React, { useState } from 'react';
 import type { ExamTrack } from '../types';
 import { SUBJECT_FLOWCHARTS, JUDGEMENT_CHAINS } from '../data/mindmaps';
+import { CollapsibleSectionCard } from './ui/CollapsibleSectionCard';
 import {
   GitBranch,
   Scale,
   ArrowDown,
   AlertTriangle,
-  Sparkles,
   BookOpen
 } from 'lucide-react';
 
@@ -116,22 +116,14 @@ export const MindmapsFlowchartsView: React.FC<MindmapsFlowchartsViewProps> = ({
 
       {/* TAB 1: SUBJECT FLOWCHART / MINDMAP VISUALIZER */}
       {activeTab === 'subjects' && (
-        <div className="bg-white rounded-xl border border-[#DADCE0] p-4 sm:p-5 space-y-4">
-          <div className="flex flex-wrap items-center justify-between gap-2 pb-2.5 border-b border-[#F0ECE6]">
-            <div>
-              <span className={`text-[10px] font-mono font-bold uppercase px-2 py-0.5 rounded border ${accentSoft}`}>
-                {activeFlow.subject} · {activeFlow.kind}
-              </span>
-              <h2 className="font-serif font-bold text-lg text-[#202124] mt-1">
-                {activeFlow.title}
-              </h2>
-              <p className="text-xs text-[#5F6368] font-serif">{activeFlow.subtitle}</p>
-            </div>
-            <span className="text-[11px] font-mono font-semibold text-[#5F6368] bg-[#F8F9FA] px-2.5 py-1 rounded-lg border border-[#DADCE0]">
-              {activeFlow.nodes.length} Connected Nodes
-            </span>
-          </div>
-
+        <CollapsibleSectionCard
+          title={activeFlow.title}
+          subtitle={activeFlow.subtitle}
+          badge={`${activeFlow.nodes.length} Nodes`}
+          icon={<GitBranch className="w-4 h-4" />}
+          tone={isCJ ? 'emerald' : 'crimson'}
+          defaultOpen={true}
+        >
           {/* Connected Flowchart / Mindmap Nodes */}
           <div className="max-w-4xl mx-auto">
             {activeFlow.nodes.map((node, idx) => (
@@ -171,30 +163,19 @@ export const MindmapsFlowchartsView: React.FC<MindmapsFlowchartsViewProps> = ({
               </React.Fragment>
             ))}
           </div>
-        </div>
+        </CollapsibleSectionCard>
       )}
 
       {/* TAB 2: LANDMARK JUDGEMENTS EVOLUTION FLOWCHART */}
       {activeTab === 'judgements' && (
-        <div className="bg-white rounded-xl border border-[#DADCE0] p-4 sm:p-5 space-y-4">
-          <div className="flex flex-wrap items-center justify-between gap-2 pb-2.5 border-b border-[#F0ECE6]">
-            <div>
-              <span className={`text-[10px] font-mono font-bold uppercase px-2 py-0.5 rounded border ${accentSoft}`}>
-                {activeChain.subject}
-              </span>
-              <h2 className="font-serif font-bold text-lg text-[#202124] mt-1">
-                {activeChain.title}
-              </h2>
-              <p className="text-xs text-[#5F6368] font-serif flex items-center gap-1.5">
-                <Sparkles className="w-3.5 h-3.5 text-[#D97706]" />
-                <span>{activeChain.theme}</span>
-              </p>
-            </div>
-            <span className="text-[11px] font-mono font-semibold text-[#5F6368] bg-[#F8F9FA] px-2.5 py-1 rounded-lg border border-[#DADCE0]">
-              {activeChain.cases.length} Landmark Rulings
-            </span>
-          </div>
-
+        <CollapsibleSectionCard
+          title={activeChain.title}
+          subtitle={activeChain.theme}
+          badge={`${activeChain.cases.length} Rulings`}
+          icon={<Scale className="w-4 h-4" />}
+          tone={isCJ ? 'emerald' : 'crimson'}
+          defaultOpen={true}
+        >
           <div className="max-w-4xl mx-auto">
             {activeChain.cases.map((c, idx) => (
               <React.Fragment key={`${activeChain.id}-${c.year}`}>
@@ -225,7 +206,7 @@ export const MindmapsFlowchartsView: React.FC<MindmapsFlowchartsViewProps> = ({
               </React.Fragment>
             ))}
           </div>
-        </div>
+        </CollapsibleSectionCard>
       )}
     </div>
   );

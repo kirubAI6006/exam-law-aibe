@@ -26,6 +26,7 @@ import {
 import { MasterMainsAndLabTab } from './MasterMainsAndLabTab';
 import { MasterPyqAndRevisionTab } from './MasterPyqAndRevisionTab';
 import { MasterPlannerMistakesAdminTab } from './MasterPlannerMistakesAdminTab';
+import { CollapsibleSectionCard } from '../ui/CollapsibleSectionCard';
 import {
   Award,
   BookOpen,
@@ -235,16 +236,15 @@ export const MasterExamPrepView: React.FC<MasterExamPrepViewProps> = ({
             )}
           </div>
 
-          {/* 15 Integrated Subject Cards */}
-          <div className="bg-white border border-[#E8E2DA] rounded-2xl p-4 space-y-3">
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <h2 className="font-serif text-base font-bold text-[#1A365D]">
-                All 15 Integrated Tamil Nadu Civil Judge Subjects
-              </h2>
-              <span className="text-xs text-[#5F6368]">
-                Weak Subjects: <strong>{analytics.weakSubjects.length}</strong> • Pending Subjects: <strong>{analytics.pendingSubjects.length}</strong>
-              </span>
-            </div>
+          {/* 15 Integrated Subject Cards (Collapsible Card) */}
+          <CollapsibleSectionCard
+            title="All 15 Integrated Tamil Nadu Civil Judge Subjects"
+            subtitle={`Weak Subjects: ${analytics.weakSubjects.length} • Pending Subjects: ${analytics.pendingSubjects.length}`}
+            badge="15 Modules"
+            icon={<Layers className="w-4 h-4" />}
+            tone="emerald"
+            defaultOpen={true}
+          >
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
               {analytics.subjectRows.map(row => (
                 <div key={row.meta.subjectId} className="p-3 rounded-xl border border-[#E8E2DA] bg-[#FAF8F5] flex flex-col justify-between gap-2.5">
@@ -284,7 +284,7 @@ export const MasterExamPrepView: React.FC<MasterExamPrepViewProps> = ({
                 </div>
               ))}
             </div>
-          </div>
+          </CollapsibleSectionCard>
         </div>
       )}
 
@@ -324,22 +324,25 @@ export const MasterExamPrepView: React.FC<MasterExamPrepViewProps> = ({
             ))}
           </div>
 
-          {/* Custom Multi-Subject Examination Builder */}
-          <div className="bg-white border border-[#E8E2DA] rounded-2xl p-4 space-y-2.5">
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <div>
-                <h3 className="font-serif text-sm font-bold text-[#1A365D]">Custom Multi-Subject Mock Builder</h3>
-                <p className="text-[11px] text-[#5F6368]">Pick any combination of the 15 subjects + test size ({customCount} Qs).</p>
-              </div>
+          {/* Custom Multi-Subject Examination Builder (Collapsible Card) */}
+          <CollapsibleSectionCard
+            title="Custom Multi-Subject Mock Builder"
+            subtitle={`Pick any combination of the 15 subjects + test size (${customCount} Qs)`}
+            badge={`${customSubjectIds.length} Selected`}
+            icon={<ClipboardCheck className="w-4 h-4" />}
+            tone="navy"
+            defaultOpen={true}
+            headerAction={
               <button
                 type="button"
                 disabled={customSubjectIds.length === 0}
                 onClick={() => onStartMockTest(customCount, customSubjectIds)}
                 className="px-3 py-1.5 rounded-xl bg-[#1A365D] text-white text-xs font-semibold hover:bg-[#2A4A7F] disabled:opacity-40"
               >
-                Launch Custom Test ({customSubjectIds.length} Subjects • {customCount} Qs)
+                Launch ({customCount}Q)
               </button>
-            </div>
+            }
+          >
             <div className="flex flex-wrap gap-1.5">
               {analytics.subjectRows.map(row => {
                 const picked = customSubjectIds.includes(row.meta.subjectId);
@@ -359,21 +362,23 @@ export const MasterExamPrepView: React.FC<MasterExamPrepViewProps> = ({
                 );
               })}
             </div>
-          </div>
+          </CollapsibleSectionCard>
 
-          <div className="bg-white border border-[#E8E2DA] rounded-2xl p-4 space-y-3">
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <h3 className="font-serif text-base font-bold text-[#1A365D]">
-                Subject-Wise Prelims Practice (Select Test Size)
-              </h3>
-              <div className="flex items-center gap-1.5 text-xs">
-                <span className="text-[#5F6368]">Questions:</span>
+          <CollapsibleSectionCard
+            title="Subject-Wise Prelims Practice"
+            subtitle="Choose test size and launch any of the 15 subjects"
+            badge={`${customCount} Qs`}
+            icon={<Award className="w-4 h-4" />}
+            tone="emerald"
+            defaultOpen={true}
+            headerAction={
+              <div className="flex items-center gap-1 text-xs">
                 {([10, 20, 25, 50, 100] as MockQuestionCount[]).map(n => (
                   <button
                     key={n}
                     type="button"
                     onClick={() => setCustomCount(n)}
-                    className={`px-2.5 py-1 rounded-lg font-mono font-semibold ${
+                    className={`px-2 py-1 rounded-lg font-mono text-[11px] font-semibold ${
                       customCount === n ? 'bg-[#1A365D] text-white' : 'bg-[#FAF8F5] border border-[#E8E2DA] text-[#2D3748]'
                     }`}
                   >
@@ -381,7 +386,8 @@ export const MasterExamPrepView: React.FC<MasterExamPrepViewProps> = ({
                   </button>
                 ))}
               </div>
-            </div>
+            }
+          >
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
               {analytics.subjectRows.map(row => (
                 <button
@@ -398,7 +404,7 @@ export const MasterExamPrepView: React.FC<MasterExamPrepViewProps> = ({
                 </button>
               ))}
             </div>
-          </div>
+          </CollapsibleSectionCard>
         </div>
       )}
 

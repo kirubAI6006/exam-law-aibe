@@ -33,6 +33,7 @@ import {
   X
 } from 'lucide-react';
 import { CpcLearningCentreView } from '../cpc-learning-centre/CpcLearningCentreView';
+import { CollapsibleSectionCard } from '../ui/CollapsibleSectionCard';
 import {
   ConstitutionLearningCentreView,
   EvidenceLearningCentreView,
@@ -726,14 +727,15 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
             })}
           </div>
 
-          {/* TN Civil Judge Exclusive Modules (Not on LegalRepublic) */}
-          <div className="bg-white border border-[#E8E2DA] rounded-xl p-4">
-            <h3 className="font-serif font-bold text-sm text-[#1A365D] mb-1">
-              TN Civil Judge Exclusive Modules (Not on LegalRepublic)
-            </h3>
-            <p className="text-xs text-[#5F6368] mb-3">
-              Retained as full independent modules in this app for complete Tamil Nadu Civil Judge Prelims &amp; Mains coverage:
-            </p>
+          {/* TN Civil Judge Exclusive Modules (Collapsible Card) */}
+          <CollapsibleSectionCard
+            title="TN Civil Judge Exclusive Modules"
+            subtitle="Retained as full independent in-app Learning Centres for complete TN Civil Judge Prelims & Mains coverage"
+            badge="5 Exclusive Modules"
+            icon={<Scale className="w-4 h-4" />}
+            tone="emerald"
+            defaultOpen={true}
+          >
             <div className="flex flex-wrap gap-2">
               {[
                 { id: 'ni-act', label: 'Negotiable Instruments Act (125 MCQs)' },
@@ -764,7 +766,7 @@ export const LegalLearningLibraryView: React.FC<LegalLearningLibraryViewProps> =
                 </button>
               ))}
             </div>
-          </div>
+          </CollapsibleSectionCard>
         </div>
       )}
 

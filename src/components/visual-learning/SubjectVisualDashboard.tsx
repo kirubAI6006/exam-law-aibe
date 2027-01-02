@@ -14,6 +14,7 @@ import { JudicialDecisionTree } from './JudicialDecisionTree';
 import { LegalNodeDetailsPanel } from './LegalNodeDetailsPanel';
 import { LimitationCalculator } from './LimitationCalculator';
 import { Sec138Timeline } from './Sec138Timeline';
+import { CollapsibleSectionCard } from '../ui/CollapsibleSectionCard';
 import {
   Network,
   GitBranch,
@@ -446,12 +447,16 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
         </div>
       ) : (
         <>
-          {/* Quick Revision Strip */}
+          {/* Quick Revision Strip (Collapsible Card) */}
           {activeSubject.quickRevisionPoints && activeSubject.quickRevisionPoints.length > 0 && (
-            <div className="bg-[#FEF7E0]/70 rounded-xl border border-[#F59E0B]/40 p-3 space-y-1">
-              <div className="text-[10px] font-mono font-bold uppercase text-[#92400E]">
-                Quick Revision Anchors ({activeSubject.shortName})
-              </div>
+            <CollapsibleSectionCard
+              title={`Quick Revision Anchors (${activeSubject.shortName})`}
+              subtitle="High-yield exam hooks — collapse anytime for full-height mind map focus"
+              badge={`${activeSubject.quickRevisionPoints.length} Anchors`}
+              icon={<Zap className="w-4 h-4" />}
+              tone="amber"
+              defaultOpen={true}
+            >
               <div className="grid grid-cols-1 md:grid-cols-2 gap-1.5 text-xs text-[#78350F]">
                 {activeSubject.quickRevisionPoints.map((pt, idx) => (
                   <div key={idx} className="flex items-start gap-1.5">
@@ -460,7 +465,7 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
                   </div>
                 ))}
               </div>
-            </div>
+            </CollapsibleSectionCard>
           )}
 
           {activeTab === 'mindmap' && currentMindMap && (
