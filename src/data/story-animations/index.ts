@@ -3,6 +3,11 @@ import { CPC_STORY_ANIMATIONS } from './cpcStories';
 import { CONSTITUTION_STORY_ANIMATIONS } from './constitutionStories';
 import { EVIDENCE_STORY_ANIMATIONS } from './evidenceStories';
 import { BNSS_STORY_ANIMATIONS } from './bnssStories';
+import { CONTRACT_STORY_ANIMATIONS } from './contractStories';
+import { TPA_STORY_ANIMATIONS } from './tpaStories';
+import { SRA_STORY_ANIMATIONS } from './sraStories';
+import { LIMITATION_STORY_ANIMATIONS } from './limitationStories';
+import { NI_ACT_STORY_ANIMATIONS } from './niActStories';
 import type { LegalStoryAnimation } from './types';
 
 export * from './types';
@@ -12,6 +17,11 @@ export {
   CONSTITUTION_STORY_ANIMATIONS,
   EVIDENCE_STORY_ANIMATIONS,
   BNSS_STORY_ANIMATIONS,
+  CONTRACT_STORY_ANIMATIONS,
+  TPA_STORY_ANIMATIONS,
+  SRA_STORY_ANIMATIONS,
+  LIMITATION_STORY_ANIMATIONS,
+  NI_ACT_STORY_ANIMATIONS,
 };
 
 export const STORY_ANIMATIONS_BY_SUBJECT: Record<string, LegalStoryAnimation[]> = {
@@ -20,6 +30,11 @@ export const STORY_ANIMATIONS_BY_SUBJECT: Record<string, LegalStoryAnimation[]> 
   constitution: CONSTITUTION_STORY_ANIMATIONS,
   'evidence-bsa': EVIDENCE_STORY_ANIMATIONS,
   'crpc-bnss': BNSS_STORY_ANIMATIONS,
+  contract: CONTRACT_STORY_ANIMATIONS,
+  tpa: TPA_STORY_ANIMATIONS,
+  sra: SRA_STORY_ANIMATIONS,
+  limitation: LIMITATION_STORY_ANIMATIONS,
+  'ni-act': NI_ACT_STORY_ANIMATIONS,
 };
 
 export function getStoriesForSubject(subjectId: string): LegalStoryAnimation[] {
