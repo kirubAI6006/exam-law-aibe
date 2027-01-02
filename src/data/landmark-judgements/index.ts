@@ -20,8 +20,12 @@ import {
   type JudgementSourceLink,
   type SourceAuthority,
 } from './verifiedCaseSources';
+import {
+  buildStructuredCaseBrief,
+  type StructuredCaseBrief,
+} from './structuredCaseBriefs';
 
-export type { JudgementSourceLink, SourceAuthority };
+export type { JudgementSourceLink, SourceAuthority, StructuredCaseBrief };
 
 interface RawLandmarkJudgement {
   id: string;
@@ -42,6 +46,7 @@ export interface LandmarkJudgement extends RawLandmarkJudgement {
   verified: boolean;
   verificationLevel: 'verified-citation' | 'verified-portal';
   sources: JudgementSourceLink[];
+  brief: StructuredCaseBrief;
 }
 
 export type LandmarkCategoryId =
@@ -146,10 +151,23 @@ export const LANDMARK_JUDGEMENTS: LandmarkJudgement[] = SUBJECT_BUNDLES.flatMap(
       year: c.year,
       subjectId: b.id,
     });
+    const brief = buildStructuredCaseBrief({
+      id: c.id,
+      cleanCaseName: enriched.cleanCaseName,
+      citation: enriched.citation,
+      court: enriched.court,
+      year: enriched.year,
+      subjectId: b.id,
+      subjectName: b.name,
+      topic: c.topic,
+      holding: c.holding,
+      sources: enriched.sources,
+    });
     return {
       ...c,
       category: b.category,
       ...enriched,
+      brief,
     };
   })
 );

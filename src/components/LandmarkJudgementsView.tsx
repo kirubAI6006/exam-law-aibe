@@ -20,7 +20,11 @@ import {
   FileText,
   BadgeCheck,
   ExternalLink,
-  Landmark
+  Landmark,
+  HelpCircle,
+  BookMarked,
+  Gavel,
+  Sparkles
 } from 'lucide-react';
 
 const PAGE_SIZE = 30;
@@ -382,8 +386,16 @@ export const LandmarkJudgementsView: React.FC = () => {
                 </div>
 
                 <p className="text-xs text-[#4A5568] leading-relaxed line-clamp-3 font-serif">
-                  {item.holding}
+                  {item.brief.summary[0]}
                 </p>
+
+                <div className="flex flex-wrap items-center gap-1 text-[9px] font-mono text-[#5F6368]">
+                  <span className="px-1.5 py-0.5 rounded bg-[#EFF6FF] text-[#1E3A8A]">Facts</span>
+                  <span className="px-1.5 py-0.5 rounded bg-[#FEF7E0] text-[#92400E]">Issues</span>
+                  <span className="px-1.5 py-0.5 rounded bg-indigo-50 text-indigo-800">Provisions</span>
+                  <span className="px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-800">Application</span>
+                  <span className="px-1.5 py-0.5 rounded bg-[#FFF1F2] text-[#BE123C]">Summary</span>
+                </div>
               </div>
 
               <div className="space-y-2 pt-2 border-t border-[#F0ECE6]">
@@ -540,26 +552,82 @@ export const LandmarkJudgementsView: React.FC = () => {
               </button>
             </div>
 
-            {/* Modal Body */}
-            <div className="p-4 sm:p-6 overflow-y-auto space-y-4">
-              <div className="space-y-1.5">
-                <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-[#E11D48]">
-                  Ratio Decidendi &amp; Legal Principle
-                </span>
-                <p className="text-sm sm:text-base text-[#2D3748] font-serif leading-relaxed whitespace-pre-line">
-                  {activeCase.holding}
-                </p>
-              </div>
+            {/* Modal Body — 5-Section Structured Bullet Brief */}
+            <div className="p-4 sm:p-5 overflow-y-auto space-y-3">
+              {/* 1. Facts */}
+              <section className="p-3 rounded-xl bg-[#EFF6FF]/60 border border-[#1D4ED8]/20 space-y-1.5">
+                <h3 className="flex items-center gap-1.5 text-[11px] font-mono font-bold uppercase tracking-wider text-[#1E3A8A]">
+                  <FileText className="w-3.5 h-3.5 text-[#1D4ED8]" />
+                  <span>1. Facts &amp; Background</span>
+                </h3>
+                <ul className="list-disc pl-4 space-y-1 text-xs sm:text-sm text-[#2D3748] font-serif leading-relaxed">
+                  {activeCase.brief.facts.map((pt, i) => (
+                    <li key={i}>{pt}</li>
+                  ))}
+                </ul>
+              </section>
+
+              {/* 2. Issues */}
+              <section className="p-3 rounded-xl bg-[#FEF7E0]/70 border border-[#F59E0B]/35 space-y-1.5">
+                <h3 className="flex items-center gap-1.5 text-[11px] font-mono font-bold uppercase tracking-wider text-[#92400E]">
+                  <HelpCircle className="w-3.5 h-3.5 text-[#D97706]" />
+                  <span>2. Issues Framed</span>
+                </h3>
+                <ul className="list-disc pl-4 space-y-1 text-xs sm:text-sm text-[#2D3748] font-serif leading-relaxed">
+                  {activeCase.brief.issues.map((pt, i) => (
+                    <li key={i}>{pt}</li>
+                  ))}
+                </ul>
+              </section>
+
+              {/* 3. Legal Provisions */}
+              <section className="p-3 rounded-xl bg-indigo-50/60 border border-indigo-200/80 space-y-1.5">
+                <h3 className="flex items-center gap-1.5 text-[11px] font-mono font-bold uppercase tracking-wider text-indigo-900">
+                  <BookMarked className="w-3.5 h-3.5 text-indigo-600" />
+                  <span>3. Legal Provisions</span>
+                </h3>
+                <ul className="list-disc pl-4 space-y-1 text-xs sm:text-sm text-[#2D3748] font-serif leading-relaxed">
+                  {activeCase.brief.legalProvisions.map((pt, i) => (
+                    <li key={i}>{pt}</li>
+                  ))}
+                </ul>
+              </section>
+
+              {/* 4. Application & Reasoning */}
+              <section className="p-3 rounded-xl bg-emerald-50/60 border border-emerald-200/80 space-y-1.5">
+                <h3 className="flex items-center gap-1.5 text-[11px] font-mono font-bold uppercase tracking-wider text-emerald-900">
+                  <Gavel className="w-3.5 h-3.5 text-emerald-700" />
+                  <span>4. Application &amp; Judicial Reasoning</span>
+                </h3>
+                <ul className="list-disc pl-4 space-y-1 text-xs sm:text-sm text-[#2D3748] font-serif leading-relaxed">
+                  {activeCase.brief.application.map((pt, i) => (
+                    <li key={i}>{pt}</li>
+                  ))}
+                </ul>
+              </section>
+
+              {/* 5. Quick Summary */}
+              <section className="p-3 rounded-xl bg-[#FFF1F2]/75 border border-[#E11D48]/25 space-y-1.5">
+                <h3 className="flex items-center gap-1.5 text-[11px] font-mono font-bold uppercase tracking-wider text-[#9F1239]">
+                  <Sparkles className="w-3.5 h-3.5 text-[#E11D48]" />
+                  <span>5. Quick Summary (Rapid Revision)</span>
+                </h3>
+                <ul className="list-disc pl-4 space-y-1 text-xs sm:text-sm text-[#2D3748] font-serif leading-relaxed">
+                  {activeCase.brief.summary.map((pt, i) => (
+                    <li key={i}>{pt}</li>
+                  ))}
+                </ul>
+              </section>
 
               {/* Verified Official & Legal Research Sources */}
               <div className="p-3.5 rounded-xl bg-[#FAF8F5] border border-[#E8E2DA] space-y-2.5">
-                <div className="flex items-center justify-between gap-2">
+                <div className="flex flex-wrap items-center justify-between gap-2">
                   <span className="inline-flex items-center gap-1.5 text-[11px] font-mono font-bold uppercase tracking-wider text-[#1E3A8A]">
                     <BadgeCheck className="w-4 h-4 text-emerald-600" />
                     <span>Verified Authoritative Sources ({activeCase.sources.length})</span>
                   </span>
                   <span className="text-[10px] font-mono text-emerald-700 font-semibold">
-                    Official &amp; Legal Portals
+                    Authentic Portals Only
                   </span>
                 </div>
                 <div className="flex flex-wrap items-center gap-2">
@@ -578,7 +646,7 @@ export const LandmarkJudgementsView: React.FC = () => {
                   ))}
                 </div>
                 <p className="text-[11px] font-serif text-[#5F6368]">
-                  Primary Reference: <strong className="font-mono text-[#1E3A8A]">{activeCase.citation}</strong> · {activeCase.court}
+                  {activeCase.brief.authenticSourceNote}
                 </p>
               </div>
 

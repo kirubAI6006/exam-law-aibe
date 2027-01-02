@@ -51,4 +51,15 @@ describe('Landmark Judgements Dataset', () => {
     expect(byId.get('lj-ipc-001')?.citation).toBe('(1889) 23 QBD 168');
     expect(byId.get('lj-contract-026')?.citation).toContain('ILR 30 Cal 539');
   });
+
+  it('provides structured 5-section bullet briefs (Facts, Issues, Legal Provisions, Application, Summary) for all 933 judgements', () => {
+    for (const item of LANDMARK_JUDGEMENTS) {
+      expect(item.brief.facts.length).toBeGreaterThanOrEqual(1);
+      expect(item.brief.issues.length).toBeGreaterThanOrEqual(1);
+      expect(item.brief.legalProvisions.length).toBeGreaterThanOrEqual(1);
+      expect(item.brief.application.length).toBeGreaterThanOrEqual(1);
+      expect(item.brief.summary.length).toBeGreaterThanOrEqual(1);
+      expect(item.brief.authenticSourceNote.trim().length).toBeGreaterThan(10);
+    }
+  });
 });
