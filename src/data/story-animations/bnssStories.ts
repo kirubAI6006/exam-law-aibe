@@ -1,0 +1,675 @@
+import type { LegalStoryAnimation } from './types';
+
+/**
+ * Wave 2 — Subject 10: Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS) & CrPC
+ * 6 High-Yield Criminal Procedure Story Animations
+ */
+export const BNSS_STORY_ANIMATIONS: LegalStoryAnimation[] = [
+  {
+    id: 'bnss-story-01-zero-efir',
+    subjectId: 'crpc-bnss',
+    number: 1,
+    title: 'Zero FIR, e-FIR & 14-Day Preliminary Inquiry Gate',
+    subtitle: 'BNSS s.173 codifies Zero FIR, 3-day e-FIR signing & s.173(3) inquiry',
+    archetype: 'decision-gate',
+    currentSection: 'BNSS s.173',
+    oldSection: 'CrPC s.154',
+    verdictLabel: 'MANDATORY ZERO FIR (BNSS s.173(1))',
+    verdictTone: 'emerald',
+    examTrap: 'Major BNSS Additions: (1) Zero FIR statutorily codified (irrespective of area); (2) e-FIR must be signed within 3 DAYS (s.173(1)(ii)); (3) For offences punishable 3–7 years, DSP-approved 14-day Preliminary Inquiry permitted (s.173(3))!',
+    landmarkCase: 'Lalita Kumari v. Govt. of U.P. (2014) 2 SCC 1',
+    steps: [
+      {
+        stepNumber: 1,
+        phaseLabel: 'Facts & Setup',
+        headline: 'Victim reports cognizable offence at a station OUTSIDE crime area',
+        narration: 'Robbery occurs in Madurai; victim reaches Chennai police station and submits an electronic complaint (e-FIR).',
+        decision: {
+          inputLabel: 'Cognizable Offence Reported Outside Jurisdiction',
+          gates: [
+            { label: 'Zero FIR Mandatory?', sublabel: 'BNSS s.173(1)', status: 'pending' },
+            { label: 'e-FIR Signature?', sublabel: '3-day window', status: 'pending' },
+            { label: 'Preliminary Inquiry?', sublabel: 'Checking punishment', status: 'pending' },
+          ],
+          outputLabel: 'Checking BNSS s.173 Gates...',
+          outputTone: 'neutral',
+        },
+      },
+      {
+        stepNumber: 2,
+        phaseLabel: 'Trigger / Action',
+        headline: 'Station MUST register Zero FIR & transfer to Madurai!',
+        narration: 'Under BNSS s.173(1), police cannot refuse registration citing territorial jurisdiction; e-FIR is taken on record once signed by informant within 3 days.',
+        decision: {
+          inputLabel: 'Robbery (Punishable > 7 yrs)',
+          gates: [
+            { label: 'Zero FIR (s.173(1))', sublabel: 'PASS — Mandatory!', status: 'pass' },
+            { label: 'e-FIR Signed ≤ 3 Days', sublabel: 'PASS — Taken on record', status: 'pass' },
+            { label: 'No Delay Inquiry', sublabel: 'Offence > 7 yrs → Instant FIR', status: 'pass' },
+          ],
+          outputLabel: 'Mandatory Zero FIR Registered!',
+          outputTone: 'emerald',
+        },
+      },
+      {
+        stepNumber: 3,
+        phaseLabel: 'Predict Verdict',
+        headline: 'Within how many days must an informant sign an electronic FIR (e-FIR) under BNSS s.173(1)(ii)?',
+        narration: 'High-frequency TN Civil Judge BNSS question!',
+        decision: {
+          inputLabel: 'e-FIR Submitted Electronically',
+          gates: [
+            { label: 'Signature Window', sublabel: 'BNSS s.173(1)(ii)', status: 'pending' },
+          ],
+          outputLabel: 'Predict Verdict Below →',
+          outputTone: 'amber',
+        },
+      },
+      {
+        stepNumber: 4,
+        phaseLabel: 'Verdict & What-If',
+        headline: '3 DAYS for e-FIR Signing + Mandatory Zero FIR (BNSS s.173(1))',
+        narration: 'BNSS s.173(1) makes Zero FIR statutory law across India and mandates electronic information be taken on record when signed by the informant within 3 days.',
+        decision: {
+          inputLabel: 'BNSS s.173(1) Safeguards',
+          gates: [
+            { label: 'Zero FIR', sublabel: 'Irrespective of area', status: 'pass' },
+            { label: 'e-FIR Sign', sublabel: 'Within 3 Days', status: 'pass' },
+          ],
+          outputLabel: 'MANDATORY ZERO FIR (BNSS s.173)',
+          outputTone: 'emerald',
+        },
+      },
+    ],
+    predict: {
+      prompt: 'Under BNSS s.173(1)(ii), information given by electronic communication is taken on record when signed by the informant within:',
+      options: [
+        {
+          id: '3days',
+          label: '3 Days (BNSS s.173(1)(ii))',
+          isCorrect: true,
+          feedback: 'Correct! BNSS s.173(1)(ii) mandates signing within 3 days for an e-FIR.',
+        },
+        {
+          id: '14days',
+          label: '14 Days',
+          isCorrect: false,
+          feedback: 'Trap! 14 days is the Preliminary Inquiry cap under BNSS s.173(3) for 3–7 yr offences — e-FIR signing is 3 days!',
+        },
+      ],
+    },
+    whatIf: {
+      toggleLabel: 'What-If: Cognizable offence is punishable between 3 and 7 years (BNSS s.173(3))',
+      mutatedHeadline: 'DSP-Approved 14-Day Preliminary Inquiry Permitted (BNSS s.173(3))!',
+      mutatedNarration: 'For cognizable offences punishable for 3 years or more but less than 7 years, Officer-in-Charge may (with prior permission of DSP) conduct a preliminary inquiry within 14 days to check if a prima facie case exists!',
+      mutatedVerdict: '14-DAY PRELIMINARY INQUIRY WITH DSP PERMISSION',
+      mutatedSection: 'BNSS s.173(3) (New Provision)',
+      mutatedTone: 'amber',
+      decision: {
+        inputLabel: 'Cognizable Offence: 3 to <7 Years',
+        gates: [
+          { label: 'Prior DSP Permission', sublabel: 'Mandatory', status: 'pass' },
+          { label: '14-Day Cap', sublabel: 'Check prima facie case', status: 'pass' },
+        ],
+        outputLabel: '14-DAY INQUIRY ALLOWED (s.173(3))',
+        outputTone: 'amber',
+      },
+    },
+  },
+  {
+    id: 'bnss-story-02-arrest-35',
+    subjectId: 'crpc-bnss',
+    number: 2,
+    title: 'Arrest Safeguards, Notice & Senior Citizen Shield',
+    subtitle: 'Arnesh Kumar codified in BNSS s.35 + NEW s.35(7) infirm/>60 shield!',
+    archetype: 'decision-gate',
+    currentSection: 'BNSS s.35',
+    oldSection: 'CrPC ss.41 & 41A',
+    verdictLabel: 'NO AUTOMATIC ARREST — ISSUE s.35(3) NOTICE',
+    verdictTone: 'emerald',
+    examTrap: 'NEW BNSS s.35(7): No arrest without prior permission of officer NOT below DSP rank for offences punishable <3 years if person is infirm OR above 60 years of age!',
+    landmarkCase: 'Arnesh Kumar v. State of Bihar (2014) 8 SCC 273',
+    steps: [
+      {
+        stepNumber: 1,
+        phaseLabel: 'Facts & Setup',
+        headline: 'FIR registered for offence punishable up to 3 years (e.g., BNS s.85)',
+        narration: 'Police investigate a matrimonial cruelty complaint (max 3 years) without recording written necessity for arrest.',
+        decision: {
+          inputLabel: 'Cognizable Offence Punishable ≤ 7 Years',
+          gates: [
+            { label: 'Offence ≤ 7 Years?', sublabel: 'YES — 3 yrs max', status: 'pass' },
+            { label: 's.35(1)(b)(ii) Checklist?', sublabel: 'Written reasons?', status: 'pending' },
+            { label: 'Notice u/s 35(3)?', sublabel: 'Old CrPC s.41A', status: 'pending' },
+          ],
+          outputLabel: 'Testing Arnesh Kumar / BNSS s.35...',
+          outputTone: 'neutral',
+        },
+      },
+      {
+        stepNumber: 2,
+        phaseLabel: 'Trigger / Action',
+        headline: 'Notice of Appearance (s.35(3)) is the Rule — Arrest is Exception',
+        narration: 'Where accused complies with Notice u/s 35(3), police SHALL NOT arrest unless for recorded reasons.',
+        decision: {
+          inputLabel: 'Accused Cooperating with Investigation',
+          gates: [
+            { label: 'Written Checklist', sublabel: 'No flight/tampering risk', status: 'pass' },
+            { label: 'Issue s.35(3) Notice', sublabel: 'Mandatory first step', status: 'pass' },
+            { label: 'Mechanical Arrest', sublabel: 'PROHIBITED', status: 'fail' },
+          ],
+          outputLabel: 'Issue Notice u/BNSS s.35(3)!',
+          outputTone: 'emerald',
+        },
+      },
+      {
+        stepNumber: 3,
+        phaseLabel: 'Predict Verdict',
+        headline: 'Can police automatically arrest in an offence punishable up to 7 years without recording s.35(1)(b)(ii) reasons?',
+        narration: 'Apply Arnesh Kumar (2014) & BNSS s.35.',
+        decision: {
+          inputLabel: 'Offence ≤ 7 Yrs · No Written Reasons',
+          gates: [
+            { label: 'Automatic Arrest?', sublabel: 'Predict Below', status: 'pending' },
+          ],
+          outputLabel: 'Predict Verdict Below →',
+          outputTone: 'amber',
+        },
+      },
+      {
+        stepNumber: 4,
+        phaseLabel: 'Verdict & What-If',
+        headline: 'ARREST BARRED — Issue Notice of Appearance (BNSS s.35(3))',
+        narration: 'Magistrates must also refuse mechanical remand if police fail to produce the written s.35 checklist; breach attracts contempt & departmental action (Arnesh Kumar).',
+        decision: {
+          inputLabel: 'BNSS s.35 (Merges CrPC 41 + 41A)',
+          gates: [
+            { label: 'Notice First', sublabel: 'BNSS s.35(3)', status: 'pass' },
+            { label: 'Magistrate Check', sublabel: 'No rubber-stamp remand', status: 'pass' },
+          ],
+          outputLabel: 'ISSUE NOTICE (BNSS s.35(3))',
+          outputTone: 'emerald',
+        },
+      },
+    ],
+    predict: {
+      prompt: 'For an offence punishable up to 7 years, what must police do when arrest is not necessary under BNSS s.35(1)(b)(ii)?',
+      options: [
+        {
+          id: 'notice',
+          label: 'Issue Notice of Appearance u/BNSS s.35(3) (old CrPC s.41A)',
+          isCorrect: true,
+          feedback: 'Correct! BNSS s.35 merges CrPC ss.41 and 41A and retains the strict Arnesh Kumar mandate.',
+        },
+        {
+          id: 'arrest',
+          label: 'Arrest immediately and let Magistrate decide bail',
+          isCorrect: false,
+          feedback: 'Incorrect. Mechanical arrest in ≤7 yr offences violates Arnesh Kumar and BNSS s.35.',
+        },
+      ],
+    },
+    whatIf: {
+      toggleLabel: 'What-If: Accused is 65 years old (or infirm) & offence is punishable < 3 years (BNSS s.35(7))',
+      mutatedHeadline: 'NEW BNSS s.35(7) SHIELD — Prior DSP Permission Mandatory!',
+      mutatedNarration: 'Under brand-new BNSS s.35(7), NO arrest shall be made without prior permission of an officer NOT below the rank of Deputy Superintendent of Police (DSP) if offence is <3 years AND person is infirm or above 60 years!',
+      mutatedVerdict: 'PRIOR DSP PERMISSION MANDATORY (BNSS s.35(7))',
+      mutatedSection: 'BNSS s.35(7) (Brand-New Safeguard)',
+      mutatedTone: 'amber',
+      decision: {
+        inputLabel: 'Age > 60 or Infirm + Offence < 3 Yrs',
+        gates: [
+          { label: 'Age > 60 / Infirm', sublabel: 'Protected class', status: 'pass' },
+          { label: 'Prior DSP Approval', sublabel: 'MANDATORY u/s 35(7)', status: 'pass' },
+        ],
+        outputLabel: 'DSP PERMISSION REQUIRED (s.35(7))',
+        outputTone: 'amber',
+      },
+    },
+  },
+  {
+    id: 'bnss-story-03-default-bail',
+    subjectId: 'crpc-bnss',
+    number: 3,
+    title: '24-Hour Production & 60/90-Day Default Bail Clock',
+    subtitle: 'BNSS s.187: Staggered 15-day Police Custody + Indefeasible Default Bail',
+    archetype: 'statutory-timeline',
+    currentSection: 'BNSS ss.58 & 187',
+    oldSection: 'CrPC ss.57 & 167',
+    verdictLabel: 'INDEFEASIBLE RIGHT TO DEFAULT BAIL (BNSS s.187(3))',
+    verdictTone: 'emerald',
+    examTrap: 'Major BNSS Shift (s.187(2)): 15 days Police Custody can now be sought IN PARTS across the initial 40 days (of 60) or 60 days (of 90) — NOT restricted to first 15 days only as in old CrPC s.167!',
+    landmarkCase: 'M. Ravindran v. Intelligence Officer, DRI (2021) 2 SCC 485',
+    steps: [
+      {
+        stepNumber: 1,
+        phaseLabel: 'Facts & Setup',
+        headline: 'Accused arrested — 24-Hour Constitutional Clock Starts (Art. 22(2) / BNSS s.58)',
+        narration: 'Police MUST produce the arrested person before the nearest Magistrate within 24 hours (excluding journey time).',
+        timeline: {
+          title: 'BNSS s.187 Custody & Default Bail Clock',
+          nodes: [
+            { label: '24 Hrs', sublabel: 'Magistrate (s.58)', status: 'done' },
+            { label: '15d PC', sublabel: 'Within 40/60d (NEW)', status: 'active' },
+            { label: '60 / 90d', sublabel: 'Chargesheet Cap', status: 'pending' },
+            { label: 'Day 61/91', sublabel: 'Default Bail!', status: 'pending' },
+          ],
+          highlightBadge: '90 days = Death / Life / ≥10 yrs · 60 days = Other offences',
+        },
+      },
+      {
+        stepNumber: 2,
+        phaseLabel: 'Trigger / Action',
+        headline: 'Day 61 (or Day 91) arrives — Police fail to file Chargesheet!',
+        narration: 'Accused files Default Bail application on Day 61/91 before any chargesheet is filed → Indefeasible Statutory Right triggers!',
+        timeline: {
+          title: 'Chargesheet Deadline Missed → Default Bail Active!',
+          nodes: [
+            { label: 'Arrest', sublabel: 'Day 0', status: 'done' },
+            { label: '60 / 90d', sublabel: 'Expired — No Report', status: 'blocked' },
+            { label: 'Bail Filed', sublabel: 'Indefeasible Right', status: 'done' },
+          ],
+          highlightBadge: 'M. Ravindran (2020): Subsequent chargesheet CANNOT defeat filed bail!',
+        },
+      },
+      {
+        stepNumber: 3,
+        phaseLabel: 'Predict Verdict',
+        headline: 'Accused applies for Default Bail on Day 91 morning; Police file chargesheet that afternoon. Is bail defeated?',
+        narration: 'Apply M. Ravindran v. DRI (2020) under BNSS s.187(3) / CrPC s.167(2).',
+        timeline: {
+          title: 'Predict: Race Between Bail Application & Chargesheet',
+          nodes: [
+            { label: 'Day 90', sublabel: 'Deadline Ends', status: 'blocked' },
+            { label: 'Day 91 AM', sublabel: 'Bail Applied', status: 'active' },
+            { label: 'Day 91 PM', sublabel: 'Chargesheet Filed', status: 'pending' },
+          ],
+          highlightBadge: 'Predict Verdict Below →',
+        },
+      },
+      {
+        stepNumber: 4,
+        phaseLabel: 'Verdict & What-If',
+        headline: 'DEFAULT BAIL MUST BE GRANTED — Right Already Availed!',
+        narration: 'Once accused files Default Bail after expiry of 60/90 days while chargesheet is pending, the indefeasible right crystallizes and CANNOT be extinguished by a later chargesheet (M. Ravindran).',
+        timeline: {
+          title: 'Verdict: Indefeasible Default Bail (BNSS s.187(3))',
+          nodes: [
+            { label: 'Day 90', sublabel: 'Expired', status: 'done' },
+            { label: 'Day 91 AM', sublabel: 'Availed ✓', status: 'done' },
+            { label: 'Released', sublabel: 'Mandatory Bail', status: 'done' },
+          ],
+        },
+      },
+    ],
+    predict: {
+      prompt: 'After 90 days expire without chargesheet, accused applies for Default Bail at 10:30 AM; police file chargesheet at 2:00 PM same day. Result?',
+      options: [
+        {
+          id: 'granted',
+          label: 'Default Bail MUST be granted — Indefeasible right crystallized at 10:30 AM',
+          isCorrect: true,
+          feedback: 'Correct! M. Ravindran (2020) held subsequent chargesheet filing cannot defeat an already-filed default bail application.',
+        },
+        {
+          id: 'extinguished',
+          label: 'Bail extinguished because chargesheet was filed on the same day',
+          isCorrect: false,
+          feedback: 'Incorrect. Once the accused avails the right before chargesheet is filed, the court cannot frustrate it.',
+        },
+      ],
+    },
+    whatIf: {
+      toggleLabel: 'What-If: Police seek 5 days Police Custody on Day 25 of a 90-day investigation under BNSS',
+      mutatedHeadline: 'PERMITTED under NEW BNSS s.187(2) (Within First 60 Days)!',
+      mutatedNarration: 'Unlike old CrPC s.167 (which restricted Police Custody strictly to first 15 days — Anupam Kulkarni), BNSS s.187(2) permits total 15 days Police Custody in whole or in parts during initial 40 days (of 60) or 60 days (of 90)!',
+      mutatedVerdict: 'STAGGERED POLICE CUSTODY ALLOWED (BNSS s.187(2))',
+      mutatedSection: 'BNSS s.187(2) (Major Departure from CrPC s.167)',
+      mutatedTone: 'amber',
+      timeline: {
+        title: 'BNSS s.187(2): 15d Police Custody Spread Across 40d / 60d!',
+        nodes: [
+          { label: 'Days 1–10', sublabel: '10d PC Used', status: 'done' },
+          { label: 'Day 25', sublabel: '+5d PC Allowed!', status: 'active' },
+          { label: 'Day 40 / 60', sublabel: 'PC Window Closes', status: 'blocked' },
+        ],
+        highlightBadge: 'Total PC still capped at 15 days — now flexible within 40d / 60d!',
+      },
+    },
+  },
+  {
+    id: 'bnss-story-04-av-search',
+    subjectId: 'crpc-bnss',
+    number: 4,
+    title: 'Search & Seizure — Mandatory Audio-Video Recording',
+    subtitle: 'BNSS s.105 & s.185: Electronic transparency shield against planted evidence',
+    archetype: 'spatial-scene',
+    currentSection: 'BNSS ss.105 & 185',
+    oldSection: 'CrPC ss.100 & 165 (No AV Mandate)',
+    verdictLabel: 'MANDATORY AUDIO-VIDEO RECORDING (BNSS s.105)',
+    verdictTone: 'emerald',
+    examTrap: 'Brand-New BNSS Mandate: Search of any place & seizure list preparation MUST be recorded via audio-video electronic means (including mobile phone) and forwarded to Magistrate WITHOUT DELAY (s.105)! Also forensic expert mandatory for offences ≥7 yrs (s.176(3))!',
+    landmarkCase: 'Statutory Reform: BNSS 2023 s.105, s.176(3) & s.185(2)',
+    steps: [
+      {
+        stepNumber: 1,
+        phaseLabel: 'Facts & Setup',
+        headline: 'Investigating Officer arrives to search accused’s premises u/BNSS s.185',
+        narration: 'Officer records grounds of belief in case diary and prepares to seize incriminating articles.',
+        spatial: {
+          zoneLabel: 'PREMISES SEARCH — BNSS s.105 TRANSPARENCY PROTOCOL',
+          zoneTone: 'neutral',
+          actors: [
+            { id: 'io', label: 'IO (Police)', sublabel: 'Mobile AV Ready', x: 185, y: 185, tone: 'blue', shape: 'officer' },
+            { id: 'room', label: 'Search Premises', sublabel: '2 Independent Witnesses', x: 455, y: 185, tone: 'amber', shape: 'prop' },
+          ],
+          arrows: [{ x1: 240, y1: 185, x2: 395, y2: 185, label: 'Search + Seizure List', tone: 'blue' }],
+        },
+      },
+      {
+        stepNumber: 2,
+        phaseLabel: 'Trigger / Action',
+        headline: 'Entire Search + Seizure List Signing Recorded on Audio-Video!',
+        narration: 'Recording captures entry, search, recovery, and witness signatures — then forwarded WITHOUT DELAY to District/Sub-Divisional/First Class Magistrate (and within 48 hrs for s.185 search!).',
+        spatial: {
+          zoneLabel: 'AUDIO-VIDEO RECORDING FORWARDED TO MAGISTRATE',
+          zoneTone: 'safe',
+          actors: [
+            { id: 'av', label: 'AV Recording', sublabel: 'BNSS s.105', x: 185, y: 185, tone: 'emerald', shape: 'prop', pulse: true },
+            { id: 'mag', label: 'Magistrate', sublabel: 'Sent w/o delay (48h s.185)', x: 455, y: 185, tone: 'emerald', shape: 'prop' },
+          ],
+          arrows: [{ x1: 245, y1: 185, x2: 395, y2: 185, label: 'Tamper-Proof Trail', tone: 'emerald' }],
+        },
+      },
+      {
+        stepNumber: 3,
+        phaseLabel: 'Predict Verdict',
+        headline: 'Under BNSS s.105, is audio-video recording of search & seizure optional or mandatory?',
+        narration: 'Remember this landmark BNSS 2023 modernization.',
+        spatial: {
+          zoneLabel: 'CHECK: BNSS s.105 MANDATE',
+          zoneTone: 'neutral',
+          actors: [
+            { id: 'av', label: 'AV Search Video', sublabel: 'Mobile / Electronic', x: 320, y: 185, tone: 'blue', shape: 'prop' },
+          ],
+          callout: { x: 320, y: 95, text: 'Predict Verdict Below →' },
+        },
+      },
+      {
+        stepNumber: 4,
+        phaseLabel: 'Verdict & What-If',
+        headline: 'MANDATORY under BNSS s.105 — Forwarded Without Delay to Magistrate',
+        narration: 'BNSS s.105 uses "shall be recorded through any audio-video electronic means preferably mobile phone" — eliminating allegations of planted recoveries.',
+        spatial: {
+          zoneLabel: 'VERDICT: MANDATORY AV RECORDING (BNSS s.105)',
+          zoneTone: 'safe',
+          actors: [
+            { id: 'av', label: 'BNSS s.105 ✓', sublabel: 'Mandatory AV + 48h s.185', x: 320, y: 185, tone: 'emerald', shape: 'prop' },
+          ],
+        },
+      },
+    ],
+    predict: {
+      prompt: 'Under BNSS s.105, how must the process of conducting a search and preparing the seizure list be recorded?',
+      options: [
+        {
+          id: 'mandatory',
+          label: 'Mandatorily through audio-video electronic means (preferably mobile phone) & forwarded to Magistrate',
+          isCorrect: true,
+          feedback: 'Correct! BNSS s.105 makes audio-video recording mandatory for searches and seizures.',
+        },
+        {
+          id: 'optional',
+          label: 'Only optional in murder cases above 10 years',
+          isCorrect: false,
+          feedback: 'Incorrect. s.105 applies mandatorily to searches/seizures (and s.176(3) adds mandatory forensic visits for ≥7 yr offences).',
+        },
+      ],
+    },
+    whatIf: {
+      toggleLabel: 'What-If: Crime is punishable with 7 years or more (BNSS s.176(3))',
+      mutatedHeadline: 'MANDATORY FORENSIC EXPERT CRIME-SCENE VISIT + VIDEOGRAPHY!',
+      mutatedNarration: 'Under BNSS s.176(3), for every offence punishable with imprisonment of 7 years or more, the Officer-in-Charge MUST cause a forensic expert to visit the crime scene, collect forensic evidence, and videograph the process!',
+      mutatedVerdict: 'FORENSIC EXPERT + VIDEOGRAPHY MANDATORY (BNSS s.176(3))',
+      mutatedSection: 'BNSS s.176(3) (≥7 Year Offences)',
+      mutatedTone: 'amber',
+      spatial: {
+        zoneLabel: 'OFFENCE ≥ 7 YEARS → MANDATORY FORENSIC TEAM (BNSS s.176(3))',
+        zoneTone: 'neutral',
+        actors: [
+          { id: 'f', label: 'Forensic Expert', sublabel: 'Mandatory Visit', x: 200, y: 185, tone: 'amber', shape: 'officer', pulse: true },
+          { id: 'v', label: 'Scene Videography', sublabel: 'BNSS s.176(3)', x: 445, y: 185, tone: 'emerald', shape: 'prop' },
+        ],
+        arrows: [{ x1: 255, y1: 185, x2: 385, y2: 185, label: 'Evidence Collection', tone: 'amber' }],
+      },
+    },
+  },
+  {
+    id: 'bnss-story-05-trial-ladder',
+    subjectId: 'crpc-bnss',
+    number: 5,
+    title: 'Trial Procedure Ladder — Summary vs Summons vs Warrant',
+    subtitle: 'BNSS s.283 expands Summary Trial up to 3 years (with hearing)!',
+    archetype: 'escalation-meter',
+    currentSection: 'BNSS ss.261–288',
+    oldSection: 'CrPC ss.238–265',
+    verdictLabel: 'SUMMARY TRIAL EXPANDED TO ≤3 YRS (BNSS s.283)',
+    verdictTone: 'amber',
+    examTrap: 'In Summary Trial (BNSS s.285(2) / old CrPC s.262(2)), max sentence of imprisonment that can be passed is STILL 3 MONTHS! And BNSS s.283(2) allows Magistrate to try ≤3 yr offences summarily for recorded reasons after hearing accused.',
+    landmarkCase: 'Statutory Classification: BNSS s.2(x) Warrant Case vs s.2(w) Summons Case',
+    steps: [
+      {
+        stepNumber: 1,
+        phaseLabel: 'Facts & Setup',
+        headline: 'How Criminal Courts Classify Trial Complexity',
+        narration: 'Offence punishment determines whether trial follows Summary (fast), Summons (no formal charge), or Warrant (formal charge framing) procedure.',
+        escalation: {
+          title: 'BNSS Trial Procedure Escalation Ladder',
+          stages: [
+            { label: 'Summary', section: 'BNSS s.283', detail: '≤2 yrs (≤3 yrs w/ reasons)', tone: 'blue' },
+            { label: 'Summons', section: 'BNSS s.274', detail: '≤2 yrs · Substance only', tone: 'amber' },
+            { label: 'Warrant', section: 'BNSS s.261', detail: '>2 yrs · Formal Charge', tone: 'orange' },
+            { label: 'Sessions', section: 'BNSS s.248', detail: 'Grave / Death / Life', tone: 'rose' },
+          ],
+          activeIndex: 0,
+          metricLabel: 'Summary Sentence Cap',
+          metricValue: 'Max 3 Months (s.285)',
+        },
+      },
+      {
+        stepNumber: 2,
+        phaseLabel: 'Trigger / Action',
+        headline: 'Key Procedural Divide: Formal Charge (Warrant) vs Substance (Summons)',
+        narration: 'In a Warrant Case (>2 years), Magistrate MUST frame a formal written Charge (BNSS s.263). In a Summons Case (≤2 years), merely stating substance of accusation (s.274) suffices — NO formal charge!',
+        escalation: {
+          title: 'Formal Charge Threshold (> 2 Years)',
+          stages: [
+            { label: 'Summary', section: 's.283', detail: 'Max 3m jail', tone: 'blue' },
+            { label: 'Summons', section: 's.274', detail: 'No formal charge', tone: 'amber' },
+            { label: 'Warrant', section: 's.263', detail: 'Formal Charge!', tone: 'orange' },
+            { label: 'Sessions', section: 's.251', detail: 'Sessions Charge', tone: 'rose' },
+          ],
+          activeIndex: 2,
+          metricLabel: 'Divide',
+          metricValue: '2 Years Punishment',
+        },
+      },
+      {
+        stepNumber: 3,
+        phaseLabel: 'Predict Verdict',
+        headline: 'What is the MAXIMUM imprisonment a Magistrate can pass in a Summary Trial u/BNSS s.285(2)?',
+        narration: 'Classic Judiciary Prelims question!',
+        escalation: {
+          title: 'Predict: Summary Trial Sentence Ceiling',
+          stages: [
+            { label: 'Summary Trial', section: 'BNSS s.285(2)', detail: 'Predict Max Jail', tone: 'blue' },
+            { label: 'Summons Trial', section: 'BNSS s.274', detail: 'Up to 2 yrs', tone: 'amber' },
+            { label: 'Warrant Trial', section: 'BNSS s.261', detail: '> 2 yrs', tone: 'orange' },
+          ],
+          activeIndex: 0,
+        },
+      },
+      {
+        stepNumber: 4,
+        phaseLabel: 'Verdict & What-If',
+        headline: 'MAX 3 MONTHS Imprisonment in Summary Trial (BNSS s.285(2))',
+        narration: 'Even when trying an offence punishable up to 3 years summarily u/BNSS s.283(2), the sentence passed in summary trial CANNOT exceed 3 months imprisonment!',
+        escalation: {
+          title: 'Verdict: 3-Month Cap in Summary Trial (s.285(2))',
+          stages: [
+            { label: 'Summary', section: 's.285(2)', detail: 'MAX 3 MONTHS!', tone: 'blue' },
+            { label: 'Summons', section: 's.274', detail: '≤2 yrs · No Charge', tone: 'amber' },
+            { label: 'Warrant', section: 's.261', detail: '>2 yrs · Charge', tone: 'orange' },
+            { label: 'Sessions', section: 's.248', detail: 'Sessions Court', tone: 'rose' },
+          ],
+          activeIndex: 0,
+        },
+      },
+    ],
+    predict: {
+      prompt: 'Under BNSS s.285(2) (old CrPC s.262(2)), what is the maximum sentence of imprisonment permissible in a Summary Trial?',
+      options: [
+        {
+          id: '3m',
+          label: 'Not exceeding 3 Months',
+          isCorrect: true,
+          feedback: 'Correct! Regardless of the offence’s statutory max, summary trial sentence cannot exceed 3 months.',
+        },
+        {
+          id: '3y',
+          label: 'Up to 3 Years',
+          isCorrect: false,
+          feedback: 'Trap! 3 years is the eligibility ceiling of offences triable summarily u/s 283(2) — max SENTENCE is still 3 months!',
+        },
+      ],
+    },
+    whatIf: {
+      toggleLabel: 'What-If: Accused absconds & avoids trial in a proclaimed offender case (NEW BNSS s.356)',
+      mutatedHeadline: 'NEW BNSS s.356 — Trial in Absentia of Proclaimed Offender!',
+      mutatedNarration: 'Brand-new BNSS s.356 permits a Court to conduct trial and pronounce judgment IN ABSENTIA against a Proclaimed Offender after 90 days from framing of charge if all arrest/publication safeguards fail!',
+      mutatedVerdict: 'TRIAL IN ABSENTIA PERMITTED (NEW BNSS s.356)',
+      mutatedSection: 'BNSS s.356 (Brand-New Provision)',
+      mutatedTone: 'rose',
+      escalation: {
+        title: 'NEW BNSS s.356: Proclaimed Offender Trial in Absentia',
+        stages: [
+          { label: 'Warrants Fail', section: '2+ Attempts', detail: '30-day gap', tone: 'amber' },
+          { label: 'Proclamation', section: 'BNSS s.84', detail: '2 Newspapers', tone: 'orange' },
+          { label: '90 Days Pass', section: 'BNSS s.356', detail: 'Trial in Absentia!', tone: 'rose' },
+        ],
+        activeIndex: 2,
+      },
+    },
+  },
+  {
+    id: 'bnss-story-06-quashing-528',
+    subjectId: 'crpc-bnss',
+    number: 6,
+    title: 'Quashing FIR (BNSS s.528) — The 7 Bhajan Lal Gates',
+    subtitle: 'High Court Inherent Power vs No Mini-Trial at FIR Stage',
+    archetype: 'decision-gate',
+    currentSection: 'BNSS s.528',
+    oldSection: 'CrPC s.482',
+    verdictLabel: 'FIR QUASHED — PURE CIVIL DISPUTE (BNSS s.528)',
+    verdictTone: 'emerald',
+    examTrap: 'Inherent power u/BNSS s.528 (old CrPC s.482) belongs ONLY to the HIGH COURT — NEVER to Sessions Judge or Magistrate! High Court cannot hold a mini-trial of disputed facts at FIR stage.',
+    landmarkCase: 'State of Haryana v. Bhajan Lal (1992 Supp (1) SCC 335) · Neeharika Infrastructure (2021)',
+    steps: [
+      {
+        stepNumber: 1,
+        phaseLabel: 'Facts & Setup',
+        headline: 'Commercial contract breach dressed up as Criminal Cheating FIR',
+        narration: 'Party A fails to pay an invoice due to a quality dispute; Party B files an FIR u/BNS s.318 (Cheating) solely to pressure civil recovery.',
+        decision: {
+          inputLabel: 'FIR Alleging Cheating on Pure Civil Invoice Dispute',
+          gates: [
+            { label: 'Face-Value Offence?', sublabel: 'Bhajan Lal Gate 1', status: 'pending' },
+            { label: 'Abuse of Process?', sublabel: 'Bhajan Lal Gate 7', status: 'pending' },
+            { label: 'Forum: High Court?', sublabel: 'BNSS s.528', status: 'pending' },
+          ],
+          outputLabel: 'Running Bhajan Lal 7-Category Test...',
+          outputTone: 'neutral',
+        },
+      },
+      {
+        stepNumber: 2,
+        phaseLabel: 'Trigger / Action',
+        headline: 'Zero Deception at Inception → Pure Civil Breach Clothed as Crime!',
+        narration: 'Even taking every allegation in the FIR at face value, ingredients of Cheating (BNS s.318) are wholly absent (Deepak Gaba v. State of U.P., 2023 INSC 1).',
+        decision: {
+          inputLabel: 'Pure Civil Breach + Mala Fide Pressure',
+          gates: [
+            { label: 'Discloses Offence?', sublabel: 'FAIL — Pure civil breach', status: 'fail' },
+            { label: 'Abuse of Process', sublabel: 'PASS — Coercive FIR', status: 'pass' },
+            { label: 'High Court s.528', sublabel: 'Quashing justified', status: 'pass' },
+          ],
+          outputLabel: 'Bhajan Lal Categories 1 & 7 Met!',
+          outputTone: 'emerald',
+        },
+      },
+      {
+        stepNumber: 3,
+        phaseLabel: 'Predict Verdict',
+        headline: 'Which court holds inherent power to quash an FIR under BNSS s.528?',
+        narration: 'Check the exact statutory authority u/BNSS s.528 (old CrPC s.482).',
+        decision: {
+          inputLabel: 'Petition to Quash Abuse-of-Process FIR',
+          gates: [
+            { label: 'Competent Court', sublabel: 'Predict Below', status: 'pending' },
+          ],
+          outputLabel: 'Predict Verdict Below →',
+          outputTone: 'amber',
+        },
+      },
+      {
+        stepNumber: 4,
+        phaseLabel: 'Verdict & What-If',
+        headline: 'FIR QUASHED BY HIGH COURT u/BNSS s.528 (Bhajan Lal)',
+        narration: 'Only the High Court possesses inherent jurisdiction u/BNSS s.528 to prevent abuse of process of any court or secure the ends of justice.',
+        decision: {
+          inputLabel: 'BNSS s.528 + Bhajan Lal (1992)',
+          gates: [
+            { label: 'High Court Exclusive', sublabel: 'PASS', status: 'pass' },
+            { label: 'No Offence at Face Value', sublabel: 'FIR Quashed', status: 'pass' },
+          ],
+          outputLabel: 'FIR QUASHED (BNSS s.528)',
+          outputTone: 'emerald',
+        },
+      },
+    ],
+    predict: {
+      prompt: 'Which court has inherent power under BNSS s.528 (old CrPC s.482) to quash an FIR?',
+      options: [
+        {
+          id: 'hc',
+          label: 'High Court ONLY (never Sessions Judge or Magistrate)',
+          isCorrect: true,
+          feedback: 'Correct! Inherent criminal jurisdiction u/BNSS s.528 vests exclusively in the High Court.',
+        },
+        {
+          id: 'sessions',
+          label: 'Both High Court and Sessions Court',
+          isCorrect: false,
+          feedback: 'Incorrect. Sessions Courts and Magistrates have NO inherent power to quash FIRs u/BNSS s.528.',
+        },
+      ],
+    },
+    whatIf: {
+      toggleLabel: 'What-If: FIR discloses clear cognizable offence & accused argues "witnesses are lying"',
+      mutatedHeadline: 'QUASHING REFUSED — High Court Cannot Hold a Mini-Trial!',
+      mutatedNarration: 'Under Bhajan Lal & Neeharika Infrastructure (2021), reliability or genuineness of allegations cannot be weighed at the FIR stage; investigation must proceed unhindered!',
+      mutatedVerdict: 'QUASHING DISMISSED — INVESTIGATION CONTINUES',
+      mutatedSection: 'BNSS s.528 (Sparing Exercise — Neeharika)',
+      mutatedTone: 'rose',
+      decision: {
+        inputLabel: 'Prima Facie Cognizable Offence Disclosed',
+        gates: [
+          { label: 'Face-Value Offence?', sublabel: 'YES — Disclosed', status: 'pass' },
+          { label: 'Mini-Trial Allowed?', sublabel: 'BARRED at FIR stage', status: 'fail' },
+        ],
+        outputLabel: 'QUASHING REFUSED (INVESTIGATE)',
+        outputTone: 'rose',
+      },
+    },
+  },
+];

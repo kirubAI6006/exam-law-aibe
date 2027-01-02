@@ -15,7 +15,7 @@ import { LegalNodeDetailsPanel } from './LegalNodeDetailsPanel';
 import { LimitationCalculator } from './LimitationCalculator';
 import { Sec138Timeline } from './Sec138Timeline';
 import { StoryAnimationPlayer } from '../story-animations/StoryAnimationPlayer';
-import { getStoriesForSubject } from '../../data/story-animations';
+import { getStoriesForSubject, ALL_STORY_ANIMATIONS } from '../../data/story-animations';
 import { CollapsibleSectionCard } from '../ui/CollapsibleSectionCard';
 import {
   Network,
@@ -233,16 +233,20 @@ export const SubjectVisualDashboard: React.FC<SubjectVisualDashboardProps> = ({
             <button
               type="button"
               onClick={() => {
-                const bns = getVisualSubjectById('ipc-bns');
-                if (bns) {
-                  handleSelectSubject(bns);
+                if (getStoriesForSubject(activeSubject.id).length > 0) {
                   setActiveTab('stories');
+                } else {
+                  const bns = getVisualSubjectById('ipc-bns');
+                  if (bns) {
+                    handleSelectSubject(bns);
+                    setActiveTab('stories');
+                  }
                 }
               }}
               className="px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-[#E11D48]/35 bg-[#FFF1F2] text-[#9F1239] hover:bg-[#FFE4E6] inline-flex items-center gap-1 transition-colors"
             >
               <Sparkles className="w-3.5 h-3.5 text-[#E11D48]" />
-              <span>BNS Animated Stories</span>
+              <span>Animated Stories ({ALL_STORY_ANIMATIONS.length})</span>
             </button>
 
             <button
