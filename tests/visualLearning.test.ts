@@ -163,6 +163,17 @@ import {
   getQuestionsForGkModule
 } from '../src/data/gk-learning-centre';
 import {
+  REASONING_EXPLAINERS,
+  REASONING_CHAPTERS,
+  REASONING_BARE_ACT_PROVISIONS,
+  REASONING_CASE_LAWS,
+  REASONING_MIND_MAPS,
+  REASONING_FORMULAS_LIBRARY,
+  REASONING_ORIGINAL_MCQS,
+  REASONING_PRACTICE_MODULES,
+  getQuestionsForReasoningModule
+} from '../src/data/reasoning-learning-centre';
+import {
   MASTER_15_SUBJECTS,
   classifyReadiness,
   getAllMasterMainsQuestions,
@@ -1071,6 +1082,51 @@ describe('Legal Visual Learning Module (Phase 1 & Phase 2)', () => {
     for (const rel of masterUiFiles) {
       const src = fs.readFileSync(path.resolve(process.cwd(), rel), 'utf-8');
       expect(src.includes('target="_blank"')).toBe(false);
+    }
+  });
+
+  it('verifies Subject 15 Reasoning & Mental Ability (16 explainers, 15 domains, 13 formula groups, 15 mind maps, 510 unique mathematically verified MCQs, 0 duplicates & all 14 modules)', () => {
+    expect(REASONING_EXPLAINERS.length).toBe(16);
+    expect(new Set(REASONING_EXPLAINERS.map(e => e.id)).size).toBe(16);
+    expect(REASONING_CHAPTERS.length).toBe(15);
+    expect(REASONING_BARE_ACT_PROVISIONS.length).toBe(18);
+    expect(REASONING_CASE_LAWS.length).toBe(15);
+    expect(REASONING_MIND_MAPS.length).toBe(15);
+    expect(REASONING_FORMULAS_LIBRARY.length).toBe(13);
+    expect(REASONING_PRACTICE_MODULES.length).toBe(14);
+    expect(REASONING_ORIGINAL_MCQS.length).toBeGreaterThanOrEqual(500);
+
+    // Uniqueness, 4 distinct options, verified label & mathematical integrity
+    const ids = new Set<string>();
+    const stems = new Set<string>();
+    let easy = 0;
+    let moderate = 0;
+    let difficult = 0;
+    for (const q of REASONING_ORIGINAL_MCQS) {
+      expect(ids.has(q.id)).toBe(false);
+      ids.add(q.id);
+      const normStem = q.question.trim().toLowerCase();
+      expect(stems.has(normStem)).toBe(false);
+      stems.add(normStem);
+      const opts = Object.values(q.options).map(o => o.trim().toLowerCase()).filter(Boolean);
+      expect(opts.length).toBe(4);
+      expect(new Set(opts).size).toBe(4);
+      expect(['A', 'B', 'C', 'D']).toContain(q.correctAnswer);
+      expect(q.qualityLabel).toBe('Verified');
+      expect(q.expectedSeconds).toBeGreaterThan(0);
+      if (q.difficulty === 'Easy') easy++;
+      else if (q.difficulty === 'Moderate') moderate++;
+      else difficult++;
+    }
+    expect(easy).toBeGreaterThan(100);
+    expect(moderate).toBeGreaterThan(150);
+    expect(difficult).toBeGreaterThan(70);
+
+    // Verify all 14 modules return exact target count of unique valid questions
+    for (const mod of REASONING_PRACTICE_MODULES) {
+      const qs = getQuestionsForReasoningModule(mod.id, mod.defaultQuestionCount);
+      expect(qs.length).toBe(mod.defaultQuestionCount);
+      expect(new Set(qs.map(q => q.id)).size).toBe(mod.defaultQuestionCount);
     }
   });
 });

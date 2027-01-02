@@ -20,6 +20,11 @@ import {
   GK_CASE_LAWS,
   GK_MAINS_QUESTIONS
 } from '../data/gk-learning-centre';
+import {
+  REASONING_BARE_ACT_PROVISIONS,
+  REASONING_CASE_LAWS,
+  REASONING_MAINS_QUESTIONS
+} from '../data/reasoning-learning-centre';
 
 export type ReadinessBand = 'Not Started' | 'Critical' | 'High Priority' | 'Moderate' | 'Good' | 'Strong';
 
@@ -42,7 +47,7 @@ export interface MasterSubjectMeta {
     | 'tenancy'
     | 'family'
     | 'gk'
-    | 'visual-reasoning';
+    | 'reasoning';
   storageKey: string;
   title: string;
   shortTitle: string;
@@ -65,7 +70,7 @@ export const MASTER_15_SUBJECTS: MasterSubjectMeta[] = [
   { number: 12, subjectId: 'tn-cj-rent-law', visualId: 'tn-tenancy', centreKey: 'tenancy', storageKey: 'ten_lc_v1', title: 'Tamil Nadu Tenancy Laws (2017 Act)', shortTitle: 'TN Tenancy', group: 'Civil', lawStatusNote: 'TNRRRLT Act 2017 active w.e.f. 22 Feb 2019; 1960 Act repealed u/s 47' },
   { number: 13, subjectId: 'tn-cj-family-law', visualId: 'family-law', centreKey: 'family', storageKey: 'fam_lc_v1', title: 'Family Laws (Hindu, Muslim, Christian & Secular)', shortTitle: 'Family Laws', group: 'Civil', lawStatusNote: 'Active Personal & Secular Codes (incl. TN Sec. 7-A HMA)' },
   { number: 14, subjectId: 'tn-cj-gk', visualId: 'gk', centreKey: 'gk', storageKey: 'gk_lc_v1', title: 'General Knowledge & Current Affairs', shortTitle: 'GK & Current Affairs', group: 'General', lawStatusNote: 'Verified 2023–2025 Legal, TN & National Updates' },
-  { number: 15, subjectId: 'tn-cj-reasoning', visualId: 'reasoning', centreKey: 'visual-reasoning', storageKey: 'rea_lc_v1', title: 'Reasoning & Mental Ability', shortTitle: 'Reasoning & Aptitude', group: 'General', lawStatusNote: 'TNPSC Prelims Logical, Analytical & Quantitative Syllabus' }
+  { number: 15, subjectId: 'tn-cj-reasoning', visualId: 'reasoning', centreKey: 'reasoning', storageKey: 'rea_lc_v1', title: 'Reasoning & Mental Ability', shortTitle: 'Reasoning & Aptitude', group: 'General', lawStatusNote: '510 Verified MCQs • Verbal, Analytical, Quant, DI & Non-Verbal' }
 ];
 
 export function classifyReadiness(accuracyPct: number | null): ReadinessBand {
@@ -417,7 +422,8 @@ export function getAllMasterMainsQuestions(): MasterMainsItem[] {
     [11, 'tn-cj-criminal-minor', 'Criminal Minor Acts', CMA_MAINS_QUESTIONS],
     [12, 'tn-cj-rent-law', 'Tamil Nadu Tenancy Laws', TENANCY_MAINS_QUESTIONS],
     [13, 'tn-cj-family-law', 'Family Laws', FAMILY_MAINS_QUESTIONS],
-    [14, 'tn-cj-gk', 'GK & Legal Current Affairs', GK_MAINS_QUESTIONS]
+    [14, 'tn-cj-gk', 'GK & Legal Current Affairs', GK_MAINS_QUESTIONS],
+    [15, 'tn-cj-reasoning', 'Reasoning & Mental Ability', REASONING_MAINS_QUESTIONS]
   ];
 
   cachedMains = groups.flatMap(([num, subjId, subjTitle, list]) =>
@@ -458,7 +464,8 @@ export function getAllMasterBareActProvisions(): MasterBareActItem[] {
     [11, 'tn-cj-criminal-minor', 'Criminal Minor Acts', CMA_BARE_ACT_PROVISIONS],
     [12, 'tn-cj-rent-law', 'TN Tenancy 2017', TENANCY_BARE_ACT_PROVISIONS],
     [13, 'tn-cj-family-law', 'Family Laws', FAMILY_BARE_ACT_PROVISIONS],
-    [14, 'tn-cj-gk', 'GK & Current Affairs', GK_BARE_ACT_PROVISIONS]
+    [14, 'tn-cj-gk', 'GK & Current Affairs', GK_BARE_ACT_PROVISIONS],
+    [15, 'tn-cj-reasoning', 'Reasoning & Formulas', REASONING_BARE_ACT_PROVISIONS]
   ];
 
   cachedBareActs = groups.flatMap(([num, subjId, subjTitle, list]) =>
@@ -490,7 +497,8 @@ export function getAllMasterCaseLaws(): MasterCaseLawItem[] {
     [11, 'tn-cj-criminal-minor', 'Criminal Minor Acts', CMA_CASE_LAWS],
     [12, 'tn-cj-rent-law', 'TN Tenancy 2017', TENANCY_CASE_LAWS],
     [13, 'tn-cj-family-law', 'Family Laws', FAMILY_CASE_LAWS],
-    [14, 'tn-cj-gk', 'GK & Current Affairs', GK_CASE_LAWS]
+    [14, 'tn-cj-gk', 'GK & Current Affairs', GK_CASE_LAWS],
+    [15, 'tn-cj-reasoning', 'Reasoning Strategies', REASONING_CASE_LAWS]
   ];
 
   cachedCases = groups.flatMap(([num, subjId, subjTitle, list]) =>

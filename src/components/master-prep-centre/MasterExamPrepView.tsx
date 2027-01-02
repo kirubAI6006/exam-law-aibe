@@ -20,7 +20,8 @@ import {
   CmaLearningCentreView,
   TenancyLearningCentreView,
   FamilyLearningCentreView,
-  GkLearningCentreView
+  GkLearningCentreView,
+  ReasoningLearningCentreView
 } from '../cpc-learning-centre/SubjectLearningCentreView';
 import { MasterMainsAndLabTab } from './MasterMainsAndLabTab';
 import { MasterPyqAndRevisionTab } from './MasterPyqAndRevisionTab';
@@ -74,6 +75,7 @@ export const MasterExamPrepView: React.FC<MasterExamPrepViewProps> = ({
   onRetryMistakes,
   onOpenVisualSubject
 }) => {
+  void onOpenVisualSubject;
   const [activeTab, setActiveTab] = useState<MasterTab>('dashboard');
   const [activeCentre, setActiveCentre] = useState<MasterSubjectMeta['centreKey'] | 'none'>('none');
   const [refreshTick, setRefreshTick] = useState(0);
@@ -105,13 +107,13 @@ export const MasterExamPrepView: React.FC<MasterExamPrepViewProps> = ({
     [analytics.subjectRows]
   );
 
-  // Embedded native subject centre views (Subjects 01–14) — zero external navigation
-  if (activeCentre !== 'none' && activeCentre !== 'visual-reasoning') {
+  // Embedded native subject centre views (ALL 15 Subjects 01–15) — zero external navigation
+  if (activeCentre !== 'none') {
     const back = () => {
       setActiveCentre('none');
       setRefreshTick(t => t + 1);
     };
-    const centreMap: Record<Exclude<MasterSubjectMeta['centreKey'], 'visual-reasoning'>, React.ReactNode> = {
+    const centreMap: Record<MasterSubjectMeta['centreKey'], React.ReactNode> = {
       cpc: <CpcLearningCentreView onBack={back} />,
       constitution: <ConstitutionLearningCentreView onBack={back} />,
       evidence: <EvidenceLearningCentreView onBack={back} />,
@@ -125,7 +127,8 @@ export const MasterExamPrepView: React.FC<MasterExamPrepViewProps> = ({
       cma: <CmaLearningCentreView onBack={back} />,
       tenancy: <TenancyLearningCentreView onBack={back} />,
       family: <FamilyLearningCentreView onBack={back} />,
-      gk: <GkLearningCentreView onBack={back} />
+      gk: <GkLearningCentreView onBack={back} />,
+      reasoning: <ReasoningLearningCentreView onBack={back} />
     };
     return (
       <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-4">
@@ -263,15 +266,11 @@ export const MasterExamPrepView: React.FC<MasterExamPrepViewProps> = ({
                   <div className="flex flex-wrap gap-1.5">
                     <button
                       type="button"
-                      onClick={() =>
-                        row.meta.centreKey === 'visual-reasoning'
-                          ? onOpenVisualSubject('reasoning')
-                          : setActiveCentre(row.meta.centreKey)
-                      }
+                      onClick={() => setActiveCentre(row.meta.centreKey)}
                       className="flex-1 px-2.5 py-1.5 rounded-lg bg-[#1A365D] text-white text-xs font-semibold hover:bg-[#2A4A7F] flex items-center justify-center gap-1"
                     >
                       <BookOpen className="w-3.5 h-3.5" />
-                      <span>{row.meta.centreKey === 'visual-reasoning' ? 'Open Visual Module' : 'Learning Centre'}</span>
+                      <span>Learning Centre</span>
                     </button>
                     <button
                       type="button"

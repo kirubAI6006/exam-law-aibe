@@ -179,6 +179,18 @@ import {
   type CurrentAffairsCategory
 } from '../../data/gk-learning-centre';
 import {
+  REASONING_EXPLAINERS,
+  REASONING_CHAPTERS,
+  REASONING_BARE_ACT_PROVISIONS,
+  REASONING_CASE_LAWS,
+  REASONING_MIND_MAPS,
+  REASONING_PRACTICE_MODULES,
+  REASONING_MAINS_QUESTIONS,
+  REASONING_REVISION_CHEATSHEET,
+  REASONING_FORMULAS_LIBRARY,
+  getQuestionsForReasoningModule
+} from '../../data/reasoning-learning-centre';
+import {
   computeHinduSuccession,
   computeMuslimSunniSuccession
 } from '../../utils/familySuccessionCalc';
@@ -1958,5 +1970,289 @@ export const GkLearningCentreView: React.FC<{ onBack?: () => void }> = ({ onBack
   <div className="space-y-4">
     <SubjectLearningCentreView config={GK_CONFIG} onBack={onBack} />
     <GkCurrentAffairsHubPanel />
+  </div>
+);
+
+const REASONING_CONFIG: SubjectLearningCentreConfig = {
+  storageKey: 'rea_lc_v1',
+  breadcrumb: 'Reasoning & Mental Ability › Subject 15',
+  title: 'Reasoning & Mental Ability Learning Centre — Verbal, Analytical, Quant, DI, Non-Verbal & 510 Verified MCQs (100% In-App)',
+  shortLabel: 'Reasoning & Aptitude',
+  bareActLabel: 'Formula & Rule Ref',
+  statutoryLabel: 'Reasoning & Aptitude',
+  revisionLeftTitle: 'Target Solving Speeds & Two-Pass Allocation',
+  revisionRightTitle: 'High-Yield Formulas, Ratios & Exam Traps',
+  partsTabLabel: '15 Syllabus Domains',
+  explainers: REASONING_EXPLAINERS,
+  parts: REASONING_CHAPTERS,
+  bareActProvisions: REASONING_BARE_ACT_PROVISIONS,
+  caseLaws: REASONING_CASE_LAWS,
+  mindMaps: REASONING_MIND_MAPS,
+  practiceModules: REASONING_PRACTICE_MODULES,
+  mainsQuestions: REASONING_MAINS_QUESTIONS,
+  revisionCheatsheet: REASONING_REVISION_CHEATSHEET,
+  getQuestionsForModule: getQuestionsForReasoningModule
+};
+
+const ReasoningInteractiveLabPanel: React.FC = () => {
+  const [labTab, setLabTab] = useState<'formulas' | 'svg' | 'weakness'>('formulas');
+  const [formulaSearch, setFormulaSearch] = useState('');
+  const [formulaCat, setFormulaCat] = useState<string>('All');
+  const [cubeN, setCubeN] = useState<number>(4);
+  const [clockH, setClockH] = useState<number>(4);
+  const [clockM, setClockM] = useState<number>(30);
+  const [weaknessTags, setWeaknessTags] = useState<string[]>(() => {
+    try {
+      const raw = localStorage.getItem('rea_weakness_tags_v1');
+      return raw ? (JSON.parse(raw) as string[]) : [];
+    } catch {
+      return [];
+    }
+  });
+
+  const toggleWeaknessTag = (tag: string) => {
+    setWeaknessTags(prev => {
+      const next = prev.includes(tag) ? prev.filter(t => t !== tag) : [...prev, tag];
+      try {
+        localStorage.setItem('rea_weakness_tags_v1', JSON.stringify(next));
+      } catch {
+        // ignore
+      }
+      return next;
+    });
+  };
+
+  const categories = ['All', ...Array.from(new Set(REASONING_FORMULAS_LIBRARY.map(f => f.category)))];
+  const filteredFormulas = REASONING_FORMULAS_LIBRARY.filter(f => {
+    if (formulaCat !== 'All' && f.category !== formulaCat) return false;
+    const q = formulaSearch.trim().toLowerCase();
+    if (!q) return true;
+    return (
+      f.title.toLowerCase().includes(q) ||
+      f.formula.toLowerCase().includes(q) ||
+      f.explanation.toLowerCase().includes(q) ||
+      f.category.toLowerCase().includes(q)
+    );
+  });
+
+  const rawAngle = Math.abs(30 * clockH - 5.5 * clockM);
+  const smallAngle = Math.min(rawAngle, 360 - rawAngle);
+
+  const errorChecklist = [
+    'Misreading the question',
+    'Incorrect pattern identification',
+    'Wrong assumption',
+    'Calculation mistakes',
+    'Incorrect diagram',
+    'Poor time management',
+    'Guessing without elimination',
+    'Failure to verify final answer'
+  ];
+
+  return (
+    <div className="bg-white border border-[#E8E2DA] rounded-2xl p-4 shadow-xs space-y-3">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <div className="text-[10px] font-mono uppercase text-[#1D4ED8] font-bold">
+            Interactive In-App Lab • Searchable Formulas, Native SVG Spatial Visualizer &amp; Error Diagnostics
+          </div>
+          <h3 className="font-serif text-base font-bold text-[#1A365D]">
+            Formula &amp; Shortcut Library, Non-Verbal SVG Lab &amp; Mental Ability Weakness Tracker
+          </h3>
+        </div>
+        <div className="flex flex-wrap gap-1.5">
+          {[
+            { id: 'formulas', label: `Formula Library (${REASONING_FORMULAS_LIBRARY.length})` },
+            { id: 'svg', label: 'Non-Verbal SVG & Calc Lab' },
+            { id: 'weakness', label: `Weakness Analysis (${weaknessTags.length})` }
+          ].map(t => (
+            <button
+              key={t.id}
+              type="button"
+              onClick={() => setLabTab(t.id as 'formulas' | 'svg' | 'weakness')}
+              className={`px-2.5 py-1 rounded-lg text-xs font-semibold ${
+                labTab === t.id ? 'bg-[#1D4ED8] text-white' : 'bg-[#FAF8F5] text-[#2D3748] border border-[#E8E2DA]'
+              }`}
+            >
+              {t.label}
+            </button>
+          ))}
+        </div>
+      </div>
+
+      {labTab === 'formulas' && (
+        <div className="space-y-2.5">
+          <div className="flex flex-wrap gap-2">
+            <input
+              type="text"
+              value={formulaSearch}
+              onChange={e => setFormulaSearch(e.target.value)}
+              placeholder="Search formula (e.g., CI-SI, clock, alligation, nCr)..."
+              className="flex-1 min-w-[200px] px-3 py-1.5 rounded-lg border border-[#E8E2DA] text-xs"
+            />
+            <select
+              value={formulaCat}
+              onChange={e => setFormulaCat(e.target.value)}
+              className="px-2.5 py-1.5 rounded-lg border border-[#E8E2DA] text-xs bg-white"
+            >
+              {categories.map(c => (
+                <option key={c} value={c}>{c}</option>
+              ))}
+            </select>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-xs">
+            {filteredFormulas.map(f => (
+              <div key={f.id} className="p-3 rounded-xl border border-[#E8E2DA] bg-[#FAF8F5] space-y-1.5">
+                <div className="flex items-center justify-between gap-2">
+                  <span className="font-serif font-bold text-[#1A365D]">{f.title}</span>
+                  <span className="px-2 py-0.5 rounded bg-[#DBEAFE] text-[#1E40AF] text-[10px] font-mono font-bold">{f.category}</span>
+                </div>
+                <div className="font-mono text-[11px] bg-white border border-[#E8E2DA] rounded-lg px-2.5 py-1.5 font-bold text-[#166534]">
+                  {f.formula}
+                </div>
+                <div className="text-[11px] text-[#5F6368]"><strong>Variables:</strong> {f.variables}</div>
+                <div className="text-[11px] text-[#2D3748]">{f.explanation}</div>
+                <div className="text-[11px] bg-[#E6F4EA] text-[#166534] rounded-lg px-2 py-1">
+                  <strong>Worked Example:</strong> {f.workedExample}
+                </div>
+                <div className="text-[11px] text-[#991B1B]">
+                  <strong>Common Mistake:</strong> {f.commonMistake}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {labTab === 'svg' && (
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+          {/* Native SVG Cube Net + Painted Cube Calculator */}
+          <div className="p-3.5 rounded-xl border border-[#E8E2DA] bg-[#FAF8F5] space-y-2.5">
+            <div className="flex items-center justify-between">
+              <div className="font-serif font-bold text-[#1A365D]">Cube Net (Opposite Faces) &amp; N×N×N Cut Calculator</div>
+              <label className="flex items-center gap-1.5 font-mono text-[11px]">
+                <span>N =</span>
+                <input
+                  type="number"
+                  min={2}
+                  max={10}
+                  value={cubeN}
+                  onChange={e => setCubeN(Math.max(2, Math.min(10, Number(e.target.value) || 3)))}
+                  className="w-12 px-1.5 py-0.5 rounded border border-[#E8E2DA] bg-white text-center"
+                />
+              </label>
+            </div>
+            <div className="flex items-center gap-4">
+              <svg viewBox="0 0 120 150" className="w-28 h-32 shrink-0" aria-label="Standard Cube Unfolded Net">
+                {[
+                  { x: 40, y: 5, label: '1', fill: '#DBEAFE' },
+                  { x: 5, y: 40, label: '5', fill: '#FEF3C7' },
+                  { x: 40, y: 40, label: '2', fill: '#E6F4EA' },
+                  { x: 75, y: 40, label: '6', fill: '#FEF3C7' },
+                  { x: 40, y: 75, label: '3', fill: '#DBEAFE' },
+                  { x: 40, y: 110, label: '4', fill: '#E6F4EA' }
+                ].map(cell => (
+                  <g key={cell.label}>
+                    <rect x={cell.x} y={cell.y} width="32" height="32" rx="4" fill={cell.fill} stroke="#1A365D" strokeWidth="1.5" />
+                    <text x={cell.x + 16} y={cell.y + 21} textAnchor="middle" fontSize="13" fontWeight="bold" fill="#1A365D">
+                      {cell.label}
+                    </text>
+                  </g>
+                ))}
+              </svg>
+              <div className="space-y-1 text-[11px]">
+                <div className="font-semibold text-[#1A365D]">Opposite Pairs: 1↔3 (Blue), 2↔4 (Green), 5↔6 (Gold)</div>
+                <div>Total Unit Cubes (N³): <strong>{cubeN * cubeN * cubeN}</strong></div>
+                <div>3-Face Painted (Corners): <strong>8</strong></div>
+                <div>2-Face Painted (12(N−2)): <strong>{12 * (cubeN - 2)}</strong></div>
+                <div>1-Face Painted (6(N−2)²): <strong>{6 * (cubeN - 2) * (cubeN - 2)}</strong></div>
+                <div>0-Face Painted ((N−2)³): <strong>{(cubeN - 2) * (cubeN - 2) * (cubeN - 2)}</strong></div>
+              </div>
+            </div>
+          </div>
+
+          {/* Native SVG Clock Angle Visualizer */}
+          <div className="p-3.5 rounded-xl border border-[#E8E2DA] bg-[#FAF8F5] space-y-2.5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="font-serif font-bold text-[#1A365D]">Live Clock Angle Visualizer (|30H − 5.5M|)</div>
+              <div className="flex items-center gap-1.5 font-mono text-[11px]">
+                <input
+                  type="number"
+                  min={1}
+                  max={12}
+                  value={clockH}
+                  onChange={e => setClockH(Math.max(1, Math.min(12, Number(e.target.value) || 12)))}
+                  className="w-12 px-1.5 py-0.5 rounded border border-[#E8E2DA] bg-white text-center"
+                />
+                <span>:</span>
+                <input
+                  type="number"
+                  min={0}
+                  max={59}
+                  value={clockM}
+                  onChange={e => setClockM(Math.max(0, Math.min(59, Number(e.target.value) || 0)))}
+                  className="w-12 px-1.5 py-0.5 rounded border border-[#E8E2DA] bg-white text-center"
+                />
+              </div>
+            </div>
+            <div className="flex items-center gap-4">
+              {(() => {
+                const hrDeg = (clockH % 12) * 30 + clockM * 0.5 - 90;
+                const minDeg = clockM * 6 - 90;
+                const rad = (d: number) => (d * Math.PI) / 180;
+                return (
+                  <svg viewBox="0 0 120 120" className="w-28 h-28 shrink-0" aria-label="Clock Hand Angle SVG">
+                    <circle cx="60" cy="60" r="52" fill="#FFFFFF" stroke="#1A365D" strokeWidth="2.5" />
+                    <line x1="60" y1="60" x2={60 + 28 * Math.cos(rad(hrDeg))} y2={60 + 28 * Math.sin(rad(hrDeg))} stroke="#1A365D" strokeWidth="4" strokeLinecap="round" />
+                    <line x1="60" y1="60" x2={60 + 40 * Math.cos(rad(minDeg))} y2={60 + 40 * Math.sin(rad(minDeg))} stroke="#166534" strokeWidth="2.5" strokeLinecap="round" />
+                    <circle cx="60" cy="60" r="3.5" fill="#C5221F" />
+                  </svg>
+                );
+              })()}
+              <div className="space-y-1 text-[11px]">
+                <div>Time: <strong>{clockH}:{String(clockM).padStart(2, '0')}</strong></div>
+                <div>Raw Formula |30({clockH}) − 5.5({clockM})| = <strong>{rawAngle}°</strong></div>
+                <div className="text-[#166534] font-bold">Smaller Angle: {smallAngle}°</div>
+                <div>Reflex Angle: {360 - smallAngle}°</div>
+                <div>Mirror Image Time: <strong>{(11 - (clockH % 12) + (clockM === 0 ? 1 : 0)) || 12}:{String((60 - clockM) % 60).padStart(2, '0')}</strong></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {labTab === 'weakness' && (
+        <div className="space-y-2.5 text-xs">
+          <p className="text-[#4A5568]">
+            Tag recurring mental-ability error patterns after timed tests. Performance classifications require sufficient attempts (≥20 questions) before labelling any topic as weak.
+          </p>
+          <div className="flex flex-wrap gap-2">
+            {errorChecklist.map(err => {
+              const active = weaknessTags.includes(err);
+              return (
+                <button
+                  key={err}
+                  type="button"
+                  onClick={() => toggleWeaknessTag(err)}
+                  className={`px-3 py-1.5 rounded-xl font-semibold border transition-colors ${
+                    active ? 'bg-[#FEE2E2] text-[#991B1B] border-[#FCA5A5]' : 'bg-[#FAF8F5] text-[#2D3748] border-[#E8E2DA] hover:bg-white'
+                  }`}
+                >
+                  {active ? '✓ ' : '+ '}
+                  {err}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      )}
+    </div>
+  );
+};
+
+export const ReasoningLearningCentreView: React.FC<{ onBack?: () => void }> = ({ onBack }) => (
+  <div className="space-y-4">
+    <SubjectLearningCentreView config={REASONING_CONFIG} onBack={onBack} />
+    <ReasoningInteractiveLabPanel />
   </div>
 );
